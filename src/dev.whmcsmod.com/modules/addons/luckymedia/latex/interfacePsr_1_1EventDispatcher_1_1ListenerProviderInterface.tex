@@ -1,0 +1,32 @@
+\hypertarget{interfacePsr_1_1EventDispatcher_1_1ListenerProviderInterface}{}\section{Psr\textbackslash{}Event\+Dispatcher\textbackslash{}Listener\+Provider\+Interface Interface Reference}
+\label{interfacePsr_1_1EventDispatcher_1_1ListenerProviderInterface}\index{Psr\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Listener\+Provider\+Interface@{Psr\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Listener\+Provider\+Interface}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{interfacePsr_1_1EventDispatcher_1_1ListenerProviderInterface_af6c1153255e099d1cdc5bea1b69e676d}{get\+Listeners\+For\+Event} (object \$event)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Mapper from an event to the listeners that are applicable to that event. 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{interfacePsr_1_1EventDispatcher_1_1ListenerProviderInterface_af6c1153255e099d1cdc5bea1b69e676d}\label{interfacePsr_1_1EventDispatcher_1_1ListenerProviderInterface_af6c1153255e099d1cdc5bea1b69e676d}} 
+\index{Psr\+::\+Event\+Dispatcher\+::\+Listener\+Provider\+Interface@{Psr\+::\+Event\+Dispatcher\+::\+Listener\+Provider\+Interface}!get\+Listeners\+For\+Event@{get\+Listeners\+For\+Event}}
+\index{get\+Listeners\+For\+Event@{get\+Listeners\+For\+Event}!Psr\+::\+Event\+Dispatcher\+::\+Listener\+Provider\+Interface@{Psr\+::\+Event\+Dispatcher\+::\+Listener\+Provider\+Interface}}
+\subsubsection{\texorpdfstring{get\+Listeners\+For\+Event()}{getListenersForEvent()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Listener\+Provider\+Interface\+::get\+Listeners\+For\+Event (\begin{DoxyParamCaption}\item[{object}]{\$event }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+object & {\em \$event} & An event for which to return the relevant listeners. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+iterable\mbox{[}callable\mbox{]} An iterable (array, iterator, or generator) of callables. Each callable M\+U\+ST be type-\/compatible with \$event. 
+\end{DoxyReturn}
+
+
+The documentation for this interface was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/psr/event-\/dispatcher/src/Listener\+Provider\+Interface.\+php\end{DoxyCompactItemize}

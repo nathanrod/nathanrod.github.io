@@ -1,0 +1,121 @@
+\hypertarget{classPhpCsFixer_1_1Error_1_1Error}{}\section{Php\+Cs\+Fixer\textbackslash{}Error\textbackslash{}Error Class Reference}
+\label{classPhpCsFixer_1_1Error_1_1Error}\index{Php\+Cs\+Fixer\textbackslash{}\+Error\textbackslash{}\+Error@{Php\+Cs\+Fixer\textbackslash{}\+Error\textbackslash{}\+Error}}
+
+
+Inheritance diagram for Php\+Cs\+Fixer\textbackslash{}Error\textbackslash{}Error\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=202pt]{classPhpCsFixer_1_1Error_1_1Error__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Php\+Cs\+Fixer\textbackslash{}Error\textbackslash{}Error\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=284pt]{classPhpCsFixer_1_1Error_1_1Error__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classPhpCsFixer_1_1Error_1_1Error_a01ae483510f9123b3005f12b9dff6b41}{\+\_\+\+\_\+construct} (int \$type, string \$file\+Path, ?\textbackslash{}Throwable \$source=null, array \$applied\+Fixers=\mbox{[}$\,$\mbox{]}, ?string \$diff=null)
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1Error_1_1Error_a3d57fd76cebd6a0b383c0f371d343153}\label{classPhpCsFixer_1_1Error_1_1Error_a3d57fd76cebd6a0b383c0f371d343153}} 
+{\bfseries get\+File\+Path} ()
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1Error_1_1Error_a66c093d217883cf35867157f171f8209}\label{classPhpCsFixer_1_1Error_1_1Error_a66c093d217883cf35867157f171f8209}} 
+{\bfseries get\+Source} ()
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1Error_1_1Error_a8df9b5cd80a51bbfeb5afad7e71fc058}\label{classPhpCsFixer_1_1Error_1_1Error_a8df9b5cd80a51bbfeb5afad7e71fc058}} 
+{\bfseries get\+Type} ()
+\item 
+\hyperlink{classPhpCsFixer_1_1Error_1_1Error_af8d42d8133fa3d0ca703e191e7d79e48}{get\+Applied\+Fixers} ()
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1Error_1_1Error_afa11effcaee24a2a25860a7db548fed4}\label{classPhpCsFixer_1_1Error_1_1Error_afa11effcaee24a2a25860a7db548fed4}} 
+{\bfseries get\+Diff} ()
+\item 
+\hyperlink{classPhpCsFixer_1_1Error_1_1Error_a421eb7e13f467dbdc4a90ce3d1024f45}{json\+Serialize} ()
+\end{DoxyCompactItemize}
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+const \hyperlink{classPhpCsFixer_1_1Error_1_1Error_a1b9e45f809c38582c5e818169f569d11}{T\+Y\+P\+E\+\_\+\+I\+N\+V\+A\+L\+ID} = 1
+\item 
+const \hyperlink{classPhpCsFixer_1_1Error_1_1Error_a097d75b41e73fb5849aa97a5993a4749}{T\+Y\+P\+E\+\_\+\+E\+X\+C\+E\+P\+T\+I\+ON} = 2
+\item 
+const \hyperlink{classPhpCsFixer_1_1Error_1_1Error_a38f009fb9427fade2470d5f467f75648}{T\+Y\+P\+E\+\_\+\+L\+I\+NT} = 3
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+An abstraction for errors that can occur before and during fixing.
+
+\begin{DoxyAuthor}{Author}
+Andreas Möller \href{mailto:am@localheinz.com}{\tt am@localheinz.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Error_1_1Error_a01ae483510f9123b3005f12b9dff6b41}\label{classPhpCsFixer_1_1Error_1_1Error_a01ae483510f9123b3005f12b9dff6b41}} 
+\index{Php\+Cs\+Fixer\+::\+Error\+::\+Error@{Php\+Cs\+Fixer\+::\+Error\+::\+Error}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!Php\+Cs\+Fixer\+::\+Error\+::\+Error@{Php\+Cs\+Fixer\+::\+Error\+::\+Error}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Error\textbackslash{}\+Error\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{int}]{\$type,  }\item[{string}]{\$file\+Path,  }\item[{?\textbackslash{}Throwable}]{\$source = {\ttfamily null},  }\item[{array}]{\$applied\+Fixers = {\ttfamily \mbox{[}\mbox{]}},  }\item[{?string}]{\$diff = {\ttfamily null} }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}{Parameters}
+{\em self\+::\+T\+Y\+P\+E\+\_\+$\ast$} & \$type \\
+\hline
+{\em list$<$string$>$} & \$applied\+Fixers \\
+\hline
+\end{DoxyParams}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Error_1_1Error_af8d42d8133fa3d0ca703e191e7d79e48}\label{classPhpCsFixer_1_1Error_1_1Error_af8d42d8133fa3d0ca703e191e7d79e48}} 
+\index{Php\+Cs\+Fixer\+::\+Error\+::\+Error@{Php\+Cs\+Fixer\+::\+Error\+::\+Error}!get\+Applied\+Fixers@{get\+Applied\+Fixers}}
+\index{get\+Applied\+Fixers@{get\+Applied\+Fixers}!Php\+Cs\+Fixer\+::\+Error\+::\+Error@{Php\+Cs\+Fixer\+::\+Error\+::\+Error}}
+\subsubsection{\texorpdfstring{get\+Applied\+Fixers()}{getAppliedFixers()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Error\textbackslash{}\+Error\+::get\+Applied\+Fixers (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+list$<$string$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Error_1_1Error_a421eb7e13f467dbdc4a90ce3d1024f45}\label{classPhpCsFixer_1_1Error_1_1Error_a421eb7e13f467dbdc4a90ce3d1024f45}} 
+\index{Php\+Cs\+Fixer\+::\+Error\+::\+Error@{Php\+Cs\+Fixer\+::\+Error\+::\+Error}!json\+Serialize@{json\+Serialize}}
+\index{json\+Serialize@{json\+Serialize}!Php\+Cs\+Fixer\+::\+Error\+::\+Error@{Php\+Cs\+Fixer\+::\+Error\+::\+Error}}
+\subsubsection{\texorpdfstring{json\+Serialize()}{jsonSerialize()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Error\textbackslash{}\+Error\+::json\+Serialize (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+array\{ type\+: self\+::\+T\+Y\+P\+E\+\_\+$\ast$, file\+Path\+: string, source\+: null$\vert$array\{class\+: class-\/string, message\+: string, code\+: int, file\+: string, line\+: int\}, applied\+Fixers\+: list$<$string$>$, diff\+: null$\vert$string \} 
+\end{DoxyReturn}
+
+
+\subsection{Member Data Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Error_1_1Error_a097d75b41e73fb5849aa97a5993a4749}\label{classPhpCsFixer_1_1Error_1_1Error_a097d75b41e73fb5849aa97a5993a4749}} 
+\index{Php\+Cs\+Fixer\+::\+Error\+::\+Error@{Php\+Cs\+Fixer\+::\+Error\+::\+Error}!T\+Y\+P\+E\+\_\+\+E\+X\+C\+E\+P\+T\+I\+ON@{T\+Y\+P\+E\+\_\+\+E\+X\+C\+E\+P\+T\+I\+ON}}
+\index{T\+Y\+P\+E\+\_\+\+E\+X\+C\+E\+P\+T\+I\+ON@{T\+Y\+P\+E\+\_\+\+E\+X\+C\+E\+P\+T\+I\+ON}!Php\+Cs\+Fixer\+::\+Error\+::\+Error@{Php\+Cs\+Fixer\+::\+Error\+::\+Error}}
+\subsubsection{\texorpdfstring{T\+Y\+P\+E\+\_\+\+E\+X\+C\+E\+P\+T\+I\+ON}{TYPE\_EXCEPTION}}
+{\footnotesize\ttfamily const Php\+Cs\+Fixer\textbackslash{}\+Error\textbackslash{}\+Error\+::\+T\+Y\+P\+E\+\_\+\+E\+X\+C\+E\+P\+T\+I\+ON = 2}
+
+\hyperlink{classPhpCsFixer_1_1Error_1_1Error}{Error} which has occurred during fixing phase. \mbox{\Hypertarget{classPhpCsFixer_1_1Error_1_1Error_a1b9e45f809c38582c5e818169f569d11}\label{classPhpCsFixer_1_1Error_1_1Error_a1b9e45f809c38582c5e818169f569d11}} 
+\index{Php\+Cs\+Fixer\+::\+Error\+::\+Error@{Php\+Cs\+Fixer\+::\+Error\+::\+Error}!T\+Y\+P\+E\+\_\+\+I\+N\+V\+A\+L\+ID@{T\+Y\+P\+E\+\_\+\+I\+N\+V\+A\+L\+ID}}
+\index{T\+Y\+P\+E\+\_\+\+I\+N\+V\+A\+L\+ID@{T\+Y\+P\+E\+\_\+\+I\+N\+V\+A\+L\+ID}!Php\+Cs\+Fixer\+::\+Error\+::\+Error@{Php\+Cs\+Fixer\+::\+Error\+::\+Error}}
+\subsubsection{\texorpdfstring{T\+Y\+P\+E\+\_\+\+I\+N\+V\+A\+L\+ID}{TYPE\_INVALID}}
+{\footnotesize\ttfamily const Php\+Cs\+Fixer\textbackslash{}\+Error\textbackslash{}\+Error\+::\+T\+Y\+P\+E\+\_\+\+I\+N\+V\+A\+L\+ID = 1}
+
+\hyperlink{classPhpCsFixer_1_1Error_1_1Error}{Error} which has occurred in linting phase, before applying any fixers. \mbox{\Hypertarget{classPhpCsFixer_1_1Error_1_1Error_a38f009fb9427fade2470d5f467f75648}\label{classPhpCsFixer_1_1Error_1_1Error_a38f009fb9427fade2470d5f467f75648}} 
+\index{Php\+Cs\+Fixer\+::\+Error\+::\+Error@{Php\+Cs\+Fixer\+::\+Error\+::\+Error}!T\+Y\+P\+E\+\_\+\+L\+I\+NT@{T\+Y\+P\+E\+\_\+\+L\+I\+NT}}
+\index{T\+Y\+P\+E\+\_\+\+L\+I\+NT@{T\+Y\+P\+E\+\_\+\+L\+I\+NT}!Php\+Cs\+Fixer\+::\+Error\+::\+Error@{Php\+Cs\+Fixer\+::\+Error\+::\+Error}}
+\subsubsection{\texorpdfstring{T\+Y\+P\+E\+\_\+\+L\+I\+NT}{TYPE\_LINT}}
+{\footnotesize\ttfamily const Php\+Cs\+Fixer\textbackslash{}\+Error\textbackslash{}\+Error\+::\+T\+Y\+P\+E\+\_\+\+L\+I\+NT = 3}
+
+\hyperlink{classPhpCsFixer_1_1Error_1_1Error}{Error} which has occurred in linting phase, after applying any fixers. 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/friendsofphp/php-\/cs-\/fixer/src/\+Error/Error.\+php\end{DoxyCompactItemize}

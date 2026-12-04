@@ -1,0 +1,59 @@
+\hypertarget{interfaceFastRoute_1_1DataGenerator}{}\section{Fast\+Route\textbackslash{}Data\+Generator Interface Reference}
+\label{interfaceFastRoute_1_1DataGenerator}\index{Fast\+Route\textbackslash{}\+Data\+Generator@{Fast\+Route\textbackslash{}\+Data\+Generator}}
+
+
+Inheritance diagram for Fast\+Route\textbackslash{}Data\+Generator\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{interfaceFastRoute_1_1DataGenerator__inherit__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{interfaceFastRoute_1_1DataGenerator_a3ebbc0e11aa963389f01bf4da61f9775}{add\+Route} (\$http\+Method, \$route\+Data, \$handler)
+\item 
+\hyperlink{interfaceFastRoute_1_1DataGenerator_a2b44b8e6f19e92912cce80f36a183978}{get\+Data} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{interfaceFastRoute_1_1DataGenerator_a3ebbc0e11aa963389f01bf4da61f9775}\label{interfaceFastRoute_1_1DataGenerator_a3ebbc0e11aa963389f01bf4da61f9775}} 
+\index{Fast\+Route\+::\+Data\+Generator@{Fast\+Route\+::\+Data\+Generator}!add\+Route@{add\+Route}}
+\index{add\+Route@{add\+Route}!Fast\+Route\+::\+Data\+Generator@{Fast\+Route\+::\+Data\+Generator}}
+\subsubsection{\texorpdfstring{add\+Route()}{addRoute()}}
+{\footnotesize\ttfamily Fast\+Route\textbackslash{}\+Data\+Generator\+::add\+Route (\begin{DoxyParamCaption}\item[{}]{\$http\+Method,  }\item[{}]{\$route\+Data,  }\item[{}]{\$handler }\end{DoxyParamCaption})}
+
+Adds a route to the data generator. The route data uses the same format that is returned by Router\+Parser\+::parser().
+
+The handler doesn\textquotesingle{}t necessarily need to be a callable, it can be arbitrary data that will be returned when the route matches.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$http\+Method} & \\
+\hline
+array & {\em \$route\+Data} & \\
+\hline
+mixed & {\em \$handler} & \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \hyperlink{classFastRoute_1_1DataGenerator_1_1RegexBasedAbstract_a47036925eacb462c1bf64a2419b448fb}{Fast\+Route\textbackslash{}\+Data\+Generator\textbackslash{}\+Regex\+Based\+Abstract}.
+
+\mbox{\Hypertarget{interfaceFastRoute_1_1DataGenerator_a2b44b8e6f19e92912cce80f36a183978}\label{interfaceFastRoute_1_1DataGenerator_a2b44b8e6f19e92912cce80f36a183978}} 
+\index{Fast\+Route\+::\+Data\+Generator@{Fast\+Route\+::\+Data\+Generator}!get\+Data@{get\+Data}}
+\index{get\+Data@{get\+Data}!Fast\+Route\+::\+Data\+Generator@{Fast\+Route\+::\+Data\+Generator}}
+\subsubsection{\texorpdfstring{get\+Data()}{getData()}}
+{\footnotesize\ttfamily Fast\+Route\textbackslash{}\+Data\+Generator\+::get\+Data (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns dispatcher data in some unspecified format, which depends on the used method of dispatch. 
+
+Implemented in \hyperlink{classFastRoute_1_1DataGenerator_1_1RegexBasedAbstract_ae69c02223a649dbac991d6095884ed13}{Fast\+Route\textbackslash{}\+Data\+Generator\textbackslash{}\+Regex\+Based\+Abstract}.
+
+
+
+The documentation for this interface was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/nikic/fast-\/route/src/Data\+Generator.\+php\end{DoxyCompactItemize}

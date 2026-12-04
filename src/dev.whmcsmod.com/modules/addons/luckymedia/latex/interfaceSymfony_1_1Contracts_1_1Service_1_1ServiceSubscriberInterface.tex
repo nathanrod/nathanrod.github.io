@@ -1,0 +1,60 @@
+\hypertarget{interfaceSymfony_1_1Contracts_1_1Service_1_1ServiceSubscriberInterface}{}\section{Symfony\textbackslash{}Contracts\textbackslash{}Service\textbackslash{}Service\+Subscriber\+Interface Interface Reference}
+\label{interfaceSymfony_1_1Contracts_1_1Service_1_1ServiceSubscriberInterface}\index{Symfony\textbackslash{}\+Contracts\textbackslash{}\+Service\textbackslash{}\+Service\+Subscriber\+Interface@{Symfony\textbackslash{}\+Contracts\textbackslash{}\+Service\textbackslash{}\+Service\+Subscriber\+Interface}}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{interfaceSymfony_1_1Contracts_1_1Service_1_1ServiceSubscriberInterface_a3b81052e98ebe9609b0bb6114aa491a3}{get\+Subscribed\+Services} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+A Service\+Subscriber exposes its dependencies via the static \hyperlink{interfaceSymfony_1_1Contracts_1_1Service_1_1ServiceSubscriberInterface_a3b81052e98ebe9609b0bb6114aa491a3}{get\+Subscribed\+Services} method.
+
+The get\+Subscribed\+Services method returns an array of service types required by such instances, optionally keyed by the service names used internally. Service types that start with an interrogation mark \char`\"{}?\char`\"{} are optional, while the other ones are mandatory service dependencies.
+
+The injected service locators S\+H\+O\+U\+LD N\+OT allow access to any other services not specified by the method.
+
+It is expected that Service\+Subscriber instances consume P\+S\+R-\/11-\/based service locators internally. This interface does not dictate any injection method for these service locators, although constructor injection is recommended.
+
+\begin{DoxyAuthor}{Author}
+Nicolas Grekas \href{mailto:p@tchwork.com}{\tt p@tchwork.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{interfaceSymfony_1_1Contracts_1_1Service_1_1ServiceSubscriberInterface_a3b81052e98ebe9609b0bb6114aa491a3}\label{interfaceSymfony_1_1Contracts_1_1Service_1_1ServiceSubscriberInterface_a3b81052e98ebe9609b0bb6114aa491a3}} 
+\index{Symfony\+::\+Contracts\+::\+Service\+::\+Service\+Subscriber\+Interface@{Symfony\+::\+Contracts\+::\+Service\+::\+Service\+Subscriber\+Interface}!get\+Subscribed\+Services@{get\+Subscribed\+Services}}
+\index{get\+Subscribed\+Services@{get\+Subscribed\+Services}!Symfony\+::\+Contracts\+::\+Service\+::\+Service\+Subscriber\+Interface@{Symfony\+::\+Contracts\+::\+Service\+::\+Service\+Subscriber\+Interface}}
+\subsubsection{\texorpdfstring{get\+Subscribed\+Services()}{getSubscribedServices()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Contracts\textbackslash{}\+Service\textbackslash{}\+Service\+Subscriber\+Interface\+::get\+Subscribed\+Services (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Returns an array of service types required by such instances, optionally keyed by the service names used internally.
+
+For mandatory dependencies\+:
+
+
+\begin{DoxyItemize}
+\item \mbox{[}\textquotesingle{}logger\textquotesingle{} =$>$ \textquotesingle{}Psr\textquotesingle{}\mbox{]} means the objects use the \char`\"{}logger\char`\"{} name internally to fetch a service which must implement Psr.
+\item \mbox{[}\textquotesingle{}loggers\textquotesingle{} =$>$ \textquotesingle{}Psr\mbox{[}\mbox{]}\textquotesingle{}\mbox{]} means the objects use the \char`\"{}loggers\char`\"{} name internally to fetch an iterable of Psr instances.
+\item \mbox{[}\textquotesingle{}Psr\textquotesingle{}\mbox{]} is a shortcut for
+\item \mbox{[}\textquotesingle{}Psr\textquotesingle{} =$>$ \textquotesingle{}Psr\textquotesingle{}\mbox{]}
+\end{DoxyItemize}
+
+otherwise\+:
+
+
+\begin{DoxyItemize}
+\item \mbox{[}\textquotesingle{}logger\textquotesingle{} =$>$ \textquotesingle{}?Psr\textquotesingle{}\mbox{]} denotes an optional dependency
+\item \mbox{[}\textquotesingle{}loggers\textquotesingle{} =$>$ \textquotesingle{}?Psr\mbox{[}\mbox{]}\textquotesingle{}\mbox{]} denotes an optional iterable dependency
+\item \mbox{[}\textquotesingle{}?Psr\textquotesingle{}\mbox{]} is a shortcut for
+\item \mbox{[}\textquotesingle{}Psr\textquotesingle{} =$>$ \textquotesingle{}?Psr\textquotesingle{}\mbox{]}
+\end{DoxyItemize}
+
+\begin{DoxyReturn}{Returns}
+string\mbox{[}\mbox{]} The required service types, optionally keyed by service names 
+\end{DoxyReturn}
+
+
+The documentation for this interface was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/service-\/contracts/Service\+Subscriber\+Interface.\+php\end{DoxyCompactItemize}

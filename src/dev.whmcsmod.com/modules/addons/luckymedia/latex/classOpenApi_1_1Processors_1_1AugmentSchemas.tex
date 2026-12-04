@@ -1,0 +1,87 @@
+\hypertarget{classOpenApi_1_1Processors_1_1AugmentSchemas}{}\section{Open\+Api\textbackslash{}Processors\textbackslash{}Augment\+Schemas Class Reference}
+\label{classOpenApi_1_1Processors_1_1AugmentSchemas}\index{Open\+Api\textbackslash{}\+Processors\textbackslash{}\+Augment\+Schemas@{Open\+Api\textbackslash{}\+Processors\textbackslash{}\+Augment\+Schemas}}
+
+
+Inheritance diagram for Open\+Api\textbackslash{}Processors\textbackslash{}Augment\+Schemas\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=193pt]{classOpenApi_1_1Processors_1_1AugmentSchemas__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Open\+Api\textbackslash{}Processors\textbackslash{}Augment\+Schemas\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=193pt]{classOpenApi_1_1Processors_1_1AugmentSchemas__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classOpenApi_1_1Processors_1_1AugmentSchemas_a7483d7edc4a01a3482beb176407e0de5}{augment\+Schema} (array \$schemas)
+\item 
+\hyperlink{classOpenApi_1_1Processors_1_1AugmentSchemas_a5758b832ee522cdf60a1740a327412df}{merge\+Unmerged\+Properties} (\hyperlink{classOpenApi_1_1Analysis}{Analysis} \$analysis)
+\item 
+\hyperlink{classOpenApi_1_1Processors_1_1AugmentSchemas_a2a3098f580e094ed8f7acc619d6bd851}{augment\+Type} (\hyperlink{classOpenApi_1_1Analysis}{Analysis} \$analysis, array \$schemas)
+\item 
+\hyperlink{classOpenApi_1_1Processors_1_1AugmentSchemas_a65c5fe6e75cbadb1d7d2fd0567e40ec0}{merge\+All\+Of} (\hyperlink{classOpenApi_1_1Analysis}{Analysis} \$analysis, array \$schemas)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Use the Schema context to extract useful information and inject that into the annotation.
+
+Merges properties. 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classOpenApi_1_1Processors_1_1AugmentSchemas_a7483d7edc4a01a3482beb176407e0de5}\label{classOpenApi_1_1Processors_1_1AugmentSchemas_a7483d7edc4a01a3482beb176407e0de5}} 
+\index{Open\+Api\+::\+Processors\+::\+Augment\+Schemas@{Open\+Api\+::\+Processors\+::\+Augment\+Schemas}!augment\+Schema@{augment\+Schema}}
+\index{augment\+Schema@{augment\+Schema}!Open\+Api\+::\+Processors\+::\+Augment\+Schemas@{Open\+Api\+::\+Processors\+::\+Augment\+Schemas}}
+\subsubsection{\texorpdfstring{augment\+Schema()}{augmentSchema()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Processors\textbackslash{}\+Augment\+Schemas\+::augment\+Schema (\begin{DoxyParamCaption}\item[{array}]{\$schemas }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+\begin{DoxyParams}{Parameters}
+{\em array$<$\+OA} & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classOpenApi_1_1Processors_1_1AugmentSchemas_a2a3098f580e094ed8f7acc619d6bd851}\label{classOpenApi_1_1Processors_1_1AugmentSchemas_a2a3098f580e094ed8f7acc619d6bd851}} 
+\index{Open\+Api\+::\+Processors\+::\+Augment\+Schemas@{Open\+Api\+::\+Processors\+::\+Augment\+Schemas}!augment\+Type@{augment\+Type}}
+\index{augment\+Type@{augment\+Type}!Open\+Api\+::\+Processors\+::\+Augment\+Schemas@{Open\+Api\+::\+Processors\+::\+Augment\+Schemas}}
+\subsubsection{\texorpdfstring{augment\+Type()}{augmentType()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Processors\textbackslash{}\+Augment\+Schemas\+::augment\+Type (\begin{DoxyParamCaption}\item[{\hyperlink{classOpenApi_1_1Analysis}{Analysis}}]{\$analysis,  }\item[{array}]{\$schemas }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+Set schema type based on various properties.
+
+
+\begin{DoxyParams}{Parameters}
+{\em array$<$\+OA} & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classOpenApi_1_1Processors_1_1AugmentSchemas_a65c5fe6e75cbadb1d7d2fd0567e40ec0}\label{classOpenApi_1_1Processors_1_1AugmentSchemas_a65c5fe6e75cbadb1d7d2fd0567e40ec0}} 
+\index{Open\+Api\+::\+Processors\+::\+Augment\+Schemas@{Open\+Api\+::\+Processors\+::\+Augment\+Schemas}!merge\+All\+Of@{merge\+All\+Of}}
+\index{merge\+All\+Of@{merge\+All\+Of}!Open\+Api\+::\+Processors\+::\+Augment\+Schemas@{Open\+Api\+::\+Processors\+::\+Augment\+Schemas}}
+\subsubsection{\texorpdfstring{merge\+All\+Of()}{mergeAllOf()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Processors\textbackslash{}\+Augment\+Schemas\+::merge\+All\+Of (\begin{DoxyParamCaption}\item[{\hyperlink{classOpenApi_1_1Analysis}{Analysis}}]{\$analysis,  }\item[{array}]{\$schemas }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+Merge schema properties into {\ttfamily all\+Of} if both exist.
+
+
+\begin{DoxyParams}{Parameters}
+{\em array$<$\+OA} & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classOpenApi_1_1Processors_1_1AugmentSchemas_a5758b832ee522cdf60a1740a327412df}\label{classOpenApi_1_1Processors_1_1AugmentSchemas_a5758b832ee522cdf60a1740a327412df}} 
+\index{Open\+Api\+::\+Processors\+::\+Augment\+Schemas@{Open\+Api\+::\+Processors\+::\+Augment\+Schemas}!merge\+Unmerged\+Properties@{merge\+Unmerged\+Properties}}
+\index{merge\+Unmerged\+Properties@{merge\+Unmerged\+Properties}!Open\+Api\+::\+Processors\+::\+Augment\+Schemas@{Open\+Api\+::\+Processors\+::\+Augment\+Schemas}}
+\subsubsection{\texorpdfstring{merge\+Unmerged\+Properties()}{mergeUnmergedProperties()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Processors\textbackslash{}\+Augment\+Schemas\+::merge\+Unmerged\+Properties (\begin{DoxyParamCaption}\item[{\hyperlink{classOpenApi_1_1Analysis}{Analysis}}]{\$analysis }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+Merge unmerged  annotations into the  of the class. 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/zircote/swagger-\/php/src/\+Processors/Augment\+Schemas.\+php\end{DoxyCompactItemize}

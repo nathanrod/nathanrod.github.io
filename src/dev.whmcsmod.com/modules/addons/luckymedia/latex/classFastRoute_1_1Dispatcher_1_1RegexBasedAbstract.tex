@@ -1,0 +1,85 @@
+\hypertarget{classFastRoute_1_1Dispatcher_1_1RegexBasedAbstract}{}\section{Fast\+Route\textbackslash{}Dispatcher\textbackslash{}Regex\+Based\+Abstract Class Reference}
+\label{classFastRoute_1_1Dispatcher_1_1RegexBasedAbstract}\index{Fast\+Route\textbackslash{}\+Dispatcher\textbackslash{}\+Regex\+Based\+Abstract@{Fast\+Route\textbackslash{}\+Dispatcher\textbackslash{}\+Regex\+Based\+Abstract}}
+
+
+Inheritance diagram for Fast\+Route\textbackslash{}Dispatcher\textbackslash{}Regex\+Based\+Abstract\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classFastRoute_1_1Dispatcher_1_1RegexBasedAbstract__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Fast\+Route\textbackslash{}Dispatcher\textbackslash{}Regex\+Based\+Abstract\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=200pt]{classFastRoute_1_1Dispatcher_1_1RegexBasedAbstract__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classFastRoute_1_1Dispatcher_1_1RegexBasedAbstract_a201f13f9039408ecb1da15da3be7c93f}{dispatch} (\$http\+Method, \$uri)
+\end{DoxyCompactItemize}
+\subsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classFastRoute_1_1Dispatcher_1_1RegexBasedAbstract_ae085f22e52a3ec84ffe48e5d36875236}{dispatch\+Variable\+Route} (\$route\+Data, \$uri)
+\end{DoxyCompactItemize}
+\subsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classFastRoute_1_1Dispatcher_1_1RegexBasedAbstract_a4bccaeeb221415ccbbe1915dfe959afb}\label{classFastRoute_1_1Dispatcher_1_1RegexBasedAbstract_a4bccaeeb221415ccbbe1915dfe959afb}} 
+{\bfseries \$static\+Route\+Map} = \mbox{[}$\,$\mbox{]}
+\item 
+\mbox{\Hypertarget{classFastRoute_1_1Dispatcher_1_1RegexBasedAbstract_a12a7709d8dd8108b84f90d7057f4158f}\label{classFastRoute_1_1Dispatcher_1_1RegexBasedAbstract_a12a7709d8dd8108b84f90d7057f4158f}} 
+{\bfseries \$variable\+Route\+Data} = \mbox{[}$\,$\mbox{]}
+\end{DoxyCompactItemize}
+\subsection*{Additional Inherited Members}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classFastRoute_1_1Dispatcher_1_1RegexBasedAbstract_a201f13f9039408ecb1da15da3be7c93f}\label{classFastRoute_1_1Dispatcher_1_1RegexBasedAbstract_a201f13f9039408ecb1da15da3be7c93f}} 
+\index{Fast\+Route\+::\+Dispatcher\+::\+Regex\+Based\+Abstract@{Fast\+Route\+::\+Dispatcher\+::\+Regex\+Based\+Abstract}!dispatch@{dispatch}}
+\index{dispatch@{dispatch}!Fast\+Route\+::\+Dispatcher\+::\+Regex\+Based\+Abstract@{Fast\+Route\+::\+Dispatcher\+::\+Regex\+Based\+Abstract}}
+\subsubsection{\texorpdfstring{dispatch()}{dispatch()}}
+{\footnotesize\ttfamily Fast\+Route\textbackslash{}\+Dispatcher\textbackslash{}\+Regex\+Based\+Abstract\+::dispatch (\begin{DoxyParamCaption}\item[{}]{\$http\+Method,  }\item[{}]{\$uri }\end{DoxyParamCaption})}
+
+Dispatches against the provided H\+T\+TP method verb and U\+RI.
+
+Returns array with one of the following formats\+: \begin{DoxyVerb}[self::NOT_FOUND]
+[self::METHOD_NOT_ALLOWED, ['GET', 'OTHER_ALLOWED_METHODS']]
+[self::FOUND, $handler, ['varName' => 'value', ...]]
+\end{DoxyVerb}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$http\+Method} & \\
+\hline
+string & {\em \$uri} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceFastRoute_1_1Dispatcher_a7d2cd0dfe5812d823bfeb9664d7146bf}{Fast\+Route\textbackslash{}\+Dispatcher}.
+
+\mbox{\Hypertarget{classFastRoute_1_1Dispatcher_1_1RegexBasedAbstract_ae085f22e52a3ec84ffe48e5d36875236}\label{classFastRoute_1_1Dispatcher_1_1RegexBasedAbstract_ae085f22e52a3ec84ffe48e5d36875236}} 
+\index{Fast\+Route\+::\+Dispatcher\+::\+Regex\+Based\+Abstract@{Fast\+Route\+::\+Dispatcher\+::\+Regex\+Based\+Abstract}!dispatch\+Variable\+Route@{dispatch\+Variable\+Route}}
+\index{dispatch\+Variable\+Route@{dispatch\+Variable\+Route}!Fast\+Route\+::\+Dispatcher\+::\+Regex\+Based\+Abstract@{Fast\+Route\+::\+Dispatcher\+::\+Regex\+Based\+Abstract}}
+\subsubsection{\texorpdfstring{dispatch\+Variable\+Route()}{dispatchVariableRoute()}}
+{\footnotesize\ttfamily Fast\+Route\textbackslash{}\+Dispatcher\textbackslash{}\+Regex\+Based\+Abstract\+::dispatch\+Variable\+Route (\begin{DoxyParamCaption}\item[{}]{\$route\+Data,  }\item[{}]{\$uri }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [abstract]}, {\ttfamily [protected]}}
+
+\begin{DoxyReturn}{Returns}
+mixed\mbox{[}\mbox{]} 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/nikic/fast-\/route/src/\+Dispatcher/Regex\+Based\+Abstract.\+php\end{DoxyCompactItemize}

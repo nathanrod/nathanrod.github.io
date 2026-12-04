@@ -1,0 +1,119 @@
+\hypertarget{classSymfony_1_1Component_1_1String_1_1LazyString}{}\section{Symfony\textbackslash{}Component\textbackslash{}String\textbackslash{}Lazy\+String Class Reference}
+\label{classSymfony_1_1Component_1_1String_1_1LazyString}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+String\textbackslash{}\+Lazy\+String@{Symfony\textbackslash{}\+Component\textbackslash{}\+String\textbackslash{}\+Lazy\+String}}
+
+
+Inheritance diagram for Symfony\textbackslash{}Component\textbackslash{}String\textbackslash{}Lazy\+String\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=258pt]{classSymfony_1_1Component_1_1String_1_1LazyString__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Symfony\textbackslash{}Component\textbackslash{}String\textbackslash{}Lazy\+String\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=258pt]{classSymfony_1_1Component_1_1String_1_1LazyString__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classSymfony_1_1Component_1_1String_1_1LazyString_ac8d4be4af7370f2c88dc51a3bf67c029}{\+\_\+\+\_\+to\+String} ()
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1String_1_1LazyString_a9e487d2b066397a308f1120691495a71}\label{classSymfony_1_1Component_1_1String_1_1LazyString_a9e487d2b066397a308f1120691495a71}} 
+{\bfseries \+\_\+\+\_\+sleep} ()
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1String_1_1LazyString_a84aa92525e854fdc78586284e58f8dd2}\label{classSymfony_1_1Component_1_1String_1_1LazyString_a84aa92525e854fdc78586284e58f8dd2}} 
+{\bfseries json\+Serialize} ()
+\end{DoxyCompactItemize}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1String_1_1LazyString_a478f8e9e9ee05079d9f50584b00bc369}{from\+Callable} (\$callback,... \$arguments)
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1String_1_1LazyString_a70366448ca05e2ba6a99e1e7086a38d6}{from\+Stringable} (\$value)
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1String_1_1LazyString_a2deb475dc4cbbad7a843cd890d22f597}{is\+Stringable} (\$value)
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1String_1_1LazyString_a8d4f2e2b52d2646da1b892157e4f7e28}{resolve} (\$value)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+A string whose value is computed lazily by a callback.
+
+\begin{DoxyAuthor}{Author}
+Nicolas Grekas \href{mailto:p@tchwork.com}{\tt p@tchwork.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1String_1_1LazyString_ac8d4be4af7370f2c88dc51a3bf67c029}\label{classSymfony_1_1Component_1_1String_1_1LazyString_ac8d4be4af7370f2c88dc51a3bf67c029}} 
+\index{Symfony\+::\+Component\+::\+String\+::\+Lazy\+String@{Symfony\+::\+Component\+::\+String\+::\+Lazy\+String}!\+\_\+\+\_\+to\+String@{\+\_\+\+\_\+to\+String}}
+\index{\+\_\+\+\_\+to\+String@{\+\_\+\+\_\+to\+String}!Symfony\+::\+Component\+::\+String\+::\+Lazy\+String@{Symfony\+::\+Component\+::\+String\+::\+Lazy\+String}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+to\+String()}{\_\_toString()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+String\textbackslash{}\+Lazy\+String\+::\+\_\+\+\_\+to\+String (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+string 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1String_1_1LazyString_a478f8e9e9ee05079d9f50584b00bc369}\label{classSymfony_1_1Component_1_1String_1_1LazyString_a478f8e9e9ee05079d9f50584b00bc369}} 
+\index{Symfony\+::\+Component\+::\+String\+::\+Lazy\+String@{Symfony\+::\+Component\+::\+String\+::\+Lazy\+String}!from\+Callable@{from\+Callable}}
+\index{from\+Callable@{from\+Callable}!Symfony\+::\+Component\+::\+String\+::\+Lazy\+String@{Symfony\+::\+Component\+::\+String\+::\+Lazy\+String}}
+\subsubsection{\texorpdfstring{from\+Callable()}{fromCallable()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+String\textbackslash{}\+Lazy\+String\+::from\+Callable (\begin{DoxyParamCaption}\item[{}]{\$callback,  }\item[{}]{\$arguments }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+\begin{DoxyParams}[1]{Parameters}
+callable | array & {\em \$callback} & A callable or a \mbox{[}Closure, method\mbox{]} lazy-\/callable\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+static 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1String_1_1LazyString_a70366448ca05e2ba6a99e1e7086a38d6}\label{classSymfony_1_1Component_1_1String_1_1LazyString_a70366448ca05e2ba6a99e1e7086a38d6}} 
+\index{Symfony\+::\+Component\+::\+String\+::\+Lazy\+String@{Symfony\+::\+Component\+::\+String\+::\+Lazy\+String}!from\+Stringable@{from\+Stringable}}
+\index{from\+Stringable@{from\+Stringable}!Symfony\+::\+Component\+::\+String\+::\+Lazy\+String@{Symfony\+::\+Component\+::\+String\+::\+Lazy\+String}}
+\subsubsection{\texorpdfstring{from\+Stringable()}{fromStringable()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+String\textbackslash{}\+Lazy\+String\+::from\+Stringable (\begin{DoxyParamCaption}\item[{}]{\$value }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | int | float | bool | \textbackslash{}\+Stringable & {\em \$value} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+static 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1String_1_1LazyString_a2deb475dc4cbbad7a843cd890d22f597}\label{classSymfony_1_1Component_1_1String_1_1LazyString_a2deb475dc4cbbad7a843cd890d22f597}} 
+\index{Symfony\+::\+Component\+::\+String\+::\+Lazy\+String@{Symfony\+::\+Component\+::\+String\+::\+Lazy\+String}!is\+Stringable@{is\+Stringable}}
+\index{is\+Stringable@{is\+Stringable}!Symfony\+::\+Component\+::\+String\+::\+Lazy\+String@{Symfony\+::\+Component\+::\+String\+::\+Lazy\+String}}
+\subsubsection{\texorpdfstring{is\+Stringable()}{isStringable()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+String\textbackslash{}\+Lazy\+String\+::is\+Stringable (\begin{DoxyParamCaption}\item[{}]{\$value }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [final]}}
+
+Tells whether the provided value can be cast to string. \mbox{\Hypertarget{classSymfony_1_1Component_1_1String_1_1LazyString_a8d4f2e2b52d2646da1b892157e4f7e28}\label{classSymfony_1_1Component_1_1String_1_1LazyString_a8d4f2e2b52d2646da1b892157e4f7e28}} 
+\index{Symfony\+::\+Component\+::\+String\+::\+Lazy\+String@{Symfony\+::\+Component\+::\+String\+::\+Lazy\+String}!resolve@{resolve}}
+\index{resolve@{resolve}!Symfony\+::\+Component\+::\+String\+::\+Lazy\+String@{Symfony\+::\+Component\+::\+String\+::\+Lazy\+String}}
+\subsubsection{\texorpdfstring{resolve()}{resolve()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+String\textbackslash{}\+Lazy\+String\+::resolve (\begin{DoxyParamCaption}\item[{}]{\$value }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [final]}}
+
+Casts scalars and stringable objects to strings.
+
+
+\begin{DoxyParams}[1]{Parameters}
+object | string | int | float | bool & {\em \$value} & \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/string/Lazy\+String.\+php\end{DoxyCompactItemize}

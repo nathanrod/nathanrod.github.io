@@ -1,0 +1,158 @@
+\hypertarget{classPhpCsFixer_1_1Utils}{}\section{Php\+Cs\+Fixer\textbackslash{}Utils Class Reference}
+\label{classPhpCsFixer_1_1Utils}\index{Php\+Cs\+Fixer\textbackslash{}\+Utils@{Php\+Cs\+Fixer\textbackslash{}\+Utils}}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{classPhpCsFixer_1_1Utils_ac5fb7e645a7a894616c47b0dc626a64d}{camel\+Case\+To\+Underscore} (string \$string)
+\item 
+static \hyperlink{classPhpCsFixer_1_1Utils_afe864981e207e4f1867a12f2de39ba87}{calculate\+Trailing\+Whitespace\+Indent} (\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Token}{Token} \$token)
+\item 
+static \hyperlink{classPhpCsFixer_1_1Utils_a962525e9dbc75948ee2f1114ff32a0d5}{stable\+Sort} (array \$elements, callable \$get\+Compared\+Value, callable \$compare\+Values)
+\item 
+static \hyperlink{classPhpCsFixer_1_1Utils_adc88b409d08e4eb4a1f67a6ce40167a8}{sort\+Fixers} (array \$fixers)
+\item 
+static \hyperlink{classPhpCsFixer_1_1Utils_a149c9674c962d884330429cfcc8aaf7b}{natural\+Language\+Join} (array \$names, string \$wrapper=\textquotesingle{}\char`\"{}\textquotesingle{})
+\item 
+static \hyperlink{classPhpCsFixer_1_1Utils_aa578f2f9997c7ce231defb94af88c5cf}{natural\+Language\+Join\+With\+Backticks} (array \$names)
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1Utils_a4ffb3488a33609cb0e600077fbd8682d}\label{classPhpCsFixer_1_1Utils_a4ffb3488a33609cb0e600077fbd8682d}} 
+static {\bfseries is\+Future\+Mode\+Enabled} ()
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1Utils_ad2f36b45e347b45f5d61ffd2d0c54133}\label{classPhpCsFixer_1_1Utils_ad2f36b45e347b45f5d61ffd2d0c54133}} 
+static {\bfseries trigger\+Deprecation} (\textbackslash{}Exception \$future\+Exception)
+\item 
+static \hyperlink{classPhpCsFixer_1_1Utils_a28e99adb941b3fe920041ea17cd31cbd}{get\+Triggered\+Deprecations} ()
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1Utils_a1260b7b8955af797f2032adac47a9dae}\label{classPhpCsFixer_1_1Utils_a1260b7b8955af797f2032adac47a9dae}} 
+static {\bfseries convert\+Array\+Type\+To\+List} (string \$type)
+\item 
+static \hyperlink{classPhpCsFixer_1_1Utils_a9918a15b96478e72bb8b366a19627617}{to\+String} (\$value)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+\begin{DoxyAuthor}{Author}
+Dariusz Rumiński \href{mailto:dariusz.ruminski@gmail.com}{\tt dariusz.\+ruminski@gmail.\+com} 
+
+Graham Campbell \href{mailto:hello@gjcampbell.co.uk}{\tt hello@gjcampbell.\+co.\+uk} 
+
+Odín del Río \href{mailto:odin.drp@gmail.com}{\tt odin.\+drp@gmail.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Utils_afe864981e207e4f1867a12f2de39ba87}\label{classPhpCsFixer_1_1Utils_afe864981e207e4f1867a12f2de39ba87}} 
+\index{Php\+Cs\+Fixer\+::\+Utils@{Php\+Cs\+Fixer\+::\+Utils}!calculate\+Trailing\+Whitespace\+Indent@{calculate\+Trailing\+Whitespace\+Indent}}
+\index{calculate\+Trailing\+Whitespace\+Indent@{calculate\+Trailing\+Whitespace\+Indent}!Php\+Cs\+Fixer\+::\+Utils@{Php\+Cs\+Fixer\+::\+Utils}}
+\subsubsection{\texorpdfstring{calculate\+Trailing\+Whitespace\+Indent()}{calculateTrailingWhitespaceIndent()}}
+{\footnotesize\ttfamily static Php\+Cs\+Fixer\textbackslash{}\+Utils\+::calculate\+Trailing\+Whitespace\+Indent (\begin{DoxyParamCaption}\item[{\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Token}{Token}}]{\$token }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Calculate the trailing whitespace.
+
+What we\textquotesingle{}re doing here is grabbing everything after the final newline. \mbox{\Hypertarget{classPhpCsFixer_1_1Utils_ac5fb7e645a7a894616c47b0dc626a64d}\label{classPhpCsFixer_1_1Utils_ac5fb7e645a7a894616c47b0dc626a64d}} 
+\index{Php\+Cs\+Fixer\+::\+Utils@{Php\+Cs\+Fixer\+::\+Utils}!camel\+Case\+To\+Underscore@{camel\+Case\+To\+Underscore}}
+\index{camel\+Case\+To\+Underscore@{camel\+Case\+To\+Underscore}!Php\+Cs\+Fixer\+::\+Utils@{Php\+Cs\+Fixer\+::\+Utils}}
+\subsubsection{\texorpdfstring{camel\+Case\+To\+Underscore()}{camelCaseToUnderscore()}}
+{\footnotesize\ttfamily static Php\+Cs\+Fixer\textbackslash{}\+Utils\+::camel\+Case\+To\+Underscore (\begin{DoxyParamCaption}\item[{string}]{\$string }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Converts a camel cased string to a snake cased string. \mbox{\Hypertarget{classPhpCsFixer_1_1Utils_a28e99adb941b3fe920041ea17cd31cbd}\label{classPhpCsFixer_1_1Utils_a28e99adb941b3fe920041ea17cd31cbd}} 
+\index{Php\+Cs\+Fixer\+::\+Utils@{Php\+Cs\+Fixer\+::\+Utils}!get\+Triggered\+Deprecations@{get\+Triggered\+Deprecations}}
+\index{get\+Triggered\+Deprecations@{get\+Triggered\+Deprecations}!Php\+Cs\+Fixer\+::\+Utils@{Php\+Cs\+Fixer\+::\+Utils}}
+\subsubsection{\texorpdfstring{get\+Triggered\+Deprecations()}{getTriggeredDeprecations()}}
+{\footnotesize\ttfamily static Php\+Cs\+Fixer\textbackslash{}\+Utils\+::get\+Triggered\+Deprecations (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+\begin{DoxyReturn}{Returns}
+list$<$string$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Utils_a149c9674c962d884330429cfcc8aaf7b}\label{classPhpCsFixer_1_1Utils_a149c9674c962d884330429cfcc8aaf7b}} 
+\index{Php\+Cs\+Fixer\+::\+Utils@{Php\+Cs\+Fixer\+::\+Utils}!natural\+Language\+Join@{natural\+Language\+Join}}
+\index{natural\+Language\+Join@{natural\+Language\+Join}!Php\+Cs\+Fixer\+::\+Utils@{Php\+Cs\+Fixer\+::\+Utils}}
+\subsubsection{\texorpdfstring{natural\+Language\+Join()}{naturalLanguageJoin()}}
+{\footnotesize\ttfamily static Php\+Cs\+Fixer\textbackslash{}\+Utils\+::natural\+Language\+Join (\begin{DoxyParamCaption}\item[{array}]{\$names,  }\item[{string}]{\$wrapper = {\ttfamily \textquotesingle{}\char`\"{}\textquotesingle{}} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Join names in natural language using specified wrapper (double quote by default).
+
+
+\begin{DoxyParams}{Parameters}
+{\em list$<$string$>$} & \$names\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Utils_aa578f2f9997c7ce231defb94af88c5cf}\label{classPhpCsFixer_1_1Utils_aa578f2f9997c7ce231defb94af88c5cf}} 
+\index{Php\+Cs\+Fixer\+::\+Utils@{Php\+Cs\+Fixer\+::\+Utils}!natural\+Language\+Join\+With\+Backticks@{natural\+Language\+Join\+With\+Backticks}}
+\index{natural\+Language\+Join\+With\+Backticks@{natural\+Language\+Join\+With\+Backticks}!Php\+Cs\+Fixer\+::\+Utils@{Php\+Cs\+Fixer\+::\+Utils}}
+\subsubsection{\texorpdfstring{natural\+Language\+Join\+With\+Backticks()}{naturalLanguageJoinWithBackticks()}}
+{\footnotesize\ttfamily static Php\+Cs\+Fixer\textbackslash{}\+Utils\+::natural\+Language\+Join\+With\+Backticks (\begin{DoxyParamCaption}\item[{array}]{\$names }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Join names in natural language wrapped in backticks, e.\+g. {\ttfamily a}, {\ttfamily b} and {\ttfamily c}.
+
+
+\begin{DoxyParams}{Parameters}
+{\em list$<$string$>$} & \$names\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Utils_adc88b409d08e4eb4a1f67a6ce40167a8}\label{classPhpCsFixer_1_1Utils_adc88b409d08e4eb4a1f67a6ce40167a8}} 
+\index{Php\+Cs\+Fixer\+::\+Utils@{Php\+Cs\+Fixer\+::\+Utils}!sort\+Fixers@{sort\+Fixers}}
+\index{sort\+Fixers@{sort\+Fixers}!Php\+Cs\+Fixer\+::\+Utils@{Php\+Cs\+Fixer\+::\+Utils}}
+\subsubsection{\texorpdfstring{sort\+Fixers()}{sortFixers()}}
+{\footnotesize\ttfamily static Php\+Cs\+Fixer\textbackslash{}\+Utils\+::sort\+Fixers (\begin{DoxyParamCaption}\item[{array}]{\$fixers }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Sort fixers by their priorities.
+
+
+\begin{DoxyParams}{Parameters}
+{\em list$<$\+Fixer\+Interface$>$} & \$fixers\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+list$<$\+Fixer\+Interface$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Utils_a962525e9dbc75948ee2f1114ff32a0d5}\label{classPhpCsFixer_1_1Utils_a962525e9dbc75948ee2f1114ff32a0d5}} 
+\index{Php\+Cs\+Fixer\+::\+Utils@{Php\+Cs\+Fixer\+::\+Utils}!stable\+Sort@{stable\+Sort}}
+\index{stable\+Sort@{stable\+Sort}!Php\+Cs\+Fixer\+::\+Utils@{Php\+Cs\+Fixer\+::\+Utils}}
+\subsubsection{\texorpdfstring{stable\+Sort()}{stableSort()}}
+{\footnotesize\ttfamily static Php\+Cs\+Fixer\textbackslash{}\+Utils\+::stable\+Sort (\begin{DoxyParamCaption}\item[{array}]{\$elements,  }\item[{callable}]{\$get\+Compared\+Value,  }\item[{callable}]{\$compare\+Values }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Perform stable sorting using provided comparison function.
+
+Stability is ensured by using Schwartzian transform.
+
+T  R
+
+
+\begin{DoxyParams}{Parameters}
+{\em list$<$\+T$>$} & \$elements \\
+\hline
+{\em callable(\+T)} & R \$get\+Compared\+Value a callable that takes a single element and returns the value to compare \\
+\hline
+{\em callable(R,R)} & int \$compare\+Values a callable that compares two values\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+list$<$\+T$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Utils_a9918a15b96478e72bb8b366a19627617}\label{classPhpCsFixer_1_1Utils_a9918a15b96478e72bb8b366a19627617}} 
+\index{Php\+Cs\+Fixer\+::\+Utils@{Php\+Cs\+Fixer\+::\+Utils}!to\+String@{to\+String}}
+\index{to\+String@{to\+String}!Php\+Cs\+Fixer\+::\+Utils@{Php\+Cs\+Fixer\+::\+Utils}}
+\subsubsection{\texorpdfstring{to\+String()}{toString()}}
+{\footnotesize\ttfamily static Php\+Cs\+Fixer\textbackslash{}\+Utils\+::to\+String (\begin{DoxyParamCaption}\item[{}]{\$value }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+\begin{DoxyParams}[1]{Parameters}
+mixed & {\em \$value} & \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/friendsofphp/php-\/cs-\/fixer/src/Utils.\+php\end{DoxyCompactItemize}

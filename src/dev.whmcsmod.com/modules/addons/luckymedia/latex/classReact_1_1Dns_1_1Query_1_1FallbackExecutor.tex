@@ -1,0 +1,84 @@
+\hypertarget{classReact_1_1Dns_1_1Query_1_1FallbackExecutor}{}\section{React\textbackslash{}Dns\textbackslash{}Query\textbackslash{}Fallback\+Executor Class Reference}
+\label{classReact_1_1Dns_1_1Query_1_1FallbackExecutor}\index{React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Fallback\+Executor@{React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Fallback\+Executor}}
+
+
+Inheritance diagram for React\textbackslash{}Dns\textbackslash{}Query\textbackslash{}Fallback\+Executor\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=223pt]{classReact_1_1Dns_1_1Query_1_1FallbackExecutor__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Dns\textbackslash{}Query\textbackslash{}Fallback\+Executor\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=223pt]{classReact_1_1Dns_1_1Query_1_1FallbackExecutor__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Query_1_1FallbackExecutor_a7c8c8d88be2ff429642e03a9c68ded4a}\label{classReact_1_1Dns_1_1Query_1_1FallbackExecutor_a7c8c8d88be2ff429642e03a9c68ded4a}} 
+{\bfseries \+\_\+\+\_\+construct} (\hyperlink{interfaceReact_1_1Dns_1_1Query_1_1ExecutorInterface}{Executor\+Interface} \$executor, \hyperlink{interfaceReact_1_1Dns_1_1Query_1_1ExecutorInterface}{Executor\+Interface} \$fallback)
+\item 
+\hyperlink{classReact_1_1Dns_1_1Query_1_1FallbackExecutor_ad752c63ea4a8f6f81f13ba83dfea224a}{query} (\hyperlink{classReact_1_1Dns_1_1Query_1_1Query}{Query} \$query)
+\end{DoxyCompactItemize}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Query_1_1FallbackExecutor_ad752c63ea4a8f6f81f13ba83dfea224a}\label{classReact_1_1Dns_1_1Query_1_1FallbackExecutor_ad752c63ea4a8f6f81f13ba83dfea224a}} 
+\index{React\+::\+Dns\+::\+Query\+::\+Fallback\+Executor@{React\+::\+Dns\+::\+Query\+::\+Fallback\+Executor}!query@{query}}
+\index{query@{query}!React\+::\+Dns\+::\+Query\+::\+Fallback\+Executor@{React\+::\+Dns\+::\+Query\+::\+Fallback\+Executor}}
+\subsubsection{\texorpdfstring{query()}{query()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Fallback\+Executor\+::query (\begin{DoxyParamCaption}\item[{\hyperlink{classReact_1_1Dns_1_1Query_1_1Query}{Query}}]{\$query }\end{DoxyParamCaption})}
+
+Executes a query and will return a response message
+
+It returns a Promise which either fulfills with a response {\ttfamily React\textbackslash{}Dns\textbackslash{}Model\textbackslash{}Message} on success or rejects with an {\ttfamily Exception} if the query is not successful. A response message may indicate an error condition in its {\ttfamily rcode}, but this is considered a valid response message.
+
+
+\begin{DoxyCode}
+$executor->query($query)->then(
+    \textcolor{keyword}{function} (\hyperlink{namespaceReact}{React}\(\backslash\)Dns\(\backslash\)Model\(\backslash\)Message $response) \{
+        \textcolor{comment}{// response message successfully received}
+        var\_dump($response->rcode, $response->answers);
+    \},
+    \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $error) \{
+        \textcolor{comment}{// failed to query due to $error}
+    \}
+);
+\end{DoxyCode}
+
+
+The returned Promise M\+U\+ST be implemented in such a way that it can be cancelled when it is still pending. Cancelling a pending promise M\+U\+ST reject its value with an Exception. It S\+H\+O\+U\+LD clean up any underlying resources and references as applicable.
+
+
+\begin{DoxyCode}
+$promise = $executor->query($query);
+
+$promise->cancel();
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+\hyperlink{classReact_1_1Dns_1_1Query_1_1Query}{Query} & {\em \$query} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+$<$$>$ resolves with response message on success or rejects with an Exception on error 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Dns_1_1Query_1_1ExecutorInterface_a6bceabb367e4a2628c875c41956eebd2}{React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Executor\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/dns/src/\+Query/Fallback\+Executor.\+php\end{DoxyCompactItemize}

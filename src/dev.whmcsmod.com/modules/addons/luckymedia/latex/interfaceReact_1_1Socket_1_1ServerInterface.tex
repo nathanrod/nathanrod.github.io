@@ -1,0 +1,192 @@
+\hypertarget{interfaceReact_1_1Socket_1_1ServerInterface}{}\section{React\textbackslash{}Socket\textbackslash{}Server\+Interface Interface Reference}
+\label{interfaceReact_1_1Socket_1_1ServerInterface}\index{React\textbackslash{}\+Socket\textbackslash{}\+Server\+Interface@{React\textbackslash{}\+Socket\textbackslash{}\+Server\+Interface}}
+
+
+Inheritance diagram for React\textbackslash{}Socket\textbackslash{}Server\+Interface\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{interfaceReact_1_1Socket_1_1ServerInterface__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Socket\textbackslash{}Server\+Interface\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=262pt]{interfaceReact_1_1Socket_1_1ServerInterface__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_a00be8b4a84ddf01fa536b13e7cd0555f}{get\+Address} ()
+\item 
+\hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_a495906f6aad0e859b464793918dad851}{pause} ()
+\item 
+\hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_abec36533b2587ff4450f1fb198715b1b}{resume} ()
+\item 
+\hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_a64ff72c408077232d095940f9d9925bd}{close} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+The {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface}} is responsible for providing an interface for accepting incoming streaming connections, such as a normal T\+C\+P/\+IP connection.
+
+Most higher-\/level components (such as a H\+T\+TP server) accept an instance implementing this interface to accept incoming streaming connections. This is usually done via dependency injection, so it\textquotesingle{}s fairly simple to actually swap this implementation against any other implementation of this interface. This means that you S\+H\+O\+U\+LD typehint against this interface instead of a concrete implementation of this interface.
+
+Besides defining a few methods, this interface also implements the {\ttfamily Event\+Emitter\+Interface} which allows you to react to certain events\+:
+
+connection event\+: The {\ttfamily connection} event will be emitted whenever a new connection has been established, i.\+e. a new client connects to this server socket\+:
+
+```php \$socket-\/$>$on(\textquotesingle{}connection\textquotesingle{}, function (React \$connection) \{ echo \textquotesingle{}new connection\textquotesingle{} . P\+H\+P\+\_\+\+E\+OL; \}); ```
+
+See also the {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface}} for more details about handling the incoming connection.
+
+error event\+: The {\ttfamily error} event will be emitted whenever there\textquotesingle{}s an error accepting a new connection from a client.
+
+```php \$socket-\/$>$on(\textquotesingle{}error\textquotesingle{}, function (Exception \$e) \{ echo \textquotesingle{}error\+: \textquotesingle{} . \$e-\/$>$get\+Message() . P\+H\+P\+\_\+\+E\+OL; \}); ```
+
+Note that this is not a fatal error event, i.\+e. the server keeps listening for new connections even after this event.
+
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface} 
+\end{DoxySeeAlso}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{interfaceReact_1_1Socket_1_1ServerInterface_a64ff72c408077232d095940f9d9925bd}\label{interfaceReact_1_1Socket_1_1ServerInterface_a64ff72c408077232d095940f9d9925bd}} 
+\index{React\+::\+Socket\+::\+Server\+Interface@{React\+::\+Socket\+::\+Server\+Interface}!close@{close}}
+\index{close@{close}!React\+::\+Socket\+::\+Server\+Interface@{React\+::\+Socket\+::\+Server\+Interface}}
+\subsubsection{\texorpdfstring{close()}{close()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Server\+Interface\+::close (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Shuts down this listening socket
+
+This will stop listening for new incoming connections on this socket.
+
+Calling this method more than once on the same instance is a N\+O-\/\+OP.
+
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Socket_1_1TcpServer_a0fecdd3dbc0619a92f61dc85ed2d8806}{React\textbackslash{}\+Socket\textbackslash{}\+Tcp\+Server}, \hyperlink{classReact_1_1Socket_1_1FdServer_a9145da491115fc648e649d3fed72d37a}{React\textbackslash{}\+Socket\textbackslash{}\+Fd\+Server}, \hyperlink{classReact_1_1Socket_1_1SecureServer_a2c1a8666da6be1fbee5f1c076f938c68}{React\textbackslash{}\+Socket\textbackslash{}\+Secure\+Server}, \hyperlink{classReact_1_1Socket_1_1LimitingServer_aa302b2380b40640a04774a766ea45b16}{React\textbackslash{}\+Socket\textbackslash{}\+Limiting\+Server}, \hyperlink{classReact_1_1Socket_1_1UnixServer_ac7f34dea142449274f5bd5bedca490c7}{React\textbackslash{}\+Socket\textbackslash{}\+Unix\+Server}, \hyperlink{classReact_1_1Socket_1_1Server_a242ca57b2532cac14db0f2a75dfbfe2a}{React\textbackslash{}\+Socket\textbackslash{}\+Server}, and \hyperlink{classReact_1_1Socket_1_1SocketServer_a8f9da50b09511bc84a2b12e31558267f}{React\textbackslash{}\+Socket\textbackslash{}\+Socket\+Server}.
+
+\mbox{\Hypertarget{interfaceReact_1_1Socket_1_1ServerInterface_a00be8b4a84ddf01fa536b13e7cd0555f}\label{interfaceReact_1_1Socket_1_1ServerInterface_a00be8b4a84ddf01fa536b13e7cd0555f}} 
+\index{React\+::\+Socket\+::\+Server\+Interface@{React\+::\+Socket\+::\+Server\+Interface}!get\+Address@{get\+Address}}
+\index{get\+Address@{get\+Address}!React\+::\+Socket\+::\+Server\+Interface@{React\+::\+Socket\+::\+Server\+Interface}}
+\subsubsection{\texorpdfstring{get\+Address()}{getAddress()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Server\+Interface\+::get\+Address (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns the full address (U\+RI) this server is currently listening on
+
+
+\begin{DoxyCode}
+$address = $socket->getAddress();
+echo \textcolor{stringliteral}{'Server listening on '} . $address . PHP\_EOL;
+\end{DoxyCode}
+
+
+If the address can not be determined or is unknown at this time (such as after the socket has been closed), it M\+AY return a {\ttfamily N\+U\+LL} value instead.
+
+Otherwise, it will return the full address (U\+RI) as a string value, such as {\ttfamily tcp\+://127.0.\+0.\+1\+:8080}, {\ttfamily tcp\+://\mbox{[}\+:\+:1\mbox{]}\+:80} or {\ttfamily tls\+://127.0.\+0.\+1\+:443}. Note that individual U\+RI components are application specific and depend on the underlying transport protocol.
+
+If this is a T\+C\+P/\+IP based server and you only want the local port, you may use something like this\+:
+
+
+\begin{DoxyCode}
+$address = $socket->getAddress();
+$port = parse\_url($address, PHP\_URL\_PORT);
+echo \textcolor{stringliteral}{'Server listening on port '} . $port . PHP\_EOL;
+\end{DoxyCode}
+
+
+\begin{DoxyReturn}{Returns}
+?string the full listening address (U\+RI) or N\+U\+LL if it is unknown (not applicable to this server socket or already closed) 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Socket_1_1TcpServer_af529016981b5696baf24b9a1219dd7f2}{React\textbackslash{}\+Socket\textbackslash{}\+Tcp\+Server}, \hyperlink{classReact_1_1Socket_1_1FdServer_aa21199d43ad045a07eca1038ffb6d7e1}{React\textbackslash{}\+Socket\textbackslash{}\+Fd\+Server}, \hyperlink{classReact_1_1Socket_1_1SecureServer_a8fcdf14b905089298ea50bd58157a6cd}{React\textbackslash{}\+Socket\textbackslash{}\+Secure\+Server}, \hyperlink{classReact_1_1Socket_1_1LimitingServer_a2b75289f25856cb61cc20bb76ffb8baf}{React\textbackslash{}\+Socket\textbackslash{}\+Limiting\+Server}, \hyperlink{classReact_1_1Socket_1_1UnixServer_a4be37786c02da2b99dfb414c323764f9}{React\textbackslash{}\+Socket\textbackslash{}\+Unix\+Server}, \hyperlink{classReact_1_1Socket_1_1Server_a1d1aa2c9a037758bfd24d56da7cbf9ca}{React\textbackslash{}\+Socket\textbackslash{}\+Server}, and \hyperlink{classReact_1_1Socket_1_1SocketServer_a066d7b3fa283e61ef5f48e15840c1291}{React\textbackslash{}\+Socket\textbackslash{}\+Socket\+Server}.
+
+\mbox{\Hypertarget{interfaceReact_1_1Socket_1_1ServerInterface_a495906f6aad0e859b464793918dad851}\label{interfaceReact_1_1Socket_1_1ServerInterface_a495906f6aad0e859b464793918dad851}} 
+\index{React\+::\+Socket\+::\+Server\+Interface@{React\+::\+Socket\+::\+Server\+Interface}!pause@{pause}}
+\index{pause@{pause}!React\+::\+Socket\+::\+Server\+Interface@{React\+::\+Socket\+::\+Server\+Interface}}
+\subsubsection{\texorpdfstring{pause()}{pause()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Server\+Interface\+::pause (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Pauses accepting new incoming connections.
+
+Removes the socket resource from the Event\+Loop and thus stop accepting new connections. Note that the listening socket stays active and is not closed.
+
+This means that new incoming connections will stay pending in the operating system backlog until its configurable backlog is filled. Once the backlog is filled, the operating system may reject further incoming connections until the backlog is drained again by resuming to accept new connections.
+
+Once the server is paused, no futher {\ttfamily connection} events S\+H\+O\+U\+LD be emitted.
+
+
+\begin{DoxyCode}
+$socket->pause();
+
+$socket->on(\textcolor{stringliteral}{'connection'}, assertShouldNeverCalled());
+\end{DoxyCode}
+
+
+This method is advisory-\/only, though generally not recommended, the server M\+AY continue emitting {\ttfamily connection} events.
+
+Unless otherwise noted, a successfully opened server S\+H\+O\+U\+LD N\+OT start in paused state.
+
+You can continue processing events by calling {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_abec36533b2587ff4450f1fb198715b1b}{resume()}} again.
+
+Note that both methods can be called any number of times, in particular calling {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_a495906f6aad0e859b464793918dad851}{pause()}} more than once S\+H\+O\+U\+LD N\+OT have any effect. Similarly, calling this after {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_a64ff72c408077232d095940f9d9925bd}{close()}} is a N\+O-\/\+OP.
+
+\begin{DoxySeeAlso}{See also}
+self\+::resume() 
+\end{DoxySeeAlso}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Socket_1_1TcpServer_a3c2a68a3c537108590d6cf481f2b6cf7}{React\textbackslash{}\+Socket\textbackslash{}\+Tcp\+Server}, \hyperlink{classReact_1_1Socket_1_1FdServer_ae160b3273341bb40629c28144191fce0}{React\textbackslash{}\+Socket\textbackslash{}\+Fd\+Server}, \hyperlink{classReact_1_1Socket_1_1SecureServer_a5dcf621ab97dd9ca6e1ad569314c25d7}{React\textbackslash{}\+Socket\textbackslash{}\+Secure\+Server}, \hyperlink{classReact_1_1Socket_1_1LimitingServer_af8fa4b6c111b682ca7c066cc1dedc140}{React\textbackslash{}\+Socket\textbackslash{}\+Limiting\+Server}, \hyperlink{classReact_1_1Socket_1_1UnixServer_a0f79c7c9d88043508f7c87ce577ad7de}{React\textbackslash{}\+Socket\textbackslash{}\+Unix\+Server}, \hyperlink{classReact_1_1Socket_1_1Server_a26a9d0e9f64fd9df40d4fc0e7668175b}{React\textbackslash{}\+Socket\textbackslash{}\+Server}, and \hyperlink{classReact_1_1Socket_1_1SocketServer_afe695f628f3f86a8cb634f182d3a0948}{React\textbackslash{}\+Socket\textbackslash{}\+Socket\+Server}.
+
+\mbox{\Hypertarget{interfaceReact_1_1Socket_1_1ServerInterface_abec36533b2587ff4450f1fb198715b1b}\label{interfaceReact_1_1Socket_1_1ServerInterface_abec36533b2587ff4450f1fb198715b1b}} 
+\index{React\+::\+Socket\+::\+Server\+Interface@{React\+::\+Socket\+::\+Server\+Interface}!resume@{resume}}
+\index{resume@{resume}!React\+::\+Socket\+::\+Server\+Interface@{React\+::\+Socket\+::\+Server\+Interface}}
+\subsubsection{\texorpdfstring{resume()}{resume()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Server\+Interface\+::resume (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Resumes accepting new incoming connections.
+
+Re-\/attach the socket resource to the Event\+Loop after a previous {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_a495906f6aad0e859b464793918dad851}{pause()}}.
+
+
+\begin{DoxyCode}
+$socket->pause();
+
+\hyperlink{classReact_1_1EventLoop_1_1Loop_a42c08c7b01ed5b04b79b75d8d40a48b8}{Loop::addTimer}(1.0, \textcolor{keyword}{function} () use ($socket) \{
+    $socket->resume();
+\});
+\end{DoxyCode}
+
+
+Note that both methods can be called any number of times, in particular calling {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_abec36533b2587ff4450f1fb198715b1b}{resume()}} without a prior {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_a495906f6aad0e859b464793918dad851}{pause()}} S\+H\+O\+U\+LD N\+OT have any effect. Similarly, calling this after {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_a64ff72c408077232d095940f9d9925bd}{close()}} is a N\+O-\/\+OP.
+
+\begin{DoxySeeAlso}{See also}
+self\+::pause() 
+\end{DoxySeeAlso}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Socket_1_1TcpServer_ac1c1fd4667fb9670904cc652e4695cf3}{React\textbackslash{}\+Socket\textbackslash{}\+Tcp\+Server}, \hyperlink{classReact_1_1Socket_1_1FdServer_a69abe6c28293f0fdaf1bb1aae1e37d67}{React\textbackslash{}\+Socket\textbackslash{}\+Fd\+Server}, \hyperlink{classReact_1_1Socket_1_1SecureServer_a6fea7a0d024e5fd91bca688cf0c74df8}{React\textbackslash{}\+Socket\textbackslash{}\+Secure\+Server}, \hyperlink{classReact_1_1Socket_1_1LimitingServer_a427f3fe36de18a791f4e0a11ce5b3d69}{React\textbackslash{}\+Socket\textbackslash{}\+Limiting\+Server}, \hyperlink{classReact_1_1Socket_1_1UnixServer_aae705625efc6d55559ed995c51750e0a}{React\textbackslash{}\+Socket\textbackslash{}\+Unix\+Server}, \hyperlink{classReact_1_1Socket_1_1Server_a53e1b57975b58577d60998738f28f7ba}{React\textbackslash{}\+Socket\textbackslash{}\+Server}, and \hyperlink{classReact_1_1Socket_1_1SocketServer_abcb8dfa491bed4edde19953e722c2415}{React\textbackslash{}\+Socket\textbackslash{}\+Socket\+Server}.
+
+
+
+The documentation for this interface was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/socket/src/Server\+Interface.\+php\end{DoxyCompactItemize}

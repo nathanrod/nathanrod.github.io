@@ -1,0 +1,14 @@
+:root {
+    --btn-yellow-bg:                         #FFE36F;
+    --btn-yellow-border:                     #FFE36F;
+    --btn-yellow-color:                      #000000;
+    --btn-yellow-hover-bg:                   #fad748;
+    --btn-yellow-hover-border:               #fad748;
+    --btn-yellow--hover-color:               var(--btn-yellow-color);
+
+    --ribbon-color:                          #34A1AC;
+    --ribbon-border-color:                   #9AF0F7;
+
+    --dark-mode-link-color:                  #FFE36F;
+    --dark-mode-link-bg-color:               rgba(255, 227, 111, 0.1);
+}

@@ -1,0 +1,271 @@
+\hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table}{}\section{Symfony\textbackslash{}Component\textbackslash{}Console\textbackslash{}Helper\textbackslash{}Table Class Reference}
+\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Table@{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Table}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a875f9424e4fdc256682ac50695d2cee4}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a875f9424e4fdc256682ac50695d2cee4}} 
+{\bfseries \+\_\+\+\_\+construct} (\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface}{Output\+Interface} \$output)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_ad8d86bede685cac4b522510c5c6cf053}{set\+Style} (\$name)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_abfafd2c19e31d9a8a2ac085b0218316f}{get\+Style} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_aa4043e163e3383593a4ec1659e369883}{set\+Column\+Style} (int \$column\+Index, \$name)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a4868990ef311aa0f07abec74531ae22b}{get\+Column\+Style} (int \$column\+Index)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a955f7e6da74e943a6b921c2cc67c2a5e}{set\+Column\+Width} (int \$column\+Index, int \$\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Helper_a397d2d5e7c44a5bb89e3f92daf1a0e4c}{width})
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a1b3a6e3652f5d26154082c82b0bc2a04}{set\+Column\+Widths} (array \$widths)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_ad21941a2e46f77d776211d4f062699d8}{set\+Column\+Max\+Width} (int \$column\+Index, int \$\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Helper_a397d2d5e7c44a5bb89e3f92daf1a0e4c}{width})
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a971eefc0e87a99a514cd4d689bcadfce}{set\+Headers} (array \$headers)
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_aee1b19a4f9be93b589ba16423d60367b}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_aee1b19a4f9be93b589ba16423d60367b}} 
+{\bfseries set\+Rows} (array \$rows)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a64cc9b836eed242552058f4a71e68205}{add\+Rows} (array \$rows)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a03e43ed52aa3ba3541fb2e980163e456}{add\+Row} (\$row)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a4ac48793dbf887ccb2cc94e4affe3d34}{append\+Row} (\$row)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_acb0f5f8f4288bb1f7c7de2252793efe7}{set\+Row} (\$column, array \$row)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a2aab0f49bd45198f57d373565358dd42}{set\+Header\+Title} (?string \$title)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_afd05037531d06963f7f182f4fde8f418}{set\+Footer\+Title} (?string \$title)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a4a8252a77fa2958581488e0d22eeeb08}{set\+Horizontal} (bool \$horizontal=true)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a5f866d43b93c3af2e4cc7d18c38f17a1}{render} ()
+\end{DoxyCompactItemize}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a47715a51d94671ec5d53d492386f147f}{set\+Style\+Definition} (string \$name, \hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1TableStyle}{Table\+Style} \$style)
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a390ef5a74485c33abaf2c9f07ce4213d}{get\+Style\+Definition} (string \$name)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Provides helpers to display a table.
+
+\begin{DoxyAuthor}{Author}
+Fabien Potencier \href{mailto:fabien@symfony.com}{\tt fabien@symfony.\+com} 
+
+Саша Стаменковић \href{mailto:umpirsky@gmail.com}{\tt umpirsky@gmail.\+com} 
+
+Abdellatif Ait boudad \href{mailto:a.aitboudad@gmail.com}{\tt a.\+aitboudad@gmail.\+com} 
+
+Max Grigorian \href{mailto:maxakawizard@gmail.com}{\tt maxakawizard@gmail.\+com} 
+
+Dany Maillard \href{mailto:danymaillard93b@gmail.com}{\tt danymaillard93b@gmail.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a03e43ed52aa3ba3541fb2e980163e456}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a03e43ed52aa3ba3541fb2e980163e456}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}!add\+Row@{add\+Row}}
+\index{add\+Row@{add\+Row}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}}
+\subsubsection{\texorpdfstring{add\+Row()}{addRow()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Table\+::add\+Row (\begin{DoxyParamCaption}\item[{}]{\$row }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a64cc9b836eed242552058f4a71e68205}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a64cc9b836eed242552058f4a71e68205}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}!add\+Rows@{add\+Rows}}
+\index{add\+Rows@{add\+Rows}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}}
+\subsubsection{\texorpdfstring{add\+Rows()}{addRows()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Table\+::add\+Rows (\begin{DoxyParamCaption}\item[{array}]{\$rows }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a4ac48793dbf887ccb2cc94e4affe3d34}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a4ac48793dbf887ccb2cc94e4affe3d34}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}!append\+Row@{append\+Row}}
+\index{append\+Row@{append\+Row}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}}
+\subsubsection{\texorpdfstring{append\+Row()}{appendRow()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Table\+::append\+Row (\begin{DoxyParamCaption}\item[{}]{\$row }\end{DoxyParamCaption})}
+
+Adds a row to the table, and re-\/renders the table.
+
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a4868990ef311aa0f07abec74531ae22b}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a4868990ef311aa0f07abec74531ae22b}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}!get\+Column\+Style@{get\+Column\+Style}}
+\index{get\+Column\+Style@{get\+Column\+Style}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}}
+\subsubsection{\texorpdfstring{get\+Column\+Style()}{getColumnStyle()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Table\+::get\+Column\+Style (\begin{DoxyParamCaption}\item[{int}]{\$column\+Index }\end{DoxyParamCaption})}
+
+Gets the current style for a column.
+
+If style was not set, it returns the global table style.
+
+\begin{DoxyReturn}{Returns}
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1TableStyle}{Table\+Style} 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_abfafd2c19e31d9a8a2ac085b0218316f}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_abfafd2c19e31d9a8a2ac085b0218316f}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}!get\+Style@{get\+Style}}
+\index{get\+Style@{get\+Style}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}}
+\subsubsection{\texorpdfstring{get\+Style()}{getStyle()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Table\+::get\+Style (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Gets the current table style.
+
+\begin{DoxyReturn}{Returns}
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1TableStyle}{Table\+Style} 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a390ef5a74485c33abaf2c9f07ce4213d}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a390ef5a74485c33abaf2c9f07ce4213d}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}!get\+Style\+Definition@{get\+Style\+Definition}}
+\index{get\+Style\+Definition@{get\+Style\+Definition}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}}
+\subsubsection{\texorpdfstring{get\+Style\+Definition()}{getStyleDefinition()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Table\+::get\+Style\+Definition (\begin{DoxyParamCaption}\item[{string}]{\$name }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Gets a style definition by name.
+
+\begin{DoxyReturn}{Returns}
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1TableStyle}{Table\+Style} 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a5f866d43b93c3af2e4cc7d18c38f17a1}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a5f866d43b93c3af2e4cc7d18c38f17a1}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}!render@{render}}
+\index{render@{render}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}}
+\subsubsection{\texorpdfstring{render()}{render()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Table\+::render (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Renders table to output.
+
+Example\+: \begin{DoxyVerb}+---------------+-----------------------+------------------+
+| ISBN          | Title                 | Author           |
++---------------+-----------------------+------------------+
+| 99921-58-10-7 | Divine Comedy         | Dante Alighieri  |
+| 9971-5-0210-0 | A Tale of Two Cities  | Charles Dickens  |
+| 960-425-059-0 | The Lord of the Rings | J. R. R. Tolkien |
++---------------+-----------------------+------------------+\end{DoxyVerb}
+ \mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_ad21941a2e46f77d776211d4f062699d8}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_ad21941a2e46f77d776211d4f062699d8}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}!set\+Column\+Max\+Width@{set\+Column\+Max\+Width}}
+\index{set\+Column\+Max\+Width@{set\+Column\+Max\+Width}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}}
+\subsubsection{\texorpdfstring{set\+Column\+Max\+Width()}{setColumnMaxWidth()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Table\+::set\+Column\+Max\+Width (\begin{DoxyParamCaption}\item[{int}]{\$column\+Index,  }\item[{int}]{\$width }\end{DoxyParamCaption})}
+
+Sets the maximum width of a column.
+
+Any cell within this column which contents exceeds the specified width will be wrapped into multiple lines, while formatted strings are preserved.
+
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_aa4043e163e3383593a4ec1659e369883}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_aa4043e163e3383593a4ec1659e369883}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}!set\+Column\+Style@{set\+Column\+Style}}
+\index{set\+Column\+Style@{set\+Column\+Style}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}}
+\subsubsection{\texorpdfstring{set\+Column\+Style()}{setColumnStyle()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Table\+::set\+Column\+Style (\begin{DoxyParamCaption}\item[{int}]{\$column\+Index,  }\item[{}]{\$name }\end{DoxyParamCaption})}
+
+Sets table column style.
+
+
+\begin{DoxyParams}[1]{Parameters}
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1TableStyle}{Table\+Style} | string & {\em \$name} & The style name or a \hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1TableStyle}{Table\+Style} instance\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a955f7e6da74e943a6b921c2cc67c2a5e}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a955f7e6da74e943a6b921c2cc67c2a5e}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}!set\+Column\+Width@{set\+Column\+Width}}
+\index{set\+Column\+Width@{set\+Column\+Width}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}}
+\subsubsection{\texorpdfstring{set\+Column\+Width()}{setColumnWidth()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Table\+::set\+Column\+Width (\begin{DoxyParamCaption}\item[{int}]{\$column\+Index,  }\item[{int}]{\$width }\end{DoxyParamCaption})}
+
+Sets the minimum width of a column.
+
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a1b3a6e3652f5d26154082c82b0bc2a04}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a1b3a6e3652f5d26154082c82b0bc2a04}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}!set\+Column\+Widths@{set\+Column\+Widths}}
+\index{set\+Column\+Widths@{set\+Column\+Widths}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}}
+\subsubsection{\texorpdfstring{set\+Column\+Widths()}{setColumnWidths()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Table\+::set\+Column\+Widths (\begin{DoxyParamCaption}\item[{array}]{\$widths }\end{DoxyParamCaption})}
+
+Sets the minimum width of all columns.
+
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_afd05037531d06963f7f182f4fde8f418}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_afd05037531d06963f7f182f4fde8f418}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}!set\+Footer\+Title@{set\+Footer\+Title}}
+\index{set\+Footer\+Title@{set\+Footer\+Title}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}}
+\subsubsection{\texorpdfstring{set\+Footer\+Title()}{setFooterTitle()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Table\+::set\+Footer\+Title (\begin{DoxyParamCaption}\item[{?string}]{\$title }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a971eefc0e87a99a514cd4d689bcadfce}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a971eefc0e87a99a514cd4d689bcadfce}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}!set\+Headers@{set\+Headers}}
+\index{set\+Headers@{set\+Headers}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}}
+\subsubsection{\texorpdfstring{set\+Headers()}{setHeaders()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Table\+::set\+Headers (\begin{DoxyParamCaption}\item[{array}]{\$headers }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a2aab0f49bd45198f57d373565358dd42}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a2aab0f49bd45198f57d373565358dd42}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}!set\+Header\+Title@{set\+Header\+Title}}
+\index{set\+Header\+Title@{set\+Header\+Title}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}}
+\subsubsection{\texorpdfstring{set\+Header\+Title()}{setHeaderTitle()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Table\+::set\+Header\+Title (\begin{DoxyParamCaption}\item[{?string}]{\$title }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a4a8252a77fa2958581488e0d22eeeb08}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a4a8252a77fa2958581488e0d22eeeb08}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}!set\+Horizontal@{set\+Horizontal}}
+\index{set\+Horizontal@{set\+Horizontal}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}}
+\subsubsection{\texorpdfstring{set\+Horizontal()}{setHorizontal()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Table\+::set\+Horizontal (\begin{DoxyParamCaption}\item[{bool}]{\$horizontal = {\ttfamily true} }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_acb0f5f8f4288bb1f7c7de2252793efe7}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_acb0f5f8f4288bb1f7c7de2252793efe7}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}!set\+Row@{set\+Row}}
+\index{set\+Row@{set\+Row}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}}
+\subsubsection{\texorpdfstring{set\+Row()}{setRow()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Table\+::set\+Row (\begin{DoxyParamCaption}\item[{}]{\$column,  }\item[{array}]{\$row }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_ad8d86bede685cac4b522510c5c6cf053}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_ad8d86bede685cac4b522510c5c6cf053}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}!set\+Style@{set\+Style}}
+\index{set\+Style@{set\+Style}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}}
+\subsubsection{\texorpdfstring{set\+Style()}{setStyle()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Table\+::set\+Style (\begin{DoxyParamCaption}\item[{}]{\$name }\end{DoxyParamCaption})}
+
+Sets table style.
+
+
+\begin{DoxyParams}[1]{Parameters}
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1TableStyle}{Table\+Style} | string & {\em \$name} & The style name or a \hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1TableStyle}{Table\+Style} instance\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a47715a51d94671ec5d53d492386f147f}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1Table_a47715a51d94671ec5d53d492386f147f}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}!set\+Style\+Definition@{set\+Style\+Definition}}
+\index{set\+Style\+Definition@{set\+Style\+Definition}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Table}}
+\subsubsection{\texorpdfstring{set\+Style\+Definition()}{setStyleDefinition()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Table\+::set\+Style\+Definition (\begin{DoxyParamCaption}\item[{string}]{\$name,  }\item[{\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1TableStyle}{Table\+Style}}]{\$style }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Sets a style definition. 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/console/\+Helper/Table.\+php\end{DoxyCompactItemize}

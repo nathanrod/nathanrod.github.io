@@ -1,0 +1,164 @@
+\hypertarget{classReact_1_1Dns_1_1Query_1_1TcpTransportExecutor}{}\section{React\textbackslash{}Dns\textbackslash{}Query\textbackslash{}Tcp\+Transport\+Executor Class Reference}
+\label{classReact_1_1Dns_1_1Query_1_1TcpTransportExecutor}\index{React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Tcp\+Transport\+Executor@{React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Tcp\+Transport\+Executor}}
+
+
+Inheritance diagram for React\textbackslash{}Dns\textbackslash{}Query\textbackslash{}Tcp\+Transport\+Executor\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=241pt]{classReact_1_1Dns_1_1Query_1_1TcpTransportExecutor__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Dns\textbackslash{}Query\textbackslash{}Tcp\+Transport\+Executor\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=241pt]{classReact_1_1Dns_1_1Query_1_1TcpTransportExecutor__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classReact_1_1Dns_1_1Query_1_1TcpTransportExecutor_ad819e8d2e32199a441696c57df0f3dfd}{\+\_\+\+\_\+construct} (\$nameserver, \$loop=null)
+\item 
+\hyperlink{classReact_1_1Dns_1_1Query_1_1TcpTransportExecutor_a058dc9e743c1d49da2783fe24de34bac}{query} (\hyperlink{classReact_1_1Dns_1_1Query_1_1Query}{Query} \$query)
+\item 
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Query_1_1TcpTransportExecutor_aea55e512c514085f5a7fc4ba558d6970}\label{classReact_1_1Dns_1_1Query_1_1TcpTransportExecutor_aea55e512c514085f5a7fc4ba558d6970}} 
+{\bfseries handle\+Writable} ()
+\item 
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Query_1_1TcpTransportExecutor_aa5bbd81cd6e130f9b78f16bf2acfc10c}\label{classReact_1_1Dns_1_1Query_1_1TcpTransportExecutor_aa5bbd81cd6e130f9b78f16bf2acfc10c}} 
+{\bfseries handle\+Read} ()
+\item 
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Query_1_1TcpTransportExecutor_a9ae6bc6a1209fc871fb3c7773cb90dfb}\label{classReact_1_1Dns_1_1Query_1_1TcpTransportExecutor_a9ae6bc6a1209fc871fb3c7773cb90dfb}} 
+{\bfseries close\+Error} (\$reason, \$code=0)
+\item 
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Query_1_1TcpTransportExecutor_a2a5af4c77046244f192d366f95f38f9d}\label{classReact_1_1Dns_1_1Query_1_1TcpTransportExecutor_a2a5af4c77046244f192d366f95f38f9d}} 
+{\bfseries check\+Idle} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Send D\+NS queries over a T\+C\+P/\+IP stream transport.
+
+This is one of the main classes that send a D\+NS query to your D\+NS server.
+
+For more advanced usages one can utilize this class directly. The following example looks up the {\ttfamily I\+Pv6} address for {\ttfamily reactphp.\+org}.
+
+
+\begin{DoxyCode}
+$executor = \textcolor{keyword}{new} TcpTransportExecutor(\textcolor{stringliteral}{'8.8.8.8:53'});
+
+$executor->query(
+    \textcolor{keyword}{new} Query($name, Message::TYPE\_AAAA, Message::CLASS\_IN)
+)->then(\textcolor{keyword}{function} (Message $message) \{
+    \textcolor{keywordflow}{foreach} ($message->answers as $answer) \{
+        echo \textcolor{stringliteral}{'IPv6: '} . $answer->data . PHP\_EOL;
+    \}
+\}, \textcolor{stringliteral}{'printf'});
+\end{DoxyCode}
+
+
+See also \mbox{[}example \#92\mbox{]}(examples).
+
+Note that this executor does not implement a timeout, so you will very likely want to use this in combination with a {\ttfamily \hyperlink{classReact_1_1Dns_1_1Query_1_1TimeoutExecutor}{Timeout\+Executor}} like this\+:
+
+
+\begin{DoxyCode}
+$executor = \textcolor{keyword}{new} TimeoutExecutor(
+    \textcolor{keyword}{new} TcpTransportExecutor($nameserver),
+    3.0
+);
+\end{DoxyCode}
+
+
+Unlike the {\ttfamily \hyperlink{classReact_1_1Dns_1_1Query_1_1UdpTransportExecutor}{Udp\+Transport\+Executor}}, this class uses a reliable T\+C\+P/\+IP transport, so you do not necessarily have to implement any retry logic.
+
+Note that this executor is entirely async and as such allows you to execute queries concurrently. The first query will establish a T\+C\+P/\+IP socket connection to the D\+NS server which will be kept open for a short period. Additional queries will automatically reuse this existing socket connection to the D\+NS server, will pipeline multiple requests over this single connection and will keep an idle connection open for a short period. The initial T\+C\+P/\+IP connection overhead may incur a slight delay if you only send occasional queries – when sending a larger number of concurrent queries over an existing connection, it becomes increasingly more efficient and avoids creating many concurrent sockets like the U\+D\+P-\/based executor. You may still want to limit the number of (concurrent) queries in your application or you may be facing rate limitations and bans on the resolver end. For many common applications, you may want to avoid sending the same query multiple times when the first one is still pending, so you will likely want to use this in combination with a {\ttfamily \hyperlink{classReact_1_1Dns_1_1Query_1_1CoopExecutor}{Coop\+Executor}} like this\+:
+
+
+\begin{DoxyCode}
+$executor = \textcolor{keyword}{new} CoopExecutor(
+    \textcolor{keyword}{new} TimeoutExecutor(
+        \textcolor{keyword}{new} TcpTransportExecutor($nameserver),
+        3.0
+    )
+);
+\end{DoxyCode}
+
+
+\begin{quote}
+Internally, this class uses P\+HP\textquotesingle{}s T\+C\+P/\+IP sockets and does not take advantage \end{quote}
+of \href{https://github.com/reactphp/socket}{\tt react/socket} purely for organizational reasons to avoid a cyclic dependency between the two packages. Higher-\/level components should take advantage of the Socket component instead of reimplementing this socket logic from scratch. 
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Query_1_1TcpTransportExecutor_ad819e8d2e32199a441696c57df0f3dfd}\label{classReact_1_1Dns_1_1Query_1_1TcpTransportExecutor_ad819e8d2e32199a441696c57df0f3dfd}} 
+\index{React\+::\+Dns\+::\+Query\+::\+Tcp\+Transport\+Executor@{React\+::\+Dns\+::\+Query\+::\+Tcp\+Transport\+Executor}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!React\+::\+Dns\+::\+Query\+::\+Tcp\+Transport\+Executor@{React\+::\+Dns\+::\+Query\+::\+Tcp\+Transport\+Executor}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Tcp\+Transport\+Executor\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{}]{\$nameserver,  }\item[{}]{\$loop = {\ttfamily null} }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$nameserver} & \\
+\hline
+ & {\em ?\+Loop\+Interface} & \$loop \\
+\hline
+\end{DoxyParams}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Query_1_1TcpTransportExecutor_a058dc9e743c1d49da2783fe24de34bac}\label{classReact_1_1Dns_1_1Query_1_1TcpTransportExecutor_a058dc9e743c1d49da2783fe24de34bac}} 
+\index{React\+::\+Dns\+::\+Query\+::\+Tcp\+Transport\+Executor@{React\+::\+Dns\+::\+Query\+::\+Tcp\+Transport\+Executor}!query@{query}}
+\index{query@{query}!React\+::\+Dns\+::\+Query\+::\+Tcp\+Transport\+Executor@{React\+::\+Dns\+::\+Query\+::\+Tcp\+Transport\+Executor}}
+\subsubsection{\texorpdfstring{query()}{query()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Tcp\+Transport\+Executor\+::query (\begin{DoxyParamCaption}\item[{\hyperlink{classReact_1_1Dns_1_1Query_1_1Query}{Query}}]{\$query }\end{DoxyParamCaption})}
+
+Executes a query and will return a response message
+
+It returns a Promise which either fulfills with a response {\ttfamily React\textbackslash{}Dns\textbackslash{}Model\textbackslash{}Message} on success or rejects with an {\ttfamily Exception} if the query is not successful. A response message may indicate an error condition in its {\ttfamily rcode}, but this is considered a valid response message.
+
+
+\begin{DoxyCode}
+$executor->query($query)->then(
+    \textcolor{keyword}{function} (\hyperlink{namespaceReact}{React}\(\backslash\)Dns\(\backslash\)Model\(\backslash\)Message $response) \{
+        \textcolor{comment}{// response message successfully received}
+        var\_dump($response->rcode, $response->answers);
+    \},
+    \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $error) \{
+        \textcolor{comment}{// failed to query due to $error}
+    \}
+);
+\end{DoxyCode}
+
+
+The returned Promise M\+U\+ST be implemented in such a way that it can be cancelled when it is still pending. Cancelling a pending promise M\+U\+ST reject its value with an Exception. It S\+H\+O\+U\+LD clean up any underlying resources and references as applicable.
+
+
+\begin{DoxyCode}
+$promise = $executor->query($query);
+
+$promise->cancel();
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+\hyperlink{classReact_1_1Dns_1_1Query_1_1Query}{Query} & {\em \$query} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+$<$$>$ resolves with response message on success or rejects with an Exception on error 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Dns_1_1Query_1_1ExecutorInterface_a6bceabb367e4a2628c875c41956eebd2}{React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Executor\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/dns/src/\+Query/Tcp\+Transport\+Executor.\+php\end{DoxyCompactItemize}

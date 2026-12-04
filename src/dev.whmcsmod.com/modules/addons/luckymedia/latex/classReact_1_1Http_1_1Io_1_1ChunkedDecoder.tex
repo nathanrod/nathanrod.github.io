@@ -1,0 +1,308 @@
+\hypertarget{classReact_1_1Http_1_1Io_1_1ChunkedDecoder}{}\section{React\textbackslash{}Http\textbackslash{}Io\textbackslash{}Chunked\+Decoder Class Reference}
+\label{classReact_1_1Http_1_1Io_1_1ChunkedDecoder}\index{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Chunked\+Decoder@{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Chunked\+Decoder}}
+
+
+Inheritance diagram for React\textbackslash{}Http\textbackslash{}Io\textbackslash{}Chunked\+Decoder\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classReact_1_1Http_1_1Io_1_1ChunkedDecoder__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Http\textbackslash{}Io\textbackslash{}Chunked\+Decoder\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classReact_1_1Http_1_1Io_1_1ChunkedDecoder__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a5cef8b23c776e0033184d70a962cbee2}\label{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a5cef8b23c776e0033184d70a962cbee2}} 
+{\bfseries \+\_\+\+\_\+construct} (\hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface}{Readable\+Stream\+Interface} \$input)
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a7a92c92e527092d8a2bda67adc1fa462}{is\+Readable} ()
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a30d749c4d191bef0f9b037b15d901788}{pause} ()
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_abbd21337cc311b8de45299b431c6e085}{resume} ()
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a7c130c48c923e1ad4fdbc325d1b92b0c}{pipe} (\hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface}{Writable\+Stream\+Interface} \$dest, array \$options=array())
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a78d0d19b417aef7d35dd1d252f1ef481}{close} ()
+\item 
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a24d8b688a898f7441f7ab7ed6a85ad80}\label{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a24d8b688a898f7441f7ab7ed6a85ad80}} 
+{\bfseries handle\+End} ()
+\item 
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_ad22c947a20f11b5dff3c284ae321d316}\label{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_ad22c947a20f11b5dff3c284ae321d316}} 
+{\bfseries handle\+Error} (Exception \$e)
+\item 
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_ae855436250913ff9f286eaff147b2a21}\label{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_ae855436250913ff9f286eaff147b2a21}} 
+{\bfseries handle\+Data} (\$data)
+\end{DoxyCompactItemize}
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a1ed65b514c961630817d7dbc517c03fd}\label{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a1ed65b514c961630817d7dbc517c03fd}} 
+const {\bfseries C\+R\+LF} = \char`\"{}\textbackslash{}r\textbackslash{}n\char`\"{}
+\item 
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_aa149c68b472b1dcf3a1295c97b86441c}\label{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_aa149c68b472b1dcf3a1295c97b86441c}} 
+const {\bfseries M\+A\+X\+\_\+\+C\+H\+U\+N\+K\+\_\+\+H\+E\+A\+D\+E\+R\+\_\+\+S\+I\+ZE} = 1024
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+\mbox{[}Internal\mbox{]} Decodes \char`\"{}\+Transfer-\/\+Encoding\+: chunked\char`\"{} from given stream and returns only payload data.
+
+This is used internally to decode incoming requests with this encoding. 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a78d0d19b417aef7d35dd1d252f1ef481}\label{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a78d0d19b417aef7d35dd1d252f1ef481}} 
+\index{React\+::\+Http\+::\+Io\+::\+Chunked\+Decoder@{React\+::\+Http\+::\+Io\+::\+Chunked\+Decoder}!close@{close}}
+\index{close@{close}!React\+::\+Http\+::\+Io\+::\+Chunked\+Decoder@{React\+::\+Http\+::\+Io\+::\+Chunked\+Decoder}}
+\subsubsection{\texorpdfstring{close()}{close()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Chunked\+Decoder\+::close (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Closes the stream (forcefully).
+
+This method can be used to (forcefully) close the stream.
+
+
+\begin{DoxyCode}
+$stream->close();
+\end{DoxyCode}
+
+
+Once the stream is closed, it S\+H\+O\+U\+LD emit a {\ttfamily close} event. Note that this event S\+H\+O\+U\+LD N\+OT be emitted more than once, in particular if this method is called multiple times.
+
+After calling this method, the stream M\+U\+ST switch into a non-\/readable mode, see also {\ttfamily \hyperlink{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a7a92c92e527092d8a2bda67adc1fa462}{is\+Readable()}}. This means that no further {\ttfamily data} or {\ttfamily end} events S\+H\+O\+U\+LD be emitted.
+
+
+\begin{DoxyCode}
+$stream->close();
+assert($stream->isReadable() === \textcolor{keyword}{false});
+
+$stream->on(\textcolor{stringliteral}{'data'}, assertNeverCalled());
+$stream->on(\textcolor{stringliteral}{'end'}, assertNeverCalled());
+\end{DoxyCode}
+
+
+If this stream is a {\ttfamily Duplex\+Stream\+Interface}, you should also notice how the writable side of the stream also implements a {\ttfamily \hyperlink{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a78d0d19b417aef7d35dd1d252f1ef481}{close()}} method. In other words, after calling this method, the stream M\+U\+ST switch into non-\/writable A\+ND non-\/readable mode, see also {\ttfamily is\+Writable()}. Note that this method should not be confused with the {\ttfamily end()} method.
+
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface_a6bcf90af5cf8572f547d43b295ad5d7f}{Writable\+Stream\+Interface\+::close()} 
+\end{DoxySeeAlso}
+
+
+Implements \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a62aeeef98d31ba049d05478583108900}{React\textbackslash{}\+Stream\textbackslash{}\+Readable\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a7a92c92e527092d8a2bda67adc1fa462}\label{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a7a92c92e527092d8a2bda67adc1fa462}} 
+\index{React\+::\+Http\+::\+Io\+::\+Chunked\+Decoder@{React\+::\+Http\+::\+Io\+::\+Chunked\+Decoder}!is\+Readable@{is\+Readable}}
+\index{is\+Readable@{is\+Readable}!React\+::\+Http\+::\+Io\+::\+Chunked\+Decoder@{React\+::\+Http\+::\+Io\+::\+Chunked\+Decoder}}
+\subsubsection{\texorpdfstring{is\+Readable()}{isReadable()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Chunked\+Decoder\+::is\+Readable (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Checks whether this stream is in a readable state (not closed already).
+
+This method can be used to check if the stream still accepts incoming data events or if it is ended or closed already. Once the stream is non-\/readable, no further {\ttfamily data} or {\ttfamily end} events S\+H\+O\+U\+LD be emitted.
+
+
+\begin{DoxyCode}
+assert($stream->isReadable() === \textcolor{keyword}{false});
+
+$stream->on(\textcolor{stringliteral}{'data'}, assertNeverCalled());
+$stream->on(\textcolor{stringliteral}{'end'}, assertNeverCalled());
+\end{DoxyCode}
+
+
+A successfully opened stream always M\+U\+ST start in readable mode.
+
+Once the stream ends or closes, it M\+U\+ST switch to non-\/readable mode. This can happen any time, explicitly through {\ttfamily \hyperlink{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a78d0d19b417aef7d35dd1d252f1ef481}{close()}} or implicitly due to a remote close or an unrecoverable transmission error. Once a stream has switched to non-\/readable mode, it M\+U\+ST N\+OT transition back to readable mode.
+
+If this stream is a {\ttfamily Duplex\+Stream\+Interface}, you should also notice how the writable side of the stream also implements an {\ttfamily is\+Writable()} method. Unless this is a half-\/open duplex stream, they S\+H\+O\+U\+LD usually have the same return value.
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a51a3d42ecc7b3d154275f4c4be604ffa}{React\textbackslash{}\+Stream\textbackslash{}\+Readable\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a30d749c4d191bef0f9b037b15d901788}\label{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a30d749c4d191bef0f9b037b15d901788}} 
+\index{React\+::\+Http\+::\+Io\+::\+Chunked\+Decoder@{React\+::\+Http\+::\+Io\+::\+Chunked\+Decoder}!pause@{pause}}
+\index{pause@{pause}!React\+::\+Http\+::\+Io\+::\+Chunked\+Decoder@{React\+::\+Http\+::\+Io\+::\+Chunked\+Decoder}}
+\subsubsection{\texorpdfstring{pause()}{pause()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Chunked\+Decoder\+::pause (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Pauses reading incoming data events.
+
+Removes the data source file descriptor from the event loop. This allows you to throttle incoming data.
+
+Unless otherwise noted, a successfully opened stream S\+H\+O\+U\+LD N\+OT start in paused state.
+
+Once the stream is paused, no futher {\ttfamily data} or {\ttfamily end} events S\+H\+O\+U\+LD be emitted.
+
+
+\begin{DoxyCode}
+$stream->pause();
+
+$stream->on(\textcolor{stringliteral}{'data'}, assertShouldNeverCalled());
+$stream->on(\textcolor{stringliteral}{'end'}, assertShouldNeverCalled());
+\end{DoxyCode}
+
+
+This method is advisory-\/only, though generally not recommended, the stream M\+AY continue emitting {\ttfamily data} events.
+
+You can continue processing events by calling {\ttfamily \hyperlink{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_abbd21337cc311b8de45299b431c6e085}{resume()}} again.
+
+Note that both methods can be called any number of times, in particular calling {\ttfamily \hyperlink{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a30d749c4d191bef0f9b037b15d901788}{pause()}} more than once S\+H\+O\+U\+LD N\+OT have any effect.
+
+\begin{DoxySeeAlso}{See also}
+self\+::resume() 
+\end{DoxySeeAlso}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_afbc0986482cc995f106c78d5c8d9b74c}{React\textbackslash{}\+Stream\textbackslash{}\+Readable\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a7c130c48c923e1ad4fdbc325d1b92b0c}\label{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a7c130c48c923e1ad4fdbc325d1b92b0c}} 
+\index{React\+::\+Http\+::\+Io\+::\+Chunked\+Decoder@{React\+::\+Http\+::\+Io\+::\+Chunked\+Decoder}!pipe@{pipe}}
+\index{pipe@{pipe}!React\+::\+Http\+::\+Io\+::\+Chunked\+Decoder@{React\+::\+Http\+::\+Io\+::\+Chunked\+Decoder}}
+\subsubsection{\texorpdfstring{pipe()}{pipe()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Chunked\+Decoder\+::pipe (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface}{Writable\+Stream\+Interface}}]{\$dest,  }\item[{array}]{\$options = {\ttfamily array()} }\end{DoxyParamCaption})}
+
+Pipes all the data from this readable source into the given writable destination.
+
+Automatically sends all incoming data to the destination. Automatically throttles the source based on what the destination can handle.
+
+
+\begin{DoxyCode}
+$source->pipe($dest);
+\end{DoxyCode}
+
+
+Similarly, you can also pipe an instance implementing {\ttfamily Duplex\+Stream\+Interface} into itself in order to write back all the data that is received. This may be a useful feature for a T\+C\+P/\+IP echo service\+:
+
+
+\begin{DoxyCode}
+$connection->pipe($connection);
+\end{DoxyCode}
+
+
+This method returns the destination stream as-\/is, which can be used to set up chains of piped streams\+:
+
+
+\begin{DoxyCode}
+$source->pipe($decodeGzip)->pipe($filterBadWords)->pipe($dest);
+\end{DoxyCode}
+
+
+By default, this will call {\ttfamily end()} on the destination stream once the source stream emits an {\ttfamily end} event. This can be disabled like this\+:
+
+
+\begin{DoxyCode}
+$source->pipe($dest, array(\textcolor{stringliteral}{'end'} => \textcolor{keyword}{false}));
+\end{DoxyCode}
+
+
+Note that this only applies to the {\ttfamily end} event. If an {\ttfamily error} or explicit {\ttfamily close} event happens on the source stream, you\textquotesingle{}ll have to manually close the destination stream\+:
+
+
+\begin{DoxyCode}
+$source->pipe($dest);
+$source->on(\textcolor{stringliteral}{'close'}, \textcolor{keyword}{function} () use ($dest) \{
+    $dest->end(\textcolor{stringliteral}{'BYE!'});
+\});
+\end{DoxyCode}
+
+
+If the source stream is not readable (closed state), then this is a N\+O-\/\+OP.
+
+
+\begin{DoxyCode}
+$source->close();
+$source->pipe($dest); \textcolor{comment}{// NO-OP}
+\end{DoxyCode}
+
+
+If the destinantion stream is not writable (closed state), then this will simply throttle (pause) the source stream\+:
+
+
+\begin{DoxyCode}
+$dest->close();
+$source->pipe($dest); \textcolor{comment}{// calls $source->pause()}
+\end{DoxyCode}
+
+
+Similarly, if the destination stream is closed while the pipe is still active, it will also throttle (pause) the source stream\+:
+
+
+\begin{DoxyCode}
+$source->pipe($dest);
+$dest->close(); \textcolor{comment}{// calls $source->pause()}
+\end{DoxyCode}
+
+
+Once the pipe is set up successfully, the destination stream M\+U\+ST emit a {\ttfamily pipe} event with this source stream an event argument.
+
+
+\begin{DoxyParams}[1]{Parameters}
+Writable\+Stream\+Interface & {\em \$dest} & \\
+\hline
+array & {\em \$options} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Writable\+Stream\+Interface \$dest stream as-\/is 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_af5b55e30aa579910730bd13418acba98}{React\textbackslash{}\+Stream\textbackslash{}\+Readable\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_abbd21337cc311b8de45299b431c6e085}\label{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_abbd21337cc311b8de45299b431c6e085}} 
+\index{React\+::\+Http\+::\+Io\+::\+Chunked\+Decoder@{React\+::\+Http\+::\+Io\+::\+Chunked\+Decoder}!resume@{resume}}
+\index{resume@{resume}!React\+::\+Http\+::\+Io\+::\+Chunked\+Decoder@{React\+::\+Http\+::\+Io\+::\+Chunked\+Decoder}}
+\subsubsection{\texorpdfstring{resume()}{resume()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Chunked\+Decoder\+::resume (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Resumes reading incoming data events.
+
+Re-\/attach the data source after a previous {\ttfamily \hyperlink{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a30d749c4d191bef0f9b037b15d901788}{pause()}}.
+
+
+\begin{DoxyCode}
+$stream->pause();
+
+\hyperlink{classReact_1_1EventLoop_1_1Loop_a42c08c7b01ed5b04b79b75d8d40a48b8}{Loop::addTimer}(1.0, \textcolor{keyword}{function} () use ($stream) \{
+    $stream->resume();
+\});
+\end{DoxyCode}
+
+
+Note that both methods can be called any number of times, in particular calling {\ttfamily \hyperlink{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_abbd21337cc311b8de45299b431c6e085}{resume()}} without a prior {\ttfamily \hyperlink{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a30d749c4d191bef0f9b037b15d901788}{pause()}} S\+H\+O\+U\+LD N\+OT have any effect.
+
+\begin{DoxySeeAlso}{See also}
+self\+::pause() 
+\end{DoxySeeAlso}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a1d98153d259a808d59ef763bff80fd20}{React\textbackslash{}\+Stream\textbackslash{}\+Readable\+Stream\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/http/src/\+Io/Chunked\+Decoder.\+php\end{DoxyCompactItemize}

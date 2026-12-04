@@ -1,0 +1,76 @@
+\hypertarget{classPhpCsFixer_1_1AbstractFunctionReferenceFixer}{}\section{Php\+Cs\+Fixer\textbackslash{}Abstract\+Function\+Reference\+Fixer Class Reference}
+\label{classPhpCsFixer_1_1AbstractFunctionReferenceFixer}\index{Php\+Cs\+Fixer\textbackslash{}\+Abstract\+Function\+Reference\+Fixer@{Php\+Cs\+Fixer\textbackslash{}\+Abstract\+Function\+Reference\+Fixer}}
+
+
+Inheritance diagram for Php\+Cs\+Fixer\textbackslash{}Abstract\+Function\+Reference\+Fixer\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classPhpCsFixer_1_1AbstractFunctionReferenceFixer__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Php\+Cs\+Fixer\textbackslash{}Abstract\+Function\+Reference\+Fixer\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=246pt]{classPhpCsFixer_1_1AbstractFunctionReferenceFixer__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classPhpCsFixer_1_1AbstractFunctionReferenceFixer_a411b72c0385fb0f0698977727c8a7df5}{is\+Candidate} (\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens)
+\item 
+\hyperlink{classPhpCsFixer_1_1AbstractFunctionReferenceFixer_a3950415c5ee1718e513cfa71b0efd1c3}{is\+Risky} ()
+\end{DoxyCompactItemize}
+\subsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classPhpCsFixer_1_1AbstractFunctionReferenceFixer_a375c2fbc3fe4270d89fe7a6ae3cc7d77}{find} (string \$function\+Name\+To\+Search, \hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens, int \$start=0, ?int \$end=null)
+\end{DoxyCompactItemize}
+\subsection*{Additional Inherited Members}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1AbstractFunctionReferenceFixer_a375c2fbc3fe4270d89fe7a6ae3cc7d77}\label{classPhpCsFixer_1_1AbstractFunctionReferenceFixer_a375c2fbc3fe4270d89fe7a6ae3cc7d77}} 
+\index{Php\+Cs\+Fixer\+::\+Abstract\+Function\+Reference\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Function\+Reference\+Fixer}!find@{find}}
+\index{find@{find}!Php\+Cs\+Fixer\+::\+Abstract\+Function\+Reference\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Function\+Reference\+Fixer}}
+\subsubsection{\texorpdfstring{find()}{find()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Abstract\+Function\+Reference\+Fixer\+::find (\begin{DoxyParamCaption}\item[{string}]{\$function\+Name\+To\+Search,  }\item[{\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens}}]{\$tokens,  }\item[{int}]{\$start = {\ttfamily 0},  }\item[{?int}]{\$end = {\ttfamily null} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+Looks up Tokens sequence for suitable candidates and delivers boundaries information, which can be supplied by other methods in this abstract class.
+
+\begin{DoxyReturn}{Returns}
+?array\{int, int, int\} returns \$function\+Name, \$open\+Parenthesis, \$close\+Parenthesis packed into array 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classPhpCsFixer_1_1AbstractFunctionReferenceFixer_a411b72c0385fb0f0698977727c8a7df5}\label{classPhpCsFixer_1_1AbstractFunctionReferenceFixer_a411b72c0385fb0f0698977727c8a7df5}} 
+\index{Php\+Cs\+Fixer\+::\+Abstract\+Function\+Reference\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Function\+Reference\+Fixer}!is\+Candidate@{is\+Candidate}}
+\index{is\+Candidate@{is\+Candidate}!Php\+Cs\+Fixer\+::\+Abstract\+Function\+Reference\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Function\+Reference\+Fixer}}
+\subsubsection{\texorpdfstring{is\+Candidate()}{isCandidate()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Abstract\+Function\+Reference\+Fixer\+::is\+Candidate (\begin{DoxyParamCaption}\item[{\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens}}]{\$tokens }\end{DoxyParamCaption})}
+
+Check if the fixer is a candidate for given Tokens collection.
+
+Fixer is a candidate when the collection contains tokens that may be fixed during fixer work. This could be considered as some kind of bloom filter. When this method returns true then to the Tokens collection may or may not need a fixing, but when this method returns false then the Tokens collection need no fixing for sure. 
+
+Implements \hyperlink{interfacePhpCsFixer_1_1Fixer_1_1FixerInterface_a565e27feee8cd393978c7bcdc7931e55}{Php\+Cs\+Fixer\textbackslash{}\+Fixer\textbackslash{}\+Fixer\+Interface}.
+
+\mbox{\Hypertarget{classPhpCsFixer_1_1AbstractFunctionReferenceFixer_a3950415c5ee1718e513cfa71b0efd1c3}\label{classPhpCsFixer_1_1AbstractFunctionReferenceFixer_a3950415c5ee1718e513cfa71b0efd1c3}} 
+\index{Php\+Cs\+Fixer\+::\+Abstract\+Function\+Reference\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Function\+Reference\+Fixer}!is\+Risky@{is\+Risky}}
+\index{is\+Risky@{is\+Risky}!Php\+Cs\+Fixer\+::\+Abstract\+Function\+Reference\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Function\+Reference\+Fixer}}
+\subsubsection{\texorpdfstring{is\+Risky()}{isRisky()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Abstract\+Function\+Reference\+Fixer\+::is\+Risky (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Check if fixer is risky or not.
+
+Risky fixer could change code behavior! 
+
+Implements \hyperlink{interfacePhpCsFixer_1_1Fixer_1_1FixerInterface_ab90c6120cd2cc863bf0b5c7d673eafd6}{Php\+Cs\+Fixer\textbackslash{}\+Fixer\textbackslash{}\+Fixer\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/friendsofphp/php-\/cs-\/fixer/src/Abstract\+Function\+Reference\+Fixer.\+php\end{DoxyCompactItemize}

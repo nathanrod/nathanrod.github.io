@@ -1,0 +1,105 @@
+\hypertarget{classFastRoute_1_1DataGenerator_1_1RegexBasedAbstract}{}\section{Fast\+Route\textbackslash{}Data\+Generator\textbackslash{}Regex\+Based\+Abstract Class Reference}
+\label{classFastRoute_1_1DataGenerator_1_1RegexBasedAbstract}\index{Fast\+Route\textbackslash{}\+Data\+Generator\textbackslash{}\+Regex\+Based\+Abstract@{Fast\+Route\textbackslash{}\+Data\+Generator\textbackslash{}\+Regex\+Based\+Abstract}}
+
+
+Inheritance diagram for Fast\+Route\textbackslash{}Data\+Generator\textbackslash{}Regex\+Based\+Abstract\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classFastRoute_1_1DataGenerator_1_1RegexBasedAbstract__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Fast\+Route\textbackslash{}Data\+Generator\textbackslash{}Regex\+Based\+Abstract\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=219pt]{classFastRoute_1_1DataGenerator_1_1RegexBasedAbstract__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classFastRoute_1_1DataGenerator_1_1RegexBasedAbstract_a47036925eacb462c1bf64a2419b448fb}{add\+Route} (\$http\+Method, \$route\+Data, \$handler)
+\item 
+\hyperlink{classFastRoute_1_1DataGenerator_1_1RegexBasedAbstract_ae69c02223a649dbac991d6095884ed13}{get\+Data} ()
+\end{DoxyCompactItemize}
+\subsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classFastRoute_1_1DataGenerator_1_1RegexBasedAbstract_ac86c33b2255f322f9f815ae4eae8dbe0}{get\+Approx\+Chunk\+Size} ()
+\item 
+\hyperlink{classFastRoute_1_1DataGenerator_1_1RegexBasedAbstract_a9dd7dfc10722e64c9c47be041b01f1ed}{process\+Chunk} (\$regex\+To\+Routes\+Map)
+\end{DoxyCompactItemize}
+\subsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classFastRoute_1_1DataGenerator_1_1RegexBasedAbstract_ab431236612261862e9fac5c0c415a7a6}\label{classFastRoute_1_1DataGenerator_1_1RegexBasedAbstract_ab431236612261862e9fac5c0c415a7a6}} 
+{\bfseries \$static\+Routes} = \mbox{[}$\,$\mbox{]}
+\item 
+\mbox{\Hypertarget{classFastRoute_1_1DataGenerator_1_1RegexBasedAbstract_af2d3fd6fa3dc11e173d850456cc64e7b}\label{classFastRoute_1_1DataGenerator_1_1RegexBasedAbstract_af2d3fd6fa3dc11e173d850456cc64e7b}} 
+{\bfseries \$method\+To\+Regex\+To\+Routes\+Map} = \mbox{[}$\,$\mbox{]}
+\end{DoxyCompactItemize}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classFastRoute_1_1DataGenerator_1_1RegexBasedAbstract_a47036925eacb462c1bf64a2419b448fb}\label{classFastRoute_1_1DataGenerator_1_1RegexBasedAbstract_a47036925eacb462c1bf64a2419b448fb}} 
+\index{Fast\+Route\+::\+Data\+Generator\+::\+Regex\+Based\+Abstract@{Fast\+Route\+::\+Data\+Generator\+::\+Regex\+Based\+Abstract}!add\+Route@{add\+Route}}
+\index{add\+Route@{add\+Route}!Fast\+Route\+::\+Data\+Generator\+::\+Regex\+Based\+Abstract@{Fast\+Route\+::\+Data\+Generator\+::\+Regex\+Based\+Abstract}}
+\subsubsection{\texorpdfstring{add\+Route()}{addRoute()}}
+{\footnotesize\ttfamily Fast\+Route\textbackslash{}\+Data\+Generator\textbackslash{}\+Regex\+Based\+Abstract\+::add\+Route (\begin{DoxyParamCaption}\item[{}]{\$http\+Method,  }\item[{}]{\$route\+Data,  }\item[{}]{\$handler }\end{DoxyParamCaption})}
+
+Adds a route to the data generator. The route data uses the same format that is returned by Router\+Parser\+::parser().
+
+The handler doesn\textquotesingle{}t necessarily need to be a callable, it can be arbitrary data that will be returned when the route matches.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$http\+Method} & \\
+\hline
+array & {\em \$route\+Data} & \\
+\hline
+mixed & {\em \$handler} & \\
+\hline
+\end{DoxyParams}
+
+
+Implements \hyperlink{interfaceFastRoute_1_1DataGenerator_a3ebbc0e11aa963389f01bf4da61f9775}{Fast\+Route\textbackslash{}\+Data\+Generator}.
+
+\mbox{\Hypertarget{classFastRoute_1_1DataGenerator_1_1RegexBasedAbstract_ac86c33b2255f322f9f815ae4eae8dbe0}\label{classFastRoute_1_1DataGenerator_1_1RegexBasedAbstract_ac86c33b2255f322f9f815ae4eae8dbe0}} 
+\index{Fast\+Route\+::\+Data\+Generator\+::\+Regex\+Based\+Abstract@{Fast\+Route\+::\+Data\+Generator\+::\+Regex\+Based\+Abstract}!get\+Approx\+Chunk\+Size@{get\+Approx\+Chunk\+Size}}
+\index{get\+Approx\+Chunk\+Size@{get\+Approx\+Chunk\+Size}!Fast\+Route\+::\+Data\+Generator\+::\+Regex\+Based\+Abstract@{Fast\+Route\+::\+Data\+Generator\+::\+Regex\+Based\+Abstract}}
+\subsubsection{\texorpdfstring{get\+Approx\+Chunk\+Size()}{getApproxChunkSize()}}
+{\footnotesize\ttfamily Fast\+Route\textbackslash{}\+Data\+Generator\textbackslash{}\+Regex\+Based\+Abstract\+::get\+Approx\+Chunk\+Size (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [abstract]}, {\ttfamily [protected]}}
+
+\begin{DoxyReturn}{Returns}
+int 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classFastRoute_1_1DataGenerator_1_1RegexBasedAbstract_ae69c02223a649dbac991d6095884ed13}\label{classFastRoute_1_1DataGenerator_1_1RegexBasedAbstract_ae69c02223a649dbac991d6095884ed13}} 
+\index{Fast\+Route\+::\+Data\+Generator\+::\+Regex\+Based\+Abstract@{Fast\+Route\+::\+Data\+Generator\+::\+Regex\+Based\+Abstract}!get\+Data@{get\+Data}}
+\index{get\+Data@{get\+Data}!Fast\+Route\+::\+Data\+Generator\+::\+Regex\+Based\+Abstract@{Fast\+Route\+::\+Data\+Generator\+::\+Regex\+Based\+Abstract}}
+\subsubsection{\texorpdfstring{get\+Data()}{getData()}}
+{\footnotesize\ttfamily Fast\+Route\textbackslash{}\+Data\+Generator\textbackslash{}\+Regex\+Based\+Abstract\+::get\+Data (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+mixed\mbox{[}\mbox{]} 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceFastRoute_1_1DataGenerator_a2b44b8e6f19e92912cce80f36a183978}{Fast\+Route\textbackslash{}\+Data\+Generator}.
+
+\mbox{\Hypertarget{classFastRoute_1_1DataGenerator_1_1RegexBasedAbstract_a9dd7dfc10722e64c9c47be041b01f1ed}\label{classFastRoute_1_1DataGenerator_1_1RegexBasedAbstract_a9dd7dfc10722e64c9c47be041b01f1ed}} 
+\index{Fast\+Route\+::\+Data\+Generator\+::\+Regex\+Based\+Abstract@{Fast\+Route\+::\+Data\+Generator\+::\+Regex\+Based\+Abstract}!process\+Chunk@{process\+Chunk}}
+\index{process\+Chunk@{process\+Chunk}!Fast\+Route\+::\+Data\+Generator\+::\+Regex\+Based\+Abstract@{Fast\+Route\+::\+Data\+Generator\+::\+Regex\+Based\+Abstract}}
+\subsubsection{\texorpdfstring{process\+Chunk()}{processChunk()}}
+{\footnotesize\ttfamily Fast\+Route\textbackslash{}\+Data\+Generator\textbackslash{}\+Regex\+Based\+Abstract\+::process\+Chunk (\begin{DoxyParamCaption}\item[{}]{\$regex\+To\+Routes\+Map }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [abstract]}, {\ttfamily [protected]}}
+
+\begin{DoxyReturn}{Returns}
+mixed\mbox{[}\mbox{]} 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/nikic/fast-\/route/src/\+Data\+Generator/Regex\+Based\+Abstract.\+php\end{DoxyCompactItemize}

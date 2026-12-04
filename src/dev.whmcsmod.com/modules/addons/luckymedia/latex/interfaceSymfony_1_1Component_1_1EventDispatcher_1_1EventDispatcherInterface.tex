@@ -1,0 +1,128 @@
+\hypertarget{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface}{}\section{Symfony\textbackslash{}Component\textbackslash{}Event\+Dispatcher\textbackslash{}Event\+Dispatcher\+Interface Interface Reference}
+\label{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Event\+Dispatcher\+Interface@{Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Event\+Dispatcher\+Interface}}
+
+
+Inheritance diagram for Symfony\textbackslash{}Component\textbackslash{}Event\+Dispatcher\textbackslash{}Event\+Dispatcher\+Interface\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Symfony\textbackslash{}Component\textbackslash{}Event\+Dispatcher\textbackslash{}Event\+Dispatcher\+Interface\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=283pt]{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_ace3090a40f94de0148452d24d1c0c508}{add\+Listener} (string \$event\+Name, callable \$listener, int \$priority=0)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_a8945e960bdaf853334e70cd2508be372}{add\+Subscriber} (Event\+Subscriber\+Interface \$subscriber)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_abf08d5ccf76ab2877caffd02c2c257b9}{remove\+Listener} (string \$event\+Name, callable \$listener)
+\item 
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_aab8d08b01261cc36c2b76208c9bcea10}\label{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_aab8d08b01261cc36c2b76208c9bcea10}} 
+{\bfseries remove\+Subscriber} (Event\+Subscriber\+Interface \$subscriber)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_acfdab303537c74df033f653fc4a7eb7e}{get\+Listeners} (?string \$event\+Name=null)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_ac8efdd70baee8b0d48b54e88ed940936}{get\+Listener\+Priority} (string \$event\+Name, callable \$listener)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_a5abe64cf6b28d0d7053e989de896e074}{has\+Listeners} (?string \$event\+Name=null)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+The \hyperlink{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface}{Event\+Dispatcher\+Interface} is the central point of Symfony\textquotesingle{}s event listener system. Listeners are registered on the manager and events are dispatched through the manager.
+
+\begin{DoxyAuthor}{Author}
+Bernhard Schussek \href{mailto:bschussek@gmail.com}{\tt bschussek@gmail.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_ace3090a40f94de0148452d24d1c0c508}\label{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_ace3090a40f94de0148452d24d1c0c508}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface}!add\+Listener@{add\+Listener}}
+\index{add\+Listener@{add\+Listener}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface}}
+\subsubsection{\texorpdfstring{add\+Listener()}{addListener()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Event\+Dispatcher\+Interface\+::add\+Listener (\begin{DoxyParamCaption}\item[{string}]{\$event\+Name,  }\item[{callable}]{\$listener,  }\item[{int}]{\$priority = {\ttfamily 0} }\end{DoxyParamCaption})}
+
+Adds an event listener that listens on the specified events.
+
+
+\begin{DoxyParams}[1]{Parameters}
+int & {\em \$priority} & The higher this value, the earlier an event listener will be triggered in the chain (defaults to 0) \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_a8945e960bdaf853334e70cd2508be372}\label{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_a8945e960bdaf853334e70cd2508be372}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface}!add\+Subscriber@{add\+Subscriber}}
+\index{add\+Subscriber@{add\+Subscriber}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface}}
+\subsubsection{\texorpdfstring{add\+Subscriber()}{addSubscriber()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Event\+Dispatcher\+Interface\+::add\+Subscriber (\begin{DoxyParamCaption}\item[{Event\+Subscriber\+Interface}]{\$subscriber }\end{DoxyParamCaption})}
+
+Adds an event subscriber.
+
+The subscriber is asked for all the events it is interested in and added as a listener for these events. 
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a9b05cd796417a6d4858c0ad064b2e5e8}{Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Debug\textbackslash{}\+Traceable\+Event\+Dispatcher}, and \hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_aeeb3536b164ab1e3f1ea26cead24052a}{Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Immutable\+Event\+Dispatcher}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_ac8efdd70baee8b0d48b54e88ed940936}\label{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_ac8efdd70baee8b0d48b54e88ed940936}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface}!get\+Listener\+Priority@{get\+Listener\+Priority}}
+\index{get\+Listener\+Priority@{get\+Listener\+Priority}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface}}
+\subsubsection{\texorpdfstring{get\+Listener\+Priority()}{getListenerPriority()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Event\+Dispatcher\+Interface\+::get\+Listener\+Priority (\begin{DoxyParamCaption}\item[{string}]{\$event\+Name,  }\item[{callable}]{\$listener }\end{DoxyParamCaption})}
+
+Gets the listener priority for a specific event.
+
+Returns null if the event or the listener does not exist.
+
+\begin{DoxyReturn}{Returns}
+int$\vert$null 
+\end{DoxyReturn}
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_acfdab303537c74df033f653fc4a7eb7e}\label{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_acfdab303537c74df033f653fc4a7eb7e}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface}!get\+Listeners@{get\+Listeners}}
+\index{get\+Listeners@{get\+Listeners}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface}}
+\subsubsection{\texorpdfstring{get\+Listeners()}{getListeners()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Event\+Dispatcher\+Interface\+::get\+Listeners (\begin{DoxyParamCaption}\item[{?string}]{\$event\+Name = {\ttfamily null} }\end{DoxyParamCaption})}
+
+Gets the listeners of a specific event or all listeners sorted by descending priority.
+
+\begin{DoxyReturn}{Returns}
+array$<$callable\mbox{[}\mbox{]}$\vert$callable$>$ 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a51efdd868ebb087d10c1a8a61864ffbe}{Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Debug\textbackslash{}\+Traceable\+Event\+Dispatcher}, and \hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_a7af79326bad816870176b6c2edd9a4d5}{Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Immutable\+Event\+Dispatcher}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_a5abe64cf6b28d0d7053e989de896e074}\label{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_a5abe64cf6b28d0d7053e989de896e074}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface}!has\+Listeners@{has\+Listeners}}
+\index{has\+Listeners@{has\+Listeners}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface}}
+\subsubsection{\texorpdfstring{has\+Listeners()}{hasListeners()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Event\+Dispatcher\+Interface\+::has\+Listeners (\begin{DoxyParamCaption}\item[{?string}]{\$event\+Name = {\ttfamily null} }\end{DoxyParamCaption})}
+
+Checks whether an event has any registered listeners.
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a20c0b66eff207480ed16804fcfd29f81}{Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Debug\textbackslash{}\+Traceable\+Event\+Dispatcher}, and \hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_a19343a68af609946ca32c823574c2e06}{Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Immutable\+Event\+Dispatcher}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_abf08d5ccf76ab2877caffd02c2c257b9}\label{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_abf08d5ccf76ab2877caffd02c2c257b9}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface}!remove\+Listener@{remove\+Listener}}
+\index{remove\+Listener@{remove\+Listener}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface}}
+\subsubsection{\texorpdfstring{remove\+Listener()}{removeListener()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Event\+Dispatcher\+Interface\+::remove\+Listener (\begin{DoxyParamCaption}\item[{string}]{\$event\+Name,  }\item[{callable}]{\$listener }\end{DoxyParamCaption})}
+
+Removes an event listener from the specified events. 
+
+The documentation for this interface was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/event-\/dispatcher/Event\+Dispatcher\+Interface.\+php\end{DoxyCompactItemize}

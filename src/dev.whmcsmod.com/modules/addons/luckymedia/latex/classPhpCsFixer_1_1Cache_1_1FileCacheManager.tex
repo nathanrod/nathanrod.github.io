@@ -1,0 +1,89 @@
+\hypertarget{classPhpCsFixer_1_1Cache_1_1FileCacheManager}{}\section{Php\+Cs\+Fixer\textbackslash{}Cache\textbackslash{}File\+Cache\+Manager Class Reference}
+\label{classPhpCsFixer_1_1Cache_1_1FileCacheManager}\index{Php\+Cs\+Fixer\textbackslash{}\+Cache\textbackslash{}\+File\+Cache\+Manager@{Php\+Cs\+Fixer\textbackslash{}\+Cache\textbackslash{}\+File\+Cache\+Manager}}
+
+
+Inheritance diagram for Php\+Cs\+Fixer\textbackslash{}Cache\textbackslash{}File\+Cache\+Manager\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=258pt]{classPhpCsFixer_1_1Cache_1_1FileCacheManager__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Php\+Cs\+Fixer\textbackslash{}Cache\textbackslash{}File\+Cache\+Manager\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classPhpCsFixer_1_1Cache_1_1FileCacheManager__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1Cache_1_1FileCacheManager_adb5d03656ba82edaa1f7fed9f836797d}\label{classPhpCsFixer_1_1Cache_1_1FileCacheManager_adb5d03656ba82edaa1f7fed9f836797d}} 
+{\bfseries \+\_\+\+\_\+construct} (\hyperlink{interfacePhpCsFixer_1_1Cache_1_1FileHandlerInterface}{File\+Handler\+Interface} \$handler, \hyperlink{interfacePhpCsFixer_1_1Cache_1_1SignatureInterface}{Signature\+Interface} \$signature, bool \$is\+Dry\+Run=false, ?\hyperlink{interfacePhpCsFixer_1_1Cache_1_1DirectoryInterface}{Directory\+Interface} \$cache\+Directory=null)
+\item 
+\hyperlink{classPhpCsFixer_1_1Cache_1_1FileCacheManager_ab8ccd6da3f6d4380f49822971b4ae04d}{\+\_\+\+\_\+sleep} ()
+\item 
+\hyperlink{classPhpCsFixer_1_1Cache_1_1FileCacheManager_aa6b9438bd54581442a03264b12abb64e}{\+\_\+\+\_\+wakeup} ()
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1Cache_1_1FileCacheManager_a5f7dc5e4843afdb17dbd4e54b3266b77}\label{classPhpCsFixer_1_1Cache_1_1FileCacheManager_a5f7dc5e4843afdb17dbd4e54b3266b77}} 
+{\bfseries need\+Fixing} (string \$file, string \$file\+Content)
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1Cache_1_1FileCacheManager_a4a34a17039f9f4c33a2ed51181b3845e}\label{classPhpCsFixer_1_1Cache_1_1FileCacheManager_a4a34a17039f9f4c33a2ed51181b3845e}} 
+{\bfseries set\+File} (string \$file, string \$file\+Content)
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1Cache_1_1FileCacheManager_aecb404107da6b45c662373b2d2ba3312}\label{classPhpCsFixer_1_1Cache_1_1FileCacheManager_aecb404107da6b45c662373b2d2ba3312}} 
+{\bfseries set\+File\+Hash} (string \$file, string \$hash)
+\end{DoxyCompactItemize}
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1Cache_1_1FileCacheManager_aee491efaa0da8b11eb3f7d06e3a2e0b3}\label{classPhpCsFixer_1_1Cache_1_1FileCacheManager_aee491efaa0da8b11eb3f7d06e3a2e0b3}} 
+const {\bfseries W\+R\+I\+T\+E\+\_\+\+F\+R\+E\+Q\+U\+E\+N\+CY} = 10
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Class supports caching information about state of fixing files.
+
+\hyperlink{classPhpCsFixer_1_1Cache_1_1Cache}{Cache} is supported only for phar version and version installed via composer.
+
+File will be processed by P\+HP CS Fixer only if any of the following conditions is fulfilled\+:
+\begin{DoxyItemize}
+\item cache is corrupt
+\item fixer version changed
+\item rules changed
+\item file is new
+\item file changed
+\end{DoxyItemize}
+
+\begin{DoxyAuthor}{Author}
+Dariusz Rumiński \href{mailto:dariusz.ruminski@gmail.com}{\tt dariusz.\+ruminski@gmail.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Cache_1_1FileCacheManager_ab8ccd6da3f6d4380f49822971b4ae04d}\label{classPhpCsFixer_1_1Cache_1_1FileCacheManager_ab8ccd6da3f6d4380f49822971b4ae04d}} 
+\index{Php\+Cs\+Fixer\+::\+Cache\+::\+File\+Cache\+Manager@{Php\+Cs\+Fixer\+::\+Cache\+::\+File\+Cache\+Manager}!\+\_\+\+\_\+sleep@{\+\_\+\+\_\+sleep}}
+\index{\+\_\+\+\_\+sleep@{\+\_\+\+\_\+sleep}!Php\+Cs\+Fixer\+::\+Cache\+::\+File\+Cache\+Manager@{Php\+Cs\+Fixer\+::\+Cache\+::\+File\+Cache\+Manager}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+sleep()}{\_\_sleep()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Cache\textbackslash{}\+File\+Cache\+Manager\+::\+\_\+\+\_\+sleep (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+This class is not intended to be serialized, and cannot be deserialized (see \+\_\+\+\_\+wakeup method). \mbox{\Hypertarget{classPhpCsFixer_1_1Cache_1_1FileCacheManager_aa6b9438bd54581442a03264b12abb64e}\label{classPhpCsFixer_1_1Cache_1_1FileCacheManager_aa6b9438bd54581442a03264b12abb64e}} 
+\index{Php\+Cs\+Fixer\+::\+Cache\+::\+File\+Cache\+Manager@{Php\+Cs\+Fixer\+::\+Cache\+::\+File\+Cache\+Manager}!\+\_\+\+\_\+wakeup@{\+\_\+\+\_\+wakeup}}
+\index{\+\_\+\+\_\+wakeup@{\+\_\+\+\_\+wakeup}!Php\+Cs\+Fixer\+::\+Cache\+::\+File\+Cache\+Manager@{Php\+Cs\+Fixer\+::\+Cache\+::\+File\+Cache\+Manager}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+wakeup()}{\_\_wakeup()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Cache\textbackslash{}\+File\+Cache\+Manager\+::\+\_\+\+\_\+wakeup (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Disable the deserialization of the class to prevent attacker executing code by leveraging the \+\_\+\+\_\+destruct method.
+
+\begin{DoxySeeAlso}{See also}
+\href{https://owasp.org/www-community/vulnerabilities/PHP_Object_Injection}{\tt https\+://owasp.\+org/www-\/community/vulnerabilities/\+P\+H\+P\+\_\+\+Object\+\_\+\+Injection} 
+\end{DoxySeeAlso}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/friendsofphp/php-\/cs-\/fixer/src/\+Cache/File\+Cache\+Manager.\+php\end{DoxyCompactItemize}

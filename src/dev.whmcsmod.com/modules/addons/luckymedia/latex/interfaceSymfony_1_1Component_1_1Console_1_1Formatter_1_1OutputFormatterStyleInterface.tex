@@ -1,0 +1,107 @@
+\hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyleInterface}{}\section{Symfony\textbackslash{}Component\textbackslash{}Console\textbackslash{}Formatter\textbackslash{}Output\+Formatter\+Style\+Interface Interface Reference}
+\label{interfaceSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyleInterface}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Formatter\textbackslash{}\+Output\+Formatter\+Style\+Interface@{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Formatter\textbackslash{}\+Output\+Formatter\+Style\+Interface}}
+
+
+Inheritance diagram for Symfony\textbackslash{}Component\textbackslash{}Console\textbackslash{}Formatter\textbackslash{}Output\+Formatter\+Style\+Interface\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{interfaceSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyleInterface__inherit__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyleInterface_a967992b76df7a499bab978b0f79cd27b}{set\+Foreground} (?string \$color=null)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyleInterface_ae3daefd4bb76278913b6d85f545af0da}{set\+Background} (?string \$color=null)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyleInterface_a82372d454c2b23a104477b5d2f0bcbca}{set\+Option} (string \$option)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyleInterface_a6e1b10c61262db019f521c098ea2c03e}{unset\+Option} (string \$option)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyleInterface_aefe8f11bedae566ca204ec77e1eaf19e}{set\+Options} (array \$options)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyleInterface_aa9e5e417793a5af606fdaaf886f55905}{apply} (string \$text)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Formatter style interface for defining styles.
+
+\begin{DoxyAuthor}{Author}
+Konstantin Kudryashov \href{mailto:ever.zet@gmail.com}{\tt ever.\+zet@gmail.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyleInterface_aa9e5e417793a5af606fdaaf886f55905}\label{interfaceSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyleInterface_aa9e5e417793a5af606fdaaf886f55905}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Formatter\+::\+Output\+Formatter\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Formatter\+::\+Output\+Formatter\+Style\+Interface}!apply@{apply}}
+\index{apply@{apply}!Symfony\+::\+Component\+::\+Console\+::\+Formatter\+::\+Output\+Formatter\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Formatter\+::\+Output\+Formatter\+Style\+Interface}}
+\subsubsection{\texorpdfstring{apply()}{apply()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Formatter\textbackslash{}\+Output\+Formatter\+Style\+Interface\+::apply (\begin{DoxyParamCaption}\item[{string}]{\$text }\end{DoxyParamCaption})}
+
+Applies the style to a given text.
+
+\begin{DoxyReturn}{Returns}
+string 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyle_a4762e885beb2674e72f14782ad66be1e}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Formatter\textbackslash{}\+Output\+Formatter\+Style}, and \hyperlink{classSymfony_1_1Component_1_1Console_1_1Formatter_1_1NullOutputFormatterStyle_a1c8eb22451023af5289fe98224b81387}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Formatter\textbackslash{}\+Null\+Output\+Formatter\+Style}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyleInterface_ae3daefd4bb76278913b6d85f545af0da}\label{interfaceSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyleInterface_ae3daefd4bb76278913b6d85f545af0da}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Formatter\+::\+Output\+Formatter\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Formatter\+::\+Output\+Formatter\+Style\+Interface}!set\+Background@{set\+Background}}
+\index{set\+Background@{set\+Background}!Symfony\+::\+Component\+::\+Console\+::\+Formatter\+::\+Output\+Formatter\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Formatter\+::\+Output\+Formatter\+Style\+Interface}}
+\subsubsection{\texorpdfstring{set\+Background()}{setBackground()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Formatter\textbackslash{}\+Output\+Formatter\+Style\+Interface\+::set\+Background (\begin{DoxyParamCaption}\item[{?string}]{\$color = {\ttfamily null} }\end{DoxyParamCaption})}
+
+Sets style background color. 
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyle_ab930aeecf6e77d840f9baf63b5b96845}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Formatter\textbackslash{}\+Output\+Formatter\+Style}, and \hyperlink{classSymfony_1_1Component_1_1Console_1_1Formatter_1_1NullOutputFormatterStyle_ae4bbc4781788cc697d1f5a4395721b26}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Formatter\textbackslash{}\+Null\+Output\+Formatter\+Style}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyleInterface_a967992b76df7a499bab978b0f79cd27b}\label{interfaceSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyleInterface_a967992b76df7a499bab978b0f79cd27b}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Formatter\+::\+Output\+Formatter\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Formatter\+::\+Output\+Formatter\+Style\+Interface}!set\+Foreground@{set\+Foreground}}
+\index{set\+Foreground@{set\+Foreground}!Symfony\+::\+Component\+::\+Console\+::\+Formatter\+::\+Output\+Formatter\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Formatter\+::\+Output\+Formatter\+Style\+Interface}}
+\subsubsection{\texorpdfstring{set\+Foreground()}{setForeground()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Formatter\textbackslash{}\+Output\+Formatter\+Style\+Interface\+::set\+Foreground (\begin{DoxyParamCaption}\item[{?string}]{\$color = {\ttfamily null} }\end{DoxyParamCaption})}
+
+Sets style foreground color. 
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyle_adae78258938b4a8a6d485c5f15c56612}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Formatter\textbackslash{}\+Output\+Formatter\+Style}, and \hyperlink{classSymfony_1_1Component_1_1Console_1_1Formatter_1_1NullOutputFormatterStyle_a99d0d59168f3c523830e954487b4dc9a}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Formatter\textbackslash{}\+Null\+Output\+Formatter\+Style}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyleInterface_a82372d454c2b23a104477b5d2f0bcbca}\label{interfaceSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyleInterface_a82372d454c2b23a104477b5d2f0bcbca}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Formatter\+::\+Output\+Formatter\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Formatter\+::\+Output\+Formatter\+Style\+Interface}!set\+Option@{set\+Option}}
+\index{set\+Option@{set\+Option}!Symfony\+::\+Component\+::\+Console\+::\+Formatter\+::\+Output\+Formatter\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Formatter\+::\+Output\+Formatter\+Style\+Interface}}
+\subsubsection{\texorpdfstring{set\+Option()}{setOption()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Formatter\textbackslash{}\+Output\+Formatter\+Style\+Interface\+::set\+Option (\begin{DoxyParamCaption}\item[{string}]{\$option }\end{DoxyParamCaption})}
+
+Sets some specific style option. 
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyle_a9f10633e2dd52b1e0a3426964e9f0f03}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Formatter\textbackslash{}\+Output\+Formatter\+Style}, and \hyperlink{classSymfony_1_1Component_1_1Console_1_1Formatter_1_1NullOutputFormatterStyle_afc1cfe8a95d50da9768b2ea7555b2f80}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Formatter\textbackslash{}\+Null\+Output\+Formatter\+Style}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyleInterface_aefe8f11bedae566ca204ec77e1eaf19e}\label{interfaceSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyleInterface_aefe8f11bedae566ca204ec77e1eaf19e}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Formatter\+::\+Output\+Formatter\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Formatter\+::\+Output\+Formatter\+Style\+Interface}!set\+Options@{set\+Options}}
+\index{set\+Options@{set\+Options}!Symfony\+::\+Component\+::\+Console\+::\+Formatter\+::\+Output\+Formatter\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Formatter\+::\+Output\+Formatter\+Style\+Interface}}
+\subsubsection{\texorpdfstring{set\+Options()}{setOptions()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Formatter\textbackslash{}\+Output\+Formatter\+Style\+Interface\+::set\+Options (\begin{DoxyParamCaption}\item[{array}]{\$options }\end{DoxyParamCaption})}
+
+Sets multiple style options at once. 
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyle_ae8584a000da57306833363e40565be19}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Formatter\textbackslash{}\+Output\+Formatter\+Style}, and \hyperlink{classSymfony_1_1Component_1_1Console_1_1Formatter_1_1NullOutputFormatterStyle_ab3fd05a6e79637b48b985a2197285bab}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Formatter\textbackslash{}\+Null\+Output\+Formatter\+Style}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyleInterface_a6e1b10c61262db019f521c098ea2c03e}\label{interfaceSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyleInterface_a6e1b10c61262db019f521c098ea2c03e}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Formatter\+::\+Output\+Formatter\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Formatter\+::\+Output\+Formatter\+Style\+Interface}!unset\+Option@{unset\+Option}}
+\index{unset\+Option@{unset\+Option}!Symfony\+::\+Component\+::\+Console\+::\+Formatter\+::\+Output\+Formatter\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Formatter\+::\+Output\+Formatter\+Style\+Interface}}
+\subsubsection{\texorpdfstring{unset\+Option()}{unsetOption()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Formatter\textbackslash{}\+Output\+Formatter\+Style\+Interface\+::unset\+Option (\begin{DoxyParamCaption}\item[{string}]{\$option }\end{DoxyParamCaption})}
+
+Unsets some specific style option. 
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterStyle_a51a68bd639cdc1a2ee0d8b3795e5e674}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Formatter\textbackslash{}\+Output\+Formatter\+Style}, and \hyperlink{classSymfony_1_1Component_1_1Console_1_1Formatter_1_1NullOutputFormatterStyle_a7f78b59ea439b8f7b5322b68f27df747}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Formatter\textbackslash{}\+Null\+Output\+Formatter\+Style}.
+
+
+
+The documentation for this interface was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/console/\+Formatter/Output\+Formatter\+Style\+Interface.\+php\end{DoxyCompactItemize}

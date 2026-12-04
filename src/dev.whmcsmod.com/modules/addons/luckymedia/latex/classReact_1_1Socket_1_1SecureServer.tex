@@ -1,0 +1,280 @@
+\hypertarget{classReact_1_1Socket_1_1SecureServer}{}\section{React\textbackslash{}Socket\textbackslash{}Secure\+Server Class Reference}
+\label{classReact_1_1Socket_1_1SecureServer}\index{React\textbackslash{}\+Socket\textbackslash{}\+Secure\+Server@{React\textbackslash{}\+Socket\textbackslash{}\+Secure\+Server}}
+
+
+Inheritance diagram for React\textbackslash{}Socket\textbackslash{}Secure\+Server\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classReact_1_1Socket_1_1SecureServer__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Socket\textbackslash{}Secure\+Server\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classReact_1_1Socket_1_1SecureServer__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classReact_1_1Socket_1_1SecureServer_a47ae44ca291022b3dcd37e1bc90f56f7}{\+\_\+\+\_\+construct} (\hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface} \$tcp, \hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface}{Loop\+Interface} \$loop=null, array \$context=array())
+\item 
+\hyperlink{classReact_1_1Socket_1_1SecureServer_a8fcdf14b905089298ea50bd58157a6cd}{get\+Address} ()
+\item 
+\hyperlink{classReact_1_1Socket_1_1SecureServer_a5dcf621ab97dd9ca6e1ad569314c25d7}{pause} ()
+\item 
+\hyperlink{classReact_1_1Socket_1_1SecureServer_a6fea7a0d024e5fd91bca688cf0c74df8}{resume} ()
+\item 
+\hyperlink{classReact_1_1Socket_1_1SecureServer_a2c1a8666da6be1fbee5f1c076f938c68}{close} ()
+\item 
+\mbox{\Hypertarget{classReact_1_1Socket_1_1SecureServer_af1e450b2037a1c2f31bfca5e1082353a}\label{classReact_1_1Socket_1_1SecureServer_af1e450b2037a1c2f31bfca5e1082353a}} 
+{\bfseries handle\+Connection} (\hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface} \$connection)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+The {\ttfamily \hyperlink{classReact_1_1Socket_1_1SecureServer}{Secure\+Server}} class implements the {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface}} and is responsible for providing a secure T\+LS (formerly known as S\+SL) server.
+
+It does so by wrapping a {\ttfamily \hyperlink{classReact_1_1Socket_1_1TcpServer}{Tcp\+Server}} instance which waits for plaintext T\+C\+P/\+IP connections and then performs a T\+LS handshake for each connection.
+
+
+\begin{DoxyCode}
+$server = \textcolor{keyword}{new} \hyperlink{classReact_1_1Socket_1_1TcpServer}{React\(\backslash\)Socket\(\backslash\)TcpServer}(8000);
+$server = \textcolor{keyword}{new} \hyperlink{classReact_1_1Socket_1_1SecureServer}{React\(\backslash\)Socket\(\backslash\)SecureServer}($server, null, array(
+    \textcolor{comment}{// tls context options here…}
+));
+\end{DoxyCode}
+
+
+Whenever a client completes the T\+LS handshake, it will emit a {\ttfamily connection} event with a connection instance implementing \href{#connectioninterface}{\tt {\ttfamily Connection\+Interface}}\+:
+
+
+\begin{DoxyCode}
+$server->on(\textcolor{stringliteral}{'connection'}, \textcolor{keyword}{function} (\hyperlink{namespaceReact}{React}\(\backslash\)Socket\(\backslash\)ConnectionInterface $connection) \{
+    echo \textcolor{stringliteral}{'Secure connection from'} . $connection->getRemoteAddress() . PHP\_EOL;
+
+    $connection->write(\textcolor{stringliteral}{'hello there!'} . PHP\_EOL);
+    …
+\});
+\end{DoxyCode}
+
+
+Whenever a client fails to perform a successful T\+LS handshake, it will emit an {\ttfamily error} event and then close the underlying T\+C\+P/\+IP connection\+:
+
+
+\begin{DoxyCode}
+$server->on(\textcolor{stringliteral}{'error'}, \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $e) \{
+    echo \textcolor{stringliteral}{'Error'} . $e->getMessage() . PHP\_EOL;
+\});
+\end{DoxyCode}
+
+
+See also the {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface}} for more details.
+
+Note that the {\ttfamily \hyperlink{classReact_1_1Socket_1_1SecureServer}{Secure\+Server}} class is a concrete implementation for T\+LS sockets. If you want to typehint in your higher-\/level protocol implementation, you S\+H\+O\+U\+LD use the generic {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface}} instead.
+
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface} 
+
+\hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface} 
+\end{DoxySeeAlso}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classReact_1_1Socket_1_1SecureServer_a47ae44ca291022b3dcd37e1bc90f56f7}\label{classReact_1_1Socket_1_1SecureServer_a47ae44ca291022b3dcd37e1bc90f56f7}} 
+\index{React\+::\+Socket\+::\+Secure\+Server@{React\+::\+Socket\+::\+Secure\+Server}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!React\+::\+Socket\+::\+Secure\+Server@{React\+::\+Socket\+::\+Secure\+Server}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Secure\+Server\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface}}]{\$tcp,  }\item[{\hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface}{Loop\+Interface}}]{\$loop = {\ttfamily null},  }\item[{array}]{\$context = {\ttfamily array()} }\end{DoxyParamCaption})}
+
+Creates a secure T\+LS server and starts waiting for incoming connections
+
+It does so by wrapping a {\ttfamily \hyperlink{classReact_1_1Socket_1_1TcpServer}{Tcp\+Server}} instance which waits for plaintext T\+C\+P/\+IP connections and then performs a T\+LS handshake for each connection. It thus requires valid \mbox{[}T\+LS context options\mbox{]}, which in its most basic form may look something like this if you\textquotesingle{}re using a P\+EM encoded certificate file\+:
+
+
+\begin{DoxyCode}
+$server = \textcolor{keyword}{new} \hyperlink{classReact_1_1Socket_1_1TcpServer}{React\(\backslash\)Socket\(\backslash\)TcpServer}(8000);
+$server = \textcolor{keyword}{new} \hyperlink{classReact_1_1Socket_1_1SecureServer}{React\(\backslash\)Socket\(\backslash\)SecureServer}($server, null, array(
+    \textcolor{stringliteral}{'local\_cert'} => \textcolor{stringliteral}{'server.pem'}
+));
+\end{DoxyCode}
+
+
+Note that the certificate file will not be loaded on instantiation but when an incoming connection initializes its T\+LS context. This implies that any invalid certificate file paths or contents will only cause an {\ttfamily error} event at a later time.
+
+If your private key is encrypted with a passphrase, you have to specify it like this\+:
+
+
+\begin{DoxyCode}
+$server = \textcolor{keyword}{new} \hyperlink{classReact_1_1Socket_1_1TcpServer}{React\(\backslash\)Socket\(\backslash\)TcpServer}(8000);
+$server = \textcolor{keyword}{new} \hyperlink{classReact_1_1Socket_1_1SecureServer}{React\(\backslash\)Socket\(\backslash\)SecureServer}($server, null, array(
+    \textcolor{stringliteral}{'local\_cert'} => \textcolor{stringliteral}{'server.pem'},
+    \textcolor{stringliteral}{'passphrase'} => \textcolor{stringliteral}{'secret'}
+));
+\end{DoxyCode}
+
+
+Note that available \mbox{[}T\+LS context options\mbox{]}, their defaults and effects of changing these may vary depending on your system and/or P\+HP version. Passing unknown context options has no effect.
+
+This class takes an optional {\ttfamily Loop\+Interface$\vert$null \$loop} parameter that can be used to pass the event loop instance to use for this object. You can use a {\ttfamily null} value here in order to use the \href{https://github.com/reactphp/event-loop#loop}{\tt default loop}. This value S\+H\+O\+U\+LD N\+OT be given unless you\textquotesingle{}re sure you want to explicitly use a given event loop instance.
+
+Advanced usage\+: Despite allowing any {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface}} as first parameter, you S\+H\+O\+U\+LD pass a {\ttfamily \hyperlink{classReact_1_1Socket_1_1TcpServer}{Tcp\+Server}} instance as first parameter, unless you know what you\textquotesingle{}re doing. Internally, the {\ttfamily \hyperlink{classReact_1_1Socket_1_1SecureServer}{Secure\+Server}} has to set the required T\+LS context options on the underlying stream resources. These resources are not exposed through any of the interfaces defined in this package, but only through the internal {\ttfamily \hyperlink{classReact_1_1Socket_1_1Connection}{Connection}} class. The {\ttfamily \hyperlink{classReact_1_1Socket_1_1TcpServer}{Tcp\+Server}} class is guaranteed to emit connections that implement the {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface}} and uses the internal {\ttfamily \hyperlink{classReact_1_1Socket_1_1Connection}{Connection}} class in order to expose these underlying resources. If you use a custom {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface}} and its {\ttfamily connection} event does not meet this requirement, the {\ttfamily \hyperlink{classReact_1_1Socket_1_1SecureServer}{Secure\+Server}} will emit an {\ttfamily error} event and then close the underlying connection.
+
+
+\begin{DoxyParams}[1]{Parameters}
+\hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface} | \hyperlink{classReact_1_1Socket_1_1TcpServer}{Tcp\+Server} & {\em \$tcp} & \\
+\hline
+ & {\em ?\+Loop\+Interface} & \$loop \\
+\hline
+array & {\em \$context} & \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Bad\+Method\+Call\+Exception} & for legacy H\+H\+VM $<$ 3.\+8 due to lack of support \\
+\hline
+\end{DoxyExceptions}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{classReact_1_1Socket_1_1TcpServer}{Tcp\+Server} \hyperlink{}{for T\+LS context options }
+\end{DoxySeeAlso}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Socket_1_1SecureServer_a2c1a8666da6be1fbee5f1c076f938c68}\label{classReact_1_1Socket_1_1SecureServer_a2c1a8666da6be1fbee5f1c076f938c68}} 
+\index{React\+::\+Socket\+::\+Secure\+Server@{React\+::\+Socket\+::\+Secure\+Server}!close@{close}}
+\index{close@{close}!React\+::\+Socket\+::\+Secure\+Server@{React\+::\+Socket\+::\+Secure\+Server}}
+\subsubsection{\texorpdfstring{close()}{close()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Secure\+Server\+::close (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Shuts down this listening socket
+
+This will stop listening for new incoming connections on this socket.
+
+Calling this method more than once on the same instance is a N\+O-\/\+OP.
+
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_a64ff72c408077232d095940f9d9925bd}{React\textbackslash{}\+Socket\textbackslash{}\+Server\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Socket_1_1SecureServer_a8fcdf14b905089298ea50bd58157a6cd}\label{classReact_1_1Socket_1_1SecureServer_a8fcdf14b905089298ea50bd58157a6cd}} 
+\index{React\+::\+Socket\+::\+Secure\+Server@{React\+::\+Socket\+::\+Secure\+Server}!get\+Address@{get\+Address}}
+\index{get\+Address@{get\+Address}!React\+::\+Socket\+::\+Secure\+Server@{React\+::\+Socket\+::\+Secure\+Server}}
+\subsubsection{\texorpdfstring{get\+Address()}{getAddress()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Secure\+Server\+::get\+Address (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns the full address (U\+RI) this server is currently listening on
+
+
+\begin{DoxyCode}
+$address = $socket->getAddress();
+echo \textcolor{stringliteral}{'Server listening on '} . $address . PHP\_EOL;
+\end{DoxyCode}
+
+
+If the address can not be determined or is unknown at this time (such as after the socket has been closed), it M\+AY return a {\ttfamily N\+U\+LL} value instead.
+
+Otherwise, it will return the full address (U\+RI) as a string value, such as {\ttfamily tcp\+://127.0.\+0.\+1\+:8080}, {\ttfamily tcp\+://\mbox{[}\+:\+:1\mbox{]}\+:80} or {\ttfamily tls\+://127.0.\+0.\+1\+:443}. Note that individual U\+RI components are application specific and depend on the underlying transport protocol.
+
+If this is a T\+C\+P/\+IP based server and you only want the local port, you may use something like this\+:
+
+
+\begin{DoxyCode}
+$address = $socket->getAddress();
+$port = parse\_url($address, PHP\_URL\_PORT);
+echo \textcolor{stringliteral}{'Server listening on port '} . $port . PHP\_EOL;
+\end{DoxyCode}
+
+
+\begin{DoxyReturn}{Returns}
+?string the full listening address (U\+RI) or N\+U\+LL if it is unknown (not applicable to this server socket or already closed) 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_a00be8b4a84ddf01fa536b13e7cd0555f}{React\textbackslash{}\+Socket\textbackslash{}\+Server\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Socket_1_1SecureServer_a5dcf621ab97dd9ca6e1ad569314c25d7}\label{classReact_1_1Socket_1_1SecureServer_a5dcf621ab97dd9ca6e1ad569314c25d7}} 
+\index{React\+::\+Socket\+::\+Secure\+Server@{React\+::\+Socket\+::\+Secure\+Server}!pause@{pause}}
+\index{pause@{pause}!React\+::\+Socket\+::\+Secure\+Server@{React\+::\+Socket\+::\+Secure\+Server}}
+\subsubsection{\texorpdfstring{pause()}{pause()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Secure\+Server\+::pause (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Pauses accepting new incoming connections.
+
+Removes the socket resource from the Event\+Loop and thus stop accepting new connections. Note that the listening socket stays active and is not closed.
+
+This means that new incoming connections will stay pending in the operating system backlog until its configurable backlog is filled. Once the backlog is filled, the operating system may reject further incoming connections until the backlog is drained again by resuming to accept new connections.
+
+Once the server is paused, no futher {\ttfamily connection} events S\+H\+O\+U\+LD be emitted.
+
+
+\begin{DoxyCode}
+$socket->pause();
+
+$socket->on(\textcolor{stringliteral}{'connection'}, assertShouldNeverCalled());
+\end{DoxyCode}
+
+
+This method is advisory-\/only, though generally not recommended, the server M\+AY continue emitting {\ttfamily connection} events.
+
+Unless otherwise noted, a successfully opened server S\+H\+O\+U\+LD N\+OT start in paused state.
+
+You can continue processing events by calling {\ttfamily \hyperlink{classReact_1_1Socket_1_1SecureServer_a6fea7a0d024e5fd91bca688cf0c74df8}{resume()}} again.
+
+Note that both methods can be called any number of times, in particular calling {\ttfamily \hyperlink{classReact_1_1Socket_1_1SecureServer_a5dcf621ab97dd9ca6e1ad569314c25d7}{pause()}} more than once S\+H\+O\+U\+LD N\+OT have any effect. Similarly, calling this after {\ttfamily \hyperlink{classReact_1_1Socket_1_1SecureServer_a2c1a8666da6be1fbee5f1c076f938c68}{close()}} is a N\+O-\/\+OP.
+
+\begin{DoxySeeAlso}{See also}
+self\+::resume() 
+\end{DoxySeeAlso}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_a495906f6aad0e859b464793918dad851}{React\textbackslash{}\+Socket\textbackslash{}\+Server\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Socket_1_1SecureServer_a6fea7a0d024e5fd91bca688cf0c74df8}\label{classReact_1_1Socket_1_1SecureServer_a6fea7a0d024e5fd91bca688cf0c74df8}} 
+\index{React\+::\+Socket\+::\+Secure\+Server@{React\+::\+Socket\+::\+Secure\+Server}!resume@{resume}}
+\index{resume@{resume}!React\+::\+Socket\+::\+Secure\+Server@{React\+::\+Socket\+::\+Secure\+Server}}
+\subsubsection{\texorpdfstring{resume()}{resume()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Secure\+Server\+::resume (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Resumes accepting new incoming connections.
+
+Re-\/attach the socket resource to the Event\+Loop after a previous {\ttfamily \hyperlink{classReact_1_1Socket_1_1SecureServer_a5dcf621ab97dd9ca6e1ad569314c25d7}{pause()}}.
+
+
+\begin{DoxyCode}
+$socket->pause();
+
+\hyperlink{classReact_1_1EventLoop_1_1Loop_a42c08c7b01ed5b04b79b75d8d40a48b8}{Loop::addTimer}(1.0, \textcolor{keyword}{function} () use ($socket) \{
+    $socket->resume();
+\});
+\end{DoxyCode}
+
+
+Note that both methods can be called any number of times, in particular calling {\ttfamily \hyperlink{classReact_1_1Socket_1_1SecureServer_a6fea7a0d024e5fd91bca688cf0c74df8}{resume()}} without a prior {\ttfamily \hyperlink{classReact_1_1Socket_1_1SecureServer_a5dcf621ab97dd9ca6e1ad569314c25d7}{pause()}} S\+H\+O\+U\+LD N\+OT have any effect. Similarly, calling this after {\ttfamily \hyperlink{classReact_1_1Socket_1_1SecureServer_a2c1a8666da6be1fbee5f1c076f938c68}{close()}} is a N\+O-\/\+OP.
+
+\begin{DoxySeeAlso}{See also}
+self\+::pause() 
+\end{DoxySeeAlso}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_abec36533b2587ff4450f1fb198715b1b}{React\textbackslash{}\+Socket\textbackslash{}\+Server\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/socket/src/Secure\+Server.\+php\end{DoxyCompactItemize}

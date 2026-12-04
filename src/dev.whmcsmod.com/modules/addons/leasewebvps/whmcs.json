@@ -1,0 +1,28 @@
+{
+  "schema": "1.0",
+  "type": "whmcs-servers",
+  "name": "Leaseweb VPS admin",
+  "license": "proprietary",
+  "category": "webhosting",
+  "description": {
+    "name": "Leaseweb VPS admin",
+    "tagline": "Import your Leaseweb VPS to start selling them as whmcs products.",
+    "short": "Import your Leaseweb VPS to start selling them as whmcs products.",
+    "long": "Import your Leaseweb VPS to start selling them as whmcs products."
+  },
+  "logo": {
+    "filename": "logo_marketplace.png"
+  },
+  "support": {
+    "homepage": "https:\/\/whmcsmod.com\/",
+    "learn_more": "https:\/\/whmcsmod.com",
+    "support_url": "https:\/\/whmcsmod.com",
+    "docs_url": "https://docs.whmcsmod.com/index.php?title=leasewebvps"
+  },
+  "authors": [
+    {
+      "name": "Whmcsmod",
+      "homepage": "https:\/\/whmcsmod.com\/"
+    }
+  ]
+}

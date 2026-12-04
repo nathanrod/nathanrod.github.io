@@ -1,0 +1,106 @@
+\hypertarget{classReact_1_1Dns_1_1Query_1_1CoopExecutor}{}\section{React\textbackslash{}Dns\textbackslash{}Query\textbackslash{}Coop\+Executor Class Reference}
+\label{classReact_1_1Dns_1_1Query_1_1CoopExecutor}\index{React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Coop\+Executor@{React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Coop\+Executor}}
+
+
+Inheritance diagram for React\textbackslash{}Dns\textbackslash{}Query\textbackslash{}Coop\+Executor\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=248pt]{classReact_1_1Dns_1_1Query_1_1CoopExecutor__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Dns\textbackslash{}Query\textbackslash{}Coop\+Executor\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=248pt]{classReact_1_1Dns_1_1Query_1_1CoopExecutor__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Query_1_1CoopExecutor_a26f4407462ee87500b5d33d8e3327c31}\label{classReact_1_1Dns_1_1Query_1_1CoopExecutor_a26f4407462ee87500b5d33d8e3327c31}} 
+{\bfseries \+\_\+\+\_\+construct} (\hyperlink{interfaceReact_1_1Dns_1_1Query_1_1ExecutorInterface}{Executor\+Interface} \$base)
+\item 
+\hyperlink{classReact_1_1Dns_1_1Query_1_1CoopExecutor_a8556f3c03a5823535fc4edeea12df4b1}{query} (\hyperlink{classReact_1_1Dns_1_1Query_1_1Query}{Query} \$query)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Cooperatively resolves hosts via the given base executor to ensure same query is not run concurrently
+
+Wraps an existing {\ttfamily \hyperlink{interfaceReact_1_1Dns_1_1Query_1_1ExecutorInterface}{Executor\+Interface}} to keep tracking of pending queries and only starts a new query when the same query is not already pending. Once the underlying query is fulfilled/rejected, it will forward its value to all promises awaiting the same query.
+
+This means it will not limit concurrency for queries that differ, for example when sending many queries for different host names or types.
+
+This is useful because all executors are entirely async and as such allow you to execute any number of queries concurrently. You should probably limit the number of concurrent queries in your application or you\textquotesingle{}re very likely going to face rate limitations and bans on the resolver end. For many common applications, you may want to avoid sending the same query multiple times when the first one is still pending, so you will likely want to use this in combination with some other executor like this\+:
+
+
+\begin{DoxyCode}
+$executor = \textcolor{keyword}{new} CoopExecutor(
+    \textcolor{keyword}{new} RetryExecutor(
+        \textcolor{keyword}{new} TimeoutExecutor(
+            \textcolor{keyword}{new} UdpTransportExecutor($nameserver),
+            3.0
+        )
+    )
+);
+\end{DoxyCode}
+ 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Query_1_1CoopExecutor_a8556f3c03a5823535fc4edeea12df4b1}\label{classReact_1_1Dns_1_1Query_1_1CoopExecutor_a8556f3c03a5823535fc4edeea12df4b1}} 
+\index{React\+::\+Dns\+::\+Query\+::\+Coop\+Executor@{React\+::\+Dns\+::\+Query\+::\+Coop\+Executor}!query@{query}}
+\index{query@{query}!React\+::\+Dns\+::\+Query\+::\+Coop\+Executor@{React\+::\+Dns\+::\+Query\+::\+Coop\+Executor}}
+\subsubsection{\texorpdfstring{query()}{query()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Coop\+Executor\+::query (\begin{DoxyParamCaption}\item[{\hyperlink{classReact_1_1Dns_1_1Query_1_1Query}{Query}}]{\$query }\end{DoxyParamCaption})}
+
+Executes a query and will return a response message
+
+It returns a Promise which either fulfills with a response {\ttfamily React\textbackslash{}Dns\textbackslash{}Model\textbackslash{}Message} on success or rejects with an {\ttfamily Exception} if the query is not successful. A response message may indicate an error condition in its {\ttfamily rcode}, but this is considered a valid response message.
+
+
+\begin{DoxyCode}
+$executor->query($query)->then(
+    \textcolor{keyword}{function} (\hyperlink{namespaceReact}{React}\(\backslash\)Dns\(\backslash\)Model\(\backslash\)Message $response) \{
+        \textcolor{comment}{// response message successfully received}
+        var\_dump($response->rcode, $response->answers);
+    \},
+    \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $error) \{
+        \textcolor{comment}{// failed to query due to $error}
+    \}
+);
+\end{DoxyCode}
+
+
+The returned Promise M\+U\+ST be implemented in such a way that it can be cancelled when it is still pending. Cancelling a pending promise M\+U\+ST reject its value with an Exception. It S\+H\+O\+U\+LD clean up any underlying resources and references as applicable.
+
+
+\begin{DoxyCode}
+$promise = $executor->query($query);
+
+$promise->cancel();
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+\hyperlink{classReact_1_1Dns_1_1Query_1_1Query}{Query} & {\em \$query} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+$<$$>$ resolves with response message on success or rejects with an Exception on error 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Dns_1_1Query_1_1ExecutorInterface_a6bceabb367e4a2628c875c41956eebd2}{React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Executor\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/dns/src/\+Query/Coop\+Executor.\+php\end{DoxyCompactItemize}

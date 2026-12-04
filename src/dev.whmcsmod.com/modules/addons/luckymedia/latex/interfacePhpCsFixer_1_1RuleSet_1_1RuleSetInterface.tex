@@ -1,0 +1,98 @@
+\hypertarget{interfacePhpCsFixer_1_1RuleSet_1_1RuleSetInterface}{}\section{Php\+Cs\+Fixer\textbackslash{}Rule\+Set\textbackslash{}Rule\+Set\+Interface Interface Reference}
+\label{interfacePhpCsFixer_1_1RuleSet_1_1RuleSetInterface}\index{Php\+Cs\+Fixer\textbackslash{}\+Rule\+Set\textbackslash{}\+Rule\+Set\+Interface@{Php\+Cs\+Fixer\textbackslash{}\+Rule\+Set\textbackslash{}\+Rule\+Set\+Interface}}
+
+
+Inheritance diagram for Php\+Cs\+Fixer\textbackslash{}Rule\+Set\textbackslash{}Rule\+Set\+Interface\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=190pt]{interfacePhpCsFixer_1_1RuleSet_1_1RuleSetInterface__inherit__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{interfacePhpCsFixer_1_1RuleSet_1_1RuleSetInterface_a47f59bbdda66aeb60e616b8a432973c2}{\+\_\+\+\_\+construct} (array \$set=\mbox{[}$\,$\mbox{]})
+\item 
+\hyperlink{interfacePhpCsFixer_1_1RuleSet_1_1RuleSetInterface_a386e5b97c6b6ffd641b18772379b51c9}{get\+Rule\+Configuration} (string \$rule)
+\item 
+\hyperlink{interfacePhpCsFixer_1_1RuleSet_1_1RuleSetInterface_ad44038e1224e9759ecd97ad4dc36179d}{get\+Rules} ()
+\item 
+\hyperlink{interfacePhpCsFixer_1_1RuleSet_1_1RuleSetInterface_ae67ccfac9f412c2b9a00196de699d933}{has\+Rule} (string \$rule)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Set of rules to be used by fixer.
+
+Example of set\+: \mbox{[}\char`\"{}@\+P\+S\+R2\char`\"{} =$>$ true, \char`\"{}@\+P\+S\+R1\char`\"{} =$>$ false, \char`\"{}strict\char`\"{} =$>$ true\mbox{]}.
+
+\begin{DoxyAuthor}{Author}
+Dariusz Rumiński \href{mailto:dariusz.ruminski@gmail.com}{\tt dariusz.\+ruminski@gmail.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{interfacePhpCsFixer_1_1RuleSet_1_1RuleSetInterface_a47f59bbdda66aeb60e616b8a432973c2}\label{interfacePhpCsFixer_1_1RuleSet_1_1RuleSetInterface_a47f59bbdda66aeb60e616b8a432973c2}} 
+\index{Php\+Cs\+Fixer\+::\+Rule\+Set\+::\+Rule\+Set\+Interface@{Php\+Cs\+Fixer\+::\+Rule\+Set\+::\+Rule\+Set\+Interface}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!Php\+Cs\+Fixer\+::\+Rule\+Set\+::\+Rule\+Set\+Interface@{Php\+Cs\+Fixer\+::\+Rule\+Set\+::\+Rule\+Set\+Interface}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Rule\+Set\textbackslash{}\+Rule\+Set\+Interface\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{array}]{\$set = {\ttfamily \mbox{[}\mbox{]}} }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}{Parameters}
+{\em array$<$string,array$<$string,mixed$>$$\vert$bool$>$} & \$set \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \hyperlink{classPhpCsFixer_1_1RuleSet_1_1RuleSet_a8a4d2fba081933504c6b05ad3504ee74}{Php\+Cs\+Fixer\textbackslash{}\+Rule\+Set\textbackslash{}\+Rule\+Set}.
+
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{interfacePhpCsFixer_1_1RuleSet_1_1RuleSetInterface_a386e5b97c6b6ffd641b18772379b51c9}\label{interfacePhpCsFixer_1_1RuleSet_1_1RuleSetInterface_a386e5b97c6b6ffd641b18772379b51c9}} 
+\index{Php\+Cs\+Fixer\+::\+Rule\+Set\+::\+Rule\+Set\+Interface@{Php\+Cs\+Fixer\+::\+Rule\+Set\+::\+Rule\+Set\+Interface}!get\+Rule\+Configuration@{get\+Rule\+Configuration}}
+\index{get\+Rule\+Configuration@{get\+Rule\+Configuration}!Php\+Cs\+Fixer\+::\+Rule\+Set\+::\+Rule\+Set\+Interface@{Php\+Cs\+Fixer\+::\+Rule\+Set\+::\+Rule\+Set\+Interface}}
+\subsubsection{\texorpdfstring{get\+Rule\+Configuration()}{getRuleConfiguration()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Rule\+Set\textbackslash{}\+Rule\+Set\+Interface\+::get\+Rule\+Configuration (\begin{DoxyParamCaption}\item[{string}]{\$rule }\end{DoxyParamCaption})}
+
+Get configuration for given rule.
+
+\begin{DoxyReturn}{Returns}
+null$\vert$array$<$string, mixed$>$ 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classPhpCsFixer_1_1RuleSet_1_1RuleSet_aca44c8897cafd8294a8f4d29aa9f27e8}{Php\+Cs\+Fixer\textbackslash{}\+Rule\+Set\textbackslash{}\+Rule\+Set}.
+
+\mbox{\Hypertarget{interfacePhpCsFixer_1_1RuleSet_1_1RuleSetInterface_ad44038e1224e9759ecd97ad4dc36179d}\label{interfacePhpCsFixer_1_1RuleSet_1_1RuleSetInterface_ad44038e1224e9759ecd97ad4dc36179d}} 
+\index{Php\+Cs\+Fixer\+::\+Rule\+Set\+::\+Rule\+Set\+Interface@{Php\+Cs\+Fixer\+::\+Rule\+Set\+::\+Rule\+Set\+Interface}!get\+Rules@{get\+Rules}}
+\index{get\+Rules@{get\+Rules}!Php\+Cs\+Fixer\+::\+Rule\+Set\+::\+Rule\+Set\+Interface@{Php\+Cs\+Fixer\+::\+Rule\+Set\+::\+Rule\+Set\+Interface}}
+\subsubsection{\texorpdfstring{get\+Rules()}{getRules()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Rule\+Set\textbackslash{}\+Rule\+Set\+Interface\+::get\+Rules (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Get all rules from rules set.
+
+\begin{DoxyReturn}{Returns}
+array$<$string, array$<$string, mixed$>$$\vert$true$>$ 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classPhpCsFixer_1_1RuleSet_1_1RuleSet_af1f6f69e8b6027cf988ae80d29e097b5}{Php\+Cs\+Fixer\textbackslash{}\+Rule\+Set\textbackslash{}\+Rule\+Set}.
+
+\mbox{\Hypertarget{interfacePhpCsFixer_1_1RuleSet_1_1RuleSetInterface_ae67ccfac9f412c2b9a00196de699d933}\label{interfacePhpCsFixer_1_1RuleSet_1_1RuleSetInterface_ae67ccfac9f412c2b9a00196de699d933}} 
+\index{Php\+Cs\+Fixer\+::\+Rule\+Set\+::\+Rule\+Set\+Interface@{Php\+Cs\+Fixer\+::\+Rule\+Set\+::\+Rule\+Set\+Interface}!has\+Rule@{has\+Rule}}
+\index{has\+Rule@{has\+Rule}!Php\+Cs\+Fixer\+::\+Rule\+Set\+::\+Rule\+Set\+Interface@{Php\+Cs\+Fixer\+::\+Rule\+Set\+::\+Rule\+Set\+Interface}}
+\subsubsection{\texorpdfstring{has\+Rule()}{hasRule()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Rule\+Set\textbackslash{}\+Rule\+Set\+Interface\+::has\+Rule (\begin{DoxyParamCaption}\item[{string}]{\$rule }\end{DoxyParamCaption})}
+
+Check given rule is in rules set. 
+
+Implemented in \hyperlink{classPhpCsFixer_1_1RuleSet_1_1RuleSet_a1ffd79fcb47fe8cb50697d714b0cf7c0}{Php\+Cs\+Fixer\textbackslash{}\+Rule\+Set\textbackslash{}\+Rule\+Set}.
+
+
+
+The documentation for this interface was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/friendsofphp/php-\/cs-\/fixer/src/\+Rule\+Set/Rule\+Set\+Interface.\+php\end{DoxyCompactItemize}

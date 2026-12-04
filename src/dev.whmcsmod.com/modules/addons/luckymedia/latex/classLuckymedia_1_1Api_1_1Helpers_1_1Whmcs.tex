@@ -1,0 +1,595 @@
+\hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs}{}\section{Luckymedia\textbackslash{}Api\textbackslash{}Helpers\textbackslash{}Whmcs Class Reference}
+\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs}\index{Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs@{Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs}}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_abae2534f1087b9c3b3397a24d7dad0f1}{get\+Promo\+Code} (string \$promo\+Code)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a474a456be5cfb22c10b1570f034bb593}{get\+Domain\+Price} (string \$tld, string \$type=\textquotesingle{}domainregister\textquotesingle{}, string \$period=\textquotesingle{}1\textquotesingle{})
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ad44a2e024c49aeb98bd5822dae8b3b00}{get\+Product\+Price} (string \$product\+Id, string \$cycle)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a91d762703096269dbe21457d00567abc}{get\+Addon\+Price} (string \$addon\+Id, string \$cycle)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a209f6555fa7ba95df163fce0cc7e1e76}{get\+Domains\+Price} (array \$domains, array \$promo\+Code)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a20659bc98f198c860ab220f4b302a661}{get\+Products\+Price} (array \$products, array \$promo\+Code)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a22c0c0218b23ca6bab48b45187abe28a}{get\+Addons\+Price} (array \$products, array \$addons, array \$promo\+Code)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a3190f8de0b883b90fa3d3c04654a01cc}{get\+Product\+Upgrades} (string \$product\+Id)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ab4501a4f087361e95aa83da7f2f00ebb}{upgrade\+Product} (string \$product\+Id, string \$service\+Id, string \$billing\+Cycle)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_acc49250f3ad3091bbeb0758ba52f4bc7}{get\+Default\+Payment\+Gateway} (string \$service\+Id)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a349ee6097a46c06b23255487bda06b88}{get\+Default\+Payment\+Gateway\+By\+User} (string \$user\+Id)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a710b7a9221a0066d2b24a71a99e50600}{get\+Affiliate} (string \$user\+Id)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ad2267675d755f2685c609fa397e55919}{get\+Service} (string \$service\+Id)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ab02501e5fd2c345f1207bf78d2cb8468}{request\+Withdrawal} (string \$user\+Id)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_abbd87fa4b88110b3db97fa28a5952901}{open\+Ticket} (string \$user\+Id, string \$dept\+Id, string \$subject, string \$message)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a48d2e3367824d27e09a93c1f9326e834}{get\+Masspay\+Invoices} (string \$user\+Id)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a4468ad2e87317c7ef228b419e787adcd}{get\+Invoices\+By\+User\+Id} (string \$user\+Id)
+\item 
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ad2ca2609677e2e2c1e92bc20291ca232}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ad2ca2609677e2e2c1e92bc20291ca232}} 
+static {\bfseries delete\+Masspay\+Invoices\+By\+User\+Id} (string \$user\+Id)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a7dc4fa7b1d3f07f6288e8fe75915f887}{create\+Invoice} (\$user\+Id)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a2d0f01156e4b65bdb5d0c1ff507141f1}{generate\+Masspay\+Invoice} (string \$user\+Id)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a0b5ac9aa0cea438d8271d27f8206bda5}{add\+Order} (string \$user\+Id, array \$domains, array \$domain\+Types, array \$domain\+Periods, array \$id\+Protection, array \$products, array \$addons, array \$billing\+Cycles, string \$payment\+Method, string \$promo\+Code=\textquotesingle{}\textquotesingle{}, array \$epp\+Code=\mbox{[}$\,$\mbox{]}, array \$nameservers=\mbox{[}$\,$\mbox{]}, array \$dns\+Management=\mbox{[}$\,$\mbox{]})
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ad288540e0f7c86fae7fe9e66066611f7}{capture\+Payment} (string \$invoice\+Id, bool \$apply\+Credits)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a7dacda38d4ac473c9e97f28200310acf}{accept\+Order} (\$order\+Id)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a202839541a67368604321d3d790b6d1f}{get\+Addon\+Settings} ()
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a4433b6e93ac113fdcf5e0889a578856a}{get\+Ticket} (string \$user\+Id, string \$ticket\+Id)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ad844551fe85a0046f330c006c9f1629b}{add\+Ticket\+Reply} (string \$client\+Id, string \$ticket\+Id, array \$attachment)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ad7bf058692dfcdaeb67f13c89658335c}{get\+Ticket\+Attachments} (string \$client\+Id, string \$ticket\+Id)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ab5fc9733ce61713ea98e4d08afd8862c}{get\+Services} (string \$user\+Id, string \$status=\textquotesingle{}Active\textquotesingle{})
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_aed932c0aff708036da97d48fd79518b7}{run\+Module\+Custom} (string \$service\+Id, string \$func\+Name)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a95cee7172af08902ca7268aaa95047ad}{get\+Server} (string \$server\+Id)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a268c93f2713c829ccf537c3a76aa74b7}{set\+Default\+Credit\+Card} (string \$user\+Id, string \$payment\+Method\+Id)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a364dab36c3b9385898b8924146cc6e77}{apply\+Invoice\+Credit} (string \$invoice\+Id)
+\end{DoxyCompactItemize}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a7dacda38d4ac473c9e97f28200310acf}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a7dacda38d4ac473c9e97f28200310acf}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!accept\+Order@{accept\+Order}}
+\index{accept\+Order@{accept\+Order}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{accept\+Order()}{acceptOrder()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::accept\+Order (\begin{DoxyParamCaption}\item[{}]{\$order\+Id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Accept an order
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$order\+Id} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a0b5ac9aa0cea438d8271d27f8206bda5}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a0b5ac9aa0cea438d8271d27f8206bda5}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!add\+Order@{add\+Order}}
+\index{add\+Order@{add\+Order}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{add\+Order()}{addOrder()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::add\+Order (\begin{DoxyParamCaption}\item[{string}]{\$user\+Id,  }\item[{array}]{\$domains,  }\item[{array}]{\$domain\+Types,  }\item[{array}]{\$domain\+Periods,  }\item[{array}]{\$id\+Protection,  }\item[{array}]{\$products,  }\item[{array}]{\$addons,  }\item[{array}]{\$billing\+Cycles,  }\item[{string}]{\$payment\+Method,  }\item[{string}]{\$promo\+Code = {\ttfamily \textquotesingle{}\textquotesingle{}},  }\item[{array}]{\$epp\+Code = {\ttfamily \mbox{[}\mbox{]}},  }\item[{array}]{\$nameservers = {\ttfamily \mbox{[}\mbox{]}},  }\item[{array}]{\$dns\+Management = {\ttfamily \mbox{[}\mbox{]}} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Add an order
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$user\+Id} & array \$domains array \$domain\+Types array \$domain\+Periods array \$id\+Protection array \$products array \$addons array \$billing\+Cycles string \$payment\+Method string \$promo\+Code array \$epp\+Code array \$nameservers array \$dns\+Management \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ad844551fe85a0046f330c006c9f1629b}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ad844551fe85a0046f330c006c9f1629b}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!add\+Ticket\+Reply@{add\+Ticket\+Reply}}
+\index{add\+Ticket\+Reply@{add\+Ticket\+Reply}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{add\+Ticket\+Reply()}{addTicketReply()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::add\+Ticket\+Reply (\begin{DoxyParamCaption}\item[{string}]{\$client\+Id,  }\item[{string}]{\$ticket\+Id,  }\item[{array}]{\$attachment }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Add a reply to a ticket
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$client\+Id} & string \$ticket\+Id array \$attachment\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a364dab36c3b9385898b8924146cc6e77}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a364dab36c3b9385898b8924146cc6e77}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!apply\+Invoice\+Credit@{apply\+Invoice\+Credit}}
+\index{apply\+Invoice\+Credit@{apply\+Invoice\+Credit}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{apply\+Invoice\+Credit()}{applyInvoiceCredit()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::apply\+Invoice\+Credit (\begin{DoxyParamCaption}\item[{string}]{\$invoice\+Id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Apply credit to invoice
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$invoice\+Id} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ad288540e0f7c86fae7fe9e66066611f7}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ad288540e0f7c86fae7fe9e66066611f7}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!capture\+Payment@{capture\+Payment}}
+\index{capture\+Payment@{capture\+Payment}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{capture\+Payment()}{capturePayment()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::capture\+Payment (\begin{DoxyParamCaption}\item[{string}]{\$invoice\+Id,  }\item[{bool}]{\$apply\+Credits }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Capture a credit card payment
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$invoice\+Id} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a7dc4fa7b1d3f07f6288e8fe75915f887}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a7dc4fa7b1d3f07f6288e8fe75915f887}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!create\+Invoice@{create\+Invoice}}
+\index{create\+Invoice@{create\+Invoice}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{create\+Invoice()}{createInvoice()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::create\+Invoice (\begin{DoxyParamCaption}\item[{}]{\$user\+Id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Create a W\+H\+M\+CS invoice
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$user\+Id} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a2d0f01156e4b65bdb5d0c1ff507141f1}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a2d0f01156e4b65bdb5d0c1ff507141f1}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!generate\+Masspay\+Invoice@{generate\+Masspay\+Invoice}}
+\index{generate\+Masspay\+Invoice@{generate\+Masspay\+Invoice}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{generate\+Masspay\+Invoice()}{generateMasspayInvoice()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::generate\+Masspay\+Invoice (\begin{DoxyParamCaption}\item[{string}]{\$user\+Id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Create a masspay invoice
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$user\+Id} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a91d762703096269dbe21457d00567abc}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a91d762703096269dbe21457d00567abc}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!get\+Addon\+Price@{get\+Addon\+Price}}
+\index{get\+Addon\+Price@{get\+Addon\+Price}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{get\+Addon\+Price()}{getAddonPrice()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::get\+Addon\+Price (\begin{DoxyParamCaption}\item[{string}]{\$addon\+Id,  }\item[{string}]{\$cycle }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Return the addon price details.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$addon\+Id} & The addon ID. \\
+\hline
+string & {\em \$cycle} & The billing cycle. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+int$\vert$string The addon price or an error message. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a202839541a67368604321d3d790b6d1f}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a202839541a67368604321d3d790b6d1f}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!get\+Addon\+Settings@{get\+Addon\+Settings}}
+\index{get\+Addon\+Settings@{get\+Addon\+Settings}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{get\+Addon\+Settings()}{getAddonSettings()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::get\+Addon\+Settings (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Return the addon settings
+
+\begin{DoxyReturn}{Returns}
+array 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a22c0c0218b23ca6bab48b45187abe28a}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a22c0c0218b23ca6bab48b45187abe28a}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!get\+Addons\+Price@{get\+Addons\+Price}}
+\index{get\+Addons\+Price@{get\+Addons\+Price}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{get\+Addons\+Price()}{getAddonsPrice()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::get\+Addons\+Price (\begin{DoxyParamCaption}\item[{array}]{\$products,  }\item[{array}]{\$addons,  }\item[{array}]{\$promo\+Code }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Calculate the total price of the addons based on the promo code discount.
+
+
+\begin{DoxyParams}[1]{Parameters}
+array & {\em \$products} & The list of products. \\
+\hline
+array & {\em \$addons} & The list of addons. \\
+\hline
+array & {\em \$promo\+Code} & The promo code details. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array$\vert$string The calculated prices or an error message. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a710b7a9221a0066d2b24a71a99e50600}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a710b7a9221a0066d2b24a71a99e50600}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!get\+Affiliate@{get\+Affiliate}}
+\index{get\+Affiliate@{get\+Affiliate}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{get\+Affiliate()}{getAffiliate()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::get\+Affiliate (\begin{DoxyParamCaption}\item[{string}]{\$user\+Id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Return the affiliate details.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$user\+Id} & The user ID. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Models$\vert$null The affiliate details or null if not found. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_acc49250f3ad3091bbeb0758ba52f4bc7}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_acc49250f3ad3091bbeb0758ba52f4bc7}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!get\+Default\+Payment\+Gateway@{get\+Default\+Payment\+Gateway}}
+\index{get\+Default\+Payment\+Gateway@{get\+Default\+Payment\+Gateway}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{get\+Default\+Payment\+Gateway()}{getDefaultPaymentGateway()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::get\+Default\+Payment\+Gateway (\begin{DoxyParamCaption}\item[{string}]{\$service\+Id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Return the service default payment gateway details.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$service\+Id} & The service ID. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+string The default payment gateway. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a349ee6097a46c06b23255487bda06b88}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a349ee6097a46c06b23255487bda06b88}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!get\+Default\+Payment\+Gateway\+By\+User@{get\+Default\+Payment\+Gateway\+By\+User}}
+\index{get\+Default\+Payment\+Gateway\+By\+User@{get\+Default\+Payment\+Gateway\+By\+User}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{get\+Default\+Payment\+Gateway\+By\+User()}{getDefaultPaymentGatewayByUser()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::get\+Default\+Payment\+Gateway\+By\+User (\begin{DoxyParamCaption}\item[{string}]{\$user\+Id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Return the user default payment gateway details.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$user\+Id} & The user ID. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+string The default payment gateway. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a474a456be5cfb22c10b1570f034bb593}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a474a456be5cfb22c10b1570f034bb593}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!get\+Domain\+Price@{get\+Domain\+Price}}
+\index{get\+Domain\+Price@{get\+Domain\+Price}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{get\+Domain\+Price()}{getDomainPrice()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::get\+Domain\+Price (\begin{DoxyParamCaption}\item[{string}]{\$tld,  }\item[{string}]{\$type = {\ttfamily \textquotesingle{}domainregister\textquotesingle{}},  }\item[{string}]{\$period = {\ttfamily \textquotesingle{}1\textquotesingle{}} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Returns the T\+LD price.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$tld} & The top-\/level domain. \\
+\hline
+string & {\em \$type} & The type of domain action (default\+: \textquotesingle{}domainregister\textquotesingle{}). \\
+\hline
+string & {\em \$period} & The registration period (default\+: \textquotesingle{}1\textquotesingle{}). \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+int$\vert$string The T\+LD price or an error message. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a209f6555fa7ba95df163fce0cc7e1e76}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a209f6555fa7ba95df163fce0cc7e1e76}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!get\+Domains\+Price@{get\+Domains\+Price}}
+\index{get\+Domains\+Price@{get\+Domains\+Price}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{get\+Domains\+Price()}{getDomainsPrice()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::get\+Domains\+Price (\begin{DoxyParamCaption}\item[{array}]{\$domains,  }\item[{array}]{\$promo\+Code }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Calculate the total price of the domains based on the promo code discount.
+
+
+\begin{DoxyParams}[1]{Parameters}
+array & {\em \$domains} & The list of domains. \\
+\hline
+array & {\em \$promo\+Code} & The promo code details. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array$\vert$string The calculated prices or an error message. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a4468ad2e87317c7ef228b419e787adcd}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a4468ad2e87317c7ef228b419e787adcd}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!get\+Invoices\+By\+User\+Id@{get\+Invoices\+By\+User\+Id}}
+\index{get\+Invoices\+By\+User\+Id@{get\+Invoices\+By\+User\+Id}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{get\+Invoices\+By\+User\+Id()}{getInvoicesByUserId()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::get\+Invoices\+By\+User\+Id (\begin{DoxyParamCaption}\item[{string}]{\$user\+Id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Return the list of user invoices.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$user\+Id} & The user ID. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array The list of user invoices. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a48d2e3367824d27e09a93c1f9326e834}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a48d2e3367824d27e09a93c1f9326e834}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!get\+Masspay\+Invoices@{get\+Masspay\+Invoices}}
+\index{get\+Masspay\+Invoices@{get\+Masspay\+Invoices}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{get\+Masspay\+Invoices()}{getMasspayInvoices()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::get\+Masspay\+Invoices (\begin{DoxyParamCaption}\item[{string}]{\$user\+Id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Return the list of mass invoices.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$user\+Id} & The user ID. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array The list of mass invoices. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ad44a2e024c49aeb98bd5822dae8b3b00}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ad44a2e024c49aeb98bd5822dae8b3b00}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!get\+Product\+Price@{get\+Product\+Price}}
+\index{get\+Product\+Price@{get\+Product\+Price}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{get\+Product\+Price()}{getProductPrice()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::get\+Product\+Price (\begin{DoxyParamCaption}\item[{string}]{\$product\+Id,  }\item[{string}]{\$cycle }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Return the product price details.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$product\+Id} & The product ID. \\
+\hline
+string & {\em \$cycle} & The billing cycle. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+int$\vert$string The product price or an error message. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a20659bc98f198c860ab220f4b302a661}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a20659bc98f198c860ab220f4b302a661}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!get\+Products\+Price@{get\+Products\+Price}}
+\index{get\+Products\+Price@{get\+Products\+Price}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{get\+Products\+Price()}{getProductsPrice()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::get\+Products\+Price (\begin{DoxyParamCaption}\item[{array}]{\$products,  }\item[{array}]{\$promo\+Code }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Calculate the total price of the products based on the promo code discount.
+
+
+\begin{DoxyParams}[1]{Parameters}
+array & {\em \$products} & The list of products. \\
+\hline
+array & {\em \$promo\+Code} & The promo code details. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array$\vert$string The calculated prices or an error message. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a3190f8de0b883b90fa3d3c04654a01cc}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a3190f8de0b883b90fa3d3c04654a01cc}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!get\+Product\+Upgrades@{get\+Product\+Upgrades}}
+\index{get\+Product\+Upgrades@{get\+Product\+Upgrades}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{get\+Product\+Upgrades()}{getProductUpgrades()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::get\+Product\+Upgrades (\begin{DoxyParamCaption}\item[{string}]{\$product\+Id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Return the list of available product upgrades.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$product\+Id} & The product ID. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array$\vert$string The list of available upgrades or an error message. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_abae2534f1087b9c3b3397a24d7dad0f1}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_abae2534f1087b9c3b3397a24d7dad0f1}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!get\+Promo\+Code@{get\+Promo\+Code}}
+\index{get\+Promo\+Code@{get\+Promo\+Code}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{get\+Promo\+Code()}{getPromoCode()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::get\+Promo\+Code (\begin{DoxyParamCaption}\item[{string}]{\$promo\+Code }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Return the promo code details.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$promo\+Code} & The promo code to look up. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array$\vert$string The promo code details or an error message. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a95cee7172af08902ca7268aaa95047ad}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a95cee7172af08902ca7268aaa95047ad}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!get\+Server@{get\+Server}}
+\index{get\+Server@{get\+Server}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{get\+Server()}{getServer()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::get\+Server (\begin{DoxyParamCaption}\item[{string}]{\$server\+Id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Return the server details
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$server\+Id} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ad2267675d755f2685c609fa397e55919}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ad2267675d755f2685c609fa397e55919}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!get\+Service@{get\+Service}}
+\index{get\+Service@{get\+Service}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{get\+Service()}{getService()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::get\+Service (\begin{DoxyParamCaption}\item[{string}]{\$service\+Id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Return the service details.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$service\+Id} & The service ID. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+object The service details. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ab5fc9733ce61713ea98e4d08afd8862c}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ab5fc9733ce61713ea98e4d08afd8862c}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!get\+Services@{get\+Services}}
+\index{get\+Services@{get\+Services}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{get\+Services()}{getServices()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::get\+Services (\begin{DoxyParamCaption}\item[{string}]{\$user\+Id,  }\item[{string}]{\$status = {\ttfamily \textquotesingle{}Active\textquotesingle{}} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Return the customer services
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$user\+Id} & string \$status\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a4433b6e93ac113fdcf5e0889a578856a}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a4433b6e93ac113fdcf5e0889a578856a}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!get\+Ticket@{get\+Ticket}}
+\index{get\+Ticket@{get\+Ticket}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{get\+Ticket()}{getTicket()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::get\+Ticket (\begin{DoxyParamCaption}\item[{string}]{\$user\+Id,  }\item[{string}]{\$ticket\+Id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Return the ticket details
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$user\+Id} & string \$ticket\+Id\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ad7bf058692dfcdaeb67f13c89658335c}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ad7bf058692dfcdaeb67f13c89658335c}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!get\+Ticket\+Attachments@{get\+Ticket\+Attachments}}
+\index{get\+Ticket\+Attachments@{get\+Ticket\+Attachments}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{get\+Ticket\+Attachments()}{getTicketAttachments()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::get\+Ticket\+Attachments (\begin{DoxyParamCaption}\item[{string}]{\$client\+Id,  }\item[{string}]{\$ticket\+Id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Return a ticket attachment
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$client\+Id} & string \$ticket\+Id\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_abbd87fa4b88110b3db97fa28a5952901}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_abbd87fa4b88110b3db97fa28a5952901}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!open\+Ticket@{open\+Ticket}}
+\index{open\+Ticket@{open\+Ticket}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{open\+Ticket()}{openTicket()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::open\+Ticket (\begin{DoxyParamCaption}\item[{string}]{\$user\+Id,  }\item[{string}]{\$dept\+Id,  }\item[{string}]{\$subject,  }\item[{string}]{\$message }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Open a W\+H\+M\+CS ticket.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$user\+Id} & The user ID. \\
+\hline
+string & {\em \$dept\+Id} & The department ID. \\
+\hline
+string & {\em \$subject} & The ticket subject. \\
+\hline
+string & {\em \$message} & The ticket message. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array The result of the ticket creation. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ab02501e5fd2c345f1207bf78d2cb8468}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ab02501e5fd2c345f1207bf78d2cb8468}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!request\+Withdrawal@{request\+Withdrawal}}
+\index{request\+Withdrawal@{request\+Withdrawal}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{request\+Withdrawal()}{requestWithdrawal()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::request\+Withdrawal (\begin{DoxyParamCaption}\item[{string}]{\$user\+Id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Create an affiliate withdrawal request.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$user\+Id} & The user ID. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+object$\vert$null The affiliate details or null if not found. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_aed932c0aff708036da97d48fd79518b7}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_aed932c0aff708036da97d48fd79518b7}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!run\+Module\+Custom@{run\+Module\+Custom}}
+\index{run\+Module\+Custom@{run\+Module\+Custom}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{run\+Module\+Custom()}{runModuleCustom()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::run\+Module\+Custom (\begin{DoxyParamCaption}\item[{string}]{\$service\+Id,  }\item[{string}]{\$func\+Name }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Run a custom module action
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$service\+Id} & string \$func\+Name\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a268c93f2713c829ccf537c3a76aa74b7}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_a268c93f2713c829ccf537c3a76aa74b7}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!set\+Default\+Credit\+Card@{set\+Default\+Credit\+Card}}
+\index{set\+Default\+Credit\+Card@{set\+Default\+Credit\+Card}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{set\+Default\+Credit\+Card()}{setDefaultCreditCard()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::set\+Default\+Credit\+Card (\begin{DoxyParamCaption}\item[{string}]{\$user\+Id,  }\item[{string}]{\$payment\+Method\+Id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Set the default credit card
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$user\+Id} & string \$ticket\+Id\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ab4501a4f087361e95aa83da7f2f00ebb}\label{classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs_ab4501a4f087361e95aa83da7f2f00ebb}} 
+\index{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}!upgrade\+Product@{upgrade\+Product}}
+\index{upgrade\+Product@{upgrade\+Product}!Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs@{Luckymedia\+::\+Api\+::\+Helpers\+::\+Whmcs}}
+\subsubsection{\texorpdfstring{upgrade\+Product()}{upgradeProduct()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Helpers\textbackslash{}\+Whmcs\+::upgrade\+Product (\begin{DoxyParamCaption}\item[{string}]{\$product\+Id,  }\item[{string}]{\$service\+Id,  }\item[{string}]{\$billing\+Cycle }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Upgrade a service.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$product\+Id} & The new product ID. \\
+\hline
+string & {\em \$service\+Id} & The service ID. \\
+\hline
+string & {\em \$billing\+Cycle} & The billing cycle. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array The result of the upgrade operation. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/helpers/Whmcs.\+php\end{DoxyCompactItemize}

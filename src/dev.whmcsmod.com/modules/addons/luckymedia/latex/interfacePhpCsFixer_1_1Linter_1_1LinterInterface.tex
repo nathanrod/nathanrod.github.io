@@ -1,0 +1,57 @@
+\hypertarget{interfacePhpCsFixer_1_1Linter_1_1LinterInterface}{}\section{Php\+Cs\+Fixer\textbackslash{}Linter\textbackslash{}Linter\+Interface Interface Reference}
+\label{interfacePhpCsFixer_1_1Linter_1_1LinterInterface}\index{Php\+Cs\+Fixer\textbackslash{}\+Linter\textbackslash{}\+Linter\+Interface@{Php\+Cs\+Fixer\textbackslash{}\+Linter\textbackslash{}\+Linter\+Interface}}
+
+
+Inheritance diagram for Php\+Cs\+Fixer\textbackslash{}Linter\textbackslash{}Linter\+Interface\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{interfacePhpCsFixer_1_1Linter_1_1LinterInterface__inherit__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{interfacePhpCsFixer_1_1Linter_1_1LinterInterface_a04668f8d81d91cd371c6fd79ac9f3dcf}\label{interfacePhpCsFixer_1_1Linter_1_1LinterInterface_a04668f8d81d91cd371c6fd79ac9f3dcf}} 
+{\bfseries is\+Async} ()
+\item 
+\hyperlink{interfacePhpCsFixer_1_1Linter_1_1LinterInterface_ab9ab6787fd1cb4151e1aa1d3e7b3c26a}{lint\+File} (string \$path)
+\item 
+\hyperlink{interfacePhpCsFixer_1_1Linter_1_1LinterInterface_a7158e8e821d1dea20cfc5eafc1d5c698}{lint\+Source} (string \$source)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Interface for P\+HP code linting process manager.
+
+\begin{DoxyAuthor}{Author}
+Dariusz Rumiński \href{mailto:dariusz.ruminski@gmail.com}{\tt dariusz.\+ruminski@gmail.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{interfacePhpCsFixer_1_1Linter_1_1LinterInterface_ab9ab6787fd1cb4151e1aa1d3e7b3c26a}\label{interfacePhpCsFixer_1_1Linter_1_1LinterInterface_ab9ab6787fd1cb4151e1aa1d3e7b3c26a}} 
+\index{Php\+Cs\+Fixer\+::\+Linter\+::\+Linter\+Interface@{Php\+Cs\+Fixer\+::\+Linter\+::\+Linter\+Interface}!lint\+File@{lint\+File}}
+\index{lint\+File@{lint\+File}!Php\+Cs\+Fixer\+::\+Linter\+::\+Linter\+Interface@{Php\+Cs\+Fixer\+::\+Linter\+::\+Linter\+Interface}}
+\subsubsection{\texorpdfstring{lint\+File()}{lintFile()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Linter\textbackslash{}\+Linter\+Interface\+::lint\+File (\begin{DoxyParamCaption}\item[{string}]{\$path }\end{DoxyParamCaption})}
+
+Lint P\+HP file. 
+
+Implemented in \hyperlink{classPhpCsFixer_1_1Linter_1_1ProcessLinter_ab03078abcbd7d03fae16813ae495a9f5}{Php\+Cs\+Fixer\textbackslash{}\+Linter\textbackslash{}\+Process\+Linter}, \hyperlink{classPhpCsFixer_1_1Linter_1_1CachingLinter_a7ada2bf967310cc7cd6a724293c21fab}{Php\+Cs\+Fixer\textbackslash{}\+Linter\textbackslash{}\+Caching\+Linter}, \hyperlink{classPhpCsFixer_1_1Linter_1_1Linter_a43ef9fee85ee4621d2cc5d4e6fbc4918}{Php\+Cs\+Fixer\textbackslash{}\+Linter\textbackslash{}\+Linter}, and \hyperlink{classPhpCsFixer_1_1Linter_1_1TokenizerLinter_a7235c53c7c7546dab9eb136b7b7fe224}{Php\+Cs\+Fixer\textbackslash{}\+Linter\textbackslash{}\+Tokenizer\+Linter}.
+
+\mbox{\Hypertarget{interfacePhpCsFixer_1_1Linter_1_1LinterInterface_a7158e8e821d1dea20cfc5eafc1d5c698}\label{interfacePhpCsFixer_1_1Linter_1_1LinterInterface_a7158e8e821d1dea20cfc5eafc1d5c698}} 
+\index{Php\+Cs\+Fixer\+::\+Linter\+::\+Linter\+Interface@{Php\+Cs\+Fixer\+::\+Linter\+::\+Linter\+Interface}!lint\+Source@{lint\+Source}}
+\index{lint\+Source@{lint\+Source}!Php\+Cs\+Fixer\+::\+Linter\+::\+Linter\+Interface@{Php\+Cs\+Fixer\+::\+Linter\+::\+Linter\+Interface}}
+\subsubsection{\texorpdfstring{lint\+Source()}{lintSource()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Linter\textbackslash{}\+Linter\+Interface\+::lint\+Source (\begin{DoxyParamCaption}\item[{string}]{\$source }\end{DoxyParamCaption})}
+
+Lint P\+HP code. 
+
+Implemented in \hyperlink{classPhpCsFixer_1_1Linter_1_1ProcessLinter_abc7100cdaaffef6efc577048016c2ce2}{Php\+Cs\+Fixer\textbackslash{}\+Linter\textbackslash{}\+Process\+Linter}, \hyperlink{classPhpCsFixer_1_1Linter_1_1CachingLinter_ac4082b69b31e3b42d96a0ed104d2ef9f}{Php\+Cs\+Fixer\textbackslash{}\+Linter\textbackslash{}\+Caching\+Linter}, \hyperlink{classPhpCsFixer_1_1Linter_1_1Linter_a2c785b649d3d89b12a3425f02358d404}{Php\+Cs\+Fixer\textbackslash{}\+Linter\textbackslash{}\+Linter}, and \hyperlink{classPhpCsFixer_1_1Linter_1_1TokenizerLinter_a4d1b223aea3468faf092529aeea316a9}{Php\+Cs\+Fixer\textbackslash{}\+Linter\textbackslash{}\+Tokenizer\+Linter}.
+
+
+
+The documentation for this interface was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/friendsofphp/php-\/cs-\/fixer/src/\+Linter/Linter\+Interface.\+php\end{DoxyCompactItemize}

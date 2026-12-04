@@ -1,0 +1,134 @@
+\hypertarget{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface}{}\section{Symfony\textbackslash{}Component\textbackslash{}Process\textbackslash{}Pipes\textbackslash{}Pipes\+Interface Interface Reference}
+\label{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Pipes\+Interface@{Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Pipes\+Interface}}
+
+
+Inheritance diagram for Symfony\textbackslash{}Component\textbackslash{}Process\textbackslash{}Pipes\textbackslash{}Pipes\+Interface\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Symfony\textbackslash{}Component\textbackslash{}Process\textbackslash{}Pipes\textbackslash{}Pipes\+Interface\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_a45bae38842252e8036a77cbed37ed422}{get\+Descriptors} ()
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_a701b6276f86dd49dc80db794e176966a}{get\+Files} ()
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_a9a3beaf0bca96f219608c17582dcd47d}{read\+And\+Write} (bool \$blocking, bool \$\hyperlink{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_ab1add0cde0842ece3787de44b83f799a}{close}=false)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_ae3a1d926fdd2dbb85115e80bbdaba30f}{are\+Open} ()
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_ad021f8ac4c2ae1530cc93e82d9e8727f}{have\+Read\+Support} ()
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_ab1add0cde0842ece3787de44b83f799a}{close} ()
+\end{DoxyCompactItemize}
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_ab9cbf1ba79651673b06c80076794adcc}\label{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_ab9cbf1ba79651673b06c80076794adcc}} 
+const {\bfseries C\+H\+U\+N\+K\+\_\+\+S\+I\+ZE} = 16384
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+\hyperlink{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface}{Pipes\+Interface} manages descriptors and pipes for the use of proc\+\_\+open.
+
+\begin{DoxyAuthor}{Author}
+Romain Neutron \href{mailto:imprec@gmail.com}{\tt imprec@gmail.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_ae3a1d926fdd2dbb85115e80bbdaba30f}\label{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_ae3a1d926fdd2dbb85115e80bbdaba30f}} 
+\index{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Pipes\+Interface@{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Pipes\+Interface}!are\+Open@{are\+Open}}
+\index{are\+Open@{are\+Open}!Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Pipes\+Interface@{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Pipes\+Interface}}
+\subsubsection{\texorpdfstring{are\+Open()}{areOpen()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Pipes\+Interface\+::are\+Open (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns if the current state has open file handles or pipes. 
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1WindowsPipes_a340e7f3c06a52ec0aea0856563f71419}{Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Windows\+Pipes}, and \hyperlink{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_ae000032bf7e4de2bfba1fd87263d334e}{Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Unix\+Pipes}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_ab1add0cde0842ece3787de44b83f799a}\label{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_ab1add0cde0842ece3787de44b83f799a}} 
+\index{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Pipes\+Interface@{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Pipes\+Interface}!close@{close}}
+\index{close@{close}!Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Pipes\+Interface@{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Pipes\+Interface}}
+\subsubsection{\texorpdfstring{close()}{close()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Pipes\+Interface\+::close (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Closes file handles and pipes. 
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1WindowsPipes_acbce71a4ff1a09e673115bede5e43511}{Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Windows\+Pipes}, and \hyperlink{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1AbstractPipes_a81f876e8255040fba2a79a7507e7c7fb}{Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Abstract\+Pipes}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_a45bae38842252e8036a77cbed37ed422}\label{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_a45bae38842252e8036a77cbed37ed422}} 
+\index{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Pipes\+Interface@{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Pipes\+Interface}!get\+Descriptors@{get\+Descriptors}}
+\index{get\+Descriptors@{get\+Descriptors}!Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Pipes\+Interface@{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Pipes\+Interface}}
+\subsubsection{\texorpdfstring{get\+Descriptors()}{getDescriptors()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Pipes\+Interface\+::get\+Descriptors (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns an array of descriptors for the use of proc\+\_\+open. 
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1WindowsPipes_a9fcded62c1aebb0f24afd120e69d0929}{Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Windows\+Pipes}, and \hyperlink{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_a8f57228f3381f5bd79587902b43367fa}{Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Unix\+Pipes}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_a701b6276f86dd49dc80db794e176966a}\label{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_a701b6276f86dd49dc80db794e176966a}} 
+\index{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Pipes\+Interface@{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Pipes\+Interface}!get\+Files@{get\+Files}}
+\index{get\+Files@{get\+Files}!Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Pipes\+Interface@{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Pipes\+Interface}}
+\subsubsection{\texorpdfstring{get\+Files()}{getFiles()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Pipes\+Interface\+::get\+Files (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns an array of filenames indexed by their related stream in case these pipes use temporary files.
+
+\begin{DoxyReturn}{Returns}
+string\mbox{[}\mbox{]} 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1WindowsPipes_a3d0091a450629e5464e4ef541f711de6}{Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Windows\+Pipes}, and \hyperlink{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_a296c3d2b8be31d5bea6793e362a06cf0}{Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Unix\+Pipes}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_ad021f8ac4c2ae1530cc93e82d9e8727f}\label{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_ad021f8ac4c2ae1530cc93e82d9e8727f}} 
+\index{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Pipes\+Interface@{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Pipes\+Interface}!have\+Read\+Support@{have\+Read\+Support}}
+\index{have\+Read\+Support@{have\+Read\+Support}!Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Pipes\+Interface@{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Pipes\+Interface}}
+\subsubsection{\texorpdfstring{have\+Read\+Support()}{haveReadSupport()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Pipes\+Interface\+::have\+Read\+Support (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns if pipes are able to read output. 
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1WindowsPipes_a275bbb11e71ac268cd6b8bb475337cb5}{Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Windows\+Pipes}, and \hyperlink{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_a87d6c0ccf81aad7a9bcf9d244fc4c60a}{Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Unix\+Pipes}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_a9a3beaf0bca96f219608c17582dcd47d}\label{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_a9a3beaf0bca96f219608c17582dcd47d}} 
+\index{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Pipes\+Interface@{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Pipes\+Interface}!read\+And\+Write@{read\+And\+Write}}
+\index{read\+And\+Write@{read\+And\+Write}!Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Pipes\+Interface@{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Pipes\+Interface}}
+\subsubsection{\texorpdfstring{read\+And\+Write()}{readAndWrite()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Pipes\+Interface\+::read\+And\+Write (\begin{DoxyParamCaption}\item[{bool}]{\$blocking,  }\item[{bool}]{\$close = {\ttfamily false} }\end{DoxyParamCaption})}
+
+Reads data in file handles and pipes.
+
+
+\begin{DoxyParams}[1]{Parameters}
+bool & {\em \$blocking} & Whether to use blocking calls or not \\
+\hline
+bool & {\em \$close} & Whether to close pipes if they\textquotesingle{}ve reached E\+OF\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+string\mbox{[}\mbox{]} An array of read data indexed by their fd 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1WindowsPipes_a506193eb7ba9871452a15c4596a095aa}{Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Windows\+Pipes}, and \hyperlink{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_ae1ad5c6df3757a854b1c03a6d14b20c9}{Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Unix\+Pipes}.
+
+
+
+The documentation for this interface was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/process/\+Pipes/Pipes\+Interface.\+php\end{DoxyCompactItemize}

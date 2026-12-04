@@ -1,0 +1,15 @@
+{
+    "require": {
+        "clue/framework-x": "^0.16",
+        "zircote/swagger-php": "^4.10"
+    },
+    "autoload": {
+        "psr-4": {
+            "Luckymedia\\Api\\Controllers\\": "controllers/",
+            "Luckymedia\\Api\\Middlewares\\": "middlewares/",
+            "Luckymedia\\Api\\Helpers\\": "helpers/",
+            "Luckymedia\\Api\\Models\\": "models/",
+            "Luckymedia\\Api\\Libs\\": "libs/"
+        }
+    }
+}

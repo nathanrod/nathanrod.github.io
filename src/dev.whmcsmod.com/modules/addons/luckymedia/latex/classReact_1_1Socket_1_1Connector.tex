@@ -1,0 +1,167 @@
+\hypertarget{classReact_1_1Socket_1_1Connector}{}\section{React\textbackslash{}Socket\textbackslash{}Connector Class Reference}
+\label{classReact_1_1Socket_1_1Connector}\index{React\textbackslash{}\+Socket\textbackslash{}\+Connector@{React\textbackslash{}\+Socket\textbackslash{}\+Connector}}
+
+
+Inheritance diagram for React\textbackslash{}Socket\textbackslash{}Connector\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=256pt]{classReact_1_1Socket_1_1Connector__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Socket\textbackslash{}Connector\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=256pt]{classReact_1_1Socket_1_1Connector__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classReact_1_1Socket_1_1Connector_a251e2091302462aa2df6b79910fdd24b}{\+\_\+\+\_\+construct} (\$context=array(), \$loop=null)
+\item 
+\hyperlink{classReact_1_1Socket_1_1Connector_ad61c8968cb8fe76f1f59ad094b5e60b1}{connect} (\$\hyperlink{classReact_1_1Socket_1_1Connector_a106fd3683263e4503f1fa787fb94712c}{uri})
+\end{DoxyCompactItemize}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{classReact_1_1Socket_1_1Connector_a106fd3683263e4503f1fa787fb94712c}{uri} (array \$parts, \$host, \$ip)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+The {\ttfamily \hyperlink{classReact_1_1Socket_1_1Connector}{Connector}} class is the main class in this package that implements the {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ConnectorInterface}{Connector\+Interface}} and allows you to create streaming connections.
+
+You can use this connector to create any kind of streaming connections, such as plaintext T\+C\+P/\+IP, secure T\+LS or local Unix connection streams.
+
+Under the hood, the {\ttfamily \hyperlink{classReact_1_1Socket_1_1Connector}{Connector}} is implemented as a {\itshape higher-\/level facade} for the lower-\/level connectors implemented in this package. This means it also shares all of their features and implementation details. If you want to typehint in your higher-\/level protocol implementation, you S\+H\+O\+U\+LD use the generic \href{#connectorinterface}{\tt {\ttfamily Connector\+Interface}} instead.
+
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1Socket_1_1ConnectorInterface}{Connector\+Interface} for the base interface 
+\end{DoxySeeAlso}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classReact_1_1Socket_1_1Connector_a251e2091302462aa2df6b79910fdd24b}\label{classReact_1_1Socket_1_1Connector_a251e2091302462aa2df6b79910fdd24b}} 
+\index{React\+::\+Socket\+::\+Connector@{React\+::\+Socket\+::\+Connector}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!React\+::\+Socket\+::\+Connector@{React\+::\+Socket\+::\+Connector}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Connector\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{}]{\$context = {\ttfamily array()},  }\item[{}]{\$loop = {\ttfamily null} }\end{DoxyParamCaption})}
+
+Instantiate new {\ttfamily \hyperlink{classReact_1_1Socket_1_1Connector}{Connector}}
+
+
+\begin{DoxyCode}
+$connector = \textcolor{keyword}{new} \hyperlink{namespaceReact_1_1Socket_1_1Connector}{React\(\backslash\)Socket\(\backslash\)Connector}();
+\end{DoxyCode}
+
+
+This class takes two optional arguments for more advanced usage\+:
+
+
+\begin{DoxyCode}
+\textcolor{comment}{// constructor signature as of v1.9.0}
+$connector = \textcolor{keyword}{new} \hyperlink{namespaceReact_1_1Socket_1_1Connector}{React\(\backslash\)Socket\(\backslash\)Connector}(array $context = [], ?LoopInterface $loop = 
+      null);
+
+\textcolor{comment}{// legacy constructor signature before v1.9.0}
+$connector = \textcolor{keyword}{new} \hyperlink{namespaceReact_1_1Socket_1_1Connector}{React\(\backslash\)Socket\(\backslash\)Connector}(?LoopInterface $loop = null, array $context =
+       []);
+\end{DoxyCode}
+
+
+This class takes an optional {\ttfamily Loop\+Interface$\vert$null \$loop} parameter that can be used to pass the event loop instance to use for this object. You can use a {\ttfamily null} value here in order to use the \href{https://github.com/reactphp/event-loop#loop}{\tt default loop}. This value S\+H\+O\+U\+LD N\+OT be given unless you\textquotesingle{}re sure you want to explicitly use a given event loop instance.
+
+
+\begin{DoxyParams}[1]{Parameters}
+array | Loop\+Interface | null & {\em \$context} & \\
+\hline
+null | Loop\+Interface | array & {\em \$loop} & \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Socket_1_1Connector_ad61c8968cb8fe76f1f59ad094b5e60b1}\label{classReact_1_1Socket_1_1Connector_ad61c8968cb8fe76f1f59ad094b5e60b1}} 
+\index{React\+::\+Socket\+::\+Connector@{React\+::\+Socket\+::\+Connector}!connect@{connect}}
+\index{connect@{connect}!React\+::\+Socket\+::\+Connector@{React\+::\+Socket\+::\+Connector}}
+\subsubsection{\texorpdfstring{connect()}{connect()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Connector\+::connect (\begin{DoxyParamCaption}\item[{}]{\$uri }\end{DoxyParamCaption})}
+
+Creates a streaming connection to the given remote address
+
+If returns a Promise which either fulfills with a stream implementing {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface}} on success or rejects with an {\ttfamily Exception} if the connection is not successful.
+
+
+\begin{DoxyCode}
+$connector->connect(\textcolor{stringliteral}{'google.com:443'})->then(
+    \textcolor{keyword}{function} (\hyperlink{namespaceReact}{React}\(\backslash\)Socket\(\backslash\)ConnectionInterface $connection) \{
+        \textcolor{comment}{// connection successfully established}
+    \},
+    \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $error) \{
+        \textcolor{comment}{// failed to connect due to $error}
+    \}
+);
+\end{DoxyCode}
+
+
+The returned Promise M\+U\+ST be implemented in such a way that it can be cancelled when it is still pending. Cancelling a pending promise M\+U\+ST reject its value with an Exception. It S\+H\+O\+U\+LD clean up any underlying resources and references as applicable.
+
+
+\begin{DoxyCode}
+$promise = $connector->connect($uri);
+
+$promise->cancel();
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$uri} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+$<$\+Connection\+Interface$>$ Resolves with a {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface}} on success or rejects with an {\ttfamily Exception} on error. 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface} 
+\end{DoxySeeAlso}
+
+
+Implements \hyperlink{interfaceReact_1_1Socket_1_1ConnectorInterface_a30c9dc9d2d70a27c0d5069ba89a04826}{React\textbackslash{}\+Socket\textbackslash{}\+Connector\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Socket_1_1Connector_a106fd3683263e4503f1fa787fb94712c}\label{classReact_1_1Socket_1_1Connector_a106fd3683263e4503f1fa787fb94712c}} 
+\index{React\+::\+Socket\+::\+Connector@{React\+::\+Socket\+::\+Connector}!uri@{uri}}
+\index{uri@{uri}!React\+::\+Socket\+::\+Connector@{React\+::\+Socket\+::\+Connector}}
+\subsubsection{\texorpdfstring{uri()}{uri()}}
+{\footnotesize\ttfamily static React\textbackslash{}\+Socket\textbackslash{}\+Connector\+::uri (\begin{DoxyParamCaption}\item[{array}]{\$parts,  }\item[{}]{\$host,  }\item[{}]{\$ip }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+\mbox{[}internal\mbox{]} Builds on U\+RI from the given U\+RI parts and ip address with original hostname as query
+
+
+\begin{DoxyParams}[1]{Parameters}
+array & {\em \$parts} & \\
+\hline
+string & {\em \$host} & \\
+\hline
+string & {\em \$ip} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+string 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/socket/src/Connector.\+php\end{DoxyCompactItemize}

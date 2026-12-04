@@ -1,0 +1,202 @@
+\hypertarget{classReact_1_1Promise_1_1Promise}{}\section{React\textbackslash{}Promise\textbackslash{}Promise Class Reference}
+\label{classReact_1_1Promise_1_1Promise}\index{React\textbackslash{}\+Promise\textbackslash{}\+Promise@{React\textbackslash{}\+Promise\textbackslash{}\+Promise}}
+
+
+Inheritance diagram for React\textbackslash{}Promise\textbackslash{}Promise\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=253pt]{classReact_1_1Promise_1_1Promise__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Promise\textbackslash{}Promise\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=253pt]{classReact_1_1Promise_1_1Promise__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classReact_1_1Promise_1_1Promise_afd57e440a3729b334a3136b98cb3a476}{\+\_\+\+\_\+construct} (callable \$resolver, ?callable \$canceller=null)
+\item 
+\hyperlink{classReact_1_1Promise_1_1Promise_a81533f17e53dd4bbb1a978f043fda0de}{then} (?callable \$on\+Fulfilled=null, ?callable \$on\+Rejected=null)
+\item 
+\hyperlink{classReact_1_1Promise_1_1Promise_abad8e3b1d4ec8cb9c539c87142fde5ff}{finally} (callable \$on\+Fulfilled\+Or\+Rejected)
+\item 
+\hyperlink{classReact_1_1Promise_1_1Promise_a5aee935925310af291e8eceea8ebf85f}{cancel} ()
+\item 
+\hyperlink{classReact_1_1Promise_1_1Promise_ae913348b73632570347b97bf9d2b066e}{otherwise} (callable \$on\+Rejected)
+\item 
+\hyperlink{classReact_1_1Promise_1_1Promise_a482deddf76cfb71d2f5726072650d759}{always} (callable \$on\+Fulfilled\+Or\+Rejected)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+T -\/implements Promise\+Interface$<$\+T$>$ 
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classReact_1_1Promise_1_1Promise_afd57e440a3729b334a3136b98cb3a476}\label{classReact_1_1Promise_1_1Promise_afd57e440a3729b334a3136b98cb3a476}} 
+\index{React\+::\+Promise\+::\+Promise@{React\+::\+Promise\+::\+Promise}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!React\+::\+Promise\+::\+Promise@{React\+::\+Promise\+::\+Promise}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Promise\textbackslash{}\+Promise\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{callable}]{\$resolver,  }\item[{?callable}]{\$canceller = {\ttfamily null} }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}{Parameters}
+{\em callable(callable(\+T)\+:void,callable(} & \\
+\hline
+\end{DoxyParams}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Promise_1_1Promise_a482deddf76cfb71d2f5726072650d759}\label{classReact_1_1Promise_1_1Promise_a482deddf76cfb71d2f5726072650d759}} 
+\index{React\+::\+Promise\+::\+Promise@{React\+::\+Promise\+::\+Promise}!always@{always}}
+\index{always@{always}!React\+::\+Promise\+::\+Promise@{React\+::\+Promise\+::\+Promise}}
+\subsubsection{\texorpdfstring{always()}{always()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Promise\textbackslash{}\+Promise\+::always (\begin{DoxyParamCaption}\item[{callable}]{\$on\+Fulfilled\+Or\+Rejected }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Deprecated}
+\item[\hyperlink{deprecated__deprecated000012}{Deprecated}]3.\+0.\+0 Use {\ttfamily \hyperlink{classReact_1_1Promise_1_1Promise_abad8e3b1d4ec8cb9c539c87142fde5ff}{finally()}} instead \end{DoxyRefDesc}
+\begin{DoxySeeAlso}{See also}
+self\+::finally() 
+\end{DoxySeeAlso}
+
+
+Implements \hyperlink{interfaceReact_1_1Promise_1_1PromiseInterface_a3db88cbf3b34f4ee1fef04f735d5d1b7}{React\textbackslash{}\+Promise\textbackslash{}\+Promise\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Promise_1_1Promise_a5aee935925310af291e8eceea8ebf85f}\label{classReact_1_1Promise_1_1Promise_a5aee935925310af291e8eceea8ebf85f}} 
+\index{React\+::\+Promise\+::\+Promise@{React\+::\+Promise\+::\+Promise}!cancel@{cancel}}
+\index{cancel@{cancel}!React\+::\+Promise\+::\+Promise@{React\+::\+Promise\+::\+Promise}}
+\subsubsection{\texorpdfstring{cancel()}{cancel()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Promise\textbackslash{}\+Promise\+::cancel (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+The {\ttfamily \hyperlink{classReact_1_1Promise_1_1Promise_a5aee935925310af291e8eceea8ebf85f}{cancel()}} method notifies the creator of the promise that there is no further interest in the results of the operation.
+
+Once a promise is settled (either fulfilled or rejected), calling {\ttfamily \hyperlink{classReact_1_1Promise_1_1Promise_a5aee935925310af291e8eceea8ebf85f}{cancel()}} on a promise has no effect.
+
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Promise_1_1PromiseInterface_a92856751edf536b3372e3ab31e1a1364}{React\textbackslash{}\+Promise\textbackslash{}\+Promise\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Promise_1_1Promise_abad8e3b1d4ec8cb9c539c87142fde5ff}\label{classReact_1_1Promise_1_1Promise_abad8e3b1d4ec8cb9c539c87142fde5ff}} 
+\index{React\+::\+Promise\+::\+Promise@{React\+::\+Promise\+::\+Promise}!finally@{finally}}
+\index{finally@{finally}!React\+::\+Promise\+::\+Promise@{React\+::\+Promise\+::\+Promise}}
+\subsubsection{\texorpdfstring{finally()}{finally()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Promise\textbackslash{}\+Promise\+::finally (\begin{DoxyParamCaption}\item[{callable}]{\$on\+Fulfilled\+Or\+Rejected }\end{DoxyParamCaption})}
+
+Allows you to execute \char`\"{}cleanup\char`\"{} type tasks in a promise chain.
+
+It arranges for {\ttfamily \$on\+Fulfilled\+Or\+Rejected} to be called, with no arguments, when the promise is either fulfilled or rejected.
+
+
+\begin{DoxyItemize}
+\item If {\ttfamily \$promise} fulfills, and {\ttfamily \$on\+Fulfilled\+Or\+Rejected} returns successfully, {\ttfamily \$new\+Promise} will fulfill with the same value as {\ttfamily \$promise}.
+\item If {\ttfamily \$promise} fulfills, and {\ttfamily \$on\+Fulfilled\+Or\+Rejected} throws or returns a rejected promise, {\ttfamily \$new\+Promise} will reject with the thrown exception or rejected promise\textquotesingle{}s reason.
+\item If {\ttfamily \$promise} rejects, and {\ttfamily \$on\+Fulfilled\+Or\+Rejected} returns successfully, {\ttfamily \$new\+Promise} will reject with the same reason as {\ttfamily \$promise}.
+\item If {\ttfamily \$promise} rejects, and {\ttfamily \$on\+Fulfilled\+Or\+Rejected} throws or returns a rejected promise, {\ttfamily \$new\+Promise} will reject with the thrown exception or rejected promise\textquotesingle{}s reason.
+\end{DoxyItemize}
+
+{\ttfamily \hyperlink{classReact_1_1Promise_1_1Promise_abad8e3b1d4ec8cb9c539c87142fde5ff}{finally()}} behaves similarly to the synchronous finally statement. When combined with {\ttfamily \hyperlink{interfaceReact_1_1Promise_1_1PromiseInterface_a699283fda95ce50a400ff4c182a11093}{catch()}}, {\ttfamily \hyperlink{classReact_1_1Promise_1_1Promise_abad8e3b1d4ec8cb9c539c87142fde5ff}{finally()}} allows you to write code that is similar to the familiar synchronous catch/finally pair.
+
+Consider the following synchronous code\+:
+
+
+\begin{DoxyCode}
+\textcolor{keywordflow}{try} \{
+    \textcolor{keywordflow}{return} doSomething();
+\} \textcolor{keywordflow}{catch}(\(\backslash\)\hyperlink{namespaceException}{Exception} $e) \{
+    \textcolor{keywordflow}{return} handleError($e);
+\} \textcolor{keywordflow}{finally} \{
+    cleanup();
+\}
+\end{DoxyCode}
+
+
+Similar asynchronous code (with {\ttfamily do\+Something()} that returns a promise) can be written\+:
+
+
+\begin{DoxyCode}
+\textcolor{keywordflow}{return} doSomething()
+    ->catch(\textcolor{stringliteral}{'handleError'})
+    ->finally(\textcolor{stringliteral}{'cleanup'});
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}{Parameters}
+{\em callable()} & (void$\vert$\+Promise\+Interface$<$void$>$) \$on\+Fulfilled\+Or\+Rejected \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Promise\+Interface$<$\+T$>$ 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Promise_1_1PromiseInterface_aa4d55b5194dccb7c3de3600ba7d34f28}{React\textbackslash{}\+Promise\textbackslash{}\+Promise\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Promise_1_1Promise_ae913348b73632570347b97bf9d2b066e}\label{classReact_1_1Promise_1_1Promise_ae913348b73632570347b97bf9d2b066e}} 
+\index{React\+::\+Promise\+::\+Promise@{React\+::\+Promise\+::\+Promise}!otherwise@{otherwise}}
+\index{otherwise@{otherwise}!React\+::\+Promise\+::\+Promise@{React\+::\+Promise\+::\+Promise}}
+\subsubsection{\texorpdfstring{otherwise()}{otherwise()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Promise\textbackslash{}\+Promise\+::otherwise (\begin{DoxyParamCaption}\item[{callable}]{\$on\+Rejected }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Deprecated}
+\item[\hyperlink{deprecated__deprecated000011}{Deprecated}]3.\+0.\+0 Use {\ttfamily \hyperlink{interfaceReact_1_1Promise_1_1PromiseInterface_a699283fda95ce50a400ff4c182a11093}{catch()}} instead \end{DoxyRefDesc}
+\begin{DoxySeeAlso}{See also}
+self\+::catch() 
+\end{DoxySeeAlso}
+
+
+Implements \hyperlink{interfaceReact_1_1Promise_1_1PromiseInterface_a29cfcec40b8593446dac406b951f0855}{React\textbackslash{}\+Promise\textbackslash{}\+Promise\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Promise_1_1Promise_a81533f17e53dd4bbb1a978f043fda0de}\label{classReact_1_1Promise_1_1Promise_a81533f17e53dd4bbb1a978f043fda0de}} 
+\index{React\+::\+Promise\+::\+Promise@{React\+::\+Promise\+::\+Promise}!then@{then}}
+\index{then@{then}!React\+::\+Promise\+::\+Promise@{React\+::\+Promise\+::\+Promise}}
+\subsubsection{\texorpdfstring{then()}{then()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Promise\textbackslash{}\+Promise\+::then (\begin{DoxyParamCaption}\item[{?callable}]{\$on\+Fulfilled = {\ttfamily null},  }\item[{?callable}]{\$on\+Rejected = {\ttfamily null} }\end{DoxyParamCaption})}
+
+Transforms a promise\textquotesingle{}s value by applying a function to the promise\textquotesingle{}s fulfillment or rejection value. Returns a new promise for the transformed result.
+
+The {\ttfamily \hyperlink{classReact_1_1Promise_1_1Promise_a81533f17e53dd4bbb1a978f043fda0de}{then()}} method registers new fulfilled and rejection handlers with a promise (all parameters are optional)\+:
+
+
+\begin{DoxyItemize}
+\item {\ttfamily \$on\+Fulfilled} will be invoked once the promise is fulfilled and passed the result as the first argument.
+\item {\ttfamily \$on\+Rejected} will be invoked once the promise is rejected and passed the reason as the first argument.
+\end{DoxyItemize}
+
+It returns a new promise that will fulfill with the return value of either {\ttfamily \$on\+Fulfilled} or {\ttfamily \$on\+Rejected}, whichever is called, or will reject with the thrown exception if either throws.
+
+A promise makes the following guarantees about handlers registered in the same call to {\ttfamily \hyperlink{classReact_1_1Promise_1_1Promise_a81533f17e53dd4bbb1a978f043fda0de}{then()}}\+:
+
+
+\begin{DoxyEnumerate}
+\item Only one of {\ttfamily \$on\+Fulfilled} or {\ttfamily \$on\+Rejected} will be called, never both.
+\item {\ttfamily \$on\+Fulfilled} and {\ttfamily \$on\+Rejected} will never be called more than once.
+\end{DoxyEnumerate}
+
+T\+Fulfilled  T\+Rejected 
+\begin{DoxyParams}{Parameters}
+{\em ?(callable((T} & is void ? null \+: T))\+: (Promise\+Interface$<$\+T\+Fulfilled$>$$\vert$\+T\+Fulfilled)) \$on\+Fulfilled \\
+\hline
+{\em ?(callable(} & \\
+\hline
+\end{DoxyParams}
+
+
+Implements \hyperlink{interfaceReact_1_1Promise_1_1PromiseInterface_a48c7b2819e9e0bc44cd5a804e4493c59}{React\textbackslash{}\+Promise\textbackslash{}\+Promise\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/promise/src/Promise.\+php\end{DoxyCompactItemize}

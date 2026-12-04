@@ -1,0 +1,124 @@
+\hypertarget{classSymfony_1_1Component_1_1Yaml_1_1Inline}{}\section{Symfony\textbackslash{}Component\textbackslash{}Yaml\textbackslash{}Inline Class Reference}
+\label{classSymfony_1_1Component_1_1Yaml_1_1Inline}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+Yaml\textbackslash{}\+Inline@{Symfony\textbackslash{}\+Component\textbackslash{}\+Yaml\textbackslash{}\+Inline}}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Yaml_1_1Inline_a026742e77b687b79bd93cb29d905aee7}\label{classSymfony_1_1Component_1_1Yaml_1_1Inline_a026742e77b687b79bd93cb29d905aee7}} 
+static {\bfseries initialize} (int \$flags, ?int \$parsed\+Line\+Number=null, ?string \$parsed\+Filename=null)
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Yaml_1_1Inline_a0851dd8a0bfc5198f7d45b1e1199df89}{parse} (?string \$value=null, int \$flags=0, array \&\$references=\mbox{[}$\,$\mbox{]})
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Yaml_1_1Inline_aaed1d63881644ee3cc1295176d00ee7e}{dump} (\$value, int \$flags=0)
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Yaml_1_1Inline_a1ccd9d9aa13651625401cfb766bfe4a3}{is\+Hash} (\$value)
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Yaml_1_1Inline_af55e01d91f62655973650a4b3766637b}{parse\+Scalar} (string \$scalar, int \$flags=0, ?array \$delimiters=null, int \&\$i=0, bool \$evaluate=true, array \&\$references=\mbox{[}$\,$\mbox{]}, ?bool \&\$is\+Quoted=null)
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Yaml_1_1Inline_a92d0adbc93fc0f8d674a972a1aad27f2}\label{classSymfony_1_1Component_1_1Yaml_1_1Inline_a92d0adbc93fc0f8d674a972a1aad27f2}} 
+static {\bfseries evaluate\+Binary\+Scalar} (string \$scalar)
+\end{DoxyCompactItemize}
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Yaml_1_1Inline_aae5ffaaa70d1f6a86946048228c3a2fa}\label{classSymfony_1_1Component_1_1Yaml_1_1Inline_aae5ffaaa70d1f6a86946048228c3a2fa}} 
+const {\bfseries R\+E\+G\+E\+X\+\_\+\+Q\+U\+O\+T\+E\+D\+\_\+\+S\+T\+R\+I\+NG} = \textquotesingle{}(?\+:\char`\"{}(\mbox{[}$^\wedge$\char`\"{}\textbackslash{}\textbackslash{}\textbackslash{}\textbackslash{}\mbox{]}$\ast$+(?\+:\textbackslash{}\textbackslash{}\textbackslash{}\textbackslash{}.\mbox{[}$^\wedge$\char`\"{}\textbackslash{}\textbackslash{}\textbackslash{}\textbackslash{}\mbox{]}$\ast$+)$\ast$+)\char`\"{}$\vert$\textbackslash{}\textquotesingle{}(\mbox{[}$^\wedge$\textbackslash{}\textquotesingle{}\mbox{]}$\ast$+(?\+:\textbackslash{}\textquotesingle{}\textbackslash{}\textquotesingle{}\mbox{[}$^\wedge$\textbackslash{}\textquotesingle{}\mbox{]}$\ast$+)$\ast$+)\textbackslash{}\textquotesingle{})\textquotesingle{}
+\end{DoxyCompactItemize}
+\subsection*{Static Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Yaml_1_1Inline_a8c638e40b932d3c8bf07b7e7a31366f2}\label{classSymfony_1_1Component_1_1Yaml_1_1Inline_a8c638e40b932d3c8bf07b7e7a31366f2}} 
+static {\bfseries \$parsed\+Line\+Number} = -\/1
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Yaml_1_1Inline_a37b196fe2febd0205b7913382b6dd389}\label{classSymfony_1_1Component_1_1Yaml_1_1Inline_a37b196fe2febd0205b7913382b6dd389}} 
+static {\bfseries \$parsed\+Filename}
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+\hyperlink{classSymfony_1_1Component_1_1Yaml_1_1Inline}{Inline} implements a Y\+A\+ML parser/dumper for the Y\+A\+ML inline syntax.
+
+\begin{DoxyAuthor}{Author}
+Fabien Potencier \href{mailto:fabien@symfony.com}{\tt fabien@symfony.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Yaml_1_1Inline_aaed1d63881644ee3cc1295176d00ee7e}\label{classSymfony_1_1Component_1_1Yaml_1_1Inline_aaed1d63881644ee3cc1295176d00ee7e}} 
+\index{Symfony\+::\+Component\+::\+Yaml\+::\+Inline@{Symfony\+::\+Component\+::\+Yaml\+::\+Inline}!dump@{dump}}
+\index{dump@{dump}!Symfony\+::\+Component\+::\+Yaml\+::\+Inline@{Symfony\+::\+Component\+::\+Yaml\+::\+Inline}}
+\subsubsection{\texorpdfstring{dump()}{dump()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Yaml\textbackslash{}\+Inline\+::dump (\begin{DoxyParamCaption}\item[{}]{\$value,  }\item[{int}]{\$flags = {\ttfamily 0} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Dumps a given P\+HP variable to a Y\+A\+ML string.
+
+
+\begin{DoxyParams}[1]{Parameters}
+mixed & {\em \$value} & The P\+HP variable to convert \\
+\hline
+int & {\em \$flags} & A bit field of Yaml\+::\+D\+U\+M\+P\+\_\+$\ast$ constants to customize the dumped Y\+A\+ML string\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Dump\+Exception} & When trying to dump P\+HP resource \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Yaml_1_1Inline_a1ccd9d9aa13651625401cfb766bfe4a3}\label{classSymfony_1_1Component_1_1Yaml_1_1Inline_a1ccd9d9aa13651625401cfb766bfe4a3}} 
+\index{Symfony\+::\+Component\+::\+Yaml\+::\+Inline@{Symfony\+::\+Component\+::\+Yaml\+::\+Inline}!is\+Hash@{is\+Hash}}
+\index{is\+Hash@{is\+Hash}!Symfony\+::\+Component\+::\+Yaml\+::\+Inline@{Symfony\+::\+Component\+::\+Yaml\+::\+Inline}}
+\subsubsection{\texorpdfstring{is\+Hash()}{isHash()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Yaml\textbackslash{}\+Inline\+::is\+Hash (\begin{DoxyParamCaption}\item[{}]{\$value }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Check if given array is hash or just normal indexed array.
+
+
+\begin{DoxyParams}[1]{Parameters}
+array | \textbackslash{}\+Array\+Object | \textbackslash{}std\+Class & {\em \$value} & The P\+HP array or array-\/like object to check \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Yaml_1_1Inline_a0851dd8a0bfc5198f7d45b1e1199df89}\label{classSymfony_1_1Component_1_1Yaml_1_1Inline_a0851dd8a0bfc5198f7d45b1e1199df89}} 
+\index{Symfony\+::\+Component\+::\+Yaml\+::\+Inline@{Symfony\+::\+Component\+::\+Yaml\+::\+Inline}!parse@{parse}}
+\index{parse@{parse}!Symfony\+::\+Component\+::\+Yaml\+::\+Inline@{Symfony\+::\+Component\+::\+Yaml\+::\+Inline}}
+\subsubsection{\texorpdfstring{parse()}{parse()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Yaml\textbackslash{}\+Inline\+::parse (\begin{DoxyParamCaption}\item[{?string}]{\$value = {\ttfamily null},  }\item[{int}]{\$flags = {\ttfamily 0},  }\item[{array \&}]{\$references = {\ttfamily \mbox{[}\mbox{]}} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Converts a Y\+A\+ML string to a P\+HP value.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | null & {\em \$value} & A Y\+A\+ML string \\
+\hline
+int & {\em \$flags} & A bit field of Yaml\+::\+P\+A\+R\+S\+E\+\_\+$\ast$ constants to customize the Y\+A\+ML parser behavior \\
+\hline
+array & {\em \$references} & Mapping of variable names to values\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+mixed
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Parse\+Exception} & \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Yaml_1_1Inline_af55e01d91f62655973650a4b3766637b}\label{classSymfony_1_1Component_1_1Yaml_1_1Inline_af55e01d91f62655973650a4b3766637b}} 
+\index{Symfony\+::\+Component\+::\+Yaml\+::\+Inline@{Symfony\+::\+Component\+::\+Yaml\+::\+Inline}!parse\+Scalar@{parse\+Scalar}}
+\index{parse\+Scalar@{parse\+Scalar}!Symfony\+::\+Component\+::\+Yaml\+::\+Inline@{Symfony\+::\+Component\+::\+Yaml\+::\+Inline}}
+\subsubsection{\texorpdfstring{parse\+Scalar()}{parseScalar()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Yaml\textbackslash{}\+Inline\+::parse\+Scalar (\begin{DoxyParamCaption}\item[{string}]{\$scalar,  }\item[{int}]{\$flags = {\ttfamily 0},  }\item[{?array}]{\$delimiters = {\ttfamily null},  }\item[{int \&}]{\$i = {\ttfamily 0},  }\item[{bool}]{\$evaluate = {\ttfamily true},  }\item[{array \&}]{\$references = {\ttfamily \mbox{[}\mbox{]}},  }\item[{?bool \&}]{\$is\+Quoted = {\ttfamily null} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Parses a Y\+A\+ML scalar.
+
+\begin{DoxyReturn}{Returns}
+mixed
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Parse\+Exception} & When malformed inline Y\+A\+ML string is parsed \\
+\hline
+\end{DoxyExceptions}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/symfony/yaml/Inline.\+php\end{DoxyCompactItemize}

@@ -1,0 +1,21 @@
+<div class="lwc-card">
+    <div class="lwc-card-header"><i class="fa fa-download"></i> Import Cloud Instances</div>
+    <div class="lwc-card-body">
+        <div class="lwc-alert lwc-alert-info">{{import_info}}</div>
+        <div class="lwc-alert lwc-alert-warning">
+            <strong>Note:</strong> This will import all existing Leaseweb Public Cloud instances from the selected region into WHMCS as server records.
+            Instances already present in WHMCS (matched by Instance ID) will be skipped.
+        </div>
+        <div style="margin-bottom:16px;">
+            <label style="font-size:13px;font-weight:600;color:#374151;display:block;margin-bottom:6px;">Region to import from:</label>
+            <select id="import-region" class="lwc-input" style="max-width:280px;">
+                {{region_options}}
+            </select>
+        </div>
+        <div>
+            <button type="button" class="lwc-btn lwc-btn-success" id="servers-import">
+                <i class="fa fa-cloud-download"></i> {{import_button}}
+            </button>
+        </div>
+    </div>
+</div>

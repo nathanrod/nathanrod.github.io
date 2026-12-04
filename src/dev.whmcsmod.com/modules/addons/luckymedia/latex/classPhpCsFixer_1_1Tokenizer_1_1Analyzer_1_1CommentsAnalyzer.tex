@@ -1,0 +1,61 @@
+\hypertarget{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1CommentsAnalyzer}{}\section{Php\+Cs\+Fixer\textbackslash{}Tokenizer\textbackslash{}Analyzer\textbackslash{}Comments\+Analyzer Class Reference}
+\label{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1CommentsAnalyzer}\index{Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Analyzer\textbackslash{}\+Comments\+Analyzer@{Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Analyzer\textbackslash{}\+Comments\+Analyzer}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1CommentsAnalyzer_ac9a8dc5646c748b3fa01e7e1b12e2fb8}\label{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1CommentsAnalyzer_ac9a8dc5646c748b3fa01e7e1b12e2fb8}} 
+{\bfseries is\+Header\+Comment} (\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens, int \$index)
+\item 
+\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1CommentsAnalyzer_aa08cce40634445415cd8657129a73653}{is\+Before\+Structural\+Element} (\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens, int \$index)
+\item 
+\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1CommentsAnalyzer_a8f3d6f7ffa126288149f18c630ac1746}{is\+Before\+Return} (\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens, int \$index)
+\item 
+\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1CommentsAnalyzer_a9070cb908a0c21167adc653d25c4c344}{get\+Comment\+Block\+Indices} (\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens, int \$index)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+\begin{DoxyAuthor}{Author}
+Kuba Werłos \href{mailto:werlos@gmail.com}{\tt werlos@gmail.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1CommentsAnalyzer_a9070cb908a0c21167adc653d25c4c344}\label{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1CommentsAnalyzer_a9070cb908a0c21167adc653d25c4c344}} 
+\index{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Analyzer\+::\+Comments\+Analyzer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Analyzer\+::\+Comments\+Analyzer}!get\+Comment\+Block\+Indices@{get\+Comment\+Block\+Indices}}
+\index{get\+Comment\+Block\+Indices@{get\+Comment\+Block\+Indices}!Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Analyzer\+::\+Comments\+Analyzer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Analyzer\+::\+Comments\+Analyzer}}
+\subsubsection{\texorpdfstring{get\+Comment\+Block\+Indices()}{getCommentBlockIndices()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Analyzer\textbackslash{}\+Comments\+Analyzer\+::get\+Comment\+Block\+Indices (\begin{DoxyParamCaption}\item[{\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens}}]{\$tokens,  }\item[{int}]{\$index }\end{DoxyParamCaption})}
+
+Return array of indices that are part of a comment started at given index.
+
+
+\begin{DoxyParams}[1]{Parameters}
+int & {\em \$index} & T\+\_\+\+C\+O\+M\+M\+E\+NT index\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+non-\/empty-\/list$<$int$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1CommentsAnalyzer_a8f3d6f7ffa126288149f18c630ac1746}\label{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1CommentsAnalyzer_a8f3d6f7ffa126288149f18c630ac1746}} 
+\index{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Analyzer\+::\+Comments\+Analyzer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Analyzer\+::\+Comments\+Analyzer}!is\+Before\+Return@{is\+Before\+Return}}
+\index{is\+Before\+Return@{is\+Before\+Return}!Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Analyzer\+::\+Comments\+Analyzer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Analyzer\+::\+Comments\+Analyzer}}
+\subsubsection{\texorpdfstring{is\+Before\+Return()}{isBeforeReturn()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Analyzer\textbackslash{}\+Comments\+Analyzer\+::is\+Before\+Return (\begin{DoxyParamCaption}\item[{\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens}}]{\$tokens,  }\item[{int}]{\$index }\end{DoxyParamCaption})}
+
+Check if comment at given index precedes return statement. \mbox{\Hypertarget{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1CommentsAnalyzer_aa08cce40634445415cd8657129a73653}\label{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1CommentsAnalyzer_aa08cce40634445415cd8657129a73653}} 
+\index{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Analyzer\+::\+Comments\+Analyzer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Analyzer\+::\+Comments\+Analyzer}!is\+Before\+Structural\+Element@{is\+Before\+Structural\+Element}}
+\index{is\+Before\+Structural\+Element@{is\+Before\+Structural\+Element}!Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Analyzer\+::\+Comments\+Analyzer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Analyzer\+::\+Comments\+Analyzer}}
+\subsubsection{\texorpdfstring{is\+Before\+Structural\+Element()}{isBeforeStructuralElement()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Analyzer\textbackslash{}\+Comments\+Analyzer\+::is\+Before\+Structural\+Element (\begin{DoxyParamCaption}\item[{\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens}}]{\$tokens,  }\item[{int}]{\$index }\end{DoxyParamCaption})}
+
+Check if comment at given index precedes structural element.
+
+\begin{DoxySeeAlso}{See also}
+\href{https://github.com/php-fig/fig-standards/blob/master/proposed/phpdoc.md#3-definitions}{\tt https\+://github.\+com/php-\/fig/fig-\/standards/blob/master/proposed/phpdoc.\+md\#3-\/definitions} 
+\end{DoxySeeAlso}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/friendsofphp/php-\/cs-\/fixer/src/\+Tokenizer/\+Analyzer/Comments\+Analyzer.\+php\end{DoxyCompactItemize}

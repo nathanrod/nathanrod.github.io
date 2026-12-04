@@ -1,0 +1,66 @@
+\hypertarget{classPhpCsFixer_1_1Runner_1_1Parallel_1_1Process}{}\section{Php\+Cs\+Fixer\textbackslash{}Runner\textbackslash{}Parallel\textbackslash{}Process Class Reference}
+\label{classPhpCsFixer_1_1Runner_1_1Parallel_1_1Process}\index{Php\+Cs\+Fixer\textbackslash{}\+Runner\textbackslash{}\+Parallel\textbackslash{}\+Process@{Php\+Cs\+Fixer\textbackslash{}\+Runner\textbackslash{}\+Parallel\textbackslash{}\+Process}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1Runner_1_1Parallel_1_1Process_a7488c06fdbbe660582f48ccbba90b79b}\label{classPhpCsFixer_1_1Runner_1_1Parallel_1_1Process_a7488c06fdbbe660582f48ccbba90b79b}} 
+{\bfseries \+\_\+\+\_\+construct} (string \$command, \hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface}{Loop\+Interface} \$loop, int \$timeout\+Seconds)
+\item 
+\hyperlink{classPhpCsFixer_1_1Runner_1_1Parallel_1_1Process_a6380df947bc4d588c62fb2f0339a86d6}{start} (callable \$on\+Data, callable \$on\+Error, callable \$on\+Exit)
+\item 
+\hyperlink{classPhpCsFixer_1_1Runner_1_1Parallel_1_1Process_aa312a1463a006a93606b73beb2a9619d}{request} (array \$data)
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1Runner_1_1Parallel_1_1Process_a8874e36ee2d041b9fdb37ff481f1622b}\label{classPhpCsFixer_1_1Runner_1_1Parallel_1_1Process_a8874e36ee2d041b9fdb37ff481f1622b}} 
+{\bfseries quit} ()
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1Runner_1_1Parallel_1_1Process_a641949bda17e473e0034218455254a8d}\label{classPhpCsFixer_1_1Runner_1_1Parallel_1_1Process_a641949bda17e473e0034218455254a8d}} 
+{\bfseries bind\+Connection} (\hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface}{Readable\+Stream\+Interface} \$out, \hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface}{Writable\+Stream\+Interface} \$in)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Represents single process that is handled within parallel run. Inspired by\+:
+\begin{DoxyItemize}
+\item \href{https://github.com/phpstan/phpstan-src/blob/9ce425bca5337039fb52c0acf96a20a2b8ace490/src/Parallel/Process.php}{\tt https\+://github.\+com/phpstan/phpstan-\/src/blob/9ce425bca5337039fb52c0acf96a20a2b8ace490/src/\+Parallel/\+Process.\+php}
+\item \href{https://github.com/phpstan/phpstan-src/blob/1477e752b4b5893f323b6d2c43591e68b3d85003/src/Process/ProcessHelper.php}{\tt https\+://github.\+com/phpstan/phpstan-\/src/blob/1477e752b4b5893f323b6d2c43591e68b3d85003/src/\+Process/\+Process\+Helper.\+php}.
+\end{DoxyItemize}
+
+\begin{DoxyAuthor}{Author}
+Greg Korba \href{mailto:greg@codito.dev}{\tt greg@codito.\+dev} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Runner_1_1Parallel_1_1Process_aa312a1463a006a93606b73beb2a9619d}\label{classPhpCsFixer_1_1Runner_1_1Parallel_1_1Process_aa312a1463a006a93606b73beb2a9619d}} 
+\index{Php\+Cs\+Fixer\+::\+Runner\+::\+Parallel\+::\+Process@{Php\+Cs\+Fixer\+::\+Runner\+::\+Parallel\+::\+Process}!request@{request}}
+\index{request@{request}!Php\+Cs\+Fixer\+::\+Runner\+::\+Parallel\+::\+Process@{Php\+Cs\+Fixer\+::\+Runner\+::\+Parallel\+::\+Process}}
+\subsubsection{\texorpdfstring{request()}{request()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Runner\textbackslash{}\+Parallel\textbackslash{}\+Process\+::request (\begin{DoxyParamCaption}\item[{array}]{\$data }\end{DoxyParamCaption})}
+
+Handles requests from parallelisation operator to its worker (spawned process).
+
+
+\begin{DoxyParams}{Parameters}
+{\em array$<$array-\/key,mixed$>$} & \$data \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Runner_1_1Parallel_1_1Process_a6380df947bc4d588c62fb2f0339a86d6}\label{classPhpCsFixer_1_1Runner_1_1Parallel_1_1Process_a6380df947bc4d588c62fb2f0339a86d6}} 
+\index{Php\+Cs\+Fixer\+::\+Runner\+::\+Parallel\+::\+Process@{Php\+Cs\+Fixer\+::\+Runner\+::\+Parallel\+::\+Process}!start@{start}}
+\index{start@{start}!Php\+Cs\+Fixer\+::\+Runner\+::\+Parallel\+::\+Process@{Php\+Cs\+Fixer\+::\+Runner\+::\+Parallel\+::\+Process}}
+\subsubsection{\texorpdfstring{start()}{start()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Runner\textbackslash{}\+Parallel\textbackslash{}\+Process\+::start (\begin{DoxyParamCaption}\item[{callable}]{\$on\+Data,  }\item[{callable}]{\$on\+Error,  }\item[{callable}]{\$on\+Exit }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+ & {\em callable(array$<$array-\/key,mixed$>$} & \$json)\+: void \$on\+Data callback to be called when data is received from the parallelisation operator \\
+\hline
+\textbackslash{}\+Throwable & {\em callable(,\$exception,)} & void \$on\+Error callback to be called when an exception occurs \\
+\hline
+ & {\em callable(?int} & \$exit\+Code, string \$output)\+: void \$on\+Exit callback to be called when the process exits \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/friendsofphp/php-\/cs-\/fixer/src/\+Runner/\+Parallel/Process.\+php\end{DoxyCompactItemize}

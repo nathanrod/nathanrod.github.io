@@ -1,0 +1,103 @@
+\hypertarget{classPhpCsFixer_1_1Linter_1_1ProcessLinter}{}\section{Php\+Cs\+Fixer\textbackslash{}Linter\textbackslash{}Process\+Linter Class Reference}
+\label{classPhpCsFixer_1_1Linter_1_1ProcessLinter}\index{Php\+Cs\+Fixer\textbackslash{}\+Linter\textbackslash{}\+Process\+Linter@{Php\+Cs\+Fixer\textbackslash{}\+Linter\textbackslash{}\+Process\+Linter}}
+
+
+Inheritance diagram for Php\+Cs\+Fixer\textbackslash{}Linter\textbackslash{}Process\+Linter\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=221pt]{classPhpCsFixer_1_1Linter_1_1ProcessLinter__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Php\+Cs\+Fixer\textbackslash{}Linter\textbackslash{}Process\+Linter\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=221pt]{classPhpCsFixer_1_1Linter_1_1ProcessLinter__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classPhpCsFixer_1_1Linter_1_1ProcessLinter_a0f45c4b9182e0f463e8dbb8076177d3b}{\+\_\+\+\_\+construct} (?string \$executable=null)
+\item 
+\hyperlink{classPhpCsFixer_1_1Linter_1_1ProcessLinter_a06b2ffffefa5f07c60b428a73e299c5b}{\+\_\+\+\_\+sleep} ()
+\item 
+\hyperlink{classPhpCsFixer_1_1Linter_1_1ProcessLinter_a8200256a517ebf9f9f79a0eccb876367}{\+\_\+\+\_\+wakeup} ()
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1Linter_1_1ProcessLinter_af83ab66f4d15dce0f878d07bc69576b4}\label{classPhpCsFixer_1_1Linter_1_1ProcessLinter_af83ab66f4d15dce0f878d07bc69576b4}} 
+{\bfseries is\+Async} ()
+\item 
+\hyperlink{classPhpCsFixer_1_1Linter_1_1ProcessLinter_ab03078abcbd7d03fae16813ae495a9f5}{lint\+File} (string \$path)
+\item 
+\hyperlink{classPhpCsFixer_1_1Linter_1_1ProcessLinter_abc7100cdaaffef6efc577048016c2ce2}{lint\+Source} (string \$source)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Handle P\+HP code linting using separated process of {\ttfamily php -\/l \+\_\+file\+\_\+}.
+
+\begin{DoxyAuthor}{Author}
+Dariusz Rumiński \href{mailto:dariusz.ruminski@gmail.com}{\tt dariusz.\+ruminski@gmail.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Linter_1_1ProcessLinter_a0f45c4b9182e0f463e8dbb8076177d3b}\label{classPhpCsFixer_1_1Linter_1_1ProcessLinter_a0f45c4b9182e0f463e8dbb8076177d3b}} 
+\index{Php\+Cs\+Fixer\+::\+Linter\+::\+Process\+Linter@{Php\+Cs\+Fixer\+::\+Linter\+::\+Process\+Linter}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!Php\+Cs\+Fixer\+::\+Linter\+::\+Process\+Linter@{Php\+Cs\+Fixer\+::\+Linter\+::\+Process\+Linter}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Linter\textbackslash{}\+Process\+Linter\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{?string}]{\$executable = {\ttfamily null} }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+null | string & {\em \$executable} & P\+HP executable, null for autodetection \\
+\hline
+\end{DoxyParams}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Linter_1_1ProcessLinter_a06b2ffffefa5f07c60b428a73e299c5b}\label{classPhpCsFixer_1_1Linter_1_1ProcessLinter_a06b2ffffefa5f07c60b428a73e299c5b}} 
+\index{Php\+Cs\+Fixer\+::\+Linter\+::\+Process\+Linter@{Php\+Cs\+Fixer\+::\+Linter\+::\+Process\+Linter}!\+\_\+\+\_\+sleep@{\+\_\+\+\_\+sleep}}
+\index{\+\_\+\+\_\+sleep@{\+\_\+\+\_\+sleep}!Php\+Cs\+Fixer\+::\+Linter\+::\+Process\+Linter@{Php\+Cs\+Fixer\+::\+Linter\+::\+Process\+Linter}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+sleep()}{\_\_sleep()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Linter\textbackslash{}\+Process\+Linter\+::\+\_\+\+\_\+sleep (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+This class is not intended to be serialized, and cannot be deserialized (see \+\_\+\+\_\+wakeup method). \mbox{\Hypertarget{classPhpCsFixer_1_1Linter_1_1ProcessLinter_a8200256a517ebf9f9f79a0eccb876367}\label{classPhpCsFixer_1_1Linter_1_1ProcessLinter_a8200256a517ebf9f9f79a0eccb876367}} 
+\index{Php\+Cs\+Fixer\+::\+Linter\+::\+Process\+Linter@{Php\+Cs\+Fixer\+::\+Linter\+::\+Process\+Linter}!\+\_\+\+\_\+wakeup@{\+\_\+\+\_\+wakeup}}
+\index{\+\_\+\+\_\+wakeup@{\+\_\+\+\_\+wakeup}!Php\+Cs\+Fixer\+::\+Linter\+::\+Process\+Linter@{Php\+Cs\+Fixer\+::\+Linter\+::\+Process\+Linter}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+wakeup()}{\_\_wakeup()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Linter\textbackslash{}\+Process\+Linter\+::\+\_\+\+\_\+wakeup (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Disable the deserialization of the class to prevent attacker executing code by leveraging the \+\_\+\+\_\+destruct method.
+
+\begin{DoxySeeAlso}{See also}
+\href{https://owasp.org/www-community/vulnerabilities/PHP_Object_Injection}{\tt https\+://owasp.\+org/www-\/community/vulnerabilities/\+P\+H\+P\+\_\+\+Object\+\_\+\+Injection} 
+\end{DoxySeeAlso}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Linter_1_1ProcessLinter_ab03078abcbd7d03fae16813ae495a9f5}\label{classPhpCsFixer_1_1Linter_1_1ProcessLinter_ab03078abcbd7d03fae16813ae495a9f5}} 
+\index{Php\+Cs\+Fixer\+::\+Linter\+::\+Process\+Linter@{Php\+Cs\+Fixer\+::\+Linter\+::\+Process\+Linter}!lint\+File@{lint\+File}}
+\index{lint\+File@{lint\+File}!Php\+Cs\+Fixer\+::\+Linter\+::\+Process\+Linter@{Php\+Cs\+Fixer\+::\+Linter\+::\+Process\+Linter}}
+\subsubsection{\texorpdfstring{lint\+File()}{lintFile()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Linter\textbackslash{}\+Process\+Linter\+::lint\+File (\begin{DoxyParamCaption}\item[{string}]{\$path }\end{DoxyParamCaption})}
+
+Lint P\+HP file. 
+
+Implements \hyperlink{interfacePhpCsFixer_1_1Linter_1_1LinterInterface_ab9ab6787fd1cb4151e1aa1d3e7b3c26a}{Php\+Cs\+Fixer\textbackslash{}\+Linter\textbackslash{}\+Linter\+Interface}.
+
+\mbox{\Hypertarget{classPhpCsFixer_1_1Linter_1_1ProcessLinter_abc7100cdaaffef6efc577048016c2ce2}\label{classPhpCsFixer_1_1Linter_1_1ProcessLinter_abc7100cdaaffef6efc577048016c2ce2}} 
+\index{Php\+Cs\+Fixer\+::\+Linter\+::\+Process\+Linter@{Php\+Cs\+Fixer\+::\+Linter\+::\+Process\+Linter}!lint\+Source@{lint\+Source}}
+\index{lint\+Source@{lint\+Source}!Php\+Cs\+Fixer\+::\+Linter\+::\+Process\+Linter@{Php\+Cs\+Fixer\+::\+Linter\+::\+Process\+Linter}}
+\subsubsection{\texorpdfstring{lint\+Source()}{lintSource()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Linter\textbackslash{}\+Process\+Linter\+::lint\+Source (\begin{DoxyParamCaption}\item[{string}]{\$source }\end{DoxyParamCaption})}
+
+Lint P\+HP code. 
+
+Implements \hyperlink{interfacePhpCsFixer_1_1Linter_1_1LinterInterface_a7158e8e821d1dea20cfc5eafc1d5c698}{Php\+Cs\+Fixer\textbackslash{}\+Linter\textbackslash{}\+Linter\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/friendsofphp/php-\/cs-\/fixer/src/\+Linter/Process\+Linter.\+php\end{DoxyCompactItemize}

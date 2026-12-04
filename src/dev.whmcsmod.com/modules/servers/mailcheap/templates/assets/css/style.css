@@ -1,0 +1,104 @@
+.dual-list .list-group {
+    margin-top: 8px;
+}
+.list-left li, .list-right li {
+    cursor: pointer;
+}
+.list-arrows {
+    padding-top: 20px;
+                                                                                                                                                                                                                                            }
+.list-arrows button {
+     margin-bottom: 20px;
+}
+
+.dataTables_wrapper .dataTables_length{
+    font-size:14px;
+    font-color:black;
+}
+
+.dataTables_wrapper .dataTables_info{
+    color:black;
+}
+
+.dataTables_wrapper .dataTables_filter label .form-control{
+    background: none;
+    border: 1px solid #fff;
+    height: 34px;
+    padding: 6px 12px !important;
+    font-size: 14px;
+    line-height: 1.42857143;
+    color: #555;
+    background-color: #fff;
+    background-image: none;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    -webkit-box-shadow: inset 0 1px 1px rgba(0,0,0,.075);
+    box-shadow: inset 0 1px 1px rgba(0,0,0,.075);
+    -webkit-transition: border-color ease-in-out .15s,-webkit-box-shadow ease-in-out .15s;
+    -o-transition: border-color ease-in-out .15s,box-shadow ease-in-out .15s;
+    transition: border-color ease-in-out .15s,box-shadow ease-in-out .15s;
+    width: 82% !important; 
+}
+
+.pagination>li>a, .pagination>li>span {
+    position: relative;
+    float: left;
+    padding: 6px 12px !important;
+    margin-left: -1px !important;
+    line-height: 1.42857143 !important;
+    color: #337ab7 !important;
+    text-decoration: none !important;
+    background-color: #fff !important;
+    border: 1px solid #ddd !important;
+}
+
+.pagination>.active>a, .pagination>.active>a:focus, .pagination>.active>a:hover, .pagination>.active>span, .pagination>.active>span:focus, .pagination>.active>span:hover {
+    z-index: 3 !important;
+    color: #fff !important;
+    cursor: default !important;
+    background-color: #337ab7 !important;
+    border-color: #337ab7 !important;
+}
+
+.dataTables_wrapper .dataTables_paginate {
+     float: right !important; 
+     padding: 0px 0px 0 !important;  
+}
+
+.pagination{
+    font-size:14px;
+}
+
+.dataTables_wrapper .dataTables_length label .form-control {
+    display: inline-block;
+    padding: 2px;
+    height: 25px;
+    width: 75px !important;
+    border: 1px solid #ccc !important;
+}
+
+div.dataTables_wrapper div.dataTables_length label {
+    font-weight: normal !important;
+    color:black;
+}
+
+.dropdown-menu {
+    min-width: 100px !important;
+}
+
+
+table.dataTable > tbody > tr.child ul .dropdown-menu{
+  display: none !important;
+}
+
+div.dataTables_wrapper .dataTables_length label {
+    padding: 20px 0px 0 0px !important;
+}
+
+.pagination>.disabled>a, .pagination>.disabled>a:focus, .pagination>.disabled>a:hover, .pagination>.disabled>span, .pagination>.disabled>span:focus, .pagination>.disabled>span:hover {
+    color: #777 !important;
+    cursor: not-allowed !important;
+    background-color: #fff !important;
+    border-color: #ddd !important;
+}
+

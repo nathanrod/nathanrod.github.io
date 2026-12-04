@@ -1,0 +1,281 @@
+\hypertarget{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output}{}\section{Symfony\textbackslash{}Component\textbackslash{}Console\textbackslash{}Output\textbackslash{}Output Class Reference}
+\label{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output@{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output}}
+
+
+Inheritance diagram for Symfony\textbackslash{}Component\textbackslash{}Console\textbackslash{}Output\textbackslash{}Output\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Symfony\textbackslash{}Component\textbackslash{}Console\textbackslash{}Output\textbackslash{}Output\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=300pt]{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_a96ac5328f175a9015f1f548f08741311}{\+\_\+\+\_\+construct} (?int \$verbosity=self\+::\+V\+E\+R\+B\+O\+S\+I\+T\+Y\+\_\+\+N\+O\+R\+M\+AL, bool \$decorated=false, ?\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterInterface}{Output\+Formatter\+Interface} \$formatter=null)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_a44a8e506bda9f19de5a8d5ce1c0dbbc7}{set\+Formatter} (\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterInterface}{Output\+Formatter\+Interface} \$formatter)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_a2c551e25d259984342d851601f3b7e56}{get\+Formatter} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_af58f64e6ca2083cd3ad0470ced872159}{set\+Decorated} (bool \$decorated)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_adf11a98e56565799fa513dfc5a21c23c}{is\+Decorated} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_a20f7b1b2dfba78d7a96227bd59279c85}{set\+Verbosity} (int \$level)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_ad12e158e31113420de990344f43a1dd4}{get\+Verbosity} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_ab82247fea70a986bda8c545cf1f9729f}{is\+Quiet} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_aa8ffbd009d494cafca2f33208d97801e}{is\+Verbose} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_ac2da4d119146237bab95662247251799}{is\+Very\+Verbose} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_a3e80ad87e9a83df3f953d0d4791c63d3}{is\+Debug} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_a3eaa46d04987bcb80f53271365965d9a}{writeln} (\$messages, int \$options=self\+::\+O\+U\+T\+P\+U\+T\+\_\+\+N\+O\+R\+M\+AL)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_a6fd0729368ddb9fa9366eb262c418f8a}{write} (\$messages, bool \$newline=false, int \$options=self\+::\+O\+U\+T\+P\+U\+T\+\_\+\+N\+O\+R\+M\+AL)
+\end{DoxyCompactItemize}
+\subsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_a1001a7f383848b8d389a0f63213ed6fe}{do\+Write} (string \$message, bool \$newline)
+\end{DoxyCompactItemize}
+\subsection*{Additional Inherited Members}
+
+
+\subsection{Detailed Description}
+Base class for output classes.
+
+There are five levels of verbosity\+:
+
+
+\begin{DoxyItemize}
+\item normal\+: no option passed (normal output)
+\item verbose\+: -\/v (more output)
+\item very verbose\+: -\/vv (highly extended output)
+\item debug\+: -\/vvv (all debug output)
+\item quiet\+: -\/q (no output)
+\end{DoxyItemize}
+
+\begin{DoxyAuthor}{Author}
+Fabien Potencier \href{mailto:fabien@symfony.com}{\tt fabien@symfony.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_a96ac5328f175a9015f1f548f08741311}\label{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_a96ac5328f175a9015f1f548f08741311}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{?int}]{\$verbosity = {\ttfamily self\+:\+:VERBOSITY\+\_\+NORMAL},  }\item[{bool}]{\$decorated = {\ttfamily false},  }\item[{?\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterInterface}{Output\+Formatter\+Interface}}]{\$formatter = {\ttfamily null} }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+int | null & {\em \$verbosity} & The verbosity level (one of the V\+E\+R\+B\+O\+S\+I\+TY constants in \hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface}{Output\+Interface}) \\
+\hline
+bool & {\em \$decorated} & Whether to decorate messages \\
+\hline
+Output\+Formatter\+Interface | null & {\em \$formatter} & \hyperlink{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output}{Output} formatter instance (null to use default Output\+Formatter) \\
+\hline
+\end{DoxyParams}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_a1001a7f383848b8d389a0f63213ed6fe}\label{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_a1001a7f383848b8d389a0f63213ed6fe}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}!do\+Write@{do\+Write}}
+\index{do\+Write@{do\+Write}!Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}}
+\subsubsection{\texorpdfstring{do\+Write()}{doWrite()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+::do\+Write (\begin{DoxyParamCaption}\item[{string}]{\$message,  }\item[{bool}]{\$newline }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [abstract]}, {\ttfamily [protected]}}
+
+Writes a message to the output. \mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_a2c551e25d259984342d851601f3b7e56}\label{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_a2c551e25d259984342d851601f3b7e56}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}!get\+Formatter@{get\+Formatter}}
+\index{get\+Formatter@{get\+Formatter}!Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}}
+\subsubsection{\texorpdfstring{get\+Formatter()}{getFormatter()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+::get\+Formatter (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\{Returns current output formatter instance.
+
+\begin{DoxyReturn}{Returns}
+Output\+Formatter\+Interface
+\end{DoxyReturn}
+\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface_a3ef6cd37e3bc60e69fbc24cdaf5df83e}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+Interface}.
+
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_ad12e158e31113420de990344f43a1dd4}\label{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_ad12e158e31113420de990344f43a1dd4}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}!get\+Verbosity@{get\+Verbosity}}
+\index{get\+Verbosity@{get\+Verbosity}!Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}}
+\subsubsection{\texorpdfstring{get\+Verbosity()}{getVerbosity()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+::get\+Verbosity (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\{Gets the current verbosity of the output.
+
+\begin{DoxyReturn}{Returns}
+int
+\end{DoxyReturn}
+\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface_a3b53f133fd9e002ca47a59c5300a014e}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+Interface}.
+
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_a3e80ad87e9a83df3f953d0d4791c63d3}\label{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_a3e80ad87e9a83df3f953d0d4791c63d3}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}!is\+Debug@{is\+Debug}}
+\index{is\+Debug@{is\+Debug}!Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}}
+\subsubsection{\texorpdfstring{is\+Debug()}{isDebug()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+::is\+Debug (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\{Returns whether verbosity is debug (-\/vvv).
+
+\begin{DoxyReturn}{Returns}
+bool
+\end{DoxyReturn}
+\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface_a48b176690fd415c5c74165c4636551fa}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+Interface}.
+
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_adf11a98e56565799fa513dfc5a21c23c}\label{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_adf11a98e56565799fa513dfc5a21c23c}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}!is\+Decorated@{is\+Decorated}}
+\index{is\+Decorated@{is\+Decorated}!Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}}
+\subsubsection{\texorpdfstring{is\+Decorated()}{isDecorated()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+::is\+Decorated (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\{Gets the decorated flag.
+
+\begin{DoxyReturn}{Returns}
+bool
+\end{DoxyReturn}
+\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface_a5ece2d22f638bb8e3b60a53988714a0f}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+Interface}.
+
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_ab82247fea70a986bda8c545cf1f9729f}\label{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_ab82247fea70a986bda8c545cf1f9729f}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}!is\+Quiet@{is\+Quiet}}
+\index{is\+Quiet@{is\+Quiet}!Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}}
+\subsubsection{\texorpdfstring{is\+Quiet()}{isQuiet()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+::is\+Quiet (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\{Returns whether verbosity is quiet (-\/q).
+
+\begin{DoxyReturn}{Returns}
+bool
+\end{DoxyReturn}
+\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface_ac1a13f93b1630617d7578e92f67f5675}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+Interface}.
+
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_aa8ffbd009d494cafca2f33208d97801e}\label{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_aa8ffbd009d494cafca2f33208d97801e}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}!is\+Verbose@{is\+Verbose}}
+\index{is\+Verbose@{is\+Verbose}!Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}}
+\subsubsection{\texorpdfstring{is\+Verbose()}{isVerbose()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+::is\+Verbose (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\{Returns whether verbosity is verbose (-\/v).
+
+\begin{DoxyReturn}{Returns}
+bool
+\end{DoxyReturn}
+\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface_ae8ad6ef09d426a0ded1a47926881512a}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+Interface}.
+
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_ac2da4d119146237bab95662247251799}\label{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_ac2da4d119146237bab95662247251799}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}!is\+Very\+Verbose@{is\+Very\+Verbose}}
+\index{is\+Very\+Verbose@{is\+Very\+Verbose}!Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}}
+\subsubsection{\texorpdfstring{is\+Very\+Verbose()}{isVeryVerbose()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+::is\+Very\+Verbose (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\{Returns whether verbosity is very verbose (-\/vv).
+
+\begin{DoxyReturn}{Returns}
+bool
+\end{DoxyReturn}
+\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface_ac70d52d69e2d5ef68f67bf4e50552284}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+Interface}.
+
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_af58f64e6ca2083cd3ad0470ced872159}\label{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_af58f64e6ca2083cd3ad0470ced872159}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}!set\+Decorated@{set\+Decorated}}
+\index{set\+Decorated@{set\+Decorated}!Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}}
+\subsubsection{\texorpdfstring{set\+Decorated()}{setDecorated()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+::set\+Decorated (\begin{DoxyParamCaption}\item[{bool}]{\$decorated }\end{DoxyParamCaption})}
+
+\{Sets the decorated flag.\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface_aa763a85c030b11ff8ba144110e999155}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+Interface}.
+
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_a44a8e506bda9f19de5a8d5ce1c0dbbc7}\label{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_a44a8e506bda9f19de5a8d5ce1c0dbbc7}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}!set\+Formatter@{set\+Formatter}}
+\index{set\+Formatter@{set\+Formatter}!Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}}
+\subsubsection{\texorpdfstring{set\+Formatter()}{setFormatter()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+::set\+Formatter (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Formatter_1_1OutputFormatterInterface}{Output\+Formatter\+Interface}}]{\$formatter }\end{DoxyParamCaption})}
+
+\{\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+Interface}.
+
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_a20f7b1b2dfba78d7a96227bd59279c85}\label{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_a20f7b1b2dfba78d7a96227bd59279c85}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}!set\+Verbosity@{set\+Verbosity}}
+\index{set\+Verbosity@{set\+Verbosity}!Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}}
+\subsubsection{\texorpdfstring{set\+Verbosity()}{setVerbosity()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+::set\+Verbosity (\begin{DoxyParamCaption}\item[{int}]{\$level }\end{DoxyParamCaption})}
+
+\{Sets the verbosity of the output.\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface_a193e73a619cbec89007f397376094685}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+Interface}.
+
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_a6fd0729368ddb9fa9366eb262c418f8a}\label{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_a6fd0729368ddb9fa9366eb262c418f8a}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}!write@{write}}
+\index{write@{write}!Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}}
+\subsubsection{\texorpdfstring{write()}{write()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+::write (\begin{DoxyParamCaption}\item[{}]{\$messages,  }\item[{bool}]{\$newline = {\ttfamily false},  }\item[{int}]{\$options = {\ttfamily self\+:\+:OUTPUT\+\_\+NORMAL} }\end{DoxyParamCaption})}
+
+\{Writes a message to the output.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | iterable & {\em \$messages} & The message as an iterable of strings or a single string \\
+\hline
+bool & {\em \$newline} & Whether to add a newline \\
+\hline
+int & {\em \$options} & A bitmask of options (one of the O\+U\+T\+P\+UT or V\+E\+R\+B\+O\+S\+I\+TY constants), 0 is considered the same as self\+::\+O\+U\+T\+P\+U\+T\+\_\+\+N\+O\+R\+M\+AL $\vert$ self\+::\+V\+E\+R\+B\+O\+S\+I\+T\+Y\+\_\+\+N\+O\+R\+M\+AL\\
+\hline
+\end{DoxyParams}
+\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface_a3a19033a7b731f6b99becb8f2810facb}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+Interface}.
+
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_a3eaa46d04987bcb80f53271365965d9a}\label{classSymfony_1_1Component_1_1Console_1_1Output_1_1Output_a3eaa46d04987bcb80f53271365965d9a}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}!writeln@{writeln}}
+\index{writeln@{writeln}!Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output@{Symfony\+::\+Component\+::\+Console\+::\+Output\+::\+Output}}
+\subsubsection{\texorpdfstring{writeln()}{writeln()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+::writeln (\begin{DoxyParamCaption}\item[{}]{\$messages,  }\item[{int}]{\$options = {\ttfamily self\+:\+:OUTPUT\+\_\+NORMAL} }\end{DoxyParamCaption})}
+
+\{Writes a message to the output and adds a newline at the end.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | iterable & {\em \$messages} & The message as an iterable of strings or a single string \\
+\hline
+int & {\em \$options} & A bitmask of options (one of the O\+U\+T\+P\+UT or V\+E\+R\+B\+O\+S\+I\+TY constants), 0 is considered the same as self\+::\+O\+U\+T\+P\+U\+T\+\_\+\+N\+O\+R\+M\+AL $\vert$ self\+::\+V\+E\+R\+B\+O\+S\+I\+T\+Y\+\_\+\+N\+O\+R\+M\+AL\\
+\hline
+\end{DoxyParams}
+\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface_a883704d1c9d19fde93a3c3045b7c6380}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Output\textbackslash{}\+Output\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/console/\+Output/Output.\+php\end{DoxyCompactItemize}

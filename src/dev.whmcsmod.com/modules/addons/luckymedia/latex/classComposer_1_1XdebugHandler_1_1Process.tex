@@ -1,0 +1,74 @@
+\hypertarget{classComposer_1_1XdebugHandler_1_1Process}{}\section{Composer\textbackslash{}Xdebug\+Handler\textbackslash{}Process Class Reference}
+\label{classComposer_1_1XdebugHandler_1_1Process}\index{Composer\textbackslash{}\+Xdebug\+Handler\textbackslash{}\+Process@{Composer\textbackslash{}\+Xdebug\+Handler\textbackslash{}\+Process}}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{classComposer_1_1XdebugHandler_1_1Process_a370d436111e3e4b317b4c318b5222704}{escape} (string \$arg, bool \$meta=true, bool \$module=false)
+\item 
+static \hyperlink{classComposer_1_1XdebugHandler_1_1Process_a4d258f768db9acc0b9a4a3767e04a7f9}{escape\+Shell\+Command} (array \$args)
+\item 
+static \hyperlink{classComposer_1_1XdebugHandler_1_1Process_a44817cf4aab44e21a4ec71462aae8e49}{set\+Env} (string \$name, ?string \$value=null)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+\hyperlink{classComposer_1_1XdebugHandler_1_1Process}{Process} utility functions
+
+\begin{DoxyAuthor}{Author}
+John Stevenson \href{mailto:john-stevenson@blueyonder.co.uk}{\tt john-\/stevenson@blueyonder.\+co.\+uk} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classComposer_1_1XdebugHandler_1_1Process_a370d436111e3e4b317b4c318b5222704}\label{classComposer_1_1XdebugHandler_1_1Process_a370d436111e3e4b317b4c318b5222704}} 
+\index{Composer\+::\+Xdebug\+Handler\+::\+Process@{Composer\+::\+Xdebug\+Handler\+::\+Process}!escape@{escape}}
+\index{escape@{escape}!Composer\+::\+Xdebug\+Handler\+::\+Process@{Composer\+::\+Xdebug\+Handler\+::\+Process}}
+\subsubsection{\texorpdfstring{escape()}{escape()}}
+{\footnotesize\ttfamily static Composer\textbackslash{}\+Xdebug\+Handler\textbackslash{}\+Process\+::escape (\begin{DoxyParamCaption}\item[{string}]{\$arg,  }\item[{bool}]{\$meta = {\ttfamily true},  }\item[{bool}]{\$module = {\ttfamily false} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Escapes a string to be used as a shell argument.
+
+From \href{https://github.com/johnstevenson/winbox-args}{\tt https\+://github.\+com/johnstevenson/winbox-\/args} M\+IT Licensed (c) John Stevenson \href{mailto:john-stevenson@blueyonder.co.uk}{\tt john-\/stevenson@blueyonder.\+co.\+uk}
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$arg} & The argument to be escaped \\
+\hline
+bool & {\em \$meta} & Additionally escape cmd.\+exe meta characters \\
+\hline
+bool & {\em \$module} & The argument is the module to invoke \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classComposer_1_1XdebugHandler_1_1Process_a4d258f768db9acc0b9a4a3767e04a7f9}\label{classComposer_1_1XdebugHandler_1_1Process_a4d258f768db9acc0b9a4a3767e04a7f9}} 
+\index{Composer\+::\+Xdebug\+Handler\+::\+Process@{Composer\+::\+Xdebug\+Handler\+::\+Process}!escape\+Shell\+Command@{escape\+Shell\+Command}}
+\index{escape\+Shell\+Command@{escape\+Shell\+Command}!Composer\+::\+Xdebug\+Handler\+::\+Process@{Composer\+::\+Xdebug\+Handler\+::\+Process}}
+\subsubsection{\texorpdfstring{escape\+Shell\+Command()}{escapeShellCommand()}}
+{\footnotesize\ttfamily static Composer\textbackslash{}\+Xdebug\+Handler\textbackslash{}\+Process\+::escape\+Shell\+Command (\begin{DoxyParamCaption}\item[{array}]{\$args }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Escapes an array of arguments that make up a shell command
+
+
+\begin{DoxyParams}{Parameters}
+{\em string\mbox{[}$\,$\mbox{]}} & \$args Argument list, with the module name first \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classComposer_1_1XdebugHandler_1_1Process_a44817cf4aab44e21a4ec71462aae8e49}\label{classComposer_1_1XdebugHandler_1_1Process_a44817cf4aab44e21a4ec71462aae8e49}} 
+\index{Composer\+::\+Xdebug\+Handler\+::\+Process@{Composer\+::\+Xdebug\+Handler\+::\+Process}!set\+Env@{set\+Env}}
+\index{set\+Env@{set\+Env}!Composer\+::\+Xdebug\+Handler\+::\+Process@{Composer\+::\+Xdebug\+Handler\+::\+Process}}
+\subsubsection{\texorpdfstring{set\+Env()}{setEnv()}}
+{\footnotesize\ttfamily static Composer\textbackslash{}\+Xdebug\+Handler\textbackslash{}\+Process\+::set\+Env (\begin{DoxyParamCaption}\item[{string}]{\$name,  }\item[{?string}]{\$value = {\ttfamily null} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Makes putenv environment changes available in \$\+\_\+\+S\+E\+R\+V\+ER and \$\+\_\+\+E\+NV
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$name} & \\
+\hline
+ & {\em ?string} & \$value A null value unsets the variable \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/composer/xdebug-\/handler/src/Process.\+php\end{DoxyCompactItemize}

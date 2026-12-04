@@ -1,0 +1,126 @@
+\hypertarget{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes}{}\section{Symfony\textbackslash{}Component\textbackslash{}Process\textbackslash{}Pipes\textbackslash{}Unix\+Pipes Class Reference}
+\label{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Unix\+Pipes@{Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Unix\+Pipes}}
+
+
+Inheritance diagram for Symfony\textbackslash{}Component\textbackslash{}Process\textbackslash{}Pipes\textbackslash{}Unix\+Pipes\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Symfony\textbackslash{}Component\textbackslash{}Process\textbackslash{}Pipes\textbackslash{}Unix\+Pipes\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=240pt]{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_a5bd94cca01bdb98a3cc22e123351aff5}\label{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_a5bd94cca01bdb98a3cc22e123351aff5}} 
+{\bfseries \+\_\+\+\_\+construct} (?bool \$tty\+Mode, bool \$pty\+Mode, \$input, bool \$\hyperlink{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_a87d6c0ccf81aad7a9bcf9d244fc4c60a}{have\+Read\+Support})
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_aea0ee944ac67ddbcc3ad85167277d161}\label{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_aea0ee944ac67ddbcc3ad85167277d161}} 
+{\bfseries \+\_\+\+\_\+sleep} ()
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_ac6fdd99d7d05f369c0aaae044dda86b0}\label{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_ac6fdd99d7d05f369c0aaae044dda86b0}} 
+{\bfseries \+\_\+\+\_\+wakeup} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_a8f57228f3381f5bd79587902b43367fa}{get\+Descriptors} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_a296c3d2b8be31d5bea6793e362a06cf0}{get\+Files} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_ae1ad5c6df3757a854b1c03a6d14b20c9}{read\+And\+Write} (bool \$blocking, bool \$\hyperlink{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1AbstractPipes_a81f876e8255040fba2a79a7507e7c7fb}{close}=false)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_a87d6c0ccf81aad7a9bcf9d244fc4c60a}{have\+Read\+Support} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_ae000032bf7e4de2bfba1fd87263d334e}{are\+Open} ()
+\end{DoxyCompactItemize}
+\subsection*{Additional Inherited Members}
+
+
+\subsection{Detailed Description}
+\hyperlink{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes}{Unix\+Pipes} implementation uses unix pipes as handles.
+
+\begin{DoxyAuthor}{Author}
+Romain Neutron \href{mailto:imprec@gmail.com}{\tt imprec@gmail.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_ae000032bf7e4de2bfba1fd87263d334e}\label{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_ae000032bf7e4de2bfba1fd87263d334e}} 
+\index{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Unix\+Pipes@{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Unix\+Pipes}!are\+Open@{are\+Open}}
+\index{are\+Open@{are\+Open}!Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Unix\+Pipes@{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Unix\+Pipes}}
+\subsubsection{\texorpdfstring{are\+Open()}{areOpen()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Unix\+Pipes\+::are\+Open (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\{Returns if the current state has open file handles or pipes.\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_ae3a1d926fdd2dbb85115e80bbdaba30f}{Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Pipes\+Interface}.
+
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_a8f57228f3381f5bd79587902b43367fa}\label{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_a8f57228f3381f5bd79587902b43367fa}} 
+\index{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Unix\+Pipes@{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Unix\+Pipes}!get\+Descriptors@{get\+Descriptors}}
+\index{get\+Descriptors@{get\+Descriptors}!Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Unix\+Pipes@{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Unix\+Pipes}}
+\subsubsection{\texorpdfstring{get\+Descriptors()}{getDescriptors()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Unix\+Pipes\+::get\+Descriptors (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\{Returns an array of descriptors for the use of proc\+\_\+open.\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_a45bae38842252e8036a77cbed37ed422}{Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Pipes\+Interface}.
+
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_a296c3d2b8be31d5bea6793e362a06cf0}\label{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_a296c3d2b8be31d5bea6793e362a06cf0}} 
+\index{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Unix\+Pipes@{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Unix\+Pipes}!get\+Files@{get\+Files}}
+\index{get\+Files@{get\+Files}!Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Unix\+Pipes@{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Unix\+Pipes}}
+\subsubsection{\texorpdfstring{get\+Files()}{getFiles()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Unix\+Pipes\+::get\+Files (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\{Returns an array of filenames indexed by their related stream in case these pipes use temporary files.
+
+\begin{DoxyReturn}{Returns}
+string\mbox{[}\mbox{]}
+\end{DoxyReturn}
+\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_a701b6276f86dd49dc80db794e176966a}{Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Pipes\+Interface}.
+
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_a87d6c0ccf81aad7a9bcf9d244fc4c60a}\label{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_a87d6c0ccf81aad7a9bcf9d244fc4c60a}} 
+\index{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Unix\+Pipes@{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Unix\+Pipes}!have\+Read\+Support@{have\+Read\+Support}}
+\index{have\+Read\+Support@{have\+Read\+Support}!Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Unix\+Pipes@{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Unix\+Pipes}}
+\subsubsection{\texorpdfstring{have\+Read\+Support()}{haveReadSupport()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Unix\+Pipes\+::have\+Read\+Support (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\{Returns if pipes are able to read output.\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_ad021f8ac4c2ae1530cc93e82d9e8727f}{Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Pipes\+Interface}.
+
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_ae1ad5c6df3757a854b1c03a6d14b20c9}\label{classSymfony_1_1Component_1_1Process_1_1Pipes_1_1UnixPipes_ae1ad5c6df3757a854b1c03a6d14b20c9}} 
+\index{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Unix\+Pipes@{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Unix\+Pipes}!read\+And\+Write@{read\+And\+Write}}
+\index{read\+And\+Write@{read\+And\+Write}!Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Unix\+Pipes@{Symfony\+::\+Component\+::\+Process\+::\+Pipes\+::\+Unix\+Pipes}}
+\subsubsection{\texorpdfstring{read\+And\+Write()}{readAndWrite()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Unix\+Pipes\+::read\+And\+Write (\begin{DoxyParamCaption}\item[{bool}]{\$blocking,  }\item[{bool}]{\$close = {\ttfamily false} }\end{DoxyParamCaption})}
+
+\{Reads data in file handles and pipes.
+
+
+\begin{DoxyParams}[1]{Parameters}
+bool & {\em \$blocking} & Whether to use blocking calls or not \\
+\hline
+bool & {\em \$close} & Whether to close pipes if they\textquotesingle{}ve reached E\+OF\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+string\mbox{[}\mbox{]} An array of read data indexed by their fd
+\end{DoxyReturn}
+\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1Process_1_1Pipes_1_1PipesInterface_a9a3beaf0bca96f219608c17582dcd47d}{Symfony\textbackslash{}\+Component\textbackslash{}\+Process\textbackslash{}\+Pipes\textbackslash{}\+Pipes\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/process/\+Pipes/Unix\+Pipes.\+php\end{DoxyCompactItemize}

@@ -1,0 +1,806 @@
+\hypertarget{classReact_1_1Http_1_1Browser}{}\section{React\textbackslash{}Http\textbackslash{}Browser Class Reference}
+\label{classReact_1_1Http_1_1Browser}\index{React\textbackslash{}\+Http\textbackslash{}\+Browser@{React\textbackslash{}\+Http\textbackslash{}\+Browser}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classReact_1_1Http_1_1Browser_aeec744eb88acf93db8f5b8be622d68ef}{\+\_\+\+\_\+construct} (\$connector=null, \$loop=null)
+\item 
+\hyperlink{classReact_1_1Http_1_1Browser_ad86b7c1fa5de8dcea36c78d30f1ee03e}{get} (\$url, array \$headers=array())
+\item 
+\hyperlink{classReact_1_1Http_1_1Browser_aa6d924940ba48d66b90f084815fb547b}{post} (\$url, array \$headers=array(), \$body=\textquotesingle{}\textquotesingle{})
+\item 
+\hyperlink{classReact_1_1Http_1_1Browser_a40091468211ef80dfc86eb566c6027f0}{head} (\$url, array \$headers=array())
+\item 
+\hyperlink{classReact_1_1Http_1_1Browser_ac0dc9aaac36114553620b626b6216d79}{patch} (\$url, array \$headers=array(), \$body=\textquotesingle{}\textquotesingle{})
+\item 
+\hyperlink{classReact_1_1Http_1_1Browser_a864ceae3e4286608204e8edb732d65d0}{put} (\$url, array \$headers=array(), \$body=\textquotesingle{}\textquotesingle{})
+\item 
+\hyperlink{classReact_1_1Http_1_1Browser_a74995e6afa272006a39cea509d99b588}{delete} (\$url, array \$headers=array(), \$body=\textquotesingle{}\textquotesingle{})
+\item 
+\hyperlink{classReact_1_1Http_1_1Browser_a57bd46f3f86df3862358f5acbfdb5f16}{request} (\$method, \$url, array \$headers=array(), \$body=\textquotesingle{}\textquotesingle{})
+\item 
+\hyperlink{classReact_1_1Http_1_1Browser_adf4fc8fc50bbb7b8062233e61989c701}{request\+Streaming} (\$method, \$url, \$headers=array(), \$body=\textquotesingle{}\textquotesingle{})
+\item 
+\hyperlink{classReact_1_1Http_1_1Browser_a647a902920fe8db47e271d6536ce2607}{with\+Timeout} (\$timeout)
+\item 
+\hyperlink{classReact_1_1Http_1_1Browser_abe77431c55d81dfada8b3d3a22f0807c}{with\+Follow\+Redirects} (\$follow\+Redirects)
+\item 
+\hyperlink{classReact_1_1Http_1_1Browser_afcc4d382a5123b9335e75a2911c0be05}{with\+Reject\+Error\+Response} (\$obey\+Success\+Code)
+\item 
+\hyperlink{classReact_1_1Http_1_1Browser_a6fad1be499dac86648b4a50f18ff9802}{with\+Base} (\$base\+Url)
+\item 
+\hyperlink{classReact_1_1Http_1_1Browser_a80d99794de3dd5ff512da0b6682cef21}{with\+Protocol\+Version} (\$protocol\+Version)
+\item 
+\hyperlink{classReact_1_1Http_1_1Browser_aebed843f757a259ee985b5585efab05b}{with\+Response\+Buffer} (\$maximum\+Size)
+\item 
+\hyperlink{classReact_1_1Http_1_1Browser_afd2594ac8ab0509bfab6a48b5b855141}{with\+Header} (\$header, \$value)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+This class is final and shouldn\textquotesingle{}t be extended as it is likely to be marked final in a future release. 
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Browser_aeec744eb88acf93db8f5b8be622d68ef}\label{classReact_1_1Http_1_1Browser_aeec744eb88acf93db8f5b8be622d68ef}} 
+\index{React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Browser\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{}]{\$connector = {\ttfamily null},  }\item[{}]{\$loop = {\ttfamily null} }\end{DoxyParamCaption})}
+
+The {\ttfamily \hyperlink{classReact_1_1Http_1_1Browser}{Browser}} is responsible for sending H\+T\+TP requests to your H\+T\+TP server and keeps track of pending incoming H\+T\+TP responses.
+
+
+\begin{DoxyCode}
+$browser = \textcolor{keyword}{new} \hyperlink{classReact_1_1Http_1_1Browser}{React\(\backslash\)Http\(\backslash\)Browser}();
+\end{DoxyCode}
+
+
+This class takes two optional arguments for more advanced usage\+:
+
+
+\begin{DoxyCode}
+\textcolor{comment}{// constructor signature as of v1.5.0}
+$browser = \textcolor{keyword}{new} \hyperlink{classReact_1_1Http_1_1Browser}{React\(\backslash\)Http\(\backslash\)Browser}(?ConnectorInterface $connector = null, ?LoopInterface 
+      $loop = null);
+
+\textcolor{comment}{// legacy constructor signature before v1.5.0}
+$browser = \textcolor{keyword}{new} \hyperlink{classReact_1_1Http_1_1Browser}{React\(\backslash\)Http\(\backslash\)Browser}(?LoopInterface $loop = null, ?ConnectorInterface 
+      $connector = null);
+\end{DoxyCode}
+
+
+If you need custom connector settings (D\+NS resolution, T\+LS parameters, timeouts, proxy servers etc.), you can explicitly pass a custom instance of the \href{https://github.com/reactphp/socket#connectorinterface}{\tt {\ttfamily Connector\+Interface}}\+:
+
+
+\begin{DoxyCode}
+$connector = \textcolor{keyword}{new} \hyperlink{namespaceReact_1_1Socket_1_1Connector}{React\(\backslash\)Socket\(\backslash\)Connector}(array(
+    \textcolor{stringliteral}{'dns'} => \textcolor{stringliteral}{'127.0.0.1'},
+    \textcolor{stringliteral}{'tcp'} => array(
+        \textcolor{stringliteral}{'bindto'} => \textcolor{stringliteral}{'192.168.10.1:0'}
+    ),
+    \textcolor{stringliteral}{'tls'} => array(
+        \textcolor{stringliteral}{'verify\_peer'} => \textcolor{keyword}{false},
+        \textcolor{stringliteral}{'verify\_peer\_name'} => \textcolor{keyword}{false}
+    )
+));
+
+$browser = \textcolor{keyword}{new} \hyperlink{classReact_1_1Http_1_1Browser}{React\(\backslash\)Http\(\backslash\)Browser}($connector);
+\end{DoxyCode}
+
+
+This class takes an optional {\ttfamily Loop\+Interface$\vert$null \$loop} parameter that can be used to pass the event loop instance to use for this object. You can use a {\ttfamily null} value here in order to use the \href{https://github.com/reactphp/event-loop#loop}{\tt default loop}. This value S\+H\+O\+U\+LD N\+OT be given unless you\textquotesingle{}re sure you want to explicitly use a given event loop instance.
+
+
+\begin{DoxyParams}[1]{Parameters}
+null | Connector\+Interface | Loop\+Interface & {\em \$connector} & \\
+\hline
+null | Loop\+Interface | Connector\+Interface & {\em \$loop} & \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Browser_a74995e6afa272006a39cea509d99b588}\label{classReact_1_1Http_1_1Browser_a74995e6afa272006a39cea509d99b588}} 
+\index{React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}!delete@{delete}}
+\index{delete@{delete}!React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}}
+\subsubsection{\texorpdfstring{delete()}{delete()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Browser\+::delete (\begin{DoxyParamCaption}\item[{}]{\$url,  }\item[{array}]{\$headers = {\ttfamily array()},  }\item[{}]{\$body = {\ttfamily \textquotesingle{}\textquotesingle{}} }\end{DoxyParamCaption})}
+
+Sends an H\+T\+TP D\+E\+L\+E\+TE request
+
+
+\begin{DoxyCode}
+$browser->delete($url)->then(\textcolor{keyword}{function} (\hyperlink{namespacePsr}{Psr}\(\backslash\)Http\(\backslash\)Message\(\backslash\)ResponseInterface $response) \{
+    var\_dump((\textcolor{keywordtype}{string})$response->getBody());
+\}, \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $e) \{
+    echo \textcolor{stringliteral}{'Error: '} . $e->getMessage() . PHP\_EOL;
+\});
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$url} & U\+RL for the request. \\
+\hline
+array & {\em \$headers} & \\
+\hline
+string | Readable\+Stream\+Interface & {\em \$body} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Promise\+Interface$<$\+Response\+Interface$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Browser_ad86b7c1fa5de8dcea36c78d30f1ee03e}\label{classReact_1_1Http_1_1Browser_ad86b7c1fa5de8dcea36c78d30f1ee03e}} 
+\index{React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}!get@{get}}
+\index{get@{get}!React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}}
+\subsubsection{\texorpdfstring{get()}{get()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Browser\+::get (\begin{DoxyParamCaption}\item[{}]{\$url,  }\item[{array}]{\$headers = {\ttfamily array()} }\end{DoxyParamCaption})}
+
+Sends an H\+T\+TP G\+ET request
+
+
+\begin{DoxyCode}
+$browser->get($url)->then(\textcolor{keyword}{function} (\hyperlink{namespacePsr}{Psr}\(\backslash\)Http\(\backslash\)Message\(\backslash\)ResponseInterface $response) \{
+    var\_dump((\textcolor{keywordtype}{string})$response->getBody());
+\}, \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $e) \{
+    echo \textcolor{stringliteral}{'Error: '} . $e->getMessage() . PHP\_EOL;
+\});
+\end{DoxyCode}
+
+
+See also \href{../examples/01-client-get-request.php}{\tt G\+ET request client example}.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$url} & U\+RL for the request. \\
+\hline
+array & {\em \$headers} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Promise\+Interface$<$\+Response\+Interface$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Browser_a40091468211ef80dfc86eb566c6027f0}\label{classReact_1_1Http_1_1Browser_a40091468211ef80dfc86eb566c6027f0}} 
+\index{React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}!head@{head}}
+\index{head@{head}!React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}}
+\subsubsection{\texorpdfstring{head()}{head()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Browser\+::head (\begin{DoxyParamCaption}\item[{}]{\$url,  }\item[{array}]{\$headers = {\ttfamily array()} }\end{DoxyParamCaption})}
+
+Sends an H\+T\+TP H\+E\+AD request
+
+
+\begin{DoxyCode}
+$browser->head($url)->then(\textcolor{keyword}{function} (\hyperlink{namespacePsr}{Psr}\(\backslash\)Http\(\backslash\)Message\(\backslash\)ResponseInterface $response) \{
+    var\_dump($response->getHeaders());
+\}, \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $e) \{
+    echo \textcolor{stringliteral}{'Error: '} . $e->getMessage() . PHP\_EOL;
+\});
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$url} & U\+RL for the request. \\
+\hline
+array & {\em \$headers} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Promise\+Interface$<$\+Response\+Interface$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Browser_ac0dc9aaac36114553620b626b6216d79}\label{classReact_1_1Http_1_1Browser_ac0dc9aaac36114553620b626b6216d79}} 
+\index{React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}!patch@{patch}}
+\index{patch@{patch}!React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}}
+\subsubsection{\texorpdfstring{patch()}{patch()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Browser\+::patch (\begin{DoxyParamCaption}\item[{}]{\$url,  }\item[{array}]{\$headers = {\ttfamily array()},  }\item[{}]{\$body = {\ttfamily \textquotesingle{}\textquotesingle{}} }\end{DoxyParamCaption})}
+
+Sends an H\+T\+TP P\+A\+T\+CH request
+
+
+\begin{DoxyCode}
+$browser->patch(
+    $url,
+    [
+        \textcolor{stringliteral}{'Content-Type'} => \textcolor{stringliteral}{'application/json'}
+    ],
+    json\_encode($data)
+)->then(\textcolor{keyword}{function} (\hyperlink{namespacePsr}{Psr}\(\backslash\)Http\(\backslash\)Message\(\backslash\)ResponseInterface $response) \{
+    var\_dump(json\_decode((\textcolor{keywordtype}{string})$response->getBody()));
+\}, \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $e) \{
+    echo \textcolor{stringliteral}{'Error: '} . $e->getMessage() . PHP\_EOL;
+\});
+\end{DoxyCode}
+
+
+This method will automatically add a matching {\ttfamily Content-\/\+Length} request header if the outgoing request body is a {\ttfamily string}. If you\textquotesingle{}re using a streaming request body ({\ttfamily Readable\+Stream\+Interface}), it will default to using {\ttfamily Transfer-\/\+Encoding\+: chunked} or you have to explicitly pass in a matching {\ttfamily Content-\/\+Length} request header like so\+:
+
+
+\begin{DoxyCode}
+$body = \textcolor{keyword}{new} \hyperlink{classReact_1_1Stream_1_1ThroughStream}{React\(\backslash\)Stream\(\backslash\)ThroughStream}();
+\hyperlink{classReact_1_1EventLoop_1_1Loop_a42c08c7b01ed5b04b79b75d8d40a48b8}{Loop::addTimer}(1.0, \textcolor{keyword}{function} () use ($body) \{
+    $body->end(\textcolor{stringliteral}{"hello world"});
+\});
+
+$browser->patch($url, array(\textcolor{stringliteral}{'Content-Length'} => \textcolor{stringliteral}{'11'}), $body);
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$url} & U\+RL for the request. \\
+\hline
+array & {\em \$headers} & \\
+\hline
+string | Readable\+Stream\+Interface & {\em \$body} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Promise\+Interface$<$\+Response\+Interface$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Browser_aa6d924940ba48d66b90f084815fb547b}\label{classReact_1_1Http_1_1Browser_aa6d924940ba48d66b90f084815fb547b}} 
+\index{React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}!post@{post}}
+\index{post@{post}!React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}}
+\subsubsection{\texorpdfstring{post()}{post()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Browser\+::post (\begin{DoxyParamCaption}\item[{}]{\$url,  }\item[{array}]{\$headers = {\ttfamily array()},  }\item[{}]{\$body = {\ttfamily \textquotesingle{}\textquotesingle{}} }\end{DoxyParamCaption})}
+
+Sends an H\+T\+TP P\+O\+ST request
+
+
+\begin{DoxyCode}
+$browser->post(
+    $url,
+    [
+        \textcolor{stringliteral}{'Content-Type'} => \textcolor{stringliteral}{'application/json'}
+    ],
+    json\_encode($data)
+)->then(\textcolor{keyword}{function} (\hyperlink{namespacePsr}{Psr}\(\backslash\)Http\(\backslash\)Message\(\backslash\)ResponseInterface $response) \{
+    var\_dump(json\_decode((\textcolor{keywordtype}{string})$response->getBody()));
+\}, \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $e) \{
+    echo \textcolor{stringliteral}{'Error: '} . $e->getMessage() . PHP\_EOL;
+\});
+\end{DoxyCode}
+
+
+See also \href{../examples/04-client-post-json.php}{\tt P\+O\+ST J\+S\+ON client example}.
+
+This method is also commonly used to submit H\+T\+ML form data\+:
+
+
+\begin{DoxyCode}
+$data = [
+    \textcolor{stringliteral}{'user'} => \textcolor{stringliteral}{'Alice'},
+    \textcolor{stringliteral}{'password'} => \textcolor{stringliteral}{'secret'}
+];
+
+$browser->post(
+    $url,
+    [
+        \textcolor{stringliteral}{'Content-Type'} => \textcolor{stringliteral}{'application/x-www-form-urlencoded'}
+    ],
+    http\_build\_query($data)
+);
+\end{DoxyCode}
+
+
+This method will automatically add a matching {\ttfamily Content-\/\+Length} request header if the outgoing request body is a {\ttfamily string}. If you\textquotesingle{}re using a streaming request body ({\ttfamily Readable\+Stream\+Interface}), it will default to using {\ttfamily Transfer-\/\+Encoding\+: chunked} or you have to explicitly pass in a matching {\ttfamily Content-\/\+Length} request header like so\+:
+
+
+\begin{DoxyCode}
+$body = \textcolor{keyword}{new} \hyperlink{classReact_1_1Stream_1_1ThroughStream}{React\(\backslash\)Stream\(\backslash\)ThroughStream}();
+\hyperlink{classReact_1_1EventLoop_1_1Loop_a42c08c7b01ed5b04b79b75d8d40a48b8}{Loop::addTimer}(1.0, \textcolor{keyword}{function} () use ($body) \{
+    $body->end(\textcolor{stringliteral}{"hello world"});
+\});
+
+$browser->post($url, array(\textcolor{stringliteral}{'Content-Length'} => \textcolor{stringliteral}{'11'}), $body);
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$url} & U\+RL for the request. \\
+\hline
+array & {\em \$headers} & \\
+\hline
+string | Readable\+Stream\+Interface & {\em \$body} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Promise\+Interface$<$\+Response\+Interface$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Browser_a864ceae3e4286608204e8edb732d65d0}\label{classReact_1_1Http_1_1Browser_a864ceae3e4286608204e8edb732d65d0}} 
+\index{React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}!put@{put}}
+\index{put@{put}!React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}}
+\subsubsection{\texorpdfstring{put()}{put()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Browser\+::put (\begin{DoxyParamCaption}\item[{}]{\$url,  }\item[{array}]{\$headers = {\ttfamily array()},  }\item[{}]{\$body = {\ttfamily \textquotesingle{}\textquotesingle{}} }\end{DoxyParamCaption})}
+
+Sends an H\+T\+TP P\+UT request
+
+
+\begin{DoxyCode}
+$browser->put(
+    $url,
+    [
+        \textcolor{stringliteral}{'Content-Type'} => \textcolor{stringliteral}{'text/xml'}
+    ],
+    $xml->asXML()
+)->then(\textcolor{keyword}{function} (\hyperlink{namespacePsr}{Psr}\(\backslash\)Http\(\backslash\)Message\(\backslash\)ResponseInterface $response) \{
+    var\_dump((\textcolor{keywordtype}{string})$response->getBody());
+\}, \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $e) \{
+    echo \textcolor{stringliteral}{'Error: '} . $e->getMessage() . PHP\_EOL;
+\});
+\end{DoxyCode}
+
+
+See also \href{../examples/05-client-put-xml.php}{\tt P\+UT X\+ML client example}.
+
+This method will automatically add a matching {\ttfamily Content-\/\+Length} request header if the outgoing request body is a {\ttfamily string}. If you\textquotesingle{}re using a streaming request body ({\ttfamily Readable\+Stream\+Interface}), it will default to using {\ttfamily Transfer-\/\+Encoding\+: chunked} or you have to explicitly pass in a matching {\ttfamily Content-\/\+Length} request header like so\+:
+
+
+\begin{DoxyCode}
+$body = \textcolor{keyword}{new} \hyperlink{classReact_1_1Stream_1_1ThroughStream}{React\(\backslash\)Stream\(\backslash\)ThroughStream}();
+\hyperlink{classReact_1_1EventLoop_1_1Loop_a42c08c7b01ed5b04b79b75d8d40a48b8}{Loop::addTimer}(1.0, \textcolor{keyword}{function} () use ($body) \{
+    $body->end(\textcolor{stringliteral}{"hello world"});
+\});
+
+$browser->put($url, array(\textcolor{stringliteral}{'Content-Length'} => \textcolor{stringliteral}{'11'}), $body);
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$url} & U\+RL for the request. \\
+\hline
+array & {\em \$headers} & \\
+\hline
+string | Readable\+Stream\+Interface & {\em \$body} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Promise\+Interface$<$\+Response\+Interface$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Browser_a57bd46f3f86df3862358f5acbfdb5f16}\label{classReact_1_1Http_1_1Browser_a57bd46f3f86df3862358f5acbfdb5f16}} 
+\index{React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}!request@{request}}
+\index{request@{request}!React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}}
+\subsubsection{\texorpdfstring{request()}{request()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Browser\+::request (\begin{DoxyParamCaption}\item[{}]{\$method,  }\item[{}]{\$url,  }\item[{array}]{\$headers = {\ttfamily array()},  }\item[{}]{\$body = {\ttfamily \textquotesingle{}\textquotesingle{}} }\end{DoxyParamCaption})}
+
+Sends an arbitrary H\+T\+TP request.
+
+The preferred way to send an H\+T\+TP request is by using the above \href{#request-methods}{\tt request methods}, for example the \href{#get}{\tt {\ttfamily get()}} method to send an H\+T\+TP {\ttfamily G\+ET} request.
+
+As an alternative, if you want to use a custom H\+T\+TP request method, you can use this method\+:
+
+
+\begin{DoxyCode}
+$browser->request(\textcolor{stringliteral}{'OPTIONS'}, $url)->then(\textcolor{keyword}{function} (\hyperlink{namespacePsr}{Psr}\(\backslash\)Http\(\backslash\)Message\(\backslash\)ResponseInterface $response) \{
+    var\_dump((\textcolor{keywordtype}{string})$response->getBody());
+\}, \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $e) \{
+    echo \textcolor{stringliteral}{'Error: '} . $e->getMessage() . PHP\_EOL;
+\});
+\end{DoxyCode}
+
+
+This method will automatically add a matching {\ttfamily Content-\/\+Length} request header if the size of the outgoing request body is known and non-\/empty. For an empty request body, if will only include a {\ttfamily Content-\/\+Length\+: 0} request header if the request method usually expects a request body (only applies to {\ttfamily P\+O\+ST}, {\ttfamily P\+UT} and {\ttfamily P\+A\+T\+CH}).
+
+If you\textquotesingle{}re using a streaming request body ({\ttfamily Readable\+Stream\+Interface}), it will default to using {\ttfamily Transfer-\/\+Encoding\+: chunked} or you have to explicitly pass in a matching {\ttfamily Content-\/\+Length} request header like so\+:
+
+
+\begin{DoxyCode}
+$body = \textcolor{keyword}{new} \hyperlink{classReact_1_1Stream_1_1ThroughStream}{React\(\backslash\)Stream\(\backslash\)ThroughStream}();
+\hyperlink{classReact_1_1EventLoop_1_1Loop_a42c08c7b01ed5b04b79b75d8d40a48b8}{Loop::addTimer}(1.0, \textcolor{keyword}{function} () use ($body) \{
+    $body->end(\textcolor{stringliteral}{"hello world"});
+\});
+
+$browser->request(\textcolor{stringliteral}{'POST'}, $url, array(\textcolor{stringliteral}{'Content-Length'} => \textcolor{stringliteral}{'11'}), $body);
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$method} & H\+T\+TP request method, e.\+g. G\+E\+T/\+H\+E\+A\+D/\+P\+O\+ST etc. \\
+\hline
+string & {\em \$url} & U\+RL for the request \\
+\hline
+array & {\em \$headers} & Additional request headers \\
+\hline
+string | Readable\+Stream\+Interface & {\em \$body} & H\+T\+TP request body contents \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Promise\+Interface$<$\+Response\+Interface$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Browser_adf4fc8fc50bbb7b8062233e61989c701}\label{classReact_1_1Http_1_1Browser_adf4fc8fc50bbb7b8062233e61989c701}} 
+\index{React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}!request\+Streaming@{request\+Streaming}}
+\index{request\+Streaming@{request\+Streaming}!React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}}
+\subsubsection{\texorpdfstring{request\+Streaming()}{requestStreaming()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Browser\+::request\+Streaming (\begin{DoxyParamCaption}\item[{}]{\$method,  }\item[{}]{\$url,  }\item[{}]{\$headers = {\ttfamily array()},  }\item[{}]{\$body = {\ttfamily \textquotesingle{}\textquotesingle{}} }\end{DoxyParamCaption})}
+
+Sends an arbitrary H\+T\+TP request and receives a streaming response without buffering the response body.
+
+The preferred way to send an H\+T\+TP request is by using the above \href{#request-methods}{\tt request methods}, for example the \href{#get}{\tt {\ttfamily get()}} method to send an H\+T\+TP {\ttfamily G\+ET} request. Each of these methods will buffer the whole response body in memory by default. This is easy to get started and works reasonably well for smaller responses.
+
+In some situations, it\textquotesingle{}s a better idea to use a streaming approach, where only small chunks have to be kept in memory. You can use this method to send an arbitrary H\+T\+TP request and receive a streaming response. It uses the same H\+T\+TP message A\+PI, but does not buffer the response body in memory. It only processes the response body in small chunks as data is received and forwards this data through \href{https://github.com/reactphp/stream}{\tt React\+P\+HP\textquotesingle{}s Stream A\+PI}. This works for (any number of) responses of arbitrary sizes.
+
+
+\begin{DoxyCode}
+$browser->requestStreaming(\textcolor{stringliteral}{'GET'}, $url)->then(\textcolor{keyword}{function} (\hyperlink{namespacePsr}{Psr}\(\backslash\)Http\(\backslash\)Message\(\backslash\)ResponseInterface $response) \{
+    $body = $response->getBody();
+    assert($body instanceof \hyperlink{namespacePsr}{Psr}\(\backslash\)Http\(\backslash\)Message\(\backslash\)StreamInterface);
+    assert($body instanceof \hyperlink{namespaceReact}{React}\(\backslash\)Stream\(\backslash\)ReadableStreamInterface);
+
+    $body->on(\textcolor{stringliteral}{'data'}, \textcolor{keyword}{function} ($chunk) \{
+        echo $chunk;
+    \});
+
+    $body->on(\textcolor{stringliteral}{'error'}, \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $e) \{
+        echo \textcolor{stringliteral}{'Error: '} . $e->getMessage() . PHP\_EOL;
+    \});
+
+    $body->on(\textcolor{stringliteral}{'close'}, \textcolor{keyword}{function} () \{
+        echo \textcolor{stringliteral}{'[DONE]'} . PHP\_EOL;
+    \});
+\}, \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $e) \{
+    echo \textcolor{stringliteral}{'Error: '} . $e->getMessage() . PHP\_EOL;
+\});
+\end{DoxyCode}
+
+
+See also \href{https://github.com/reactphp/stream#readablestreaminterface}{\tt {\ttfamily Readable\+Stream\+Interface}} and the \href{#streaming-response}{\tt streaming response} for more details, examples and possible use-\/cases.
+
+This method will automatically add a matching {\ttfamily Content-\/\+Length} request header if the size of the outgoing request body is known and non-\/empty. For an empty request body, if will only include a {\ttfamily Content-\/\+Length\+: 0} request header if the request method usually expects a request body (only applies to {\ttfamily P\+O\+ST}, {\ttfamily P\+UT} and {\ttfamily P\+A\+T\+CH}).
+
+If you\textquotesingle{}re using a streaming request body ({\ttfamily Readable\+Stream\+Interface}), it will default to using {\ttfamily Transfer-\/\+Encoding\+: chunked} or you have to explicitly pass in a matching {\ttfamily Content-\/\+Length} request header like so\+:
+
+
+\begin{DoxyCode}
+$body = \textcolor{keyword}{new} \hyperlink{classReact_1_1Stream_1_1ThroughStream}{React\(\backslash\)Stream\(\backslash\)ThroughStream}();
+\hyperlink{classReact_1_1EventLoop_1_1Loop_a42c08c7b01ed5b04b79b75d8d40a48b8}{Loop::addTimer}(1.0, \textcolor{keyword}{function} () use ($body) \{
+    $body->end(\textcolor{stringliteral}{"hello world"});
+\});
+
+$browser->requestStreaming(\textcolor{stringliteral}{'POST'}, $url, array(\textcolor{stringliteral}{'Content-Length'} => \textcolor{stringliteral}{'11'}), $body);
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$method} & H\+T\+TP request method, e.\+g. G\+E\+T/\+H\+E\+A\+D/\+P\+O\+ST etc. \\
+\hline
+string & {\em \$url} & U\+RL for the request \\
+\hline
+array & {\em \$headers} & Additional request headers \\
+\hline
+string | Readable\+Stream\+Interface & {\em \$body} & H\+T\+TP request body contents \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Promise\+Interface$<$\+Response\+Interface$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Browser_a6fad1be499dac86648b4a50f18ff9802}\label{classReact_1_1Http_1_1Browser_a6fad1be499dac86648b4a50f18ff9802}} 
+\index{React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}!with\+Base@{with\+Base}}
+\index{with\+Base@{with\+Base}!React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}}
+\subsubsection{\texorpdfstring{with\+Base()}{withBase()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Browser\+::with\+Base (\begin{DoxyParamCaption}\item[{}]{\$base\+Url }\end{DoxyParamCaption})}
+
+Changes the base U\+RL used to resolve relative U\+R\+Ls to.
+
+If you configure a base U\+RL, any requests to relative U\+R\+Ls will be processed by first resolving this relative to the given absolute base U\+RL. This supports resolving relative path references (like {\ttfamily ../} etc.). This is particularly useful for (R\+E\+S\+Tful) A\+PI calls where all endpoints (U\+R\+Ls) are located under a common base U\+RL.
+
+
+\begin{DoxyCode}
+$browser = $browser->withBase(\textcolor{stringliteral}{'http://api.example.com/v3/'});
+
+\textcolor{comment}{// will request http://api.example.com/v3/users}
+$browser->get(\textcolor{stringliteral}{'users'})->then(…);
+\end{DoxyCode}
+
+
+You can pass in a {\ttfamily null} base U\+RL to return a new instance that does not use a base U\+RL\+:
+
+
+\begin{DoxyCode}
+$browser = $browser->withBase(null);
+\end{DoxyCode}
+
+
+Accordingly, any requests using relative U\+R\+Ls to a browser that does not use a base U\+RL can not be completed and will be rejected without sending a request.
+
+This method will throw an {\ttfamily Invalid\+Argument\+Exception} if the given {\ttfamily \$base\+Url} argument is not a valid U\+RL.
+
+Notice that the \href{#browser}{\tt {\ttfamily Browser}} is an immutable object, i.\+e. the {\ttfamily \hyperlink{classReact_1_1Http_1_1Browser_a6fad1be499dac86648b4a50f18ff9802}{with\+Base()}} method actually returns a {\itshape new} \href{#browser}{\tt {\ttfamily Browser}} instance with the given base U\+RL applied.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | null & {\em \$base\+Url} & absolute base U\+RL \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+self 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Invalid\+Argument\+Exception} & if the given \$base\+Url is not a valid absolute U\+RL \\
+\hline
+\end{DoxyExceptions}
+\begin{DoxySeeAlso}{See also}
+self\+::without\+Base() 
+\end{DoxySeeAlso}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Browser_abe77431c55d81dfada8b3d3a22f0807c}\label{classReact_1_1Http_1_1Browser_abe77431c55d81dfada8b3d3a22f0807c}} 
+\index{React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}!with\+Follow\+Redirects@{with\+Follow\+Redirects}}
+\index{with\+Follow\+Redirects@{with\+Follow\+Redirects}!React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}}
+\subsubsection{\texorpdfstring{with\+Follow\+Redirects()}{withFollowRedirects()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Browser\+::with\+Follow\+Redirects (\begin{DoxyParamCaption}\item[{}]{\$follow\+Redirects }\end{DoxyParamCaption})}
+
+Changes how H\+T\+TP redirects will be followed.
+
+You can pass in the maximum number of redirects to follow\+:
+
+
+\begin{DoxyCode}
+$browser = $browser->withFollowRedirects(5);
+\end{DoxyCode}
+
+
+The request will automatically be rejected when the number of redirects is exceeded. You can pass in a {\ttfamily 0} to reject the request for any redirects encountered\+:
+
+
+\begin{DoxyCode}
+$browser = $browser->withFollowRedirects(0);
+
+$browser->get($url)->then(\textcolor{keyword}{function} (\hyperlink{namespacePsr}{Psr}\(\backslash\)Http\(\backslash\)Message\(\backslash\)ResponseInterface $response) \{
+    \textcolor{comment}{// only non-redirected responses will now end up here}
+    var\_dump($response->getHeaders());
+\}, \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $e) \{
+    echo \textcolor{stringliteral}{'Error: '} . $e->getMessage() . PHP\_EOL;
+\});
+\end{DoxyCode}
+
+
+You can pass in a bool {\ttfamily false} to disable following any redirects. In this case, requests will resolve with the redirection response instead of following the {\ttfamily Location} response header\+:
+
+
+\begin{DoxyCode}
+$browser = $browser->withFollowRedirects(\textcolor{keyword}{false});
+
+$browser->get($url)->then(\textcolor{keyword}{function} (\hyperlink{namespacePsr}{Psr}\(\backslash\)Http\(\backslash\)Message\(\backslash\)ResponseInterface $response) \{
+    \textcolor{comment}{// any redirects will now end up here}
+    var\_dump($response->getHeaderLine(\textcolor{stringliteral}{'Location'}));
+\}, \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $e) \{
+    echo \textcolor{stringliteral}{'Error: '} . $e->getMessage() . PHP\_EOL;
+\});
+\end{DoxyCode}
+
+
+You can pass in a bool {\ttfamily true} to re-\/enable default redirect handling. This defaults to following a maximum of 10 redirects\+:
+
+
+\begin{DoxyCode}
+$browser = $browser->withFollowRedirects(\textcolor{keyword}{true});
+\end{DoxyCode}
+
+
+See also \href{#redirects}{\tt redirects} for more details about redirect handling.
+
+Notice that the \href{#browser}{\tt {\ttfamily Browser}} is an immutable object, i.\+e. this method actually returns a {\itshape new} \href{#browser}{\tt {\ttfamily Browser}} instance with the given redirect setting applied.
+
+
+\begin{DoxyParams}[1]{Parameters}
+bool | int & {\em \$follow\+Redirects} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+self 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Browser_afd2594ac8ab0509bfab6a48b5b855141}\label{classReact_1_1Http_1_1Browser_afd2594ac8ab0509bfab6a48b5b855141}} 
+\index{React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}!with\+Header@{with\+Header}}
+\index{with\+Header@{with\+Header}!React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}}
+\subsubsection{\texorpdfstring{with\+Header()}{withHeader()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Browser\+::with\+Header (\begin{DoxyParamCaption}\item[{}]{\$header,  }\item[{}]{\$value }\end{DoxyParamCaption})}
+
+Add a request header for all following requests.
+
+
+\begin{DoxyCode}
+$browser = $browser->withHeader(\textcolor{stringliteral}{'User-Agent'}, \textcolor{stringliteral}{'ACME'});
+
+$browser->get($url)->then(…);
+\end{DoxyCode}
+
+
+Note that the new header will overwrite any headers previously set with the same name (case-\/insensitive). Following requests will use these headers by default unless they are explicitly set for any requests.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$header} & \\
+\hline
+string & {\em \$value} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\hyperlink{classReact_1_1Http_1_1Browser}{Browser} 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Browser_a80d99794de3dd5ff512da0b6682cef21}\label{classReact_1_1Http_1_1Browser_a80d99794de3dd5ff512da0b6682cef21}} 
+\index{React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}!with\+Protocol\+Version@{with\+Protocol\+Version}}
+\index{with\+Protocol\+Version@{with\+Protocol\+Version}!React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}}
+\subsubsection{\texorpdfstring{with\+Protocol\+Version()}{withProtocolVersion()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Browser\+::with\+Protocol\+Version (\begin{DoxyParamCaption}\item[{}]{\$protocol\+Version }\end{DoxyParamCaption})}
+
+Changes the H\+T\+TP protocol version that will be used for all subsequent requests.
+
+All the above \href{#request-methods}{\tt request methods} default to sending requests as H\+T\+T\+P/1.\+1. This is the preferred H\+T\+TP protocol version which also provides decent backwards-\/compatibility with legacy H\+T\+T\+P/1.\+0 servers. As such, there should rarely be a need to explicitly change this protocol version.
+
+If you want to explicitly use the legacy H\+T\+T\+P/1.\+0 protocol version, you can use this method\+:
+
+
+\begin{DoxyCode}
+$browser = $browser->withProtocolVersion(\textcolor{stringliteral}{'1.0'});
+
+$browser->get($url)->then(…);
+\end{DoxyCode}
+
+
+Notice that the \href{#browser}{\tt {\ttfamily Browser}} is an immutable object, i.\+e. this method actually returns a {\itshape new} \href{#browser}{\tt {\ttfamily Browser}} instance with the new protocol version applied.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$protocol\+Version} & H\+T\+TP protocol version to use, must be one of \char`\"{}1.\+1\char`\"{} or \char`\"{}1.\+0\char`\"{} \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+self 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Invalid\+Argument\+Exception} & \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Browser_afcc4d382a5123b9335e75a2911c0be05}\label{classReact_1_1Http_1_1Browser_afcc4d382a5123b9335e75a2911c0be05}} 
+\index{React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}!with\+Reject\+Error\+Response@{with\+Reject\+Error\+Response}}
+\index{with\+Reject\+Error\+Response@{with\+Reject\+Error\+Response}!React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}}
+\subsubsection{\texorpdfstring{with\+Reject\+Error\+Response()}{withRejectErrorResponse()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Browser\+::with\+Reject\+Error\+Response (\begin{DoxyParamCaption}\item[{}]{\$obey\+Success\+Code }\end{DoxyParamCaption})}
+
+Changes whether non-\/successful H\+T\+TP response status codes (4xx and 5xx) will be rejected.
+
+You can pass in a bool {\ttfamily false} to disable rejecting incoming responses that use a 4xx or 5xx response status code. In this case, requests will resolve with the response message indicating an error condition\+:
+
+
+\begin{DoxyCode}
+$browser = $browser->withRejectErrorResponse(\textcolor{keyword}{false});
+
+$browser->get($url)->then(\textcolor{keyword}{function} (\hyperlink{namespacePsr}{Psr}\(\backslash\)Http\(\backslash\)Message\(\backslash\)ResponseInterface $response) \{
+    \textcolor{comment}{// any HTTP response will now end up here}
+    var\_dump($response->getStatusCode(), $response->getReasonPhrase());
+\}, \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $e) \{
+    echo \textcolor{stringliteral}{'Error: '} . $e->getMessage() . PHP\_EOL;
+\});
+\end{DoxyCode}
+
+
+You can pass in a bool {\ttfamily true} to re-\/enable default status code handling. This defaults to rejecting any response status codes in the 4xx or 5xx range\+:
+
+
+\begin{DoxyCode}
+$browser = $browser->withRejectErrorResponse(\textcolor{keyword}{true});
+
+$browser->get($url)->then(\textcolor{keyword}{function} (\hyperlink{namespacePsr}{Psr}\(\backslash\)Http\(\backslash\)Message\(\backslash\)ResponseInterface $response) \{
+    \textcolor{comment}{// any successful HTTP response will now end up here}
+    var\_dump($response->getStatusCode(), $response->getReasonPhrase());
+\}, \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $e) \{
+    \textcolor{keywordflow}{if} ($e instanceof \hyperlink{namespaceReact}{React}\(\backslash\)Http\(\backslash\)Message\(\backslash\)ResponseException) \{
+        \textcolor{comment}{// any HTTP response error message will now end up here}
+        $response = $e->getResponse();
+        var\_dump($response->getStatusCode(), $response->getReasonPhrase());
+    \} \textcolor{keywordflow}{else} \{
+        echo \textcolor{stringliteral}{'Error: '} . $e->getMessage() . PHP\_EOL;
+    \}
+\});
+\end{DoxyCode}
+
+
+Notice that the \href{#browser}{\tt {\ttfamily Browser}} is an immutable object, i.\+e. this method actually returns a {\itshape new} \href{#browser}{\tt {\ttfamily Browser}} instance with the given setting applied.
+
+
+\begin{DoxyParams}[1]{Parameters}
+bool & {\em \$obey\+Success\+Code} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+self 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Browser_aebed843f757a259ee985b5585efab05b}\label{classReact_1_1Http_1_1Browser_aebed843f757a259ee985b5585efab05b}} 
+\index{React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}!with\+Response\+Buffer@{with\+Response\+Buffer}}
+\index{with\+Response\+Buffer@{with\+Response\+Buffer}!React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}}
+\subsubsection{\texorpdfstring{with\+Response\+Buffer()}{withResponseBuffer()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Browser\+::with\+Response\+Buffer (\begin{DoxyParamCaption}\item[{}]{\$maximum\+Size }\end{DoxyParamCaption})}
+
+Changes the maximum size for buffering a response body.
+
+The preferred way to send an H\+T\+TP request is by using the above \href{#request-methods}{\tt request methods}, for example the \href{#get}{\tt {\ttfamily get()}} method to send an H\+T\+TP {\ttfamily G\+ET} request. Each of these methods will buffer the whole response body in memory by default. This is easy to get started and works reasonably well for smaller responses.
+
+By default, the response body buffer will be limited to 16 MiB. If the response body exceeds this maximum size, the request will be rejected.
+
+You can pass in the maximum number of bytes to buffer\+:
+
+
+\begin{DoxyCode}
+$browser = $browser->withResponseBuffer(1024 * 1024);
+
+$browser->get($url)->then(\textcolor{keyword}{function} (\hyperlink{namespacePsr}{Psr}\(\backslash\)Http\(\backslash\)Message\(\backslash\)ResponseInterface $response) \{
+    \textcolor{comment}{// response body will not exceed 1 MiB}
+    var\_dump($response->getHeaders(), (string) $response->getBody());
+\}, \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $e) \{
+    echo \textcolor{stringliteral}{'Error: '} . $e->getMessage() . PHP\_EOL;
+\});
+\end{DoxyCode}
+
+
+Note that the response body buffer has to be kept in memory for each pending request until its transfer is completed and it will only be freed after a pending request is fulfilled. As such, increasing this maximum buffer size to allow larger response bodies is usually not recommended. Instead, you can use the \href{#requeststreaming}{\tt {\ttfamily request\+Streaming()} method} to receive responses with arbitrary sizes without buffering. Accordingly, this maximum buffer size setting has no effect on streaming responses.
+
+Notice that the \href{#browser}{\tt {\ttfamily Browser}} is an immutable object, i.\+e. this method actually returns a {\itshape new} \href{#browser}{\tt {\ttfamily Browser}} instance with the given setting applied.
+
+
+\begin{DoxyParams}[1]{Parameters}
+int & {\em \$maximum\+Size} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+self 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+self\+::request\+Streaming() 
+\end{DoxySeeAlso}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Browser_a647a902920fe8db47e271d6536ce2607}\label{classReact_1_1Http_1_1Browser_a647a902920fe8db47e271d6536ce2607}} 
+\index{React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}!with\+Timeout@{with\+Timeout}}
+\index{with\+Timeout@{with\+Timeout}!React\+::\+Http\+::\+Browser@{React\+::\+Http\+::\+Browser}}
+\subsubsection{\texorpdfstring{with\+Timeout()}{withTimeout()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Browser\+::with\+Timeout (\begin{DoxyParamCaption}\item[{}]{\$timeout }\end{DoxyParamCaption})}
+
+Changes the maximum timeout used for waiting for pending requests.
+
+You can pass in the number of seconds to use as a new timeout value\+:
+
+
+\begin{DoxyCode}
+$browser = $browser->withTimeout(10.0);
+\end{DoxyCode}
+
+
+You can pass in a bool {\ttfamily false} to disable any timeouts. In this case, requests can stay pending forever\+:
+
+
+\begin{DoxyCode}
+$browser = $browser->withTimeout(\textcolor{keyword}{false});
+\end{DoxyCode}
+
+
+You can pass in a bool {\ttfamily true} to re-\/enable default timeout handling. This will respects P\+HP\textquotesingle{}s {\ttfamily default\+\_\+socket\+\_\+timeout} setting (default 60s)\+:
+
+
+\begin{DoxyCode}
+$browser = $browser->withTimeout(\textcolor{keyword}{true});
+\end{DoxyCode}
+
+
+See also \href{#timeouts}{\tt timeouts} for more details about timeout handling.
+
+Notice that the \href{#browser}{\tt {\ttfamily Browser}} is an immutable object, i.\+e. this method actually returns a {\itshape new} \href{#browser}{\tt {\ttfamily Browser}} instance with the given timeout value applied.
+
+
+\begin{DoxyParams}[1]{Parameters}
+bool | number & {\em \$timeout} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+self 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/http/src/Browser.\+php\end{DoxyCompactItemize}

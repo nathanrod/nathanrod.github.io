@@ -1,0 +1,118 @@
+\hypertarget{classReact_1_1Socket_1_1FixedUriConnector}{}\section{React\textbackslash{}Socket\textbackslash{}Fixed\+Uri\+Connector Class Reference}
+\label{classReact_1_1Socket_1_1FixedUriConnector}\index{React\textbackslash{}\+Socket\textbackslash{}\+Fixed\+Uri\+Connector@{React\textbackslash{}\+Socket\textbackslash{}\+Fixed\+Uri\+Connector}}
+
+
+Inheritance diagram for React\textbackslash{}Socket\textbackslash{}Fixed\+Uri\+Connector\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=256pt]{classReact_1_1Socket_1_1FixedUriConnector__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Socket\textbackslash{}Fixed\+Uri\+Connector\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=256pt]{classReact_1_1Socket_1_1FixedUriConnector__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classReact_1_1Socket_1_1FixedUriConnector_a8bc4eacd0e1de5745878787212dc704f}{\+\_\+\+\_\+construct} (\$uri, \hyperlink{interfaceReact_1_1Socket_1_1ConnectorInterface}{Connector\+Interface} \$connector)
+\item 
+\hyperlink{classReact_1_1Socket_1_1FixedUriConnector_ab0868c38a4298ff3efaa3191f1bf48c3}{connect} (\$\+\_\+)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Decorates an existing \hyperlink{classReact_1_1Socket_1_1Connector}{Connector} to always use a fixed, preconfigured U\+RI
+
+This can be useful for consumers that do not support certain U\+R\+Is, such as when you want to explicitly connect to a Unix domain socket (U\+DS) path instead of connecting to a default address assumed by an higher-\/level A\+PI\+:
+
+
+\begin{DoxyCode}
+$connector = \textcolor{keyword}{new} \hyperlink{classReact_1_1Socket_1_1FixedUriConnector}{React\(\backslash\)Socket\(\backslash\)FixedUriConnector}(
+    \textcolor{stringliteral}{'unix:///var/run/docker.sock'},
+    \textcolor{keyword}{new} \hyperlink{namespaceReact}{React}\(\backslash\)Socket\(\backslash\)UnixConnector()
+);
+
+\textcolor{comment}{// destination will be ignored, actually connects to Unix domain socket}
+$promise = $connector->connect(\textcolor{stringliteral}{'localhost:80'});
+\end{DoxyCode}
+ 
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classReact_1_1Socket_1_1FixedUriConnector_a8bc4eacd0e1de5745878787212dc704f}\label{classReact_1_1Socket_1_1FixedUriConnector_a8bc4eacd0e1de5745878787212dc704f}} 
+\index{React\+::\+Socket\+::\+Fixed\+Uri\+Connector@{React\+::\+Socket\+::\+Fixed\+Uri\+Connector}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!React\+::\+Socket\+::\+Fixed\+Uri\+Connector@{React\+::\+Socket\+::\+Fixed\+Uri\+Connector}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Fixed\+Uri\+Connector\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{}]{\$uri,  }\item[{\hyperlink{interfaceReact_1_1Socket_1_1ConnectorInterface}{Connector\+Interface}}]{\$connector }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$uri} & \\
+\hline
+\hyperlink{interfaceReact_1_1Socket_1_1ConnectorInterface}{Connector\+Interface} & {\em \$connector} & \\
+\hline
+\end{DoxyParams}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Socket_1_1FixedUriConnector_ab0868c38a4298ff3efaa3191f1bf48c3}\label{classReact_1_1Socket_1_1FixedUriConnector_ab0868c38a4298ff3efaa3191f1bf48c3}} 
+\index{React\+::\+Socket\+::\+Fixed\+Uri\+Connector@{React\+::\+Socket\+::\+Fixed\+Uri\+Connector}!connect@{connect}}
+\index{connect@{connect}!React\+::\+Socket\+::\+Fixed\+Uri\+Connector@{React\+::\+Socket\+::\+Fixed\+Uri\+Connector}}
+\subsubsection{\texorpdfstring{connect()}{connect()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Fixed\+Uri\+Connector\+::connect (\begin{DoxyParamCaption}\item[{}]{\$uri }\end{DoxyParamCaption})}
+
+Creates a streaming connection to the given remote address
+
+If returns a Promise which either fulfills with a stream implementing {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface}} on success or rejects with an {\ttfamily Exception} if the connection is not successful.
+
+
+\begin{DoxyCode}
+$connector->connect(\textcolor{stringliteral}{'google.com:443'})->then(
+    \textcolor{keyword}{function} (\hyperlink{namespaceReact}{React}\(\backslash\)Socket\(\backslash\)ConnectionInterface $connection) \{
+        \textcolor{comment}{// connection successfully established}
+    \},
+    \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $error) \{
+        \textcolor{comment}{// failed to connect due to $error}
+    \}
+);
+\end{DoxyCode}
+
+
+The returned Promise M\+U\+ST be implemented in such a way that it can be cancelled when it is still pending. Cancelling a pending promise M\+U\+ST reject its value with an Exception. It S\+H\+O\+U\+LD clean up any underlying resources and references as applicable.
+
+
+\begin{DoxyCode}
+$promise = $connector->connect($uri);
+
+$promise->cancel();
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$uri} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+$<$\+Connection\+Interface$>$ Resolves with a {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface}} on success or rejects with an {\ttfamily Exception} on error. 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface} 
+\end{DoxySeeAlso}
+
+
+Implements \hyperlink{interfaceReact_1_1Socket_1_1ConnectorInterface_a30c9dc9d2d70a27c0d5069ba89a04826}{React\textbackslash{}\+Socket\textbackslash{}\+Connector\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/socket/src/Fixed\+Uri\+Connector.\+php\end{DoxyCompactItemize}

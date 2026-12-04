@@ -1,0 +1,114 @@
+\hypertarget{classSymfony_1_1Component_1_1Yaml_1_1Parser}{}\section{Symfony\textbackslash{}Component\textbackslash{}Yaml\textbackslash{}Parser Class Reference}
+\label{classSymfony_1_1Component_1_1Yaml_1_1Parser}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+Yaml\textbackslash{}\+Parser@{Symfony\textbackslash{}\+Component\textbackslash{}\+Yaml\textbackslash{}\+Parser}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Yaml_1_1Parser_adf925873c3f7228bc18b51df73218ec4}{parse\+File} (string \$filename, int \$flags=0)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Yaml_1_1Parser_a9bca07b2bc0d138740fc8f5817748cdc}{parse} (string \$value, int \$flags=0)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Yaml_1_1Parser_a6bd408229620fafa4d64538f4b0c5414}{get\+Real\+Current\+Line\+Nb} ()
+\end{DoxyCompactItemize}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Yaml_1_1Parser_a7d4a31fc1c8a0196d917e32fe13834d6}{preg\+\_\+match} (string \$pattern, string \$subject, ?array \&\$matches=null, int \$flags=0, int \$offset=0)
+\end{DoxyCompactItemize}
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Yaml_1_1Parser_a5e38959f19372a70c94834da837eaadb}\label{classSymfony_1_1Component_1_1Yaml_1_1Parser_a5e38959f19372a70c94834da837eaadb}} 
+const {\bfseries T\+A\+G\+\_\+\+P\+A\+T\+T\+E\+RN} = \textquotesingle{}(?P$<$tag$>$!\mbox{[}\textbackslash{}w!.\textbackslash{}/\+:-\/\mbox{]}+)\textquotesingle{}
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Yaml_1_1Parser_ad83e24f6ae5f3386d6508e976e2020bc}\label{classSymfony_1_1Component_1_1Yaml_1_1Parser_ad83e24f6ae5f3386d6508e976e2020bc}} 
+const {\bfseries B\+L\+O\+C\+K\+\_\+\+S\+C\+A\+L\+A\+R\+\_\+\+H\+E\+A\+D\+E\+R\+\_\+\+P\+A\+T\+T\+E\+RN} = \textquotesingle{}(?P$<$separator$>$\textbackslash{}$\vert$$\vert$$>$)(?P$<$modifiers$>$\textbackslash{}+$\vert$\textbackslash{}-\/$\vert$\textbackslash{}d+$\vert$\textbackslash{}+\textbackslash{}d+$\vert$\textbackslash{}-\/\textbackslash{}d+$\vert$\textbackslash{}d+\textbackslash{}+$\vert$\textbackslash{}d+\textbackslash{}-\/)?(?P$<$comments$>$ +\#.$\ast$)?\textquotesingle{}
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Yaml_1_1Parser_a6b9380729832a8b3a10f910b60100ea7}\label{classSymfony_1_1Component_1_1Yaml_1_1Parser_a6b9380729832a8b3a10f910b60100ea7}} 
+const {\bfseries R\+E\+F\+E\+R\+E\+N\+C\+E\+\_\+\+P\+A\+T\+T\+E\+RN} = \textquotesingle{}\#$^\wedge$\&(?P$<$ref$>$\mbox{[}$^\wedge$ \mbox{]}++) $\ast$+(?P$<$value$>$.$\ast$)\#u\textquotesingle{}
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+\hyperlink{classSymfony_1_1Component_1_1Yaml_1_1Parser}{Parser} parses Y\+A\+ML strings to convert them to P\+HP arrays.
+
+\begin{DoxyAuthor}{Author}
+Fabien Potencier \href{mailto:fabien@symfony.com}{\tt fabien@symfony.\+com}
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Yaml_1_1Parser_a6bd408229620fafa4d64538f4b0c5414}\label{classSymfony_1_1Component_1_1Yaml_1_1Parser_a6bd408229620fafa4d64538f4b0c5414}} 
+\index{Symfony\+::\+Component\+::\+Yaml\+::\+Parser@{Symfony\+::\+Component\+::\+Yaml\+::\+Parser}!get\+Real\+Current\+Line\+Nb@{get\+Real\+Current\+Line\+Nb}}
+\index{get\+Real\+Current\+Line\+Nb@{get\+Real\+Current\+Line\+Nb}!Symfony\+::\+Component\+::\+Yaml\+::\+Parser@{Symfony\+::\+Component\+::\+Yaml\+::\+Parser}}
+\subsubsection{\texorpdfstring{get\+Real\+Current\+Line\+Nb()}{getRealCurrentLineNb()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Yaml\textbackslash{}\+Parser\+::get\+Real\+Current\+Line\+Nb (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns the current line number (takes the offset into account). \mbox{\Hypertarget{classSymfony_1_1Component_1_1Yaml_1_1Parser_a9bca07b2bc0d138740fc8f5817748cdc}\label{classSymfony_1_1Component_1_1Yaml_1_1Parser_a9bca07b2bc0d138740fc8f5817748cdc}} 
+\index{Symfony\+::\+Component\+::\+Yaml\+::\+Parser@{Symfony\+::\+Component\+::\+Yaml\+::\+Parser}!parse@{parse}}
+\index{parse@{parse}!Symfony\+::\+Component\+::\+Yaml\+::\+Parser@{Symfony\+::\+Component\+::\+Yaml\+::\+Parser}}
+\subsubsection{\texorpdfstring{parse()}{parse()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Yaml\textbackslash{}\+Parser\+::parse (\begin{DoxyParamCaption}\item[{string}]{\$value,  }\item[{int}]{\$flags = {\ttfamily 0} }\end{DoxyParamCaption})}
+
+Parses a Y\+A\+ML string to a P\+HP value.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$value} & A Y\+A\+ML string \\
+\hline
+int & {\em \$flags} & A bit field of Yaml\+::\+P\+A\+R\+S\+E\+\_\+$\ast$ constants to customize the Y\+A\+ML parser behavior\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+mixed
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Parse\+Exception} & If the Y\+A\+ML is not valid \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Yaml_1_1Parser_adf925873c3f7228bc18b51df73218ec4}\label{classSymfony_1_1Component_1_1Yaml_1_1Parser_adf925873c3f7228bc18b51df73218ec4}} 
+\index{Symfony\+::\+Component\+::\+Yaml\+::\+Parser@{Symfony\+::\+Component\+::\+Yaml\+::\+Parser}!parse\+File@{parse\+File}}
+\index{parse\+File@{parse\+File}!Symfony\+::\+Component\+::\+Yaml\+::\+Parser@{Symfony\+::\+Component\+::\+Yaml\+::\+Parser}}
+\subsubsection{\texorpdfstring{parse\+File()}{parseFile()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Yaml\textbackslash{}\+Parser\+::parse\+File (\begin{DoxyParamCaption}\item[{string}]{\$filename,  }\item[{int}]{\$flags = {\ttfamily 0} }\end{DoxyParamCaption})}
+
+Parses a Y\+A\+ML file into a P\+HP value.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$filename} & The path to the Y\+A\+ML file to be parsed \\
+\hline
+int & {\em \$flags} & A bit field of Yaml\+::\+P\+A\+R\+S\+E\+\_\+$\ast$ constants to customize the Y\+A\+ML parser behavior\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+mixed
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Parse\+Exception} & If the file could not be read or the Y\+A\+ML is not valid \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Yaml_1_1Parser_a7d4a31fc1c8a0196d917e32fe13834d6}\label{classSymfony_1_1Component_1_1Yaml_1_1Parser_a7d4a31fc1c8a0196d917e32fe13834d6}} 
+\index{Symfony\+::\+Component\+::\+Yaml\+::\+Parser@{Symfony\+::\+Component\+::\+Yaml\+::\+Parser}!preg\+\_\+match@{preg\+\_\+match}}
+\index{preg\+\_\+match@{preg\+\_\+match}!Symfony\+::\+Component\+::\+Yaml\+::\+Parser@{Symfony\+::\+Component\+::\+Yaml\+::\+Parser}}
+\subsubsection{\texorpdfstring{preg\+\_\+match()}{preg\_match()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Yaml\textbackslash{}\+Parser\+::preg\+\_\+match (\begin{DoxyParamCaption}\item[{string}]{\$pattern,  }\item[{string}]{\$subject,  }\item[{?array \&}]{\$matches = {\ttfamily null},  }\item[{int}]{\$flags = {\ttfamily 0},  }\item[{int}]{\$offset = {\ttfamily 0} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+A local wrapper for \char`\"{}preg\+\_\+match\char`\"{} which will throw a Parse\+Exception if there is an internal error in the P\+C\+RE engine.
+
+This avoids us needing to check for \char`\"{}false\char`\"{} every time P\+C\+RE is used in the Y\+A\+ML engine
+
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Parse\+Exception} & on a P\+C\+RE internal error\\
+\hline
+\end{DoxyExceptions}
+\begin{DoxySeeAlso}{See also}
+preg\+\_\+last\+\_\+error() 
+\end{DoxySeeAlso}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/symfony/yaml/Parser.\+php\end{DoxyCompactItemize}

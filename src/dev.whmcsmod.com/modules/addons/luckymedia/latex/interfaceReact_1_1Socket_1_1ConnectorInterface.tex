@@ -1,0 +1,87 @@
+\hypertarget{interfaceReact_1_1Socket_1_1ConnectorInterface}{}\section{React\textbackslash{}Socket\textbackslash{}Connector\+Interface Interface Reference}
+\label{interfaceReact_1_1Socket_1_1ConnectorInterface}\index{React\textbackslash{}\+Socket\textbackslash{}\+Connector\+Interface@{React\textbackslash{}\+Socket\textbackslash{}\+Connector\+Interface}}
+
+
+Inheritance diagram for React\textbackslash{}Socket\textbackslash{}Connector\+Interface\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{interfaceReact_1_1Socket_1_1ConnectorInterface__inherit__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{interfaceReact_1_1Socket_1_1ConnectorInterface_a30c9dc9d2d70a27c0d5069ba89a04826}{connect} (\$uri)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+The {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ConnectorInterface}{Connector\+Interface}} is responsible for providing an interface for establishing streaming connections, such as a normal T\+C\+P/\+IP connection.
+
+This is the main interface defined in this package and it is used throughout React\textquotesingle{}s vast ecosystem.
+
+Most higher-\/level components (such as H\+T\+TP, database or other networking service clients) accept an instance implementing this interface to create their T\+C\+P/\+IP connection to the underlying networking service. This is usually done via dependency injection, so it\textquotesingle{}s fairly simple to actually swap this implementation against any other implementation of this interface.
+
+The interface only offers a single {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ConnectorInterface_a30c9dc9d2d70a27c0d5069ba89a04826}{connect()}} method.
+
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface} 
+\end{DoxySeeAlso}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{interfaceReact_1_1Socket_1_1ConnectorInterface_a30c9dc9d2d70a27c0d5069ba89a04826}\label{interfaceReact_1_1Socket_1_1ConnectorInterface_a30c9dc9d2d70a27c0d5069ba89a04826}} 
+\index{React\+::\+Socket\+::\+Connector\+Interface@{React\+::\+Socket\+::\+Connector\+Interface}!connect@{connect}}
+\index{connect@{connect}!React\+::\+Socket\+::\+Connector\+Interface@{React\+::\+Socket\+::\+Connector\+Interface}}
+\subsubsection{\texorpdfstring{connect()}{connect()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Connector\+Interface\+::connect (\begin{DoxyParamCaption}\item[{}]{\$uri }\end{DoxyParamCaption})}
+
+Creates a streaming connection to the given remote address
+
+If returns a Promise which either fulfills with a stream implementing {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface}} on success or rejects with an {\ttfamily Exception} if the connection is not successful.
+
+
+\begin{DoxyCode}
+$connector->connect(\textcolor{stringliteral}{'google.com:443'})->then(
+    \textcolor{keyword}{function} (\hyperlink{namespaceReact}{React}\(\backslash\)Socket\(\backslash\)ConnectionInterface $connection) \{
+        \textcolor{comment}{// connection successfully established}
+    \},
+    \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $error) \{
+        \textcolor{comment}{// failed to connect due to $error}
+    \}
+);
+\end{DoxyCode}
+
+
+The returned Promise M\+U\+ST be implemented in such a way that it can be cancelled when it is still pending. Cancelling a pending promise M\+U\+ST reject its value with an Exception. It S\+H\+O\+U\+LD clean up any underlying resources and references as applicable.
+
+
+\begin{DoxyCode}
+$promise = $connector->connect($uri);
+
+$promise->cancel();
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$uri} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+$<$\+Connection\+Interface$>$ Resolves with a {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface}} on success or rejects with an {\ttfamily Exception} on error. 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface} 
+\end{DoxySeeAlso}
+
+
+Implemented in \hyperlink{classReact_1_1Socket_1_1Connector_ad61c8968cb8fe76f1f59ad094b5e60b1}{React\textbackslash{}\+Socket\textbackslash{}\+Connector}, \hyperlink{classReact_1_1Socket_1_1FixedUriConnector_ab0868c38a4298ff3efaa3191f1bf48c3}{React\textbackslash{}\+Socket\textbackslash{}\+Fixed\+Uri\+Connector}, \hyperlink{classReact_1_1Socket_1_1HappyEyeBallsConnector_a36219f8b07710afdda8b753394b2b613}{React\textbackslash{}\+Socket\textbackslash{}\+Happy\+Eye\+Balls\+Connector}, \hyperlink{classReact_1_1Socket_1_1UnixConnector_a02c6b9a8bdfcb3a081b12e95526b6104}{React\textbackslash{}\+Socket\textbackslash{}\+Unix\+Connector}, \hyperlink{classReact_1_1Socket_1_1TcpConnector_ad0ace28aee7f56b4f49c990123a8c0c3}{React\textbackslash{}\+Socket\textbackslash{}\+Tcp\+Connector}, \hyperlink{classReact_1_1Socket_1_1TimeoutConnector_a320731b7f731794872e054011fa855e0}{React\textbackslash{}\+Socket\textbackslash{}\+Timeout\+Connector}, and \hyperlink{classReact_1_1Socket_1_1DnsConnector_ad180c178bb5b00962b94a8f7cbe86059}{React\textbackslash{}\+Socket\textbackslash{}\+Dns\+Connector}.
+
+
+
+The documentation for this interface was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/socket/src/Connector\+Interface.\+php\end{DoxyCompactItemize}

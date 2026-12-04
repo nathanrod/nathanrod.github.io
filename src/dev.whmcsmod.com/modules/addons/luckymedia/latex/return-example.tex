@@ -1,0 +1,24 @@
+\hypertarget{return-example}{}\section{return}
+Provides a compiled version of the constraint for the given operator The compiled version must be a P\+HP expression. Executor of compile version must provide 2 variables\+:
+\begin{DoxyItemize}
+\item \$v = the string version to compare with
+\item \$b = whether or not the version is a non-\/comparable branch (starts with \char`\"{}dev-\/\char`\"{})
+\end{DoxyItemize}
+
+\begin{DoxySeeAlso}{See also}
+Constraint\+::\+O\+P\+\_\+$\ast$ for the list of available operators. \textquotesingle{}!\$b \&\& version\+\_\+compare(\$v, \textquotesingle{}1.\+0\textquotesingle{}, \textquotesingle{}$>$\textquotesingle{})\textquotesingle{};
+\end{DoxySeeAlso}
+
+\begin{DoxyParams}[1]{Parameters}
+int & {\em \$other\+Operator} & one Constraint\+::\+O\+P\+\_\+$\ast$\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+string
+\end{DoxyReturn}
+-\/param Constraint\+::\+O\+P\+\_\+$\ast$ \$other\+Operator
+
+
+\begin{DoxyCodeInclude}
+\end{DoxyCodeInclude}
+ 

@@ -1,0 +1,89 @@
+\hypertarget{classReact_1_1Dns_1_1Query_1_1HostsFileExecutor}{}\section{React\textbackslash{}Dns\textbackslash{}Query\textbackslash{}Hosts\+File\+Executor Class Reference}
+\label{classReact_1_1Dns_1_1Query_1_1HostsFileExecutor}\index{React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Hosts\+File\+Executor@{React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Hosts\+File\+Executor}}
+
+
+Inheritance diagram for React\textbackslash{}Dns\textbackslash{}Query\textbackslash{}Hosts\+File\+Executor\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=225pt]{classReact_1_1Dns_1_1Query_1_1HostsFileExecutor__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Dns\textbackslash{}Query\textbackslash{}Hosts\+File\+Executor\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=225pt]{classReact_1_1Dns_1_1Query_1_1HostsFileExecutor__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Query_1_1HostsFileExecutor_aa51ef095f6894ca6ec4cc9324501692e}\label{classReact_1_1Dns_1_1Query_1_1HostsFileExecutor_aa51ef095f6894ca6ec4cc9324501692e}} 
+{\bfseries \+\_\+\+\_\+construct} (\hyperlink{classReact_1_1Dns_1_1Config_1_1HostsFile}{Hosts\+File} \$hosts, \hyperlink{interfaceReact_1_1Dns_1_1Query_1_1ExecutorInterface}{Executor\+Interface} \$fallback)
+\item 
+\hyperlink{classReact_1_1Dns_1_1Query_1_1HostsFileExecutor_a6c7071a18afd9addc48d90dedd941d65}{query} (\hyperlink{classReact_1_1Dns_1_1Query_1_1Query}{Query} \$query)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Resolves hosts from the given Hosts\+File or falls back to another executor
+
+If the host is found in the hosts file, it will not be passed to the actual D\+NS executor. If the host is not found in the hosts file, it will be passed to the D\+NS executor as a fallback. 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Query_1_1HostsFileExecutor_a6c7071a18afd9addc48d90dedd941d65}\label{classReact_1_1Dns_1_1Query_1_1HostsFileExecutor_a6c7071a18afd9addc48d90dedd941d65}} 
+\index{React\+::\+Dns\+::\+Query\+::\+Hosts\+File\+Executor@{React\+::\+Dns\+::\+Query\+::\+Hosts\+File\+Executor}!query@{query}}
+\index{query@{query}!React\+::\+Dns\+::\+Query\+::\+Hosts\+File\+Executor@{React\+::\+Dns\+::\+Query\+::\+Hosts\+File\+Executor}}
+\subsubsection{\texorpdfstring{query()}{query()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Hosts\+File\+Executor\+::query (\begin{DoxyParamCaption}\item[{\hyperlink{classReact_1_1Dns_1_1Query_1_1Query}{Query}}]{\$query }\end{DoxyParamCaption})}
+
+Executes a query and will return a response message
+
+It returns a Promise which either fulfills with a response {\ttfamily React\textbackslash{}Dns\textbackslash{}Model\textbackslash{}Message} on success or rejects with an {\ttfamily Exception} if the query is not successful. A response message may indicate an error condition in its {\ttfamily rcode}, but this is considered a valid response message.
+
+
+\begin{DoxyCode}
+$executor->query($query)->then(
+    \textcolor{keyword}{function} (\hyperlink{namespaceReact}{React}\(\backslash\)Dns\(\backslash\)Model\(\backslash\)Message $response) \{
+        \textcolor{comment}{// response message successfully received}
+        var\_dump($response->rcode, $response->answers);
+    \},
+    \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $error) \{
+        \textcolor{comment}{// failed to query due to $error}
+    \}
+);
+\end{DoxyCode}
+
+
+The returned Promise M\+U\+ST be implemented in such a way that it can be cancelled when it is still pending. Cancelling a pending promise M\+U\+ST reject its value with an Exception. It S\+H\+O\+U\+LD clean up any underlying resources and references as applicable.
+
+
+\begin{DoxyCode}
+$promise = $executor->query($query);
+
+$promise->cancel();
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+\hyperlink{classReact_1_1Dns_1_1Query_1_1Query}{Query} & {\em \$query} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+$<$$>$ resolves with response message on success or rejects with an Exception on error 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Dns_1_1Query_1_1ExecutorInterface_a6bceabb367e4a2628c875c41956eebd2}{React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Executor\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/dns/src/\+Query/Hosts\+File\+Executor.\+php\end{DoxyCompactItemize}

@@ -1,0 +1,129 @@
+\hypertarget{classReact_1_1Http_1_1Io_1_1StreamingServer}{}\section{React\textbackslash{}Http\textbackslash{}Io\textbackslash{}Streaming\+Server Class Reference}
+\label{classReact_1_1Http_1_1Io_1_1StreamingServer}\index{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Streaming\+Server@{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Streaming\+Server}}
+
+
+Inheritance diagram for React\textbackslash{}Http\textbackslash{}Io\textbackslash{}Streaming\+Server\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=262pt]{classReact_1_1Http_1_1Io_1_1StreamingServer__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Http\textbackslash{}Io\textbackslash{}Streaming\+Server\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=262pt]{classReact_1_1Http_1_1Io_1_1StreamingServer__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1StreamingServer_a140022cbdd72df0b5bc16821054dedba}{\+\_\+\+\_\+construct} (\hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface}{Loop\+Interface} \$loop, \$request\+Handler)
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1StreamingServer_a6c14a156da1fcdac5cf439f9d062e0ba}{listen} (\hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface} \$socket)
+\item 
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1StreamingServer_af525b6cd18ffdb567b257487def1c2cb}\label{classReact_1_1Http_1_1Io_1_1StreamingServer_af525b6cd18ffdb567b257487def1c2cb}} 
+{\bfseries handle\+Request} (\hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface} \$conn, \hyperlink{interfacePsr_1_1Http_1_1Message_1_1ServerRequestInterface}{Server\+Request\+Interface} \$request)
+\item 
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1StreamingServer_a0335c42c48a6590a5f56a13d3488dd5f}\label{classReact_1_1Http_1_1Io_1_1StreamingServer_a0335c42c48a6590a5f56a13d3488dd5f}} 
+{\bfseries write\+Error} (\hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface} \$conn, \$code, \hyperlink{interfacePsr_1_1Http_1_1Message_1_1ServerRequestInterface}{Server\+Request\+Interface} \$request)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+The internal {\ttfamily \hyperlink{classReact_1_1Http_1_1Io_1_1StreamingServer}{Streaming\+Server}} class is responsible for handling incoming connections and then processing each incoming H\+T\+TP request.
+
+Unlike the \href{#httpserver}{\tt {\ttfamily Http\+Server}} class, it does not buffer and parse the incoming H\+T\+TP request body by default. This means that the request handler will be invoked with a streaming request body. Once the request headers have been received, it will invoke the request handler function. This request handler function needs to be passed to the constructor and will be invoked with the respective \href{#request}{\tt request} object and expects a \href{#response}{\tt response} object in return\+:
+
+
+\begin{DoxyCode}
+$server = \textcolor{keyword}{new} StreamingServer($loop, \textcolor{keyword}{function} (ServerRequestInterface $request) \{
+    \textcolor{keywordflow}{return} \textcolor{keyword}{new} Response(
+        Response::STATUS\_OK,
+        array(
+            \textcolor{stringliteral}{'Content-Type'} => \textcolor{stringliteral}{'text/plain'}
+        ),
+        \textcolor{stringliteral}{"Hello World!\(\backslash\)n"}
+    );
+\});
+\end{DoxyCode}
+
+
+Each incoming H\+T\+TP request message is always represented by the \href{https://www.php-fig.org/psr/psr-7/#321-psrhttpmessageserverrequestinterface}{\tt P\+S\+R-\/7 {\ttfamily Server\+Request\+Interface}}, see also following \href{#request}{\tt request} chapter for more details. Each outgoing H\+T\+TP response message is always represented by the \href{https://www.php-fig.org/psr/psr-7/#33-psrhttpmessageresponseinterface}{\tt P\+S\+R-\/7 {\ttfamily Response\+Interface}}, see also following \href{#response}{\tt response} chapter for more details.
+
+In order to process any connections, the server needs to be attached to an instance of {\ttfamily React\textbackslash{}Socket\textbackslash{}Server\+Interface} through the \href{#listen}{\tt {\ttfamily listen()}} method as described in the following chapter. In its most simple form, you can attach this to a \href{https://github.com/reactphp/socket#socketserver}{\tt {\ttfamily React\textbackslash{}Socket\textbackslash{}Socket\+Server}} in order to start a plaintext H\+T\+TP server like this\+:
+
+
+\begin{DoxyCode}
+$server = \textcolor{keyword}{new} StreamingServer($loop, $handler);
+
+$socket = \textcolor{keyword}{new} \hyperlink{namespaceReact_1_1Socket_1_1SocketServer}{React\(\backslash\)Socket\(\backslash\)SocketServer}(\textcolor{stringliteral}{'0.0.0.0:8080'}, array(), $loop);
+$server->listen($socket);
+\end{DoxyCode}
+
+
+See also the \href{#listen}{\tt {\ttfamily listen()}} method and the \mbox{[}first example\mbox{]}(examples) for more details.
+
+The {\ttfamily \hyperlink{classReact_1_1Http_1_1Io_1_1StreamingServer}{Streaming\+Server}} class is considered advanced usage and unless you know what you\textquotesingle{}re doing, you\textquotesingle{}re recommended to use the \href{#httpserver}{\tt {\ttfamily Http\+Server}} class instead. The {\ttfamily \hyperlink{classReact_1_1Http_1_1Io_1_1StreamingServer}{Streaming\+Server}} class is specifically designed to help with more advanced use cases where you want to have full control over consuming the incoming H\+T\+TP request body and concurrency settings.
+
+In particular, this class does not buffer and parse the incoming H\+T\+TP request in memory. It will invoke the request handler function once the H\+T\+TP request headers have been received, i.\+e. before receiving the potentially much larger H\+T\+TP request body. This means the \href{#request}{\tt request} passed to your request handler function may not be fully compatible with P\+S\+R-\/7. See also \href{#streaming-request}{\tt streaming request} below for more details.
+
+\begin{DoxySeeAlso}{See also}
+
+
+
+
+self\+::listen() 
+\end{DoxySeeAlso}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1StreamingServer_a140022cbdd72df0b5bc16821054dedba}\label{classReact_1_1Http_1_1Io_1_1StreamingServer_a140022cbdd72df0b5bc16821054dedba}} 
+\index{React\+::\+Http\+::\+Io\+::\+Streaming\+Server@{React\+::\+Http\+::\+Io\+::\+Streaming\+Server}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!React\+::\+Http\+::\+Io\+::\+Streaming\+Server@{React\+::\+Http\+::\+Io\+::\+Streaming\+Server}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Streaming\+Server\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface}{Loop\+Interface}}]{\$loop,  }\item[{}]{\$request\+Handler }\end{DoxyParamCaption})}
+
+Creates an H\+T\+TP server that invokes the given callback for each incoming H\+T\+TP request
+
+In order to process any connections, the server needs to be attached to an instance of {\ttfamily React\textbackslash{}Socket\textbackslash{}Server\+Interface} which emits underlying streaming connections in order to then parse incoming data as H\+T\+TP. See also \href{#listen}{\tt listen()} for more details.
+
+
+\begin{DoxyParams}[1]{Parameters}
+Loop\+Interface & {\em \$loop} & \\
+\hline
+callable & {\em \$request\+Handler} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxySeeAlso}{See also}
+self\+::listen() 
+\end{DoxySeeAlso}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1StreamingServer_a6c14a156da1fcdac5cf439f9d062e0ba}\label{classReact_1_1Http_1_1Io_1_1StreamingServer_a6c14a156da1fcdac5cf439f9d062e0ba}} 
+\index{React\+::\+Http\+::\+Io\+::\+Streaming\+Server@{React\+::\+Http\+::\+Io\+::\+Streaming\+Server}!listen@{listen}}
+\index{listen@{listen}!React\+::\+Http\+::\+Io\+::\+Streaming\+Server@{React\+::\+Http\+::\+Io\+::\+Streaming\+Server}}
+\subsubsection{\texorpdfstring{listen()}{listen()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Streaming\+Server\+::listen (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface}}]{\$socket }\end{DoxyParamCaption})}
+
+Starts listening for H\+T\+TP requests on the given socket server instance
+
+
+\begin{DoxyParams}[1]{Parameters}
+Server\+Interface & {\em \$socket} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxySeeAlso}{See also}
+\+::listen() 
+\end{DoxySeeAlso}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/http/src/\+Io/Streaming\+Server.\+php\end{DoxyCompactItemize}

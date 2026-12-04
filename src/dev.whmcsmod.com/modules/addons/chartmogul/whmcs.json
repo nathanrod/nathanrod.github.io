@@ -1,0 +1,28 @@
+{
+  "schema": "1.0",
+  "type": "whmcs-servers",
+  "name": "chartmogul",
+  "license": "proprietary",
+  "category": "webhosting",
+  "description": {
+    "name": "Chartmogul Addon",
+    "tagline": "The Chartmogul synchronization addon synchronizes your WHMCS client billing data with ChartMogul",
+    "short": "The Chartmogul synchronization addon synchronizes your WHMCS client billing data with ChartMogul, which automatically calculates all the key metrics you need to run your subscription business, in real-time.",
+    "long": "ChartMogul is an analytics platform that helps you build a better subscription business. It generates key metrics like MRR, ARPU, ASP, Churn, LTV and more for your global subscriber base. ChartMogul also allows you to analyze these metrics by segmenting your customer base, performing cohort analyses, and more in a beautiful and easy to use web interface. Learn more on the ChartMogul website @ https://chartmogul.com."
+  },
+  "logo": {
+    "filename": "logo_marketplace.png"
+  },
+  "support": {
+    "homepage": "https:\/\/whmcsmod.com\/",
+    "learn_more": "https:\/\/whmcsmod.com",
+    "support_url": "https:\/\/whmcsmod.com",
+    "docs_url": "https://docs.whmcsmod.com/index.php?title=Chartmogul"
+  },
+  "authors": [
+    {
+      "name": "Whmcsmod",
+      "homepage": "https:\/\/whmcsmod.com\/"
+    }
+  ]
+}

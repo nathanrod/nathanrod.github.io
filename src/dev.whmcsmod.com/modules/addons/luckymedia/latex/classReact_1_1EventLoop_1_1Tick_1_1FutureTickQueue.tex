@@ -1,0 +1,61 @@
+\hypertarget{classReact_1_1EventLoop_1_1Tick_1_1FutureTickQueue}{}\section{React\textbackslash{}Event\+Loop\textbackslash{}Tick\textbackslash{}Future\+Tick\+Queue Class Reference}
+\label{classReact_1_1EventLoop_1_1Tick_1_1FutureTickQueue}\index{React\textbackslash{}\+Event\+Loop\textbackslash{}\+Tick\textbackslash{}\+Future\+Tick\+Queue@{React\textbackslash{}\+Event\+Loop\textbackslash{}\+Tick\textbackslash{}\+Future\+Tick\+Queue}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classReact_1_1EventLoop_1_1Tick_1_1FutureTickQueue_aff402b60fbb6540716386c5cc57f75df}{add} (\$listener)
+\item 
+\hyperlink{classReact_1_1EventLoop_1_1Tick_1_1FutureTickQueue_a06eacba671657a4955ada2773be00911}{tick} ()
+\item 
+\hyperlink{classReact_1_1EventLoop_1_1Tick_1_1FutureTickQueue_ae8e3d70b8cbf59f4d2ee6e7090bee24e}{is\+Empty} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+A tick queue implementation that can hold multiple callback functions
+
+This class should only be used internally, see \hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface}{Loop\+Interface} instead.
+
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface}{Loop\+Interface} 
+\end{DoxySeeAlso}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1Tick_1_1FutureTickQueue_aff402b60fbb6540716386c5cc57f75df}\label{classReact_1_1EventLoop_1_1Tick_1_1FutureTickQueue_aff402b60fbb6540716386c5cc57f75df}} 
+\index{React\+::\+Event\+Loop\+::\+Tick\+::\+Future\+Tick\+Queue@{React\+::\+Event\+Loop\+::\+Tick\+::\+Future\+Tick\+Queue}!add@{add}}
+\index{add@{add}!React\+::\+Event\+Loop\+::\+Tick\+::\+Future\+Tick\+Queue@{React\+::\+Event\+Loop\+::\+Tick\+::\+Future\+Tick\+Queue}}
+\subsubsection{\texorpdfstring{add()}{add()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Event\+Loop\textbackslash{}\+Tick\textbackslash{}\+Future\+Tick\+Queue\+::add (\begin{DoxyParamCaption}\item[{}]{\$listener }\end{DoxyParamCaption})}
+
+Add a callback to be invoked on a future tick of the event loop.
+
+Callbacks are guaranteed to be executed in the order they are enqueued.
+
+
+\begin{DoxyParams}[1]{Parameters}
+callable & {\em \$listener} & The callback to invoke. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1Tick_1_1FutureTickQueue_ae8e3d70b8cbf59f4d2ee6e7090bee24e}\label{classReact_1_1EventLoop_1_1Tick_1_1FutureTickQueue_ae8e3d70b8cbf59f4d2ee6e7090bee24e}} 
+\index{React\+::\+Event\+Loop\+::\+Tick\+::\+Future\+Tick\+Queue@{React\+::\+Event\+Loop\+::\+Tick\+::\+Future\+Tick\+Queue}!is\+Empty@{is\+Empty}}
+\index{is\+Empty@{is\+Empty}!React\+::\+Event\+Loop\+::\+Tick\+::\+Future\+Tick\+Queue@{React\+::\+Event\+Loop\+::\+Tick\+::\+Future\+Tick\+Queue}}
+\subsubsection{\texorpdfstring{is\+Empty()}{isEmpty()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Event\+Loop\textbackslash{}\+Tick\textbackslash{}\+Future\+Tick\+Queue\+::is\+Empty (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Check if the next tick queue is empty.
+
+\begin{DoxyReturn}{Returns}
+boolean 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1Tick_1_1FutureTickQueue_a06eacba671657a4955ada2773be00911}\label{classReact_1_1EventLoop_1_1Tick_1_1FutureTickQueue_a06eacba671657a4955ada2773be00911}} 
+\index{React\+::\+Event\+Loop\+::\+Tick\+::\+Future\+Tick\+Queue@{React\+::\+Event\+Loop\+::\+Tick\+::\+Future\+Tick\+Queue}!tick@{tick}}
+\index{tick@{tick}!React\+::\+Event\+Loop\+::\+Tick\+::\+Future\+Tick\+Queue@{React\+::\+Event\+Loop\+::\+Tick\+::\+Future\+Tick\+Queue}}
+\subsubsection{\texorpdfstring{tick()}{tick()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Event\+Loop\textbackslash{}\+Tick\textbackslash{}\+Future\+Tick\+Queue\+::tick (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Flush the callback queue. 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/event-\/loop/src/\+Tick/Future\+Tick\+Queue.\+php\end{DoxyCompactItemize}

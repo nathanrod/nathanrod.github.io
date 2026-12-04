@@ -1,0 +1,60 @@
+\hypertarget{classPhpCsFixer_1_1AbstractDoctrineAnnotationFixer}{}\section{Php\+Cs\+Fixer\textbackslash{}Abstract\+Doctrine\+Annotation\+Fixer Class Reference}
+\label{classPhpCsFixer_1_1AbstractDoctrineAnnotationFixer}\index{Php\+Cs\+Fixer\textbackslash{}\+Abstract\+Doctrine\+Annotation\+Fixer@{Php\+Cs\+Fixer\textbackslash{}\+Abstract\+Doctrine\+Annotation\+Fixer}}
+
+
+Inheritance diagram for Php\+Cs\+Fixer\textbackslash{}Abstract\+Doctrine\+Annotation\+Fixer\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classPhpCsFixer_1_1AbstractDoctrineAnnotationFixer__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Php\+Cs\+Fixer\textbackslash{}Abstract\+Doctrine\+Annotation\+Fixer\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classPhpCsFixer_1_1AbstractDoctrineAnnotationFixer__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classPhpCsFixer_1_1AbstractDoctrineAnnotationFixer_a45222ff48ac1d8c6b13d8920f1b3b65d}{is\+Candidate} (\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens)
+\end{DoxyCompactItemize}
+\subsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classPhpCsFixer_1_1AbstractDoctrineAnnotationFixer_ad5aa2d284ca5a5bcaafadd3dcbaae42a}{fix\+Annotations} (Doctrine\+Annotation\+Tokens \$doctrine\+Annotation\+Tokens)
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1AbstractDoctrineAnnotationFixer_aa801eabb62668cabbf3e66d23a91f0f5}\label{classPhpCsFixer_1_1AbstractDoctrineAnnotationFixer_aa801eabb62668cabbf3e66d23a91f0f5}} 
+{\bfseries create\+Configuration\+Definition} ()
+\end{DoxyCompactItemize}
+\subsection*{Additional Inherited Members}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1AbstractDoctrineAnnotationFixer_ad5aa2d284ca5a5bcaafadd3dcbaae42a}\label{classPhpCsFixer_1_1AbstractDoctrineAnnotationFixer_ad5aa2d284ca5a5bcaafadd3dcbaae42a}} 
+\index{Php\+Cs\+Fixer\+::\+Abstract\+Doctrine\+Annotation\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Doctrine\+Annotation\+Fixer}!fix\+Annotations@{fix\+Annotations}}
+\index{fix\+Annotations@{fix\+Annotations}!Php\+Cs\+Fixer\+::\+Abstract\+Doctrine\+Annotation\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Doctrine\+Annotation\+Fixer}}
+\subsubsection{\texorpdfstring{fix\+Annotations()}{fixAnnotations()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Abstract\+Doctrine\+Annotation\+Fixer\+::fix\+Annotations (\begin{DoxyParamCaption}\item[{Doctrine\+Annotation\+Tokens}]{\$doctrine\+Annotation\+Tokens }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [abstract]}, {\ttfamily [protected]}}
+
+Fixes Doctrine annotations from the given P\+H\+P\+Doc style comment. \mbox{\Hypertarget{classPhpCsFixer_1_1AbstractDoctrineAnnotationFixer_a45222ff48ac1d8c6b13d8920f1b3b65d}\label{classPhpCsFixer_1_1AbstractDoctrineAnnotationFixer_a45222ff48ac1d8c6b13d8920f1b3b65d}} 
+\index{Php\+Cs\+Fixer\+::\+Abstract\+Doctrine\+Annotation\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Doctrine\+Annotation\+Fixer}!is\+Candidate@{is\+Candidate}}
+\index{is\+Candidate@{is\+Candidate}!Php\+Cs\+Fixer\+::\+Abstract\+Doctrine\+Annotation\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Doctrine\+Annotation\+Fixer}}
+\subsubsection{\texorpdfstring{is\+Candidate()}{isCandidate()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Abstract\+Doctrine\+Annotation\+Fixer\+::is\+Candidate (\begin{DoxyParamCaption}\item[{\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens}}]{\$tokens }\end{DoxyParamCaption})}
+
+Check if the fixer is a candidate for given Tokens collection.
+
+Fixer is a candidate when the collection contains tokens that may be fixed during fixer work. This could be considered as some kind of bloom filter. When this method returns true then to the Tokens collection may or may not need a fixing, but when this method returns false then the Tokens collection need no fixing for sure. 
+
+Implements \hyperlink{interfacePhpCsFixer_1_1Fixer_1_1FixerInterface_a565e27feee8cd393978c7bcdc7931e55}{Php\+Cs\+Fixer\textbackslash{}\+Fixer\textbackslash{}\+Fixer\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/friendsofphp/php-\/cs-\/fixer/src/Abstract\+Doctrine\+Annotation\+Fixer.\+php\end{DoxyCompactItemize}

@@ -1,0 +1,84 @@
+\hypertarget{classPhpCsFixer_1_1Error_1_1ErrorsManager}{}\section{Php\+Cs\+Fixer\textbackslash{}Error\textbackslash{}Errors\+Manager Class Reference}
+\label{classPhpCsFixer_1_1Error_1_1ErrorsManager}\index{Php\+Cs\+Fixer\textbackslash{}\+Error\textbackslash{}\+Errors\+Manager@{Php\+Cs\+Fixer\textbackslash{}\+Error\textbackslash{}\+Errors\+Manager}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classPhpCsFixer_1_1Error_1_1ErrorsManager_ab3732fb7e405b3f0bdbf9afa956f629f}{get\+Invalid\+Errors} ()
+\item 
+\hyperlink{classPhpCsFixer_1_1Error_1_1ErrorsManager_a26b83d0756cbd80a27a650b5552c652e}{get\+Exception\+Errors} ()
+\item 
+\hyperlink{classPhpCsFixer_1_1Error_1_1ErrorsManager_af65dd7e0214c487731fd7c22ef84467c}{get\+Lint\+Errors} ()
+\item 
+\hyperlink{classPhpCsFixer_1_1Error_1_1ErrorsManager_a8df334a0fc380b9756c805bc4b5c0dcc}{for\+Path} (string \$path)
+\item 
+\hyperlink{classPhpCsFixer_1_1Error_1_1ErrorsManager_a0d36e95cd0bf4c71b27ef0f2e9c76c90}{is\+Empty} ()
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1Error_1_1ErrorsManager_a9defedcfa4613296e19634c0508a3a55}\label{classPhpCsFixer_1_1Error_1_1ErrorsManager_a9defedcfa4613296e19634c0508a3a55}} 
+{\bfseries report} (\hyperlink{classPhpCsFixer_1_1Error_1_1Error}{Error} \$error)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Manager of errors that occur during fixing.
+
+\begin{DoxyAuthor}{Author}
+Dariusz Rumiński \href{mailto:dariusz.ruminski@gmail.com}{\tt dariusz.\+ruminski@gmail.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Error_1_1ErrorsManager_a8df334a0fc380b9756c805bc4b5c0dcc}\label{classPhpCsFixer_1_1Error_1_1ErrorsManager_a8df334a0fc380b9756c805bc4b5c0dcc}} 
+\index{Php\+Cs\+Fixer\+::\+Error\+::\+Errors\+Manager@{Php\+Cs\+Fixer\+::\+Error\+::\+Errors\+Manager}!for\+Path@{for\+Path}}
+\index{for\+Path@{for\+Path}!Php\+Cs\+Fixer\+::\+Error\+::\+Errors\+Manager@{Php\+Cs\+Fixer\+::\+Error\+::\+Errors\+Manager}}
+\subsubsection{\texorpdfstring{for\+Path()}{forPath()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Error\textbackslash{}\+Errors\+Manager\+::for\+Path (\begin{DoxyParamCaption}\item[{string}]{\$path }\end{DoxyParamCaption})}
+
+Returns errors reported for specified path.
+
+\begin{DoxyReturn}{Returns}
+list$<$\+Error$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Error_1_1ErrorsManager_a26b83d0756cbd80a27a650b5552c652e}\label{classPhpCsFixer_1_1Error_1_1ErrorsManager_a26b83d0756cbd80a27a650b5552c652e}} 
+\index{Php\+Cs\+Fixer\+::\+Error\+::\+Errors\+Manager@{Php\+Cs\+Fixer\+::\+Error\+::\+Errors\+Manager}!get\+Exception\+Errors@{get\+Exception\+Errors}}
+\index{get\+Exception\+Errors@{get\+Exception\+Errors}!Php\+Cs\+Fixer\+::\+Error\+::\+Errors\+Manager@{Php\+Cs\+Fixer\+::\+Error\+::\+Errors\+Manager}}
+\subsubsection{\texorpdfstring{get\+Exception\+Errors()}{getExceptionErrors()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Error\textbackslash{}\+Errors\+Manager\+::get\+Exception\+Errors (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns errors reported during fixing.
+
+\begin{DoxyReturn}{Returns}
+list$<$\+Error$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Error_1_1ErrorsManager_ab3732fb7e405b3f0bdbf9afa956f629f}\label{classPhpCsFixer_1_1Error_1_1ErrorsManager_ab3732fb7e405b3f0bdbf9afa956f629f}} 
+\index{Php\+Cs\+Fixer\+::\+Error\+::\+Errors\+Manager@{Php\+Cs\+Fixer\+::\+Error\+::\+Errors\+Manager}!get\+Invalid\+Errors@{get\+Invalid\+Errors}}
+\index{get\+Invalid\+Errors@{get\+Invalid\+Errors}!Php\+Cs\+Fixer\+::\+Error\+::\+Errors\+Manager@{Php\+Cs\+Fixer\+::\+Error\+::\+Errors\+Manager}}
+\subsubsection{\texorpdfstring{get\+Invalid\+Errors()}{getInvalidErrors()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Error\textbackslash{}\+Errors\+Manager\+::get\+Invalid\+Errors (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns errors reported during linting before fixing.
+
+\begin{DoxyReturn}{Returns}
+list$<$\+Error$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Error_1_1ErrorsManager_af65dd7e0214c487731fd7c22ef84467c}\label{classPhpCsFixer_1_1Error_1_1ErrorsManager_af65dd7e0214c487731fd7c22ef84467c}} 
+\index{Php\+Cs\+Fixer\+::\+Error\+::\+Errors\+Manager@{Php\+Cs\+Fixer\+::\+Error\+::\+Errors\+Manager}!get\+Lint\+Errors@{get\+Lint\+Errors}}
+\index{get\+Lint\+Errors@{get\+Lint\+Errors}!Php\+Cs\+Fixer\+::\+Error\+::\+Errors\+Manager@{Php\+Cs\+Fixer\+::\+Error\+::\+Errors\+Manager}}
+\subsubsection{\texorpdfstring{get\+Lint\+Errors()}{getLintErrors()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Error\textbackslash{}\+Errors\+Manager\+::get\+Lint\+Errors (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns errors reported during linting after fixing.
+
+\begin{DoxyReturn}{Returns}
+list$<$\+Error$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Error_1_1ErrorsManager_a0d36e95cd0bf4c71b27ef0f2e9c76c90}\label{classPhpCsFixer_1_1Error_1_1ErrorsManager_a0d36e95cd0bf4c71b27ef0f2e9c76c90}} 
+\index{Php\+Cs\+Fixer\+::\+Error\+::\+Errors\+Manager@{Php\+Cs\+Fixer\+::\+Error\+::\+Errors\+Manager}!is\+Empty@{is\+Empty}}
+\index{is\+Empty@{is\+Empty}!Php\+Cs\+Fixer\+::\+Error\+::\+Errors\+Manager@{Php\+Cs\+Fixer\+::\+Error\+::\+Errors\+Manager}}
+\subsubsection{\texorpdfstring{is\+Empty()}{isEmpty()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Error\textbackslash{}\+Errors\+Manager\+::is\+Empty (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns true if no errors were reported. 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/friendsofphp/php-\/cs-\/fixer/src/\+Error/Errors\+Manager.\+php\end{DoxyCompactItemize}

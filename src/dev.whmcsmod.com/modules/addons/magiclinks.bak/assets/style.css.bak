@@ -1,0 +1,92 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 20px;
+}
+.container {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.header,
+.row {
+  display: flex;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+.header {
+  font-weight: bold;
+  background: #f0f0f0;
+}
+.dropdown {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+.dropdown-content {
+  display: none;
+  padding-left: 10px;
+  position: relative;
+}
+.dropdown.active + .dropdown-content {
+  display: block;
+}
+.icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  margin-right: 8px;
+  color: white;
+}
+.child-container {
+  position: relative;
+}
+.vertical-line {
+  position: absolute;
+  left: -2px;
+  top: 0;
+  width: 2px;
+  height: calc(
+    100% - 19px
+  ); /* Ajusta la altura para finalizar en la última línea horizontal */
+  background-color: #ccc;
+}
+.horizontal-line {
+  width: 20px;
+  height: 2px;
+  background-color: #ccc;
+  display: inline-block;
+  margin-right: 10px;
+}
+
+.publishing-path {
+  width: 300px;
+}
+
+.domain-header {
+  width: 380px;
+  display: inline-grid;
+}
+
+@media only screen and (min-width: 960px) {
+  .mobile {
+    display: inline-grid;
+  }
+  .domain {
+    width: 300px;
+    display: inline-grid;
+  }
+}
+
+@media screen and (max-width: 960px) {
+  .mobile {
+    display: none;
+  }
+}
+

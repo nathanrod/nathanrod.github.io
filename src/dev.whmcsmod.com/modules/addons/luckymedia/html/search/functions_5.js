@@ -1,0 +1,27 @@
+var searchData=
+[
+  ['generatemasspayinvoice',['generateMasspayInvoice',['../classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs.html#a2d0f01156e4b65bdb5d0c1ff507141f1',1,'Luckymedia::Api::Helpers::Whmcs']]],
+  ['getaddonprice',['getAddonPrice',['../classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs.html#a91d762703096269dbe21457d00567abc',1,'Luckymedia::Api::Helpers::Whmcs']]],
+  ['getaddonsettings',['getAddonSettings',['../classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs.html#a202839541a67368604321d3d790b6d1f',1,'Luckymedia::Api::Helpers::Whmcs']]],
+  ['getaddonsprice',['getAddonsPrice',['../classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs.html#a22c0c0218b23ca6bab48b45187abe28a',1,'Luckymedia::Api::Helpers::Whmcs']]],
+  ['getaffiliate',['getAffiliate',['../classLuckymedia_1_1Api_1_1Controllers_1_1AffiliatesController.html#aa1b43c63ec8407f6aec3f1492e6d62b7',1,'Luckymedia\Api\Controllers\AffiliatesController\getAffiliate()'],['../classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs.html#a710b7a9221a0066d2b24a71a99e50600',1,'Luckymedia\Api\Helpers\Whmcs\getAffiliate()']]],
+  ['getdefaultpaymentgateway',['getDefaultPaymentGateway',['../classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs.html#acc49250f3ad3091bbeb0758ba52f4bc7',1,'Luckymedia::Api::Helpers::Whmcs']]],
+  ['getdefaultpaymentgatewaybyuser',['getDefaultPaymentGatewayByUser',['../classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs.html#a349ee6097a46c06b23255487bda06b88',1,'Luckymedia::Api::Helpers::Whmcs']]],
+  ['getdomainprice',['getDomainPrice',['../classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs.html#a474a456be5cfb22c10b1570f034bb593',1,'Luckymedia\Api\Helpers\Whmcs\getDomainPrice()'],['../classLuckymedia_1_1Api_1_1Libs_1_1Enom.html#a1350d5d018939561111aade46d299c25',1,'Luckymedia\Api\Libs\Enom\getDomainPrice()']]],
+  ['getdomainsprice',['getDomainsPrice',['../classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs.html#a209f6555fa7ba95df163fce0cc7e1e76',1,'Luckymedia::Api::Helpers::Whmcs']]],
+  ['getinvoicesbyuserid',['getInvoicesByUserId',['../classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs.html#a4468ad2e87317c7ef228b419e787adcd',1,'Luckymedia::Api::Helpers::Whmcs']]],
+  ['getlinks',['getLinks',['../classLuckymedia_1_1Api_1_1Controllers_1_1SSOController.html#ad4993894eb50b8aa9d67ae1ccecb1b71',1,'Luckymedia::Api::Controllers::SSOController']]],
+  ['getmasspayinvoices',['getMasspayInvoices',['../classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs.html#a48d2e3367824d27e09a93c1f9326e834',1,'Luckymedia::Api::Helpers::Whmcs']]],
+  ['getproductprice',['getProductPrice',['../classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs.html#ad44a2e024c49aeb98bd5822dae8b3b00',1,'Luckymedia::Api::Helpers::Whmcs']]],
+  ['getproductsprice',['getProductsPrice',['../classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs.html#a20659bc98f198c860ab220f4b302a661',1,'Luckymedia::Api::Helpers::Whmcs']]],
+  ['getproductupgrades',['getProductUpgrades',['../classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs.html#a3190f8de0b883b90fa3d3c04654a01cc',1,'Luckymedia::Api::Helpers::Whmcs']]],
+  ['getpromocode',['getPromoCode',['../classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs.html#abae2534f1087b9c3b3397a24d7dad0f1',1,'Luckymedia::Api::Helpers::Whmcs']]],
+  ['getserver',['getServer',['../classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs.html#a95cee7172af08902ca7268aaa95047ad',1,'Luckymedia::Api::Helpers::Whmcs']]],
+  ['getservice',['getService',['../classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs.html#ad2267675d755f2685c609fa397e55919',1,'Luckymedia::Api::Helpers::Whmcs']]],
+  ['getservices',['getServices',['../classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs.html#ab5fc9733ce61713ea98e4d08afd8862c',1,'Luckymedia::Api::Helpers::Whmcs']]],
+  ['getssolinks',['getSSOLinks',['../classLuckymedia_1_1Api_1_1Libs_1_1CPanel.html#a95260b65c8ce2ada1d6e2aaff99b1852',1,'Luckymedia::Api::Libs::CPanel']]],
+  ['getsuggestions',['getSuggestions',['../classLuckymedia_1_1Api_1_1Libs_1_1Enom.html#a522acef218c509275da770da38bdfec8',1,'Luckymedia::Api::Libs::Enom']]],
+  ['getticket',['getTicket',['../classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs.html#a4433b6e93ac113fdcf5e0889a578856a',1,'Luckymedia::Api::Helpers::Whmcs']]],
+  ['getticketattachments',['getTicketAttachments',['../classLuckymedia_1_1Api_1_1Helpers_1_1Whmcs.html#ad7bf058692dfcdaeb67f13c89658335c',1,'Luckymedia::Api::Helpers::Whmcs']]],
+  ['getupgrades',['getUpgrades',['../classLuckymedia_1_1Api_1_1Controllers_1_1UpgradesController.html#a246bfdcaa4a310c1fded8e0c0a6a3d13',1,'Luckymedia::Api::Controllers::UpgradesController']]]
+];

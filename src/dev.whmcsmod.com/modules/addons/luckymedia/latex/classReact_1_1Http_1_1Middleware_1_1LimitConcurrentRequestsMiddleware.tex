@@ -1,0 +1,91 @@
+\hypertarget{classReact_1_1Http_1_1Middleware_1_1LimitConcurrentRequestsMiddleware}{}\section{React\textbackslash{}Http\textbackslash{}Middleware\textbackslash{}Limit\+Concurrent\+Requests\+Middleware Class Reference}
+\label{classReact_1_1Http_1_1Middleware_1_1LimitConcurrentRequestsMiddleware}\index{React\textbackslash{}\+Http\textbackslash{}\+Middleware\textbackslash{}\+Limit\+Concurrent\+Requests\+Middleware@{React\textbackslash{}\+Http\textbackslash{}\+Middleware\textbackslash{}\+Limit\+Concurrent\+Requests\+Middleware}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classReact_1_1Http_1_1Middleware_1_1LimitConcurrentRequestsMiddleware_a6e9904955f8f40ecb73ada21330918f9}{\+\_\+\+\_\+construct} (\$limit)
+\item 
+\mbox{\Hypertarget{classReact_1_1Http_1_1Middleware_1_1LimitConcurrentRequestsMiddleware_a1b1b400284d71bb281517ca18c0665af}\label{classReact_1_1Http_1_1Middleware_1_1LimitConcurrentRequestsMiddleware_a1b1b400284d71bb281517ca18c0665af}} 
+{\bfseries \+\_\+\+\_\+invoke} (\hyperlink{interfacePsr_1_1Http_1_1Message_1_1ServerRequestInterface}{Server\+Request\+Interface} \$request, \$next)
+\item 
+\mbox{\Hypertarget{classReact_1_1Http_1_1Middleware_1_1LimitConcurrentRequestsMiddleware_a0e4bd6f82c319570804c1073e0587290}\label{classReact_1_1Http_1_1Middleware_1_1LimitConcurrentRequestsMiddleware_a0e4bd6f82c319570804c1073e0587290}} 
+{\bfseries await} (\hyperlink{interfaceReact_1_1Promise_1_1PromiseInterface}{Promise\+Interface} \$promise)
+\item 
+\mbox{\Hypertarget{classReact_1_1Http_1_1Middleware_1_1LimitConcurrentRequestsMiddleware_a050d827b7e5017a0f67361e06e0c9e76}\label{classReact_1_1Http_1_1Middleware_1_1LimitConcurrentRequestsMiddleware_a050d827b7e5017a0f67361e06e0c9e76}} 
+{\bfseries process\+Queue} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Limits how many next handlers can be executed concurrently.
+
+If this middleware is invoked, it will check if the number of pending handlers is below the allowed limit and then simply invoke the next handler and it will return whatever the next handler returns (or throws).
+
+If the number of pending handlers exceeds the allowed limit, the request will be queued (and its streaming body will be paused) and it will return a pending promise. Once a pending handler returns (or throws), it will pick the oldest request from this queue and invokes the next handler (and its streaming body will be resumed).
+
+The following example shows how this middleware can be used to ensure no more than 10 handlers will be invoked at once\+:
+
+
+\begin{DoxyCode}
+$http = \textcolor{keyword}{new} \hyperlink{namespaceReact_1_1Http_1_1HttpServer}{React\(\backslash\)Http\(\backslash\)HttpServer}(
+    \textcolor{keyword}{new} \hyperlink{namespaceReact}{React}\(\backslash\)Http\(\backslash\)Middleware\(\backslash\)StreamingRequestMiddleware(),
+    \textcolor{keyword}{new} \hyperlink{namespaceReact}{React}\(\backslash\)Http\(\backslash\)Middleware\(\backslash\)LimitConcurrentRequestsMiddleware(10),
+    $handler
+);
+\end{DoxyCode}
+
+
+Similarly, this middleware is often used in combination with the \href{#requestbodybuffermiddleware}{\tt {\ttfamily Request\+Body\+Buffer\+Middleware}} (see below) to limit the total number of requests that can be buffered at once\+:
+
+
+\begin{DoxyCode}
+$http = \textcolor{keyword}{new} \hyperlink{namespaceReact_1_1Http_1_1HttpServer}{React\(\backslash\)Http\(\backslash\)HttpServer}(
+    \textcolor{keyword}{new} \hyperlink{namespaceReact}{React}\(\backslash\)Http\(\backslash\)Middleware\(\backslash\)StreamingRequestMiddleware(),
+    \textcolor{keyword}{new} \hyperlink{namespaceReact}{React}\(\backslash\)Http\(\backslash\)Middleware\(\backslash\)LimitConcurrentRequestsMiddleware(100), \textcolor{comment}{// 100 concurrent buffering
+       handlers}
+    \textcolor{keyword}{new} \hyperlink{namespaceReact}{React}\(\backslash\)Http\(\backslash\)Middleware\(\backslash\)RequestBodyBufferMiddleware(2 * 1024 * 1024), \textcolor{comment}{// 2 MiB per request}
+    \textcolor{keyword}{new} \hyperlink{namespaceReact}{React}\(\backslash\)Http\(\backslash\)Middleware\(\backslash\)RequestBodyParserMiddleware(),
+    $handler
+);
+\end{DoxyCode}
+
+
+More sophisticated examples include limiting the total number of requests that can be buffered at once and then ensure the actual request handler only processes one request after another without any concurrency\+:
+
+
+\begin{DoxyCode}
+$http = \textcolor{keyword}{new} \hyperlink{namespaceReact_1_1Http_1_1HttpServer}{React\(\backslash\)Http\(\backslash\)HttpServer}(
+    \textcolor{keyword}{new} \hyperlink{namespaceReact}{React}\(\backslash\)Http\(\backslash\)Middleware\(\backslash\)StreamingRequestMiddleware(),
+    \textcolor{keyword}{new} \hyperlink{namespaceReact}{React}\(\backslash\)Http\(\backslash\)Middleware\(\backslash\)LimitConcurrentRequestsMiddleware(100), \textcolor{comment}{// 100 concurrent buffering
+       handlers}
+    \textcolor{keyword}{new} \hyperlink{namespaceReact}{React}\(\backslash\)Http\(\backslash\)Middleware\(\backslash\)RequestBodyBufferMiddleware(2 * 1024 * 1024), \textcolor{comment}{// 2 MiB per request}
+    \textcolor{keyword}{new} \hyperlink{namespaceReact}{React}\(\backslash\)Http\(\backslash\)Middleware\(\backslash\)RequestBodyParserMiddleware(),
+    \textcolor{keyword}{new} \hyperlink{namespaceReact}{React}\(\backslash\)Http\(\backslash\)Middleware\(\backslash\)LimitConcurrentRequestsMiddleware(1), \textcolor{comment}{// only execute 1 handler (no
+       concurrency)}
+    $handler
+);
+\end{DoxyCode}
+
+
+\begin{DoxySeeAlso}{See also}
+\hyperlink{classReact_1_1Http_1_1Middleware_1_1RequestBodyBufferMiddleware}{Request\+Body\+Buffer\+Middleware} 
+\end{DoxySeeAlso}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Middleware_1_1LimitConcurrentRequestsMiddleware_a6e9904955f8f40ecb73ada21330918f9}\label{classReact_1_1Http_1_1Middleware_1_1LimitConcurrentRequestsMiddleware_a6e9904955f8f40ecb73ada21330918f9}} 
+\index{React\+::\+Http\+::\+Middleware\+::\+Limit\+Concurrent\+Requests\+Middleware@{React\+::\+Http\+::\+Middleware\+::\+Limit\+Concurrent\+Requests\+Middleware}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!React\+::\+Http\+::\+Middleware\+::\+Limit\+Concurrent\+Requests\+Middleware@{React\+::\+Http\+::\+Middleware\+::\+Limit\+Concurrent\+Requests\+Middleware}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Middleware\textbackslash{}\+Limit\+Concurrent\+Requests\+Middleware\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{}]{\$limit }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+int & {\em \$limit} & Maximum amount of concurrent requests handled.\\
+\hline
+\end{DoxyParams}
+For example when \$limit is set to 10, 10 requests will flow to \$next while more incoming requests have to wait until one is done. 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/http/src/\+Middleware/Limit\+Concurrent\+Requests\+Middleware.\+php\end{DoxyCompactItemize}

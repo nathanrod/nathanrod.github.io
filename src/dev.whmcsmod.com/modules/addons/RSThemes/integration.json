@@ -1,0 +1,79 @@
+{
+    "version": "1.0.0",
+    "style": {
+        "active_style": "depth",
+        "color_scheme": "chillidoghosting",
+        "style_settings": {
+            "elements": {
+                "promo": "secondary",
+                "search": "secondary"
+            },
+            "layout": {
+                "login": "default"
+            },
+            "sidebar": {
+                "boxed": "primary",
+                "account": "default",
+                "summary": "primary"
+            }
+        }
+    },
+    "layout": {
+        "guest-client": {
+            "navigation_layout": "condensed-banner"
+        },
+        "existing-client": {
+            "navigation_layout": "condensed-banner"
+        }
+    },
+    "pages": {
+        "login": {
+            "template": "default",
+            "layoutEnabled": "0",
+            "config": {
+                "isFullPage": "1",
+                "showLogo": "1"
+            }
+        },
+        "clientregister": {
+            "template": "default",
+            "layoutEnabled": "0",
+            "config": {
+                "isFullPage": "1",
+                "showLogo": "1"
+            }
+        },
+        "password-reset-container": {
+            "template": "default",
+            "layoutEnabled": "0",
+            "config": {
+                "isFullPage": "1",
+                "showLogo": "1"
+            }
+        },
+        "two-factor-challenge": {
+            "template": "default",
+            "layoutEnabled": "0",
+            "config": {
+                "isFullPage": "1",
+                "showLogo": "1"
+            }
+        },
+        "two-factor-new-backup-code": {
+            "template": "default",
+            "layoutEnabled": "0",
+            "config": {
+                "isFullPage": "1",
+                "showLogo": "1"
+            }
+        },
+        "user-invite-accept": {
+            "template": "default",
+            "layoutEnabled": "0",
+            "config": {
+                "isFullPage": "1",
+                "showLogo": "1"
+            }  
+        }
+    }
+}

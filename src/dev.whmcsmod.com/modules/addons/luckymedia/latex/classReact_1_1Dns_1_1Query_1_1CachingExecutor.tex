@@ -1,0 +1,114 @@
+\hypertarget{classReact_1_1Dns_1_1Query_1_1CachingExecutor}{}\section{React\textbackslash{}Dns\textbackslash{}Query\textbackslash{}Caching\+Executor Class Reference}
+\label{classReact_1_1Dns_1_1Query_1_1CachingExecutor}\index{React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Caching\+Executor@{React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Caching\+Executor}}
+
+
+Inheritance diagram for React\textbackslash{}Dns\textbackslash{}Query\textbackslash{}Caching\+Executor\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=262pt]{classReact_1_1Dns_1_1Query_1_1CachingExecutor__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Dns\textbackslash{}Query\textbackslash{}Caching\+Executor\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=262pt]{classReact_1_1Dns_1_1Query_1_1CachingExecutor__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Query_1_1CachingExecutor_a5ec95589e400f1c5ed6190ed5295797f}\label{classReact_1_1Dns_1_1Query_1_1CachingExecutor_a5ec95589e400f1c5ed6190ed5295797f}} 
+{\bfseries \+\_\+\+\_\+construct} (\hyperlink{interfaceReact_1_1Dns_1_1Query_1_1ExecutorInterface}{Executor\+Interface} \$executor, \hyperlink{interfaceReact_1_1Cache_1_1CacheInterface}{Cache\+Interface} \$cache)
+\item 
+\hyperlink{classReact_1_1Dns_1_1Query_1_1CachingExecutor_aacb37a6c4fe668971a14ee751bbc5bea}{query} (\hyperlink{classReact_1_1Dns_1_1Query_1_1Query}{Query} \$query)
+\item 
+\hyperlink{classReact_1_1Dns_1_1Query_1_1CachingExecutor_ad3aaea36d5baf0931d7aeabc72774794}{ttl} (\hyperlink{classReact_1_1Dns_1_1Model_1_1Message}{Message} \$message)
+\end{DoxyCompactItemize}
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+const \hyperlink{classReact_1_1Dns_1_1Query_1_1CachingExecutor_a0fb066f963304528566b68edebc18c84}{T\+TL} = 60
+\end{DoxyCompactItemize}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Query_1_1CachingExecutor_aacb37a6c4fe668971a14ee751bbc5bea}\label{classReact_1_1Dns_1_1Query_1_1CachingExecutor_aacb37a6c4fe668971a14ee751bbc5bea}} 
+\index{React\+::\+Dns\+::\+Query\+::\+Caching\+Executor@{React\+::\+Dns\+::\+Query\+::\+Caching\+Executor}!query@{query}}
+\index{query@{query}!React\+::\+Dns\+::\+Query\+::\+Caching\+Executor@{React\+::\+Dns\+::\+Query\+::\+Caching\+Executor}}
+\subsubsection{\texorpdfstring{query()}{query()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Caching\+Executor\+::query (\begin{DoxyParamCaption}\item[{\hyperlink{classReact_1_1Dns_1_1Query_1_1Query}{Query}}]{\$query }\end{DoxyParamCaption})}
+
+Executes a query and will return a response message
+
+It returns a Promise which either fulfills with a response {\ttfamily React\textbackslash{}Dns\textbackslash{}Model\textbackslash{}Message} on success or rejects with an {\ttfamily Exception} if the query is not successful. A response message may indicate an error condition in its {\ttfamily rcode}, but this is considered a valid response message.
+
+
+\begin{DoxyCode}
+$executor->query($query)->then(
+    \textcolor{keyword}{function} (\hyperlink{namespaceReact}{React}\(\backslash\)Dns\(\backslash\)Model\(\backslash\)Message $response) \{
+        \textcolor{comment}{// response message successfully received}
+        var\_dump($response->rcode, $response->answers);
+    \},
+    \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $error) \{
+        \textcolor{comment}{// failed to query due to $error}
+    \}
+);
+\end{DoxyCode}
+
+
+The returned Promise M\+U\+ST be implemented in such a way that it can be cancelled when it is still pending. Cancelling a pending promise M\+U\+ST reject its value with an Exception. It S\+H\+O\+U\+LD clean up any underlying resources and references as applicable.
+
+
+\begin{DoxyCode}
+$promise = $executor->query($query);
+
+$promise->cancel();
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+\hyperlink{classReact_1_1Dns_1_1Query_1_1Query}{Query} & {\em \$query} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+$<$$>$ resolves with response message on success or rejects with an Exception on error 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Dns_1_1Query_1_1ExecutorInterface_a6bceabb367e4a2628c875c41956eebd2}{React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Executor\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Query_1_1CachingExecutor_ad3aaea36d5baf0931d7aeabc72774794}\label{classReact_1_1Dns_1_1Query_1_1CachingExecutor_ad3aaea36d5baf0931d7aeabc72774794}} 
+\index{React\+::\+Dns\+::\+Query\+::\+Caching\+Executor@{React\+::\+Dns\+::\+Query\+::\+Caching\+Executor}!ttl@{ttl}}
+\index{ttl@{ttl}!React\+::\+Dns\+::\+Query\+::\+Caching\+Executor@{React\+::\+Dns\+::\+Query\+::\+Caching\+Executor}}
+\subsubsection{\texorpdfstring{ttl()}{ttl()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Caching\+Executor\+::ttl (\begin{DoxyParamCaption}\item[{\hyperlink{classReact_1_1Dns_1_1Model_1_1Message}{Message}}]{\$message }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+Message & {\em \$message} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+int 
+\end{DoxyReturn}
+
+
+\subsection{Member Data Documentation}
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Query_1_1CachingExecutor_a0fb066f963304528566b68edebc18c84}\label{classReact_1_1Dns_1_1Query_1_1CachingExecutor_a0fb066f963304528566b68edebc18c84}} 
+\index{React\+::\+Dns\+::\+Query\+::\+Caching\+Executor@{React\+::\+Dns\+::\+Query\+::\+Caching\+Executor}!T\+TL@{T\+TL}}
+\index{T\+TL@{T\+TL}!React\+::\+Dns\+::\+Query\+::\+Caching\+Executor@{React\+::\+Dns\+::\+Query\+::\+Caching\+Executor}}
+\subsubsection{\texorpdfstring{T\+TL}{TTL}}
+{\footnotesize\ttfamily const React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Caching\+Executor\+::\+T\+TL = 60}
+
+Default T\+TL for negative responses (N\+X\+D\+O\+M\+A\+IN etc.). 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/dns/src/\+Query/Caching\+Executor.\+php\end{DoxyCompactItemize}

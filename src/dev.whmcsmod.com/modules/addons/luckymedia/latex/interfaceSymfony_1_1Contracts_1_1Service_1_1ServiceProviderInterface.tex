@@ -1,0 +1,63 @@
+\hypertarget{interfaceSymfony_1_1Contracts_1_1Service_1_1ServiceProviderInterface}{}\section{Symfony\textbackslash{}Contracts\textbackslash{}Service\textbackslash{}Service\+Provider\+Interface Interface Reference}
+\label{interfaceSymfony_1_1Contracts_1_1Service_1_1ServiceProviderInterface}\index{Symfony\textbackslash{}\+Contracts\textbackslash{}\+Service\textbackslash{}\+Service\+Provider\+Interface@{Symfony\textbackslash{}\+Contracts\textbackslash{}\+Service\textbackslash{}\+Service\+Provider\+Interface}}
+
+
+Inheritance diagram for Symfony\textbackslash{}Contracts\textbackslash{}Service\textbackslash{}Service\+Provider\+Interface\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=256pt]{interfaceSymfony_1_1Contracts_1_1Service_1_1ServiceProviderInterface__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Symfony\textbackslash{}Contracts\textbackslash{}Service\textbackslash{}Service\+Provider\+Interface\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=256pt]{interfaceSymfony_1_1Contracts_1_1Service_1_1ServiceProviderInterface__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{interfaceSymfony_1_1Contracts_1_1Service_1_1ServiceProviderInterface_a74357f858529e6cc8db40d27f9621765}{get\+Provided\+Services} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+A \hyperlink{interfaceSymfony_1_1Contracts_1_1Service_1_1ServiceProviderInterface}{Service\+Provider\+Interface} exposes the identifiers and the types of services provided by a container.
+
+\begin{DoxyAuthor}{Author}
+Nicolas Grekas \href{mailto:p@tchwork.com}{\tt p@tchwork.\+com} 
+
+Mateusz Sip \href{mailto:mateusz.sip@gmail.com}{\tt mateusz.\+sip@gmail.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{interfaceSymfony_1_1Contracts_1_1Service_1_1ServiceProviderInterface_a74357f858529e6cc8db40d27f9621765}\label{interfaceSymfony_1_1Contracts_1_1Service_1_1ServiceProviderInterface_a74357f858529e6cc8db40d27f9621765}} 
+\index{Symfony\+::\+Contracts\+::\+Service\+::\+Service\+Provider\+Interface@{Symfony\+::\+Contracts\+::\+Service\+::\+Service\+Provider\+Interface}!get\+Provided\+Services@{get\+Provided\+Services}}
+\index{get\+Provided\+Services@{get\+Provided\+Services}!Symfony\+::\+Contracts\+::\+Service\+::\+Service\+Provider\+Interface@{Symfony\+::\+Contracts\+::\+Service\+::\+Service\+Provider\+Interface}}
+\subsubsection{\texorpdfstring{get\+Provided\+Services()}{getProvidedServices()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Contracts\textbackslash{}\+Service\textbackslash{}\+Service\+Provider\+Interface\+::get\+Provided\+Services (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns an associative array of service types keyed by the identifiers provided by the current container.
+
+Examples\+:
+
+
+\begin{DoxyItemize}
+\item \mbox{[}\textquotesingle{}logger\textquotesingle{} =$>$ \textquotesingle{}Psr\textquotesingle{}\mbox{]} means the object provides a service named \char`\"{}logger\char`\"{} that implements Psr
+\item \mbox{[}\textquotesingle{}foo\textquotesingle{} =$>$ \textquotesingle{}?\textquotesingle{}\mbox{]} means the container provides service name \char`\"{}foo\char`\"{} of unspecified type
+\item \mbox{[}\textquotesingle{}bar\textquotesingle{} =$>$ \textquotesingle{}?Bar\textquotesingle{}\mbox{]} means the container provides a service \char`\"{}bar\char`\"{} of type Bar$\vert$null
+\end{DoxyItemize}
+
+\begin{DoxyReturn}{Returns}
+string\mbox{[}\mbox{]} The provided service types, keyed by service names 
+\end{DoxyReturn}
+
+
+The documentation for this interface was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/service-\/contracts/Service\+Provider\+Interface.\+php\end{DoxyCompactItemize}

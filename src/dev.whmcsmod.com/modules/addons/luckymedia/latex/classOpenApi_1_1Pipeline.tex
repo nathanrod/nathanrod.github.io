@@ -1,0 +1,82 @@
+\hypertarget{classOpenApi_1_1Pipeline}{}\section{Open\+Api\textbackslash{}Pipeline Class Reference}
+\label{classOpenApi_1_1Pipeline}\index{Open\+Api\textbackslash{}\+Pipeline@{Open\+Api\textbackslash{}\+Pipeline}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classOpenApi_1_1Pipeline_aba5ddf2d7060b8a3d0bdbd4f4318859f}\label{classOpenApi_1_1Pipeline_aba5ddf2d7060b8a3d0bdbd4f4318859f}} 
+{\bfseries \+\_\+\+\_\+construct} (array \$\hyperlink{classOpenApi_1_1Pipeline_ae803cfca53d76645d0b348545e3406da}{pipes}=\mbox{[}$\,$\mbox{]})
+\item 
+\hyperlink{classOpenApi_1_1Pipeline_ae803cfca53d76645d0b348545e3406da}{pipes} ()
+\item 
+\mbox{\Hypertarget{classOpenApi_1_1Pipeline_ac98718194bebfbbdad6563e6c64e0f5b}\label{classOpenApi_1_1Pipeline_ac98718194bebfbbdad6563e6c64e0f5b}} 
+{\bfseries add} (callable \$pipe)
+\item 
+\hyperlink{classOpenApi_1_1Pipeline_a70c50adcf39f62dc35f08c24cbb3a822}{remove} (\$pipe=null, ?callable \$matcher=null)
+\item 
+\hyperlink{classOpenApi_1_1Pipeline_a943be0bea7190e86c3a5349bf888f687}{insert} (callable \$pipe, callable \$matcher)
+\item 
+\mbox{\Hypertarget{classOpenApi_1_1Pipeline_a55a29c2df8087e3cda37b5b12b8ce766}\label{classOpenApi_1_1Pipeline_a55a29c2df8087e3cda37b5b12b8ce766}} 
+{\bfseries walk} (callable \$walker)
+\item 
+\hyperlink{classOpenApi_1_1Pipeline_a09f667cec508ef4b27ce1b9d006aeece}{process} (\$payload)
+\end{DoxyCompactItemize}
+\subsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classOpenApi_1_1Pipeline_a0dbfa28bcd0bb13ce005f9678a1b0c1c}\label{classOpenApi_1_1Pipeline_a0dbfa28bcd0bb13ce005f9678a1b0c1c}} 
+{\bfseries \$pipes} = \mbox{[}$\,$\mbox{]}
+\end{DoxyCompactItemize}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classOpenApi_1_1Pipeline_a943be0bea7190e86c3a5349bf888f687}\label{classOpenApi_1_1Pipeline_a943be0bea7190e86c3a5349bf888f687}} 
+\index{Open\+Api\+::\+Pipeline@{Open\+Api\+::\+Pipeline}!insert@{insert}}
+\index{insert@{insert}!Open\+Api\+::\+Pipeline@{Open\+Api\+::\+Pipeline}}
+\subsubsection{\texorpdfstring{insert()}{insert()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Pipeline\+::insert (\begin{DoxyParamCaption}\item[{callable}]{\$pipe,  }\item[{callable}]{\$matcher }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+callable & {\em \$matcher} & Callable to determine the position to insert (returned as {\ttfamily int}) \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classOpenApi_1_1Pipeline_ae803cfca53d76645d0b348545e3406da}\label{classOpenApi_1_1Pipeline_ae803cfca53d76645d0b348545e3406da}} 
+\index{Open\+Api\+::\+Pipeline@{Open\+Api\+::\+Pipeline}!pipes@{pipes}}
+\index{pipes@{pipes}!Open\+Api\+::\+Pipeline@{Open\+Api\+::\+Pipeline}}
+\subsubsection{\texorpdfstring{pipes()}{pipes()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Pipeline\+::pipes (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Deprecated}
+\item[\hyperlink{deprecated__deprecated000026}{Deprecated}]This will be removed in 5.\+0 \end{DoxyRefDesc}
+\mbox{\Hypertarget{classOpenApi_1_1Pipeline_a09f667cec508ef4b27ce1b9d006aeece}\label{classOpenApi_1_1Pipeline_a09f667cec508ef4b27ce1b9d006aeece}} 
+\index{Open\+Api\+::\+Pipeline@{Open\+Api\+::\+Pipeline}!process@{process}}
+\index{process@{process}!Open\+Api\+::\+Pipeline@{Open\+Api\+::\+Pipeline}}
+\subsubsection{\texorpdfstring{process()}{process()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Pipeline\+::process (\begin{DoxyParamCaption}\item[{}]{\$payload }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+mixed & {\em \$payload} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+mixed 
+\end{DoxyReturn}
+\begin{DoxyRefDesc}{Deprecated}
+\item[\hyperlink{deprecated__deprecated000027}{Deprecated}]null payload returned from pipe \end{DoxyRefDesc}
+\mbox{\Hypertarget{classOpenApi_1_1Pipeline_a70c50adcf39f62dc35f08c24cbb3a822}\label{classOpenApi_1_1Pipeline_a70c50adcf39f62dc35f08c24cbb3a822}} 
+\index{Open\+Api\+::\+Pipeline@{Open\+Api\+::\+Pipeline}!remove@{remove}}
+\index{remove@{remove}!Open\+Api\+::\+Pipeline@{Open\+Api\+::\+Pipeline}}
+\subsubsection{\texorpdfstring{remove()}{remove()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Pipeline\+::remove (\begin{DoxyParamCaption}\item[{}]{\$pipe = {\ttfamily null},  }\item[{?callable}]{\$matcher = {\ttfamily null} }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+callable | class-\/string | null & {\em \$pipe} & \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/zircote/swagger-\/php/src/Pipeline.\+php\end{DoxyCompactItemize}

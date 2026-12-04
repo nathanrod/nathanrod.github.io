@@ -1,0 +1,87 @@
+\hypertarget{classSymfony_1_1Component_1_1Console_1_1ConsoleEvents}{}\section{Symfony\textbackslash{}Component\textbackslash{}Console\textbackslash{}Console\+Events Class Reference}
+\label{classSymfony_1_1Component_1_1Console_1_1ConsoleEvents}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Console\+Events@{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Console\+Events}}
+
+
+Collaboration diagram for Symfony\textbackslash{}Component\textbackslash{}Console\textbackslash{}Console\+Events\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=241pt]{classSymfony_1_1Component_1_1Console_1_1ConsoleEvents__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+const \hyperlink{classSymfony_1_1Component_1_1Console_1_1ConsoleEvents_ac879a050cf2c72cb9968876fa141328b}{C\+O\+M\+M\+A\+ND} = \textquotesingle{}console.\+command\textquotesingle{}
+\item 
+const \hyperlink{classSymfony_1_1Component_1_1Console_1_1ConsoleEvents_a31c06e46560c862c55e62d2abe4292db}{S\+I\+G\+N\+AL} = \textquotesingle{}console.\+signal\textquotesingle{}
+\item 
+const \hyperlink{classSymfony_1_1Component_1_1Console_1_1ConsoleEvents_a9f79aedf91719c2e6878b43e0d59d112}{T\+E\+R\+M\+I\+N\+A\+TE} = \textquotesingle{}console.\+terminate\textquotesingle{}
+\item 
+const \hyperlink{classSymfony_1_1Component_1_1Console_1_1ConsoleEvents_a191d8e810ade2e3b2661db0320019c85}{E\+R\+R\+OR} = \textquotesingle{}console.\+error\textquotesingle{}
+\item 
+const \hyperlink{classSymfony_1_1Component_1_1Console_1_1ConsoleEvents_ad1ef1f0e2ef7cace6331b4ad2d149ed2}{A\+L\+I\+A\+S\+ES}
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Contains all events dispatched by an \hyperlink{classSymfony_1_1Component_1_1Console_1_1Application}{Application}.
+
+\begin{DoxyAuthor}{Author}
+Francesco Levorato \href{mailto:git@flevour.net}{\tt git@flevour.\+net} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Data Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1ConsoleEvents_ad1ef1f0e2ef7cace6331b4ad2d149ed2}\label{classSymfony_1_1Component_1_1Console_1_1ConsoleEvents_ad1ef1f0e2ef7cace6331b4ad2d149ed2}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Console\+Events@{Symfony\+::\+Component\+::\+Console\+::\+Console\+Events}!A\+L\+I\+A\+S\+ES@{A\+L\+I\+A\+S\+ES}}
+\index{A\+L\+I\+A\+S\+ES@{A\+L\+I\+A\+S\+ES}!Symfony\+::\+Component\+::\+Console\+::\+Console\+Events@{Symfony\+::\+Component\+::\+Console\+::\+Console\+Events}}
+\subsubsection{\texorpdfstring{A\+L\+I\+A\+S\+ES}{ALIASES}}
+{\footnotesize\ttfamily const Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Console\+Events\+::\+A\+L\+I\+A\+S\+ES}
+
+{\bfseries Initial value\+:}
+\begin{DoxyCode}
+= [
+        ConsoleCommandEvent::class => self::COMMAND
+\end{DoxyCode}
+Event aliases.
+
+These aliases can be consumed by Register\+Listeners\+Pass. \mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1ConsoleEvents_ac879a050cf2c72cb9968876fa141328b}\label{classSymfony_1_1Component_1_1Console_1_1ConsoleEvents_ac879a050cf2c72cb9968876fa141328b}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Console\+Events@{Symfony\+::\+Component\+::\+Console\+::\+Console\+Events}!C\+O\+M\+M\+A\+ND@{C\+O\+M\+M\+A\+ND}}
+\index{C\+O\+M\+M\+A\+ND@{C\+O\+M\+M\+A\+ND}!Symfony\+::\+Component\+::\+Console\+::\+Console\+Events@{Symfony\+::\+Component\+::\+Console\+::\+Console\+Events}}
+\subsubsection{\texorpdfstring{C\+O\+M\+M\+A\+ND}{COMMAND}}
+{\footnotesize\ttfamily const Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Console\+Events\+::\+C\+O\+M\+M\+A\+ND = \textquotesingle{}console.\+command\textquotesingle{}}
+
+The C\+O\+M\+M\+A\+ND event allows you to attach listeners before any command is executed by the console. It also allows you to modify the command, input and output before they are handed to the command.
+
+(\char`\"{}\+Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Event\textbackslash{}\+Console\+Command\+Event\char`\"{}) \mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1ConsoleEvents_a191d8e810ade2e3b2661db0320019c85}\label{classSymfony_1_1Component_1_1Console_1_1ConsoleEvents_a191d8e810ade2e3b2661db0320019c85}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Console\+Events@{Symfony\+::\+Component\+::\+Console\+::\+Console\+Events}!E\+R\+R\+OR@{E\+R\+R\+OR}}
+\index{E\+R\+R\+OR@{E\+R\+R\+OR}!Symfony\+::\+Component\+::\+Console\+::\+Console\+Events@{Symfony\+::\+Component\+::\+Console\+::\+Console\+Events}}
+\subsubsection{\texorpdfstring{E\+R\+R\+OR}{ERROR}}
+{\footnotesize\ttfamily const Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Console\+Events\+::\+E\+R\+R\+OR = \textquotesingle{}console.\+error\textquotesingle{}}
+
+The E\+R\+R\+OR event occurs when an uncaught exception or error appears.
+
+This event allows you to deal with the exception/error or to modify the thrown exception.
+
+(\char`\"{}\+Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Event\textbackslash{}\+Console\+Error\+Event\char`\"{}) \mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1ConsoleEvents_a31c06e46560c862c55e62d2abe4292db}\label{classSymfony_1_1Component_1_1Console_1_1ConsoleEvents_a31c06e46560c862c55e62d2abe4292db}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Console\+Events@{Symfony\+::\+Component\+::\+Console\+::\+Console\+Events}!S\+I\+G\+N\+AL@{S\+I\+G\+N\+AL}}
+\index{S\+I\+G\+N\+AL@{S\+I\+G\+N\+AL}!Symfony\+::\+Component\+::\+Console\+::\+Console\+Events@{Symfony\+::\+Component\+::\+Console\+::\+Console\+Events}}
+\subsubsection{\texorpdfstring{S\+I\+G\+N\+AL}{SIGNAL}}
+{\footnotesize\ttfamily const Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Console\+Events\+::\+S\+I\+G\+N\+AL = \textquotesingle{}console.\+signal\textquotesingle{}}
+
+The S\+I\+G\+N\+AL event allows you to perform some actions after the command execution was interrupted.
+
+(\char`\"{}\+Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Event\textbackslash{}\+Console\+Signal\+Event\char`\"{}) \mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1ConsoleEvents_a9f79aedf91719c2e6878b43e0d59d112}\label{classSymfony_1_1Component_1_1Console_1_1ConsoleEvents_a9f79aedf91719c2e6878b43e0d59d112}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Console\+Events@{Symfony\+::\+Component\+::\+Console\+::\+Console\+Events}!T\+E\+R\+M\+I\+N\+A\+TE@{T\+E\+R\+M\+I\+N\+A\+TE}}
+\index{T\+E\+R\+M\+I\+N\+A\+TE@{T\+E\+R\+M\+I\+N\+A\+TE}!Symfony\+::\+Component\+::\+Console\+::\+Console\+Events@{Symfony\+::\+Component\+::\+Console\+::\+Console\+Events}}
+\subsubsection{\texorpdfstring{T\+E\+R\+M\+I\+N\+A\+TE}{TERMINATE}}
+{\footnotesize\ttfamily const Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Console\+Events\+::\+T\+E\+R\+M\+I\+N\+A\+TE = \textquotesingle{}console.\+terminate\textquotesingle{}}
+
+The T\+E\+R\+M\+I\+N\+A\+TE event allows you to attach listeners after a command is executed by the console.
+
+(\char`\"{}\+Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Event\textbackslash{}\+Console\+Terminate\+Event\char`\"{}) 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/console/Console\+Events.\+php\end{DoxyCompactItemize}

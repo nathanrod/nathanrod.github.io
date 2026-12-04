@@ -1,0 +1,234 @@
+\hypertarget{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption}{}\section{Symfony\textbackslash{}Component\textbackslash{}Console\textbackslash{}Input\textbackslash{}Input\+Option Class Reference}
+\label{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Option@{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Option}}
+
+
+Collaboration diagram for Symfony\textbackslash{}Component\textbackslash{}Console\textbackslash{}Input\textbackslash{}Input\+Option\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=258pt]{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a7c9bd2cd3b4f453595fff683e5b004be}{\+\_\+\+\_\+construct} (string \$name, \$shortcut=null, ?int \$mode=null, string \$description=\textquotesingle{}\textquotesingle{}, \$default=null)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a544913fb0f76c396ee5609264b6b2d47}{get\+Shortcut} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_af6ca9b86aa300807bf9e8d40f6044a2b}{get\+Name} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_ae147ecdb4493176734cb5cb71f033ab2}{accept\+Value} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a7735f2f7a4cb6165284884866237f4b9}{is\+Value\+Required} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a590bcecb78eeeaa9585d553892df8bac}{is\+Value\+Optional} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a3a64371f39522bb9479df892a68e529d}{is\+Array} ()
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a19ca9490f5f577e8171291fb72b2ad65}\label{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a19ca9490f5f577e8171291fb72b2ad65}} 
+{\bfseries is\+Negatable} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a6efc842a95dd7fcb1019fd6c63478df2}{set\+Default} (\$default=null)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_ac97a4accc8f83291252160d14a1d583d}{get\+Default} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a55e18b8989dac06c14895020d9b784d1}{get\+Description} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a543b84be2723071e34c134fac047d8f2}{equals} (self \$option)
+\end{DoxyCompactItemize}
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+const \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_af7c41935441c3765ad6bd6edbdac6d6f}{V\+A\+L\+U\+E\+\_\+\+N\+O\+NE} = 1
+\item 
+const \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a76febe8030732a129d7b3ab15682757b}{V\+A\+L\+U\+E\+\_\+\+R\+E\+Q\+U\+I\+R\+ED} = 2
+\item 
+const \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a81247fa5f1867891630601995a89c664}{V\+A\+L\+U\+E\+\_\+\+O\+P\+T\+I\+O\+N\+AL} = 4
+\item 
+const \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a5e39a679bb46f35fb12de80195a5e2da}{V\+A\+L\+U\+E\+\_\+\+I\+S\+\_\+\+A\+R\+R\+AY} = 8
+\item 
+const \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_aa37eb51341ccaa5a462cb58087b95de4}{V\+A\+L\+U\+E\+\_\+\+N\+E\+G\+A\+T\+A\+B\+LE} = 16
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Represents a command line option.
+
+\begin{DoxyAuthor}{Author}
+Fabien Potencier \href{mailto:fabien@symfony.com}{\tt fabien@symfony.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a7c9bd2cd3b4f453595fff683e5b004be}\label{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a7c9bd2cd3b4f453595fff683e5b004be}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Option\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{string}]{\$name,  }\item[{}]{\$shortcut = {\ttfamily null},  }\item[{?int}]{\$mode = {\ttfamily null},  }\item[{string}]{\$description = {\ttfamily \textquotesingle{}\textquotesingle{}},  }\item[{}]{\$default = {\ttfamily null} }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | array | null & {\em \$shortcut} & The shortcuts, can be null, a string of shortcuts delimited by $\vert$ or an array of shortcuts \\
+\hline
+int | null & {\em \$mode} & The option mode\+: One of the V\+A\+L\+U\+E\+\_\+$\ast$ constants \\
+\hline
+string | bool | int | float | array | null & {\em \$default} & The default value (must be null for self\+::\+V\+A\+L\+U\+E\+\_\+\+N\+O\+NE)\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Invalid\+Argument\+Exception} & If option mode is invalid or incompatible \\
+\hline
+\end{DoxyExceptions}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_ae147ecdb4493176734cb5cb71f033ab2}\label{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_ae147ecdb4493176734cb5cb71f033ab2}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}!accept\+Value@{accept\+Value}}
+\index{accept\+Value@{accept\+Value}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}}
+\subsubsection{\texorpdfstring{accept\+Value()}{acceptValue()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Option\+::accept\+Value (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns true if the option accepts a value.
+
+\begin{DoxyReturn}{Returns}
+bool true if value mode is not self\+::\+V\+A\+L\+U\+E\+\_\+\+N\+O\+NE, false otherwise 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a543b84be2723071e34c134fac047d8f2}\label{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a543b84be2723071e34c134fac047d8f2}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}!equals@{equals}}
+\index{equals@{equals}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}}
+\subsubsection{\texorpdfstring{equals()}{equals()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Option\+::equals (\begin{DoxyParamCaption}\item[{self}]{\$option }\end{DoxyParamCaption})}
+
+Checks whether the given option equals this one.
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_ac97a4accc8f83291252160d14a1d583d}\label{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_ac97a4accc8f83291252160d14a1d583d}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}!get\+Default@{get\+Default}}
+\index{get\+Default@{get\+Default}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}}
+\subsubsection{\texorpdfstring{get\+Default()}{getDefault()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Option\+::get\+Default (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns the default value.
+
+\begin{DoxyReturn}{Returns}
+string$\vert$bool$\vert$int$\vert$float$\vert$array$\vert$null 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a55e18b8989dac06c14895020d9b784d1}\label{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a55e18b8989dac06c14895020d9b784d1}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}!get\+Description@{get\+Description}}
+\index{get\+Description@{get\+Description}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}}
+\subsubsection{\texorpdfstring{get\+Description()}{getDescription()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Option\+::get\+Description (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns the description text.
+
+\begin{DoxyReturn}{Returns}
+string 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_af6ca9b86aa300807bf9e8d40f6044a2b}\label{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_af6ca9b86aa300807bf9e8d40f6044a2b}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}!get\+Name@{get\+Name}}
+\index{get\+Name@{get\+Name}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}}
+\subsubsection{\texorpdfstring{get\+Name()}{getName()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Option\+::get\+Name (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns the option name.
+
+\begin{DoxyReturn}{Returns}
+string 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a544913fb0f76c396ee5609264b6b2d47}\label{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a544913fb0f76c396ee5609264b6b2d47}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}!get\+Shortcut@{get\+Shortcut}}
+\index{get\+Shortcut@{get\+Shortcut}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}}
+\subsubsection{\texorpdfstring{get\+Shortcut()}{getShortcut()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Option\+::get\+Shortcut (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns the option shortcut.
+
+\begin{DoxyReturn}{Returns}
+string$\vert$null 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a3a64371f39522bb9479df892a68e529d}\label{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a3a64371f39522bb9479df892a68e529d}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}!is\+Array@{is\+Array}}
+\index{is\+Array@{is\+Array}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}}
+\subsubsection{\texorpdfstring{is\+Array()}{isArray()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Option\+::is\+Array (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns true if the option can take multiple values.
+
+\begin{DoxyReturn}{Returns}
+bool true if mode is self\+::\+V\+A\+L\+U\+E\+\_\+\+I\+S\+\_\+\+A\+R\+R\+AY, false otherwise 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a590bcecb78eeeaa9585d553892df8bac}\label{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a590bcecb78eeeaa9585d553892df8bac}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}!is\+Value\+Optional@{is\+Value\+Optional}}
+\index{is\+Value\+Optional@{is\+Value\+Optional}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}}
+\subsubsection{\texorpdfstring{is\+Value\+Optional()}{isValueOptional()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Option\+::is\+Value\+Optional (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns true if the option takes an optional value.
+
+\begin{DoxyReturn}{Returns}
+bool true if value mode is self\+::\+V\+A\+L\+U\+E\+\_\+\+O\+P\+T\+I\+O\+N\+AL, false otherwise 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a7735f2f7a4cb6165284884866237f4b9}\label{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a7735f2f7a4cb6165284884866237f4b9}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}!is\+Value\+Required@{is\+Value\+Required}}
+\index{is\+Value\+Required@{is\+Value\+Required}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}}
+\subsubsection{\texorpdfstring{is\+Value\+Required()}{isValueRequired()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Option\+::is\+Value\+Required (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns true if the option requires a value.
+
+\begin{DoxyReturn}{Returns}
+bool true if value mode is self\+::\+V\+A\+L\+U\+E\+\_\+\+R\+E\+Q\+U\+I\+R\+ED, false otherwise 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a6efc842a95dd7fcb1019fd6c63478df2}\label{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a6efc842a95dd7fcb1019fd6c63478df2}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}!set\+Default@{set\+Default}}
+\index{set\+Default@{set\+Default}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}}
+\subsubsection{\texorpdfstring{set\+Default()}{setDefault()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Option\+::set\+Default (\begin{DoxyParamCaption}\item[{}]{\$default = {\ttfamily null} }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | bool | int | float | array | null & {\em \$default} & \\
+\hline
+\end{DoxyParams}
+
+
+\subsection{Member Data Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a5e39a679bb46f35fb12de80195a5e2da}\label{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a5e39a679bb46f35fb12de80195a5e2da}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}!V\+A\+L\+U\+E\+\_\+\+I\+S\+\_\+\+A\+R\+R\+AY@{V\+A\+L\+U\+E\+\_\+\+I\+S\+\_\+\+A\+R\+R\+AY}}
+\index{V\+A\+L\+U\+E\+\_\+\+I\+S\+\_\+\+A\+R\+R\+AY@{V\+A\+L\+U\+E\+\_\+\+I\+S\+\_\+\+A\+R\+R\+AY}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}}
+\subsubsection{\texorpdfstring{V\+A\+L\+U\+E\+\_\+\+I\+S\+\_\+\+A\+R\+R\+AY}{VALUE\_IS\_ARRAY}}
+{\footnotesize\ttfamily const Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Option\+::\+V\+A\+L\+U\+E\+\_\+\+I\+S\+\_\+\+A\+R\+R\+AY = 8}
+
+The option accepts multiple values (e.\+g. --dir=/foo --dir=/bar). \mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_aa37eb51341ccaa5a462cb58087b95de4}\label{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_aa37eb51341ccaa5a462cb58087b95de4}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}!V\+A\+L\+U\+E\+\_\+\+N\+E\+G\+A\+T\+A\+B\+LE@{V\+A\+L\+U\+E\+\_\+\+N\+E\+G\+A\+T\+A\+B\+LE}}
+\index{V\+A\+L\+U\+E\+\_\+\+N\+E\+G\+A\+T\+A\+B\+LE@{V\+A\+L\+U\+E\+\_\+\+N\+E\+G\+A\+T\+A\+B\+LE}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}}
+\subsubsection{\texorpdfstring{V\+A\+L\+U\+E\+\_\+\+N\+E\+G\+A\+T\+A\+B\+LE}{VALUE\_NEGATABLE}}
+{\footnotesize\ttfamily const Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Option\+::\+V\+A\+L\+U\+E\+\_\+\+N\+E\+G\+A\+T\+A\+B\+LE = 16}
+
+The option may have either positive or negative value (e.\+g. --ansi or --no-\/ansi). \mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_af7c41935441c3765ad6bd6edbdac6d6f}\label{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_af7c41935441c3765ad6bd6edbdac6d6f}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}!V\+A\+L\+U\+E\+\_\+\+N\+O\+NE@{V\+A\+L\+U\+E\+\_\+\+N\+O\+NE}}
+\index{V\+A\+L\+U\+E\+\_\+\+N\+O\+NE@{V\+A\+L\+U\+E\+\_\+\+N\+O\+NE}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}}
+\subsubsection{\texorpdfstring{V\+A\+L\+U\+E\+\_\+\+N\+O\+NE}{VALUE\_NONE}}
+{\footnotesize\ttfamily const Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Option\+::\+V\+A\+L\+U\+E\+\_\+\+N\+O\+NE = 1}
+
+Do not accept input for the option (e.\+g. --yell). This is the default behavior of options. \mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a81247fa5f1867891630601995a89c664}\label{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a81247fa5f1867891630601995a89c664}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}!V\+A\+L\+U\+E\+\_\+\+O\+P\+T\+I\+O\+N\+AL@{V\+A\+L\+U\+E\+\_\+\+O\+P\+T\+I\+O\+N\+AL}}
+\index{V\+A\+L\+U\+E\+\_\+\+O\+P\+T\+I\+O\+N\+AL@{V\+A\+L\+U\+E\+\_\+\+O\+P\+T\+I\+O\+N\+AL}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}}
+\subsubsection{\texorpdfstring{V\+A\+L\+U\+E\+\_\+\+O\+P\+T\+I\+O\+N\+AL}{VALUE\_OPTIONAL}}
+{\footnotesize\ttfamily const Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Option\+::\+V\+A\+L\+U\+E\+\_\+\+O\+P\+T\+I\+O\+N\+AL = 4}
+
+The option may or may not have a value (e.\+g. --yell or --yell=loud). \mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a76febe8030732a129d7b3ab15682757b}\label{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_a76febe8030732a129d7b3ab15682757b}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}!V\+A\+L\+U\+E\+\_\+\+R\+E\+Q\+U\+I\+R\+ED@{V\+A\+L\+U\+E\+\_\+\+R\+E\+Q\+U\+I\+R\+ED}}
+\index{V\+A\+L\+U\+E\+\_\+\+R\+E\+Q\+U\+I\+R\+ED@{V\+A\+L\+U\+E\+\_\+\+R\+E\+Q\+U\+I\+R\+ED}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Option}}
+\subsubsection{\texorpdfstring{V\+A\+L\+U\+E\+\_\+\+R\+E\+Q\+U\+I\+R\+ED}{VALUE\_REQUIRED}}
+{\footnotesize\ttfamily const Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Option\+::\+V\+A\+L\+U\+E\+\_\+\+R\+E\+Q\+U\+I\+R\+ED = 2}
+
+A value must be passed when the option is used (e.\+g. --iterations=5 or -\/i5). 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/console/\+Input/Input\+Option.\+php\end{DoxyCompactItemize}

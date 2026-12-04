@@ -1,0 +1,109 @@
+\hypertarget{classPsr_1_1Log_1_1Test_1_1TestLogger}{}\section{Psr\textbackslash{}Log\textbackslash{}Test\textbackslash{}Test\+Logger Class Reference}
+\label{classPsr_1_1Log_1_1Test_1_1TestLogger}\index{Psr\textbackslash{}\+Log\textbackslash{}\+Test\textbackslash{}\+Test\+Logger@{Psr\textbackslash{}\+Log\textbackslash{}\+Test\textbackslash{}\+Test\+Logger}}
+
+
+Inheritance diagram for Psr\textbackslash{}Log\textbackslash{}Test\textbackslash{}Test\+Logger\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=211pt]{classPsr_1_1Log_1_1Test_1_1TestLogger__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Psr\textbackslash{}Log\textbackslash{}Test\textbackslash{}Test\+Logger\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=211pt]{classPsr_1_1Log_1_1Test_1_1TestLogger__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classPsr_1_1Log_1_1Test_1_1TestLogger_ae21050f8b122457e2efdeecb782b6a9a}{log} (\$level, \$message, array \$context=\mbox{[}$\,$\mbox{]})
+\item 
+\mbox{\Hypertarget{classPsr_1_1Log_1_1Test_1_1TestLogger_a1e54ab8e3fd3cd74f9dc4bde018b16a2}\label{classPsr_1_1Log_1_1Test_1_1TestLogger_a1e54ab8e3fd3cd74f9dc4bde018b16a2}} 
+{\bfseries has\+Records} (\$level)
+\item 
+\mbox{\Hypertarget{classPsr_1_1Log_1_1Test_1_1TestLogger_adc28451cfcdda20fbc612d5f29c4c8ed}\label{classPsr_1_1Log_1_1Test_1_1TestLogger_adc28451cfcdda20fbc612d5f29c4c8ed}} 
+{\bfseries has\+Record} (\$record, \$level)
+\item 
+\mbox{\Hypertarget{classPsr_1_1Log_1_1Test_1_1TestLogger_adc6bf11665e9740e9c2b134de3e510fa}\label{classPsr_1_1Log_1_1Test_1_1TestLogger_adc6bf11665e9740e9c2b134de3e510fa}} 
+{\bfseries has\+Record\+That\+Contains} (\$message, \$level)
+\item 
+\mbox{\Hypertarget{classPsr_1_1Log_1_1Test_1_1TestLogger_a3ca2f55899363ac4cf856ee73e732821}\label{classPsr_1_1Log_1_1Test_1_1TestLogger_a3ca2f55899363ac4cf856ee73e732821}} 
+{\bfseries has\+Record\+That\+Matches} (\$regex, \$level)
+\item 
+\mbox{\Hypertarget{classPsr_1_1Log_1_1Test_1_1TestLogger_a66bf3416e562ea396bd7191ae591b3f9}\label{classPsr_1_1Log_1_1Test_1_1TestLogger_a66bf3416e562ea396bd7191ae591b3f9}} 
+{\bfseries has\+Record\+That\+Passes} (callable \$predicate, \$level)
+\item 
+\mbox{\Hypertarget{classPsr_1_1Log_1_1Test_1_1TestLogger_abb6807e6d188230683c70e1786abf140}\label{classPsr_1_1Log_1_1Test_1_1TestLogger_abb6807e6d188230683c70e1786abf140}} 
+{\bfseries \+\_\+\+\_\+call} (\$method, \$args)
+\item 
+\mbox{\Hypertarget{classPsr_1_1Log_1_1Test_1_1TestLogger_a1d67d724ec37453d7da22c1e0335ed07}\label{classPsr_1_1Log_1_1Test_1_1TestLogger_a1d67d724ec37453d7da22c1e0335ed07}} 
+{\bfseries reset} ()
+\end{DoxyCompactItemize}
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classPsr_1_1Log_1_1Test_1_1TestLogger_a9591f6e863303268bf58562bdb82a4ef}\label{classPsr_1_1Log_1_1Test_1_1TestLogger_a9591f6e863303268bf58562bdb82a4ef}} 
+{\bfseries \$records} = \mbox{[}$\,$\mbox{]}
+\item 
+\mbox{\Hypertarget{classPsr_1_1Log_1_1Test_1_1TestLogger_a66b5b3d9b8eaa6d01cabc99b1b13b729}\label{classPsr_1_1Log_1_1Test_1_1TestLogger_a66b5b3d9b8eaa6d01cabc99b1b13b729}} 
+{\bfseries \$records\+By\+Level} = \mbox{[}$\,$\mbox{]}
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Used for testing purposes.
+
+It records all records and gives you access to them for verification.
+
+bool has\+Emergency(\$record)  bool has\+Alert(\$record)  bool has\+Critical(\$record)  bool has\+Error(\$record)  bool has\+Warning(\$record)  bool has\+Notice(\$record)  bool has\+Info(\$record)  bool has\+Debug(\$record)
+
+bool has\+Emergency\+Records()  bool has\+Alert\+Records()  bool has\+Critical\+Records()  bool has\+Error\+Records()  bool has\+Warning\+Records()  bool has\+Notice\+Records()  bool has\+Info\+Records()  bool has\+Debug\+Records()
+
+bool has\+Emergency\+That\+Contains(\$message)  bool has\+Alert\+That\+Contains(\$message)  bool has\+Critical\+That\+Contains(\$message)  bool has\+Error\+That\+Contains(\$message)  bool has\+Warning\+That\+Contains(\$message)  bool has\+Notice\+That\+Contains(\$message)  bool has\+Info\+That\+Contains(\$message)  bool has\+Debug\+That\+Contains(\$message)
+
+bool has\+Emergency\+That\+Matches(\$message)  bool has\+Alert\+That\+Matches(\$message)  bool has\+Critical\+That\+Matches(\$message)  bool has\+Error\+That\+Matches(\$message)  bool has\+Warning\+That\+Matches(\$message)  bool has\+Notice\+That\+Matches(\$message)  bool has\+Info\+That\+Matches(\$message)  bool has\+Debug\+That\+Matches(\$message)
+
+bool has\+Emergency\+That\+Passes(\$message)  bool has\+Alert\+That\+Passes(\$message)  bool has\+Critical\+That\+Passes(\$message)  bool has\+Error\+That\+Passes(\$message)  bool has\+Warning\+That\+Passes(\$message)  bool has\+Notice\+That\+Passes(\$message)  bool has\+Info\+That\+Passes(\$message)  bool has\+Debug\+That\+Passes(\$message) 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classPsr_1_1Log_1_1Test_1_1TestLogger_ae21050f8b122457e2efdeecb782b6a9a}\label{classPsr_1_1Log_1_1Test_1_1TestLogger_ae21050f8b122457e2efdeecb782b6a9a}} 
+\index{Psr\+::\+Log\+::\+Test\+::\+Test\+Logger@{Psr\+::\+Log\+::\+Test\+::\+Test\+Logger}!log@{log}}
+\index{log@{log}!Psr\+::\+Log\+::\+Test\+::\+Test\+Logger@{Psr\+::\+Log\+::\+Test\+::\+Test\+Logger}}
+\subsubsection{\texorpdfstring{log()}{log()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Log\textbackslash{}\+Test\textbackslash{}\+Test\+Logger\+::log (\begin{DoxyParamCaption}\item[{}]{\$level,  }\item[{}]{\$message,  }\item[{array}]{\$context = {\ttfamily \mbox{[}\mbox{]}} }\end{DoxyParamCaption})}
+
+Logs with an arbitrary level.
+
+
+\begin{DoxyParams}[1]{Parameters}
+mixed & {\em \$level} & \\
+\hline
+string & {\em \$message} & \\
+\hline
+ & {\em mixed\mbox{[}$\,$\mbox{]}} & \$context\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+ 
+
+Implements \hyperlink{interfacePsr_1_1Log_1_1LoggerInterface_a10d23c9a1cf2d5dca305285efb7e3c0d}{Psr\textbackslash{}\+Log\textbackslash{}\+Logger\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/psr/log/\+Psr/\+Log/\+Test/Test\+Logger.\+php\end{DoxyCompactItemize}

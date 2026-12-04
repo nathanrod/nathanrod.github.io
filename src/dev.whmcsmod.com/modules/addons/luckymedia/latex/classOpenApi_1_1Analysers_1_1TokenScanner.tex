@@ -1,0 +1,93 @@
+\hypertarget{classOpenApi_1_1Analysers_1_1TokenScanner}{}\section{Open\+Api\textbackslash{}Analysers\textbackslash{}Token\+Scanner Class Reference}
+\label{classOpenApi_1_1Analysers_1_1TokenScanner}\index{Open\+Api\textbackslash{}\+Analysers\textbackslash{}\+Token\+Scanner@{Open\+Api\textbackslash{}\+Analysers\textbackslash{}\+Token\+Scanner}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classOpenApi_1_1Analysers_1_1TokenScanner_a4fdf4c577deca612efa95dea5e952eef}{scan\+File} (string \$filename)
+\end{DoxyCompactItemize}
+\subsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classOpenApi_1_1Analysers_1_1TokenScanner_a028bb57a61f833be81f8d8dc0f408751}{scan\+Tokens} (array \$tokens)
+\item 
+\hyperlink{classOpenApi_1_1Analysers_1_1TokenScanner_a83831a36ae27ea05f178b47ae398d347}{next\+Token} (array \&\$tokens)
+\item 
+\hyperlink{classOpenApi_1_1Analysers_1_1TokenScanner_a6883372f2b84d6a856a91a99604dd148}{resolve\+F\+QN} (array \$names, string \$namespace, array \$uses)
+\item 
+\mbox{\Hypertarget{classOpenApi_1_1Analysers_1_1TokenScanner_a23877364c9aba2aac87b20251d487fa2}\label{classOpenApi_1_1Analysers_1_1TokenScanner_a23877364c9aba2aac87b20251d487fa2}} 
+{\bfseries skip\+To} (array \&\$tokens, string \$char, bool \$prev=false)
+\item 
+\hyperlink{classOpenApi_1_1Analysers_1_1TokenScanner_a2892c150cff61b7ff7b5f37189771631}{next\+Word} (array \&\$tokens)
+\item 
+\hyperlink{classOpenApi_1_1Analysers_1_1TokenScanner_a63e0fd4c0c0d343ce3a5bc9c248ccc58}{parse\+F\+Q\+N\+Statement} (array \&\$tokens, array \&\$token)
+\item 
+\mbox{\Hypertarget{classOpenApi_1_1Analysers_1_1TokenScanner_a04fefe18cead69ea9c874ae81a89c081}\label{classOpenApi_1_1Analysers_1_1TokenScanner_a04fefe18cead69ea9c874ae81a89c081}} 
+{\bfseries parse\+Promoted\+Properties} (array \&\$tokens)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+High level, P\+HP token based, scanner. 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classOpenApi_1_1Analysers_1_1TokenScanner_a83831a36ae27ea05f178b47ae398d347}\label{classOpenApi_1_1Analysers_1_1TokenScanner_a83831a36ae27ea05f178b47ae398d347}} 
+\index{Open\+Api\+::\+Analysers\+::\+Token\+Scanner@{Open\+Api\+::\+Analysers\+::\+Token\+Scanner}!next\+Token@{next\+Token}}
+\index{next\+Token@{next\+Token}!Open\+Api\+::\+Analysers\+::\+Token\+Scanner@{Open\+Api\+::\+Analysers\+::\+Token\+Scanner}}
+\subsubsection{\texorpdfstring{next\+Token()}{nextToken()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Analysers\textbackslash{}\+Token\+Scanner\+::next\+Token (\begin{DoxyParamCaption}\item[{array \&}]{\$tokens }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+Get the next token that is not whitespace or comment.
+
+\begin{DoxyReturn}{Returns}
+string$\vert$array$\vert$false 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classOpenApi_1_1Analysers_1_1TokenScanner_a2892c150cff61b7ff7b5f37189771631}\label{classOpenApi_1_1Analysers_1_1TokenScanner_a2892c150cff61b7ff7b5f37189771631}} 
+\index{Open\+Api\+::\+Analysers\+::\+Token\+Scanner@{Open\+Api\+::\+Analysers\+::\+Token\+Scanner}!next\+Word@{next\+Word}}
+\index{next\+Word@{next\+Word}!Open\+Api\+::\+Analysers\+::\+Token\+Scanner@{Open\+Api\+::\+Analysers\+::\+Token\+Scanner}}
+\subsubsection{\texorpdfstring{next\+Word()}{nextWord()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Analysers\textbackslash{}\+Token\+Scanner\+::next\+Word (\begin{DoxyParamCaption}\item[{array \&}]{\$tokens }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+Read next word.
+
+Skips leading whitespace. \mbox{\Hypertarget{classOpenApi_1_1Analysers_1_1TokenScanner_a63e0fd4c0c0d343ce3a5bc9c248ccc58}\label{classOpenApi_1_1Analysers_1_1TokenScanner_a63e0fd4c0c0d343ce3a5bc9c248ccc58}} 
+\index{Open\+Api\+::\+Analysers\+::\+Token\+Scanner@{Open\+Api\+::\+Analysers\+::\+Token\+Scanner}!parse\+F\+Q\+N\+Statement@{parse\+F\+Q\+N\+Statement}}
+\index{parse\+F\+Q\+N\+Statement@{parse\+F\+Q\+N\+Statement}!Open\+Api\+::\+Analysers\+::\+Token\+Scanner@{Open\+Api\+::\+Analysers\+::\+Token\+Scanner}}
+\subsubsection{\texorpdfstring{parse\+F\+Q\+N\+Statement()}{parseFQNStatement()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Analysers\textbackslash{}\+Token\+Scanner\+::parse\+F\+Q\+N\+Statement (\begin{DoxyParamCaption}\item[{array \&}]{\$tokens,  }\item[{array \&}]{\$token }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+Parse a use statement. \mbox{\Hypertarget{classOpenApi_1_1Analysers_1_1TokenScanner_a6883372f2b84d6a856a91a99604dd148}\label{classOpenApi_1_1Analysers_1_1TokenScanner_a6883372f2b84d6a856a91a99604dd148}} 
+\index{Open\+Api\+::\+Analysers\+::\+Token\+Scanner@{Open\+Api\+::\+Analysers\+::\+Token\+Scanner}!resolve\+F\+QN@{resolve\+F\+QN}}
+\index{resolve\+F\+QN@{resolve\+F\+QN}!Open\+Api\+::\+Analysers\+::\+Token\+Scanner@{Open\+Api\+::\+Analysers\+::\+Token\+Scanner}}
+\subsubsection{\texorpdfstring{resolve\+F\+Q\+N()}{resolveFQN()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Analysers\textbackslash{}\+Token\+Scanner\+::resolve\+F\+QN (\begin{DoxyParamCaption}\item[{array}]{\$names,  }\item[{string}]{\$namespace,  }\item[{array}]{\$uses }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+\begin{DoxyReturn}{Returns}
+array$<$string$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classOpenApi_1_1Analysers_1_1TokenScanner_a4fdf4c577deca612efa95dea5e952eef}\label{classOpenApi_1_1Analysers_1_1TokenScanner_a4fdf4c577deca612efa95dea5e952eef}} 
+\index{Open\+Api\+::\+Analysers\+::\+Token\+Scanner@{Open\+Api\+::\+Analysers\+::\+Token\+Scanner}!scan\+File@{scan\+File}}
+\index{scan\+File@{scan\+File}!Open\+Api\+::\+Analysers\+::\+Token\+Scanner@{Open\+Api\+::\+Analysers\+::\+Token\+Scanner}}
+\subsubsection{\texorpdfstring{scan\+File()}{scanFile()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Analysers\textbackslash{}\+Token\+Scanner\+::scan\+File (\begin{DoxyParamCaption}\item[{string}]{\$filename }\end{DoxyParamCaption})}
+
+Scan file for all classes, interfaces and traits.
+
+\begin{DoxyReturn}{Returns}
+string\mbox{[}\mbox{]}\mbox{[}\mbox{]} File details 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classOpenApi_1_1Analysers_1_1TokenScanner_a028bb57a61f833be81f8d8dc0f408751}\label{classOpenApi_1_1Analysers_1_1TokenScanner_a028bb57a61f833be81f8d8dc0f408751}} 
+\index{Open\+Api\+::\+Analysers\+::\+Token\+Scanner@{Open\+Api\+::\+Analysers\+::\+Token\+Scanner}!scan\+Tokens@{scan\+Tokens}}
+\index{scan\+Tokens@{scan\+Tokens}!Open\+Api\+::\+Analysers\+::\+Token\+Scanner@{Open\+Api\+::\+Analysers\+::\+Token\+Scanner}}
+\subsubsection{\texorpdfstring{scan\+Tokens()}{scanTokens()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Analysers\textbackslash{}\+Token\+Scanner\+::scan\+Tokens (\begin{DoxyParamCaption}\item[{array}]{\$tokens }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+Scan file for all classes, interfaces and traits.
+
+\begin{DoxyReturn}{Returns}
+array$<$string, array$<$string, mixed$>$$>$ File details 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/zircote/swagger-\/php/src/\+Analysers/Token\+Scanner.\+php\end{DoxyCompactItemize}

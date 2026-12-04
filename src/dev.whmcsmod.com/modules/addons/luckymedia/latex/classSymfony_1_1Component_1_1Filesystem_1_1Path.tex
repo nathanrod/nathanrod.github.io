@@ -1,0 +1,405 @@
+\hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Path}{}\section{Symfony\textbackslash{}Component\textbackslash{}Filesystem\textbackslash{}Path Class Reference}
+\label{classSymfony_1_1Component_1_1Filesystem_1_1Path}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Path@{Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Path}}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_ae98a29a6781a56cb416fb74d89e18ece}{canonicalize} (string \$path)
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_a6902ecb7652e011d3bde11f029122fff}{normalize} (string \$path)
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_a20f2dd6b7a78b96f1a2414935546768f}{get\+Directory} (string \$path)
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_af46884dda642990281a98ce42026207e}{get\+Home\+Directory} ()
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_a63f8d5fdb4500ffe0f27b5d57c5cab13}{get\+Root} (string \$path)
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_a13dd69142a00fc05788205437818b092}{get\+Filename\+Without\+Extension} (string \$path, ?string \$extension=null)
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_af006511f891eb2004932fcadc2c8ce40}{get\+Extension} (string \$path, bool \$force\+Lower\+Case=false)
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_a56d015e314bd3a587e943eb00639dcb8}{has\+Extension} (string \$path, \$extensions=null, bool \$ignore\+Case=false)
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_a27042126adb1975fff2e5869e3334047}{change\+Extension} (string \$path, string \$extension)
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Path_a2de2bad4e668193a06891057635152b4}\label{classSymfony_1_1Component_1_1Filesystem_1_1Path_a2de2bad4e668193a06891057635152b4}} 
+static {\bfseries is\+Absolute} (string \$path)
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Path_a544b8ec1e9b7c65c79344eab52ae1bde}\label{classSymfony_1_1Component_1_1Filesystem_1_1Path_a544b8ec1e9b7c65c79344eab52ae1bde}} 
+static {\bfseries is\+Relative} (string \$path)
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_ad2363ddc6dd064545126975eddbdc8c4}{make\+Absolute} (string \$path, string \$base\+Path)
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_a4122b31733595312e4200dd37481a9fc}{make\+Relative} (string \$path, string \$base\+Path)
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_a876f6d4bbf92fb91719995cb133d5a4f}{is\+Local} (string \$path)
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_a3b2ed9714c02edaced45f0a26d5e8556}{get\+Longest\+Common\+Base\+Path} (string ... \$paths)
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_a29657dea574d94de8f0c7882f774ec1e}{join} (string ... \$paths)
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_a0da49a0fccfa876d9e65064df87bfe44}{is\+Base\+Path} (string \$base\+Path, string \$of\+Path)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Contains utility methods for handling path strings.
+
+The methods in this class are able to deal with both U\+N\+IX and Windows paths with both forward and backward slashes. All methods return normalized parts containing only forward slashes and no excess \char`\"{}.\char`\"{} and \char`\"{}..\char`\"{} segments.
+
+\begin{DoxyAuthor}{Author}
+Bernhard Schussek \href{mailto:bschussek@gmail.com}{\tt bschussek@gmail.\+com} 
+
+Thomas Schulz \href{mailto:mail@king2500.net}{\tt mail@king2500.\+net} 
+
+Théo Fidry \href{mailto:theo.fidry@gmail.com}{\tt theo.\+fidry@gmail.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Path_ae98a29a6781a56cb416fb74d89e18ece}\label{classSymfony_1_1Component_1_1Filesystem_1_1Path_ae98a29a6781a56cb416fb74d89e18ece}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}!canonicalize@{canonicalize}}
+\index{canonicalize@{canonicalize}!Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}}
+\subsubsection{\texorpdfstring{canonicalize()}{canonicalize()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Path\+::canonicalize (\begin{DoxyParamCaption}\item[{string}]{\$path }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Canonicalizes the given path.
+
+During normalization, all slashes are replaced by forward slashes (\char`\"{}/\char`\"{}). Furthermore, all \char`\"{}.\char`\"{} and \char`\"{}..\char`\"{} segments are removed as far as possible. \char`\"{}..\char`\"{} segments at the beginning of relative paths are not removed.
+
+
+\begin{DoxyCode}
+echo \hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_ae98a29a6781a56cb416fb74d89e18ece}{Path::canonicalize}(\textcolor{stringliteral}{"\(\backslash\)symfony\(\backslash\)puli\(\backslash\)..\(\backslash\)css\(\backslash\)style.css"});
+\textcolor{comment}{// => /symfony/css/style.css}
+
+echo \hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_ae98a29a6781a56cb416fb74d89e18ece}{Path::canonicalize}(\textcolor{stringliteral}{"../css/./style.css"});
+\textcolor{comment}{// => ../css/style.css}
+\end{DoxyCode}
+
+
+This method is able to deal with both U\+N\+IX and Windows paths. \mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Path_a27042126adb1975fff2e5869e3334047}\label{classSymfony_1_1Component_1_1Filesystem_1_1Path_a27042126adb1975fff2e5869e3334047}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}!change\+Extension@{change\+Extension}}
+\index{change\+Extension@{change\+Extension}!Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}}
+\subsubsection{\texorpdfstring{change\+Extension()}{changeExtension()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Path\+::change\+Extension (\begin{DoxyParamCaption}\item[{string}]{\$path,  }\item[{string}]{\$extension }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Changes the extension of a path string.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$path} & The path string with filename.\+ext to change. \\
+\hline
+string & {\em \$extension} & new extension (with or without leading dot)\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+string the path string with new file extension 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Path_a20f2dd6b7a78b96f1a2414935546768f}\label{classSymfony_1_1Component_1_1Filesystem_1_1Path_a20f2dd6b7a78b96f1a2414935546768f}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}!get\+Directory@{get\+Directory}}
+\index{get\+Directory@{get\+Directory}!Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}}
+\subsubsection{\texorpdfstring{get\+Directory()}{getDirectory()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Path\+::get\+Directory (\begin{DoxyParamCaption}\item[{string}]{\$path }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Returns the directory part of the path.
+
+This method is similar to P\+HP\textquotesingle{}s dirname(), but handles various cases where dirname() returns a weird result\+:
+
+
+\begin{DoxyItemize}
+\item dirname() does not accept backslashes on U\+N\+IX
+\item dirname(\char`\"{}\+C\+:/symfony\char`\"{}) returns \char`\"{}\+C\+:\char`\"{}, not \char`\"{}\+C\+:/\char`\"{}
+\item dirname(\char`\"{}\+C\+:/\char`\"{}) returns \char`\"{}.\char`\"{}, not \char`\"{}\+C\+:/\char`\"{}
+\item dirname(\char`\"{}\+C\+:\char`\"{}) returns \char`\"{}.\char`\"{}, not \char`\"{}\+C\+:/\char`\"{}
+\item dirname(\char`\"{}symfony\char`\"{}) returns \char`\"{}.\char`\"{}, not \char`\"{}\char`\"{}
+\item dirname() does not canonicalize the result
+\end{DoxyItemize}
+
+This method fixes these shortcomings and behaves like dirname() otherwise.
+
+The result is a canonical path.
+
+\begin{DoxyReturn}{Returns}
+string The canonical directory part. Returns the root directory if the root directory is passed. Returns an empty string if a relative path is passed that contains no slashes. Returns an empty string if an empty string is passed. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Path_af006511f891eb2004932fcadc2c8ce40}\label{classSymfony_1_1Component_1_1Filesystem_1_1Path_af006511f891eb2004932fcadc2c8ce40}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}!get\+Extension@{get\+Extension}}
+\index{get\+Extension@{get\+Extension}!Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}}
+\subsubsection{\texorpdfstring{get\+Extension()}{getExtension()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Path\+::get\+Extension (\begin{DoxyParamCaption}\item[{string}]{\$path,  }\item[{bool}]{\$force\+Lower\+Case = {\ttfamily false} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Returns the extension from a file path (without leading dot).
+
+
+\begin{DoxyParams}[1]{Parameters}
+bool & {\em \$force\+Lower\+Case} & forces the extension to be lower-\/case \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Path_a13dd69142a00fc05788205437818b092}\label{classSymfony_1_1Component_1_1Filesystem_1_1Path_a13dd69142a00fc05788205437818b092}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}!get\+Filename\+Without\+Extension@{get\+Filename\+Without\+Extension}}
+\index{get\+Filename\+Without\+Extension@{get\+Filename\+Without\+Extension}!Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}}
+\subsubsection{\texorpdfstring{get\+Filename\+Without\+Extension()}{getFilenameWithoutExtension()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Path\+::get\+Filename\+Without\+Extension (\begin{DoxyParamCaption}\item[{string}]{\$path,  }\item[{?string}]{\$extension = {\ttfamily null} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Returns the file name without the extension from a file path.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | null & {\em \$extension} & if specified, only that extension is cut off (may contain leading dot) \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Path_af46884dda642990281a98ce42026207e}\label{classSymfony_1_1Component_1_1Filesystem_1_1Path_af46884dda642990281a98ce42026207e}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}!get\+Home\+Directory@{get\+Home\+Directory}}
+\index{get\+Home\+Directory@{get\+Home\+Directory}!Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}}
+\subsubsection{\texorpdfstring{get\+Home\+Directory()}{getHomeDirectory()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Path\+::get\+Home\+Directory (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Returns canonical path of the user\textquotesingle{}s home directory.
+
+Supported operating systems\+:
+
+
+\begin{DoxyItemize}
+\item U\+N\+IX
+\item Windows8 and upper
+\end{DoxyItemize}
+
+If your operating system or environment isn\textquotesingle{}t supported, an exception is thrown.
+
+The result is a canonical path.
+
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Runtime\+Exception} & If your operating system or environment isn\textquotesingle{}t supported \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Path_a3b2ed9714c02edaced45f0a26d5e8556}\label{classSymfony_1_1Component_1_1Filesystem_1_1Path_a3b2ed9714c02edaced45f0a26d5e8556}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}!get\+Longest\+Common\+Base\+Path@{get\+Longest\+Common\+Base\+Path}}
+\index{get\+Longest\+Common\+Base\+Path@{get\+Longest\+Common\+Base\+Path}!Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}}
+\subsubsection{\texorpdfstring{get\+Longest\+Common\+Base\+Path()}{getLongestCommonBasePath()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Path\+::get\+Longest\+Common\+Base\+Path (\begin{DoxyParamCaption}\item[{string ...}]{\$paths }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Returns the longest common base path in canonical form of a set of paths or {\ttfamily null} if the paths are on different Windows partitions.
+
+Dot segments (\char`\"{}.\char`\"{} and \char`\"{}..\char`\"{}) are removed/collapsed and all slashes turned into forward slashes.
+
+
+\begin{DoxyCode}
+$basePath = \hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_a3b2ed9714c02edaced45f0a26d5e8556}{Path::getLongestCommonBasePath}(
+    \textcolor{stringliteral}{'/symfony/css/style.css'},
+    \textcolor{stringliteral}{'/symfony/css/..'}
+);
+\textcolor{comment}{// => /symfony}
+\end{DoxyCode}
+
+
+The root is returned if no common base path can be found\+:
+
+
+\begin{DoxyCode}
+$basePath = \hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_a3b2ed9714c02edaced45f0a26d5e8556}{Path::getLongestCommonBasePath}(
+    \textcolor{stringliteral}{'/symfony/css/style.css'},
+    \textcolor{stringliteral}{'/puli/css/..'}
+);
+\textcolor{comment}{// => /}
+\end{DoxyCode}
+
+
+If the paths are located on different Windows partitions, {\ttfamily null} is returned.
+
+
+\begin{DoxyCode}
+$basePath = \hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_a3b2ed9714c02edaced45f0a26d5e8556}{Path::getLongestCommonBasePath}(
+    \textcolor{stringliteral}{'C:/symfony/css/style.css'},
+    \textcolor{stringliteral}{'D:/symfony/css/..'}
+);
+\textcolor{comment}{// => null}
+\end{DoxyCode}
+ \mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Path_a63f8d5fdb4500ffe0f27b5d57c5cab13}\label{classSymfony_1_1Component_1_1Filesystem_1_1Path_a63f8d5fdb4500ffe0f27b5d57c5cab13}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}!get\+Root@{get\+Root}}
+\index{get\+Root@{get\+Root}!Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}}
+\subsubsection{\texorpdfstring{get\+Root()}{getRoot()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Path\+::get\+Root (\begin{DoxyParamCaption}\item[{string}]{\$path }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Returns the root directory of a path.
+
+The result is a canonical path.
+
+\begin{DoxyReturn}{Returns}
+string The canonical root directory. Returns an empty string if the given path is relative or empty. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Path_a56d015e314bd3a587e943eb00639dcb8}\label{classSymfony_1_1Component_1_1Filesystem_1_1Path_a56d015e314bd3a587e943eb00639dcb8}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}!has\+Extension@{has\+Extension}}
+\index{has\+Extension@{has\+Extension}!Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}}
+\subsubsection{\texorpdfstring{has\+Extension()}{hasExtension()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Path\+::has\+Extension (\begin{DoxyParamCaption}\item[{string}]{\$path,  }\item[{}]{\$extensions = {\ttfamily null},  }\item[{bool}]{\$ignore\+Case = {\ttfamily false} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Returns whether the path has an (or the specified) extension.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$path} & the path string \\
+\hline
+ & {\em string$\vert$string\mbox{[}$\,$\mbox{]}$\vert$null} & \$extensions if null or not provided, checks if an extension exists, otherwise checks for the specified extension or array of extensions (with or without leading dot) \\
+\hline
+bool & {\em \$ignore\+Case} & whether to ignore case-\/sensitivity \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Path_a0da49a0fccfa876d9e65064df87bfe44}\label{classSymfony_1_1Component_1_1Filesystem_1_1Path_a0da49a0fccfa876d9e65064df87bfe44}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}!is\+Base\+Path@{is\+Base\+Path}}
+\index{is\+Base\+Path@{is\+Base\+Path}!Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}}
+\subsubsection{\texorpdfstring{is\+Base\+Path()}{isBasePath()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Path\+::is\+Base\+Path (\begin{DoxyParamCaption}\item[{string}]{\$base\+Path,  }\item[{string}]{\$of\+Path }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Returns whether a path is a base path of another path.
+
+Dot segments (\char`\"{}.\char`\"{} and \char`\"{}..\char`\"{}) are removed/collapsed and all slashes turned into forward slashes.
+
+
+\begin{DoxyCode}
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_a0da49a0fccfa876d9e65064df87bfe44}{Path::isBasePath}(\textcolor{stringliteral}{'/symfony'}, \textcolor{stringliteral}{'/symfony/css'});
+\textcolor{comment}{// => true}
+
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_a0da49a0fccfa876d9e65064df87bfe44}{Path::isBasePath}(\textcolor{stringliteral}{'/symfony'}, \textcolor{stringliteral}{'/symfony'});
+\textcolor{comment}{// => true}
+
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_a0da49a0fccfa876d9e65064df87bfe44}{Path::isBasePath}(\textcolor{stringliteral}{'/symfony'}, \textcolor{stringliteral}{'/symfony/..'});
+\textcolor{comment}{// => false}
+
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_a0da49a0fccfa876d9e65064df87bfe44}{Path::isBasePath}(\textcolor{stringliteral}{'/symfony'}, \textcolor{stringliteral}{'/puli'});
+\textcolor{comment}{// => false}
+\end{DoxyCode}
+ \mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Path_a876f6d4bbf92fb91719995cb133d5a4f}\label{classSymfony_1_1Component_1_1Filesystem_1_1Path_a876f6d4bbf92fb91719995cb133d5a4f}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}!is\+Local@{is\+Local}}
+\index{is\+Local@{is\+Local}!Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}}
+\subsubsection{\texorpdfstring{is\+Local()}{isLocal()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Path\+::is\+Local (\begin{DoxyParamCaption}\item[{string}]{\$path }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Returns whether the given path is on the local filesystem. \mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Path_a29657dea574d94de8f0c7882f774ec1e}\label{classSymfony_1_1Component_1_1Filesystem_1_1Path_a29657dea574d94de8f0c7882f774ec1e}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}!join@{join}}
+\index{join@{join}!Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}}
+\subsubsection{\texorpdfstring{join()}{join()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Path\+::join (\begin{DoxyParamCaption}\item[{string ...}]{\$paths }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Joins two or more path strings into a canonical path. \mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Path_ad2363ddc6dd064545126975eddbdc8c4}\label{classSymfony_1_1Component_1_1Filesystem_1_1Path_ad2363ddc6dd064545126975eddbdc8c4}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}!make\+Absolute@{make\+Absolute}}
+\index{make\+Absolute@{make\+Absolute}!Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}}
+\subsubsection{\texorpdfstring{make\+Absolute()}{makeAbsolute()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Path\+::make\+Absolute (\begin{DoxyParamCaption}\item[{string}]{\$path,  }\item[{string}]{\$base\+Path }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Turns a relative path into an absolute path in canonical form.
+
+Usually, the relative path is appended to the given base path. Dot segments (\char`\"{}.\char`\"{} and \char`\"{}..\char`\"{}) are removed/collapsed and all slashes turned into forward slashes.
+
+
+\begin{DoxyCode}
+echo \hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_ad2363ddc6dd064545126975eddbdc8c4}{Path::makeAbsolute}(\textcolor{stringliteral}{"../style.css"}, \textcolor{stringliteral}{"/symfony/puli/css"});
+\textcolor{comment}{// => /symfony/puli/style.css}
+\end{DoxyCode}
+
+
+If an absolute path is passed, that path is returned unless its root directory is different than the one of the base path. In that case, an exception is thrown.
+
+
+\begin{DoxyCode}
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_ad2363ddc6dd064545126975eddbdc8c4}{Path::makeAbsolute}(\textcolor{stringliteral}{"/style.css"}, \textcolor{stringliteral}{"/symfony/puli/css"});
+\textcolor{comment}{// => /style.css}
+
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_ad2363ddc6dd064545126975eddbdc8c4}{Path::makeAbsolute}(\textcolor{stringliteral}{"C:/style.css"}, \textcolor{stringliteral}{"C:/symfony/puli/css"});
+\textcolor{comment}{// => C:/style.css}
+
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_ad2363ddc6dd064545126975eddbdc8c4}{Path::makeAbsolute}(\textcolor{stringliteral}{"C:/style.css"}, \textcolor{stringliteral}{"/symfony/puli/css"});
+\textcolor{comment}{// InvalidArgumentException}
+\end{DoxyCode}
+
+
+If the base path is not an absolute path, an exception is thrown.
+
+The result is a canonical path.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$base\+Path} & an absolute base path\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Invalid\+Argument\+Exception} & if the base path is not absolute or if the given path is an absolute path with a different root than the base path \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Path_a4122b31733595312e4200dd37481a9fc}\label{classSymfony_1_1Component_1_1Filesystem_1_1Path_a4122b31733595312e4200dd37481a9fc}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}!make\+Relative@{make\+Relative}}
+\index{make\+Relative@{make\+Relative}!Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}}
+\subsubsection{\texorpdfstring{make\+Relative()}{makeRelative()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Path\+::make\+Relative (\begin{DoxyParamCaption}\item[{string}]{\$path,  }\item[{string}]{\$base\+Path }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Turns a path into a relative path.
+
+The relative path is created relative to the given base path\+:
+
+
+\begin{DoxyCode}
+echo \hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_a4122b31733595312e4200dd37481a9fc}{Path::makeRelative}(\textcolor{stringliteral}{"/symfony/style.css"}, \textcolor{stringliteral}{"/symfony/puli"});
+\textcolor{comment}{// => ../style.css}
+\end{DoxyCode}
+
+
+If a relative path is passed and the base path is absolute, the relative path is returned unchanged\+:
+
+
+\begin{DoxyCode}
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_a4122b31733595312e4200dd37481a9fc}{Path::makeRelative}(\textcolor{stringliteral}{"style.css"}, \textcolor{stringliteral}{"/symfony/puli/css"});
+\textcolor{comment}{// => style.css}
+\end{DoxyCode}
+
+
+If both paths are relative, the relative path is created with the assumption that both paths are relative to the same directory\+:
+
+
+\begin{DoxyCode}
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_a4122b31733595312e4200dd37481a9fc}{Path::makeRelative}(\textcolor{stringliteral}{"style.css"}, \textcolor{stringliteral}{"symfony/puli/css"});
+\textcolor{comment}{// => ../../../style.css}
+\end{DoxyCode}
+
+
+If both paths are absolute, their root directory must be the same, otherwise an exception is thrown\+:
+
+
+\begin{DoxyCode}
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_a4122b31733595312e4200dd37481a9fc}{Path::makeRelative}(\textcolor{stringliteral}{"C:/symfony/style.css"}, \textcolor{stringliteral}{"/symfony/puli"});
+\textcolor{comment}{// InvalidArgumentException}
+\end{DoxyCode}
+
+
+If the passed path is absolute, but the base path is not, an exception is thrown as well\+:
+
+
+\begin{DoxyCode}
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_a4122b31733595312e4200dd37481a9fc}{Path::makeRelative}(\textcolor{stringliteral}{"/symfony/style.css"}, \textcolor{stringliteral}{"symfony/puli"});
+\textcolor{comment}{// InvalidArgumentException}
+\end{DoxyCode}
+
+
+If the base path is not an absolute path, an exception is thrown.
+
+The result is a canonical path.
+
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Invalid\+Argument\+Exception} & if the base path is not absolute or if the given path has a different root than the base path \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Path_a6902ecb7652e011d3bde11f029122fff}\label{classSymfony_1_1Component_1_1Filesystem_1_1Path_a6902ecb7652e011d3bde11f029122fff}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}!normalize@{normalize}}
+\index{normalize@{normalize}!Symfony\+::\+Component\+::\+Filesystem\+::\+Path@{Symfony\+::\+Component\+::\+Filesystem\+::\+Path}}
+\subsubsection{\texorpdfstring{normalize()}{normalize()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Path\+::normalize (\begin{DoxyParamCaption}\item[{string}]{\$path }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Normalizes the given path.
+
+During normalization, all slashes are replaced by forward slashes (\char`\"{}/\char`\"{}). Contrary to \hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Path_ae98a29a6781a56cb416fb74d89e18ece}{canonicalize()}, this method does not remove invalid or dot path segments. Consequently, it is much more efficient and should be used whenever the given path is known to be a valid, absolute system path.
+
+This method is able to deal with both U\+N\+IX and Windows paths. 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/filesystem/Path.\+php\end{DoxyCompactItemize}

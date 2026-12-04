@@ -1,0 +1,303 @@
+\hypertarget{classReact_1_1Socket_1_1TcpServer}{}\section{React\textbackslash{}Socket\textbackslash{}Tcp\+Server Class Reference}
+\label{classReact_1_1Socket_1_1TcpServer}\index{React\textbackslash{}\+Socket\textbackslash{}\+Tcp\+Server@{React\textbackslash{}\+Socket\textbackslash{}\+Tcp\+Server}}
+
+
+Inheritance diagram for React\textbackslash{}Socket\textbackslash{}Tcp\+Server\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classReact_1_1Socket_1_1TcpServer__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Socket\textbackslash{}Tcp\+Server\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classReact_1_1Socket_1_1TcpServer__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classReact_1_1Socket_1_1TcpServer_a7fb480e9872126aa6595d06a5a3968bc}{\+\_\+\+\_\+construct} (\$uri, \hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface}{Loop\+Interface} \$loop=null, array \$context=array())
+\item 
+\hyperlink{classReact_1_1Socket_1_1TcpServer_af529016981b5696baf24b9a1219dd7f2}{get\+Address} ()
+\item 
+\hyperlink{classReact_1_1Socket_1_1TcpServer_a3c2a68a3c537108590d6cf481f2b6cf7}{pause} ()
+\item 
+\hyperlink{classReact_1_1Socket_1_1TcpServer_ac1c1fd4667fb9670904cc652e4695cf3}{resume} ()
+\item 
+\hyperlink{classReact_1_1Socket_1_1TcpServer_a0fecdd3dbc0619a92f61dc85ed2d8806}{close} ()
+\item 
+\mbox{\Hypertarget{classReact_1_1Socket_1_1TcpServer_a5170f333465931a9d890171b99c8d551}\label{classReact_1_1Socket_1_1TcpServer_a5170f333465931a9d890171b99c8d551}} 
+{\bfseries handle\+Connection} (\$socket)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+The {\ttfamily \hyperlink{classReact_1_1Socket_1_1TcpServer}{Tcp\+Server}} class implements the {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface}} and is responsible for accepting plaintext T\+C\+P/\+IP connections.
+
+
+\begin{DoxyCode}
+$server = \textcolor{keyword}{new} \hyperlink{classReact_1_1Socket_1_1TcpServer}{React\(\backslash\)Socket\(\backslash\)TcpServer}(8080);
+\end{DoxyCode}
+
+
+Whenever a client connects, it will emit a {\ttfamily connection} event with a connection instance implementing {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface}}\+:
+
+
+\begin{DoxyCode}
+$server->on(\textcolor{stringliteral}{'connection'}, \textcolor{keyword}{function} (\hyperlink{namespaceReact}{React}\(\backslash\)Socket\(\backslash\)ConnectionInterface $connection) \{
+    echo \textcolor{stringliteral}{'Plaintext connection from '} . $connection->getRemoteAddress() . PHP\_EOL;
+    $connection->write(\textcolor{stringliteral}{'hello there!'} . PHP\_EOL);
+    …
+\});
+\end{DoxyCode}
+
+
+See also the {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface}} for more details.
+
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface} 
+
+\hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface} 
+\end{DoxySeeAlso}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classReact_1_1Socket_1_1TcpServer_a7fb480e9872126aa6595d06a5a3968bc}\label{classReact_1_1Socket_1_1TcpServer_a7fb480e9872126aa6595d06a5a3968bc}} 
+\index{React\+::\+Socket\+::\+Tcp\+Server@{React\+::\+Socket\+::\+Tcp\+Server}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!React\+::\+Socket\+::\+Tcp\+Server@{React\+::\+Socket\+::\+Tcp\+Server}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Tcp\+Server\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{}]{\$uri,  }\item[{\hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface}{Loop\+Interface}}]{\$loop = {\ttfamily null},  }\item[{array}]{\$context = {\ttfamily array()} }\end{DoxyParamCaption})}
+
+Creates a plaintext T\+C\+P/\+IP socket server and starts listening on the given address
+
+This starts accepting new incoming connections on the given address. See also the {\ttfamily connection event} documented in the {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface}} for more details.
+
+
+\begin{DoxyCode}
+$server = \textcolor{keyword}{new} \hyperlink{classReact_1_1Socket_1_1TcpServer}{React\(\backslash\)Socket\(\backslash\)TcpServer}(8080);
+\end{DoxyCode}
+
+
+As above, the {\ttfamily \$uri} parameter can consist of only a port, in which case the server will default to listening on the localhost address {\ttfamily 127.\+0.\+0.\+1}, which means it will not be reachable from outside of this system.
+
+In order to use a random port assignment, you can use the port {\ttfamily 0}\+:
+
+
+\begin{DoxyCode}
+$server = \textcolor{keyword}{new} \hyperlink{classReact_1_1Socket_1_1TcpServer}{React\(\backslash\)Socket\(\backslash\)TcpServer}(0);
+$address = $server->getAddress();
+\end{DoxyCode}
+
+
+In order to change the host the socket is listening on, you can provide an IP address through the first parameter provided to the constructor, optionally preceded by the {\ttfamily tcp\+://} scheme\+:
+
+
+\begin{DoxyCode}
+$server = \textcolor{keyword}{new} \hyperlink{classReact_1_1Socket_1_1TcpServer}{React\(\backslash\)Socket\(\backslash\)TcpServer}(\textcolor{stringliteral}{'192.168.0.1:8080'});
+\end{DoxyCode}
+
+
+If you want to listen on an I\+Pv6 address, you M\+U\+ST enclose the host in square brackets\+:
+
+
+\begin{DoxyCode}
+$server = \textcolor{keyword}{new} \hyperlink{classReact_1_1Socket_1_1TcpServer}{React\(\backslash\)Socket\(\backslash\)TcpServer}(\textcolor{stringliteral}{'[::1]:8080'});
+\end{DoxyCode}
+
+
+If the given U\+RI is invalid, does not contain a port, any other scheme or if it contains a hostname, it will throw an {\ttfamily Invalid\+Argument\+Exception}\+:
+
+
+\begin{DoxyCode}
+\textcolor{comment}{// throws InvalidArgumentException due to missing port}
+$server = \textcolor{keyword}{new} \hyperlink{classReact_1_1Socket_1_1TcpServer}{React\(\backslash\)Socket\(\backslash\)TcpServer}(\textcolor{stringliteral}{'127.0.0.1'});
+\end{DoxyCode}
+
+
+If the given U\+RI appears to be valid, but listening on it fails (such as if port is already in use or port below 1024 may require root access etc.), it will throw a {\ttfamily Runtime\+Exception}\+:
+
+
+\begin{DoxyCode}
+$first = \textcolor{keyword}{new} \hyperlink{classReact_1_1Socket_1_1TcpServer}{React\(\backslash\)Socket\(\backslash\)TcpServer}(8080);
+
+\textcolor{comment}{// throws RuntimeException because port is already in use}
+$second = \textcolor{keyword}{new} \hyperlink{classReact_1_1Socket_1_1TcpServer}{React\(\backslash\)Socket\(\backslash\)TcpServer}(8080);
+\end{DoxyCode}
+
+
+Note that these error conditions may vary depending on your system and/or configuration. See the exception message and code for more details about the actual error condition.
+
+This class takes an optional {\ttfamily Loop\+Interface$\vert$null \$loop} parameter that can be used to pass the event loop instance to use for this object. You can use a {\ttfamily null} value here in order to use the \href{https://github.com/reactphp/event-loop#loop}{\tt default loop}. This value S\+H\+O\+U\+LD N\+OT be given unless you\textquotesingle{}re sure you want to explicitly use a given event loop instance.
+
+Optionally, you can specify \href{https://www.php.net/manual/en/context.socket.php}{\tt socket context options} for the underlying stream socket resource like this\+:
+
+
+\begin{DoxyCode}
+$server = \textcolor{keyword}{new} \hyperlink{classReact_1_1Socket_1_1TcpServer}{React\(\backslash\)Socket\(\backslash\)TcpServer}(\textcolor{stringliteral}{'[::1]:8080'}, null, array(
+    \textcolor{stringliteral}{'backlog'} => 200,
+    \textcolor{stringliteral}{'so\_reuseport'} => \textcolor{keyword}{true},
+    \textcolor{stringliteral}{'ipv6\_v6only'} => \textcolor{keyword}{true}
+));
+\end{DoxyCode}
+
+
+Note that available \href{https://www.php.net/manual/en/context.socket.php}{\tt socket context options}, their defaults and effects of changing these may vary depending on your system and/or P\+HP version. Passing unknown context options has no effect. The {\ttfamily backlog} context option defaults to {\ttfamily 511} unless given explicitly.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | int & {\em \$uri} & \\
+\hline
+ & {\em ?\+Loop\+Interface} & \$loop \\
+\hline
+array & {\em \$context} & \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Invalid\+Argument\+Exception} & if the listening address is invalid \\
+\hline
+{\em Runtime\+Exception} & if listening on this address fails (already in use etc.) \\
+\hline
+\end{DoxyExceptions}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Socket_1_1TcpServer_a0fecdd3dbc0619a92f61dc85ed2d8806}\label{classReact_1_1Socket_1_1TcpServer_a0fecdd3dbc0619a92f61dc85ed2d8806}} 
+\index{React\+::\+Socket\+::\+Tcp\+Server@{React\+::\+Socket\+::\+Tcp\+Server}!close@{close}}
+\index{close@{close}!React\+::\+Socket\+::\+Tcp\+Server@{React\+::\+Socket\+::\+Tcp\+Server}}
+\subsubsection{\texorpdfstring{close()}{close()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Tcp\+Server\+::close (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Shuts down this listening socket
+
+This will stop listening for new incoming connections on this socket.
+
+Calling this method more than once on the same instance is a N\+O-\/\+OP.
+
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_a64ff72c408077232d095940f9d9925bd}{React\textbackslash{}\+Socket\textbackslash{}\+Server\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Socket_1_1TcpServer_af529016981b5696baf24b9a1219dd7f2}\label{classReact_1_1Socket_1_1TcpServer_af529016981b5696baf24b9a1219dd7f2}} 
+\index{React\+::\+Socket\+::\+Tcp\+Server@{React\+::\+Socket\+::\+Tcp\+Server}!get\+Address@{get\+Address}}
+\index{get\+Address@{get\+Address}!React\+::\+Socket\+::\+Tcp\+Server@{React\+::\+Socket\+::\+Tcp\+Server}}
+\subsubsection{\texorpdfstring{get\+Address()}{getAddress()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Tcp\+Server\+::get\+Address (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns the full address (U\+RI) this server is currently listening on
+
+
+\begin{DoxyCode}
+$address = $socket->getAddress();
+echo \textcolor{stringliteral}{'Server listening on '} . $address . PHP\_EOL;
+\end{DoxyCode}
+
+
+If the address can not be determined or is unknown at this time (such as after the socket has been closed), it M\+AY return a {\ttfamily N\+U\+LL} value instead.
+
+Otherwise, it will return the full address (U\+RI) as a string value, such as {\ttfamily tcp\+://127.0.\+0.\+1\+:8080}, {\ttfamily tcp\+://\mbox{[}\+:\+:1\mbox{]}\+:80} or {\ttfamily tls\+://127.0.\+0.\+1\+:443}. Note that individual U\+RI components are application specific and depend on the underlying transport protocol.
+
+If this is a T\+C\+P/\+IP based server and you only want the local port, you may use something like this\+:
+
+
+\begin{DoxyCode}
+$address = $socket->getAddress();
+$port = parse\_url($address, PHP\_URL\_PORT);
+echo \textcolor{stringliteral}{'Server listening on port '} . $port . PHP\_EOL;
+\end{DoxyCode}
+
+
+\begin{DoxyReturn}{Returns}
+?string the full listening address (U\+RI) or N\+U\+LL if it is unknown (not applicable to this server socket or already closed) 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_a00be8b4a84ddf01fa536b13e7cd0555f}{React\textbackslash{}\+Socket\textbackslash{}\+Server\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Socket_1_1TcpServer_a3c2a68a3c537108590d6cf481f2b6cf7}\label{classReact_1_1Socket_1_1TcpServer_a3c2a68a3c537108590d6cf481f2b6cf7}} 
+\index{React\+::\+Socket\+::\+Tcp\+Server@{React\+::\+Socket\+::\+Tcp\+Server}!pause@{pause}}
+\index{pause@{pause}!React\+::\+Socket\+::\+Tcp\+Server@{React\+::\+Socket\+::\+Tcp\+Server}}
+\subsubsection{\texorpdfstring{pause()}{pause()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Tcp\+Server\+::pause (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Pauses accepting new incoming connections.
+
+Removes the socket resource from the Event\+Loop and thus stop accepting new connections. Note that the listening socket stays active and is not closed.
+
+This means that new incoming connections will stay pending in the operating system backlog until its configurable backlog is filled. Once the backlog is filled, the operating system may reject further incoming connections until the backlog is drained again by resuming to accept new connections.
+
+Once the server is paused, no futher {\ttfamily connection} events S\+H\+O\+U\+LD be emitted.
+
+
+\begin{DoxyCode}
+$socket->pause();
+
+$socket->on(\textcolor{stringliteral}{'connection'}, assertShouldNeverCalled());
+\end{DoxyCode}
+
+
+This method is advisory-\/only, though generally not recommended, the server M\+AY continue emitting {\ttfamily connection} events.
+
+Unless otherwise noted, a successfully opened server S\+H\+O\+U\+LD N\+OT start in paused state.
+
+You can continue processing events by calling {\ttfamily \hyperlink{classReact_1_1Socket_1_1TcpServer_ac1c1fd4667fb9670904cc652e4695cf3}{resume()}} again.
+
+Note that both methods can be called any number of times, in particular calling {\ttfamily \hyperlink{classReact_1_1Socket_1_1TcpServer_a3c2a68a3c537108590d6cf481f2b6cf7}{pause()}} more than once S\+H\+O\+U\+LD N\+OT have any effect. Similarly, calling this after {\ttfamily \hyperlink{classReact_1_1Socket_1_1TcpServer_a0fecdd3dbc0619a92f61dc85ed2d8806}{close()}} is a N\+O-\/\+OP.
+
+\begin{DoxySeeAlso}{See also}
+self\+::resume() 
+\end{DoxySeeAlso}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_a495906f6aad0e859b464793918dad851}{React\textbackslash{}\+Socket\textbackslash{}\+Server\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Socket_1_1TcpServer_ac1c1fd4667fb9670904cc652e4695cf3}\label{classReact_1_1Socket_1_1TcpServer_ac1c1fd4667fb9670904cc652e4695cf3}} 
+\index{React\+::\+Socket\+::\+Tcp\+Server@{React\+::\+Socket\+::\+Tcp\+Server}!resume@{resume}}
+\index{resume@{resume}!React\+::\+Socket\+::\+Tcp\+Server@{React\+::\+Socket\+::\+Tcp\+Server}}
+\subsubsection{\texorpdfstring{resume()}{resume()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Tcp\+Server\+::resume (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Resumes accepting new incoming connections.
+
+Re-\/attach the socket resource to the Event\+Loop after a previous {\ttfamily \hyperlink{classReact_1_1Socket_1_1TcpServer_a3c2a68a3c537108590d6cf481f2b6cf7}{pause()}}.
+
+
+\begin{DoxyCode}
+$socket->pause();
+
+\hyperlink{classReact_1_1EventLoop_1_1Loop_a42c08c7b01ed5b04b79b75d8d40a48b8}{Loop::addTimer}(1.0, \textcolor{keyword}{function} () use ($socket) \{
+    $socket->resume();
+\});
+\end{DoxyCode}
+
+
+Note that both methods can be called any number of times, in particular calling {\ttfamily \hyperlink{classReact_1_1Socket_1_1TcpServer_ac1c1fd4667fb9670904cc652e4695cf3}{resume()}} without a prior {\ttfamily \hyperlink{classReact_1_1Socket_1_1TcpServer_a3c2a68a3c537108590d6cf481f2b6cf7}{pause()}} S\+H\+O\+U\+LD N\+OT have any effect. Similarly, calling this after {\ttfamily \hyperlink{classReact_1_1Socket_1_1TcpServer_a0fecdd3dbc0619a92f61dc85ed2d8806}{close()}} is a N\+O-\/\+OP.
+
+\begin{DoxySeeAlso}{See also}
+self\+::pause() 
+\end{DoxySeeAlso}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_abec36533b2587ff4450f1fb198715b1b}{React\textbackslash{}\+Socket\textbackslash{}\+Server\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/socket/src/Tcp\+Server.\+php\end{DoxyCompactItemize}

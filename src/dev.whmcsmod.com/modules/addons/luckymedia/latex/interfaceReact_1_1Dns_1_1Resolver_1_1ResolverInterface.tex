@@ -1,0 +1,123 @@
+\hypertarget{interfaceReact_1_1Dns_1_1Resolver_1_1ResolverInterface}{}\section{React\textbackslash{}Dns\textbackslash{}Resolver\textbackslash{}Resolver\+Interface Interface Reference}
+\label{interfaceReact_1_1Dns_1_1Resolver_1_1ResolverInterface}\index{React\textbackslash{}\+Dns\textbackslash{}\+Resolver\textbackslash{}\+Resolver\+Interface@{React\textbackslash{}\+Dns\textbackslash{}\+Resolver\textbackslash{}\+Resolver\+Interface}}
+
+
+Inheritance diagram for React\textbackslash{}Dns\textbackslash{}Resolver\textbackslash{}Resolver\+Interface\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=190pt]{interfaceReact_1_1Dns_1_1Resolver_1_1ResolverInterface__inherit__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{interfaceReact_1_1Dns_1_1Resolver_1_1ResolverInterface_a3c9d1a61372576c1df96f9ec011b6d72}{resolve} (\$domain)
+\item 
+\hyperlink{interfaceReact_1_1Dns_1_1Resolver_1_1ResolverInterface_ad1bf2ab97aad36bd3dc0caf5ada32bf1}{resolve\+All} (\$domain, \$type)
+\end{DoxyCompactItemize}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{interfaceReact_1_1Dns_1_1Resolver_1_1ResolverInterface_a3c9d1a61372576c1df96f9ec011b6d72}\label{interfaceReact_1_1Dns_1_1Resolver_1_1ResolverInterface_a3c9d1a61372576c1df96f9ec011b6d72}} 
+\index{React\+::\+Dns\+::\+Resolver\+::\+Resolver\+Interface@{React\+::\+Dns\+::\+Resolver\+::\+Resolver\+Interface}!resolve@{resolve}}
+\index{resolve@{resolve}!React\+::\+Dns\+::\+Resolver\+::\+Resolver\+Interface@{React\+::\+Dns\+::\+Resolver\+::\+Resolver\+Interface}}
+\subsubsection{\texorpdfstring{resolve()}{resolve()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Dns\textbackslash{}\+Resolver\textbackslash{}\+Resolver\+Interface\+::resolve (\begin{DoxyParamCaption}\item[{}]{\$domain }\end{DoxyParamCaption})}
+
+Resolves the given \$domain name to a single I\+Pv4 address (type {\ttfamily A} query).
+
+
+\begin{DoxyCode}
+$resolver->resolve(\textcolor{stringliteral}{'reactphp.org'})->then(\textcolor{keyword}{function} ($ip) \{
+    echo \textcolor{stringliteral}{'IP for reactphp.org is '} . $ip . PHP\_EOL;
+\});
+\end{DoxyCode}
+
+
+This is one of the main methods in this package. It sends a D\+NS query for the given \$domain name to your D\+NS server and returns a single IP address on success.
+
+If the D\+NS server sends a D\+NS response message that contains more than one IP address for this query, it will randomly pick one of the IP addresses from the response. If you want the full list of IP addresses or want to send a different type of query, you should use the \href{#resolveall}{\tt {\ttfamily resolve\+All()}} method instead.
+
+If the D\+NS server sends a D\+NS response message that indicates an error code, this method will reject with a {\ttfamily \hyperlink{classReact_1_1Dns_1_1RecordNotFoundException}{Record\+Not\+Found\+Exception}}. Its message and code can be used to check for the response code.
+
+If the D\+NS communication fails and the server does not respond with a valid response message, this message will reject with an {\ttfamily Exception}.
+
+Pending D\+NS queries can be cancelled by cancelling its pending promise like so\+:
+
+
+\begin{DoxyCode}
+$promise = $resolver->resolve(\textcolor{stringliteral}{'reactphp.org'});
+
+$promise->cancel();
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$domain} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+$<$string$>$ resolves with a single IP address on success or rejects with an Exception on error. 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Dns_1_1Resolver_1_1Resolver_a85ae11c27d33beb88d7c4542d8f12d7f}{React\textbackslash{}\+Dns\textbackslash{}\+Resolver\textbackslash{}\+Resolver}.
+
+\mbox{\Hypertarget{interfaceReact_1_1Dns_1_1Resolver_1_1ResolverInterface_ad1bf2ab97aad36bd3dc0caf5ada32bf1}\label{interfaceReact_1_1Dns_1_1Resolver_1_1ResolverInterface_ad1bf2ab97aad36bd3dc0caf5ada32bf1}} 
+\index{React\+::\+Dns\+::\+Resolver\+::\+Resolver\+Interface@{React\+::\+Dns\+::\+Resolver\+::\+Resolver\+Interface}!resolve\+All@{resolve\+All}}
+\index{resolve\+All@{resolve\+All}!React\+::\+Dns\+::\+Resolver\+::\+Resolver\+Interface@{React\+::\+Dns\+::\+Resolver\+::\+Resolver\+Interface}}
+\subsubsection{\texorpdfstring{resolve\+All()}{resolveAll()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Dns\textbackslash{}\+Resolver\textbackslash{}\+Resolver\+Interface\+::resolve\+All (\begin{DoxyParamCaption}\item[{}]{\$domain,  }\item[{}]{\$type }\end{DoxyParamCaption})}
+
+Resolves all record values for the given \$domain name and query \$type.
+
+
+\begin{DoxyCode}
+$resolver->resolveAll(\textcolor{stringliteral}{'reactphp.org'}, Message::TYPE\_A)->then(\textcolor{keyword}{function} ($ips) \{
+    echo \textcolor{stringliteral}{'IPv4 addresses for reactphp.org '} . implode(\textcolor{stringliteral}{', '}, $ips) . PHP\_EOL;
+\});
+
+$resolver->resolveAll(\textcolor{stringliteral}{'reactphp.org'}, Message::TYPE\_AAAA)->then(\textcolor{keyword}{function} ($ips) \{
+    echo \textcolor{stringliteral}{'IPv6 addresses for reactphp.org '} . implode(\textcolor{stringliteral}{', '}, $ips) . PHP\_EOL;
+\});
+\end{DoxyCode}
+
+
+This is one of the main methods in this package. It sends a D\+NS query for the given \$domain name to your D\+NS server and returns a list with all record values on success.
+
+If the D\+NS server sends a D\+NS response message that contains one or more records for this query, it will return a list with all record values from the response. You can use the {\ttfamily Message\+::\+T\+Y\+P\+E\+\_\+$\ast$} constants to control which type of query will be sent. Note that this method always returns a list of record values, but each record value type depends on the query type. For example, it returns the I\+Pv4 addresses for type {\ttfamily A} queries, the I\+Pv6 addresses for type {\ttfamily A\+A\+AA} queries, the hostname for type {\ttfamily NS}, {\ttfamily C\+N\+A\+ME} and {\ttfamily P\+TR} queries and structured data for other queries. See also the {\ttfamily Record} documentation for more details.
+
+If the D\+NS server sends a D\+NS response message that indicates an error code, this method will reject with a {\ttfamily \hyperlink{classReact_1_1Dns_1_1RecordNotFoundException}{Record\+Not\+Found\+Exception}}. Its message and code can be used to check for the response code.
+
+If the D\+NS communication fails and the server does not respond with a valid response message, this message will reject with an {\ttfamily Exception}.
+
+Pending D\+NS queries can be cancelled by cancelling its pending promise like so\+:
+
+
+\begin{DoxyCode}
+$promise = $resolver->resolveAll(\textcolor{stringliteral}{'reactphp.org'}, Message::TYPE\_AAAA);
+
+$promise->cancel();
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$domain} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+$<$array$>$ Resolves with all record values on success or rejects with an Exception on error. 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Dns_1_1Resolver_1_1Resolver_a5321ff20639e81c20cde741a036a4c40}{React\textbackslash{}\+Dns\textbackslash{}\+Resolver\textbackslash{}\+Resolver}.
+
+
+
+The documentation for this interface was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/dns/src/\+Resolver/Resolver\+Interface.\+php\end{DoxyCompactItemize}

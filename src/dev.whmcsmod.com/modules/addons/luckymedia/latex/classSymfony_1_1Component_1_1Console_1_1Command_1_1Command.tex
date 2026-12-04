@@ -1,0 +1,636 @@
+\hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command}{}\section{Symfony\textbackslash{}Component\textbackslash{}Console\textbackslash{}Command\textbackslash{}Command Class Reference}
+\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command@{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command}}
+
+
+Inheritance diagram for Symfony\textbackslash{}Component\textbackslash{}Console\textbackslash{}Command\textbackslash{}Command\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Symfony\textbackslash{}Component\textbackslash{}Console\textbackslash{}Command\textbackslash{}Command\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=241pt]{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_ad3305e2671ca0f5cd2d6adaab9fdd56a}{\+\_\+\+\_\+construct} (?string \$name=null)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a235cfd80ee5a9e7c1eec96aa24c6b8af}{ignore\+Validation\+Errors} ()
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_aebc3c431c1dc09f5380e48d51e77c0d3}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_aebc3c431c1dc09f5380e48d51e77c0d3}} 
+{\bfseries set\+Application} (?\hyperlink{classSymfony_1_1Component_1_1Console_1_1Application}{Application} \$application=null)
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_ab6ef9a87fe9bc41694f1091e06783373}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_ab6ef9a87fe9bc41694f1091e06783373}} 
+{\bfseries set\+Helper\+Set} (\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1HelperSet}{Helper\+Set} \$helper\+Set)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a3bee7421b951ad17f0cd462615c368e6}{get\+Helper\+Set} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a14c43ccdf830ee00aa00d9e30b8b271c}{get\+Application} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a427eb5ccec6360c31b2afe473ac5eaad}{is\+Enabled} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_ac1e51eefe0d795d99315d3df1a839dcf}{run} (\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface}{Input\+Interface} \$input, \hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface}{Output\+Interface} \$output)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_ac02d991163b92813ab09e64efa31ae88}{complete} (\hyperlink{classSymfony_1_1Component_1_1Console_1_1Completion_1_1CompletionInput}{Completion\+Input} \$input, \hyperlink{classSymfony_1_1Component_1_1Console_1_1Completion_1_1CompletionSuggestions}{Completion\+Suggestions} \$suggestions)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_af61dc617174579cc314c265d25582981}{set\+Code} (callable \$code)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a971e9efd77d80fdaad6278fe02bbd5ad}{merge\+Application\+Definition} (bool \$merge\+Args=true)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_addfe6b08ed1f3aca5aa714c148b8b95b}{set\+Definition} (\$definition)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a4e719c80dbae25922a3c454fbfe3a287}{get\+Definition} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a187b98bd8acf6205fc028c0079867a45}{get\+Native\+Definition} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a68a8fc657b4c44f8e847cc533d0694c5}{add\+Argument} (string \$name, ?int \$mode=null, string \$description=\textquotesingle{}\textquotesingle{}, \$default=null)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a01514e42259221f5c1cc7b12fbfd2ed8}{add\+Option} (string \$name, \$shortcut=null, ?int \$mode=null, string \$description=\textquotesingle{}\textquotesingle{}, \$default=null)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a6834724ffae37816c891bde10b54f224}{set\+Name} (string \$name)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a8662930651c31360d250391f3999d467}{set\+Process\+Title} (string \$title)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a98c8c0b9842cebde1007b05e70c81c79}{get\+Name} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a6af449013f5131a0e19ab70a817cc433}{set\+Hidden} (bool \$hidden)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_ad668b0af2dbe937546101fc877f2aa4d}{is\+Hidden} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_ac2dc559895565412d168a257f4c47706}{set\+Description} (string \$description)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_abc6bcbfc8646196ba23766bb21e18ac8}{get\+Description} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a4dc8bdb2d7168fd7697d3c7a4c5aecf4}{set\+Help} (string \$help)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a0c04887da1118328bd69f74f97304213}{get\+Help} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a6879f26fdb06770b8c27215f09ba2d31}{get\+Processed\+Help} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a32d08175408886ff9da0031a1f550dd9}{set\+Aliases} (iterable \$aliases)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a46460ce62fe4005ec6be16adb79f4b26}{get\+Aliases} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_ad49371e7910f6dceb8eb7f9720897dad}{get\+Synopsis} (bool \$short=false)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_af74361162b134a2f958d03c64958d3af}{add\+Usage} (string \$usage)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a00c06f3e22ba8f1f568829aa26abcdeb}{get\+Usages} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a6a4d520adb38a4afa7b8f7e55bb04a31}{get\+Helper} (string \$name)
+\end{DoxyCompactItemize}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a936c726faa7a7781fd7f240ed1e7eeda}{get\+Default\+Name} ()
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a60808507c217a498faaf9fc5318f047e}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a60808507c217a498faaf9fc5318f047e}} 
+static {\bfseries get\+Default\+Description} ()
+\end{DoxyCompactItemize}
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a96d34320d36ec07f4f696fbe76981fc5}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a96d34320d36ec07f4f696fbe76981fc5}} 
+const {\bfseries S\+U\+C\+C\+E\+SS} = 0
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a2a24808e2d36f5426ec5e4cd54d509e1}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a2a24808e2d36f5426ec5e4cd54d509e1}} 
+const {\bfseries F\+A\+I\+L\+U\+RE} = 1
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a3bdd6e08e8ef3c9055778155df921110}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a3bdd6e08e8ef3c9055778155df921110}} 
+const {\bfseries I\+N\+V\+A\+L\+ID} = 2
+\end{DoxyCompactItemize}
+\subsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_ae8e1df33aa370a26aab1ebba08cc4683}{configure} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a10ad94171fb6989bc11acd760cef7d5a}{execute} (\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface}{Input\+Interface} \$input, \hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface}{Output\+Interface} \$output)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a849999aa3bdfbd7d70921eabe133fa76}{interact} (\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface}{Input\+Interface} \$input, \hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface}{Output\+Interface} \$output)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a0ce919a2c475dc9d56e4d45dfb706474}{initialize} (\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface}{Input\+Interface} \$input, \hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface}{Output\+Interface} \$output)
+\end{DoxyCompactItemize}
+\subsection*{Static Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a3a4388328a9f4f70ece0d507a32d4a0b}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a3a4388328a9f4f70ece0d507a32d4a0b}} 
+static {\bfseries \$default\+Name}
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a33d883482291ab1c86a1dd6cf3e50e5c}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a33d883482291ab1c86a1dd6cf3e50e5c}} 
+static {\bfseries \$default\+Description}
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Base class for all commands.
+
+\begin{DoxyAuthor}{Author}
+Fabien Potencier \href{mailto:fabien@symfony.com}{\tt fabien@symfony.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_ad3305e2671ca0f5cd2d6adaab9fdd56a}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_ad3305e2671ca0f5cd2d6adaab9fdd56a}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{?string}]{\$name = {\ttfamily null} }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | null & {\em \$name} & The name of the command; passing null means it must be set in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_ae8e1df33aa370a26aab1ebba08cc4683}{configure()}\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Logic\+Exception} & When the command name is empty \\
+\hline
+\end{DoxyExceptions}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a68a8fc657b4c44f8e847cc533d0694c5}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a68a8fc657b4c44f8e847cc533d0694c5}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!add\+Argument@{add\+Argument}}
+\index{add\+Argument@{add\+Argument}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{add\+Argument()}{addArgument()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::add\+Argument (\begin{DoxyParamCaption}\item[{string}]{\$name,  }\item[{?int}]{\$mode = {\ttfamily null},  }\item[{string}]{\$description = {\ttfamily \textquotesingle{}\textquotesingle{}},  }\item[{}]{\$default = {\ttfamily null} }\end{DoxyParamCaption})}
+
+Adds an argument.
+
+
+\begin{DoxyParams}[1]{Parameters}
+int | null & {\em \$mode} & The argument mode\+: Input\+Argument\+::\+R\+E\+Q\+U\+I\+R\+ED or Input\+Argument\+::\+O\+P\+T\+I\+O\+N\+AL \\
+\hline
+mixed & {\em \$default} & The default value (for Input\+Argument\+::\+O\+P\+T\+I\+O\+N\+AL mode only)\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\$this
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Invalid\+Argument\+Exception} & When argument mode is not valid \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a01514e42259221f5c1cc7b12fbfd2ed8}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a01514e42259221f5c1cc7b12fbfd2ed8}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!add\+Option@{add\+Option}}
+\index{add\+Option@{add\+Option}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{add\+Option()}{addOption()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::add\+Option (\begin{DoxyParamCaption}\item[{string}]{\$name,  }\item[{}]{\$shortcut = {\ttfamily null},  }\item[{?int}]{\$mode = {\ttfamily null},  }\item[{string}]{\$description = {\ttfamily \textquotesingle{}\textquotesingle{}},  }\item[{}]{\$default = {\ttfamily null} }\end{DoxyParamCaption})}
+
+Adds an option.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | array | null & {\em \$shortcut} & The shortcuts, can be null, a string of shortcuts delimited by $\vert$ or an array of shortcuts \\
+\hline
+int | null & {\em \$mode} & The option mode\+: One of the Input\+Option\+::\+V\+A\+L\+U\+E\+\_\+$\ast$ constants \\
+\hline
+mixed & {\em \$default} & The default value (must be null for \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption_af7c41935441c3765ad6bd6edbdac6d6f}{Input\+Option\+::\+V\+A\+L\+U\+E\+\_\+\+N\+O\+NE})\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\$this
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Invalid\+Argument\+Exception} & If option mode is invalid or incompatible \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_af74361162b134a2f958d03c64958d3af}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_af74361162b134a2f958d03c64958d3af}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!add\+Usage@{add\+Usage}}
+\index{add\+Usage@{add\+Usage}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{add\+Usage()}{addUsage()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::add\+Usage (\begin{DoxyParamCaption}\item[{string}]{\$usage }\end{DoxyParamCaption})}
+
+Add a command usage example, it\textquotesingle{}ll be prefixed with the command name.
+
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_ac02d991163b92813ab09e64efa31ae88}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_ac02d991163b92813ab09e64efa31ae88}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!complete@{complete}}
+\index{complete@{complete}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{complete()}{complete()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::complete (\begin{DoxyParamCaption}\item[{\hyperlink{classSymfony_1_1Component_1_1Console_1_1Completion_1_1CompletionInput}{Completion\+Input}}]{\$input,  }\item[{\hyperlink{classSymfony_1_1Component_1_1Console_1_1Completion_1_1CompletionSuggestions}{Completion\+Suggestions}}]{\$suggestions }\end{DoxyParamCaption})}
+
+Adds suggestions to \$suggestions for the current completion input (e.\+g. option or argument). \mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_ae8e1df33aa370a26aab1ebba08cc4683}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_ae8e1df33aa370a26aab1ebba08cc4683}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!configure@{configure}}
+\index{configure@{configure}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{configure()}{configure()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::configure (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+Configures the current command. \mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a10ad94171fb6989bc11acd760cef7d5a}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a10ad94171fb6989bc11acd760cef7d5a}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!execute@{execute}}
+\index{execute@{execute}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{execute()}{execute()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::execute (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface}{Input\+Interface}}]{\$input,  }\item[{\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface}{Output\+Interface}}]{\$output }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+Executes the current command.
+
+This method is not abstract because you can use this class as a concrete class. In this case, instead of defining the \hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a10ad94171fb6989bc11acd760cef7d5a}{execute()} method, you set the code to execute by passing a Closure to the \hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_af61dc617174579cc314c265d25582981}{set\+Code()} method.
+
+\begin{DoxyReturn}{Returns}
+int 0 if everything went fine, or an exit code
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Logic\+Exception} & When this abstract method is not implemented\\
+\hline
+\end{DoxyExceptions}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_af61dc617174579cc314c265d25582981}{set\+Code()} 
+\end{DoxySeeAlso}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a46460ce62fe4005ec6be16adb79f4b26}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a46460ce62fe4005ec6be16adb79f4b26}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!get\+Aliases@{get\+Aliases}}
+\index{get\+Aliases@{get\+Aliases}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{get\+Aliases()}{getAliases()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::get\+Aliases (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns the aliases for the command.
+
+\begin{DoxyReturn}{Returns}
+array 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a14c43ccdf830ee00aa00d9e30b8b271c}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a14c43ccdf830ee00aa00d9e30b8b271c}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!get\+Application@{get\+Application}}
+\index{get\+Application@{get\+Application}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{get\+Application()}{getApplication()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::get\+Application (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Gets the application instance for this command.
+
+\begin{DoxyReturn}{Returns}
+Application$\vert$null 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a936c726faa7a7781fd7f240ed1e7eeda}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a936c726faa7a7781fd7f240ed1e7eeda}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!get\+Default\+Name@{get\+Default\+Name}}
+\index{get\+Default\+Name@{get\+Default\+Name}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{get\+Default\+Name()}{getDefaultName()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::get\+Default\+Name (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+\begin{DoxyReturn}{Returns}
+string$\vert$null 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a4e719c80dbae25922a3c454fbfe3a287}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a4e719c80dbae25922a3c454fbfe3a287}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!get\+Definition@{get\+Definition}}
+\index{get\+Definition@{get\+Definition}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{get\+Definition()}{getDefinition()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::get\+Definition (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Gets the Input\+Definition attached to this \hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command}{Command}.
+
+\begin{DoxyReturn}{Returns}
+Input\+Definition 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_abc6bcbfc8646196ba23766bb21e18ac8}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_abc6bcbfc8646196ba23766bb21e18ac8}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!get\+Description@{get\+Description}}
+\index{get\+Description@{get\+Description}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{get\+Description()}{getDescription()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::get\+Description (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns the description for the command.
+
+\begin{DoxyReturn}{Returns}
+string 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a0c04887da1118328bd69f74f97304213}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a0c04887da1118328bd69f74f97304213}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!get\+Help@{get\+Help}}
+\index{get\+Help@{get\+Help}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{get\+Help()}{getHelp()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::get\+Help (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns the help for the command.
+
+\begin{DoxyReturn}{Returns}
+string 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a6a4d520adb38a4afa7b8f7e55bb04a31}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a6a4d520adb38a4afa7b8f7e55bb04a31}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!get\+Helper@{get\+Helper}}
+\index{get\+Helper@{get\+Helper}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{get\+Helper()}{getHelper()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::get\+Helper (\begin{DoxyParamCaption}\item[{string}]{\$name }\end{DoxyParamCaption})}
+
+Gets a helper instance by name.
+
+\begin{DoxyReturn}{Returns}
+mixed
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Logic\+Exception} & if no Helper\+Set is defined \\
+\hline
+{\em Invalid\+Argument\+Exception} & if the helper is not defined \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a3bee7421b951ad17f0cd462615c368e6}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a3bee7421b951ad17f0cd462615c368e6}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!get\+Helper\+Set@{get\+Helper\+Set}}
+\index{get\+Helper\+Set@{get\+Helper\+Set}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{get\+Helper\+Set()}{getHelperSet()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::get\+Helper\+Set (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Gets the helper set.
+
+\begin{DoxyReturn}{Returns}
+Helper\+Set$\vert$null 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a98c8c0b9842cebde1007b05e70c81c79}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a98c8c0b9842cebde1007b05e70c81c79}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!get\+Name@{get\+Name}}
+\index{get\+Name@{get\+Name}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{get\+Name()}{getName()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::get\+Name (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns the command name.
+
+\begin{DoxyReturn}{Returns}
+string$\vert$null 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a187b98bd8acf6205fc028c0079867a45}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a187b98bd8acf6205fc028c0079867a45}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!get\+Native\+Definition@{get\+Native\+Definition}}
+\index{get\+Native\+Definition@{get\+Native\+Definition}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{get\+Native\+Definition()}{getNativeDefinition()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::get\+Native\+Definition (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Gets the Input\+Definition to be used to create representations of this \hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command}{Command}.
+
+Can be overridden to provide the original command representation when it would otherwise be changed by merging with the application Input\+Definition.
+
+This method is not part of public A\+PI and should not be used directly.
+
+\begin{DoxyReturn}{Returns}
+Input\+Definition 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a6879f26fdb06770b8c27215f09ba2d31}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a6879f26fdb06770b8c27215f09ba2d31}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!get\+Processed\+Help@{get\+Processed\+Help}}
+\index{get\+Processed\+Help@{get\+Processed\+Help}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{get\+Processed\+Help()}{getProcessedHelp()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::get\+Processed\+Help (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns the processed help for the command replacing the command.\+name\% and command.\+full\+\_\+name\% patterns with the real values dynamically.
+
+\begin{DoxyReturn}{Returns}
+string 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_ad49371e7910f6dceb8eb7f9720897dad}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_ad49371e7910f6dceb8eb7f9720897dad}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!get\+Synopsis@{get\+Synopsis}}
+\index{get\+Synopsis@{get\+Synopsis}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{get\+Synopsis()}{getSynopsis()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::get\+Synopsis (\begin{DoxyParamCaption}\item[{bool}]{\$short = {\ttfamily false} }\end{DoxyParamCaption})}
+
+Returns the synopsis for the command.
+
+
+\begin{DoxyParams}[1]{Parameters}
+bool & {\em \$short} & Whether to show the short version of the synopsis (with options folded) or not\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+string 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a00c06f3e22ba8f1f568829aa26abcdeb}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a00c06f3e22ba8f1f568829aa26abcdeb}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!get\+Usages@{get\+Usages}}
+\index{get\+Usages@{get\+Usages}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{get\+Usages()}{getUsages()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::get\+Usages (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns alternative usages of the command.
+
+\begin{DoxyReturn}{Returns}
+array 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a235cfd80ee5a9e7c1eec96aa24c6b8af}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a235cfd80ee5a9e7c1eec96aa24c6b8af}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!ignore\+Validation\+Errors@{ignore\+Validation\+Errors}}
+\index{ignore\+Validation\+Errors@{ignore\+Validation\+Errors}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{ignore\+Validation\+Errors()}{ignoreValidationErrors()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::ignore\+Validation\+Errors (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Ignores validation errors.
+
+This is mainly useful for the help command. \mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a0ce919a2c475dc9d56e4d45dfb706474}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a0ce919a2c475dc9d56e4d45dfb706474}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!initialize@{initialize}}
+\index{initialize@{initialize}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{initialize()}{initialize()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::initialize (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface}{Input\+Interface}}]{\$input,  }\item[{\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface}{Output\+Interface}}]{\$output }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+Initializes the command after the input has been bound and before the input is validated.
+
+This is mainly useful when a lot of commands extends one main command where some things need to be initialized based on the input arguments and options.
+
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a74b959fbfeea2d076b1bf9e17f388795}{Input\+Interface\+::bind()} 
+
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a4cdfc02942fc2067b852c206e79ce765}{Input\+Interface\+::validate()} 
+\end{DoxySeeAlso}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a849999aa3bdfbd7d70921eabe133fa76}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a849999aa3bdfbd7d70921eabe133fa76}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!interact@{interact}}
+\index{interact@{interact}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{interact()}{interact()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::interact (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface}{Input\+Interface}}]{\$input,  }\item[{\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface}{Output\+Interface}}]{\$output }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+Interacts with the user.
+
+This method is executed before the Input\+Definition is validated. This means that this is the only place where the command can interactively ask for values of missing required arguments. \mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a427eb5ccec6360c31b2afe473ac5eaad}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a427eb5ccec6360c31b2afe473ac5eaad}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!is\+Enabled@{is\+Enabled}}
+\index{is\+Enabled@{is\+Enabled}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{is\+Enabled()}{isEnabled()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::is\+Enabled (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Checks whether the command is enabled or not in the current environment.
+
+Override this to check for x or y and return false if the command cannot run properly under the current conditions.
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_ad668b0af2dbe937546101fc877f2aa4d}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_ad668b0af2dbe937546101fc877f2aa4d}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!is\+Hidden@{is\+Hidden}}
+\index{is\+Hidden@{is\+Hidden}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{is\+Hidden()}{isHidden()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::is\+Hidden (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+bool whether the command should be publicly shown or not 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a971e9efd77d80fdaad6278fe02bbd5ad}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a971e9efd77d80fdaad6278fe02bbd5ad}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!merge\+Application\+Definition@{merge\+Application\+Definition}}
+\index{merge\+Application\+Definition@{merge\+Application\+Definition}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{merge\+Application\+Definition()}{mergeApplicationDefinition()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::merge\+Application\+Definition (\begin{DoxyParamCaption}\item[{bool}]{\$merge\+Args = {\ttfamily true} }\end{DoxyParamCaption})}
+
+Merges the application definition with the command definition.
+
+This method is not part of public A\+PI and should not be used directly.
+
+
+\begin{DoxyParams}[1]{Parameters}
+bool & {\em \$merge\+Args} & Whether to merge or not the \hyperlink{classSymfony_1_1Component_1_1Console_1_1Application}{Application} definition arguments to \hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command}{Command} definition arguments \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_ac1e51eefe0d795d99315d3df1a839dcf}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_ac1e51eefe0d795d99315d3df1a839dcf}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!run@{run}}
+\index{run@{run}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{run()}{run()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::run (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface}{Input\+Interface}}]{\$input,  }\item[{\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface}{Output\+Interface}}]{\$output }\end{DoxyParamCaption})}
+
+Runs the command.
+
+The code to execute is either defined directly with the \hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_af61dc617174579cc314c265d25582981}{set\+Code()} method or by overriding the \hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a10ad94171fb6989bc11acd760cef7d5a}{execute()} method in a sub-\/class.
+
+\begin{DoxyReturn}{Returns}
+int The command exit code
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Exception\+Interface} & When input binding fails. Bypass this by calling \hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a235cfd80ee5a9e7c1eec96aa24c6b8af}{ignore\+Validation\+Errors()}.\\
+\hline
+\end{DoxyExceptions}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_af61dc617174579cc314c265d25582981}{set\+Code()} 
+
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a10ad94171fb6989bc11acd760cef7d5a}{execute()} 
+\end{DoxySeeAlso}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a32d08175408886ff9da0031a1f550dd9}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a32d08175408886ff9da0031a1f550dd9}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!set\+Aliases@{set\+Aliases}}
+\index{set\+Aliases@{set\+Aliases}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{set\+Aliases()}{setAliases()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::set\+Aliases (\begin{DoxyParamCaption}\item[{iterable}]{\$aliases }\end{DoxyParamCaption})}
+
+Sets the aliases for the command.
+
+
+\begin{DoxyParams}{Parameters}
+{\em string\mbox{[}$\,$\mbox{]}} & \$aliases An array of aliases for the command\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\$this
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Invalid\+Argument\+Exception} & When an alias is invalid \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_af61dc617174579cc314c265d25582981}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_af61dc617174579cc314c265d25582981}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!set\+Code@{set\+Code}}
+\index{set\+Code@{set\+Code}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{set\+Code()}{setCode()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::set\+Code (\begin{DoxyParamCaption}\item[{callable}]{\$code }\end{DoxyParamCaption})}
+
+Sets the code to execute when running this command.
+
+If this method is used, it overrides the code defined in the \hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a10ad94171fb6989bc11acd760cef7d5a}{execute()} method.
+
+
+\begin{DoxyParams}[1]{Parameters}
+callable & {\em \$code} & A callable(Input\+Interface \$input, Output\+Interface \$output)\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\$this
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Invalid\+Argument\+Exception} & \\
+\hline
+\end{DoxyExceptions}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a10ad94171fb6989bc11acd760cef7d5a}{execute()} 
+\end{DoxySeeAlso}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_addfe6b08ed1f3aca5aa714c148b8b95b}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_addfe6b08ed1f3aca5aa714c148b8b95b}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!set\+Definition@{set\+Definition}}
+\index{set\+Definition@{set\+Definition}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{set\+Definition()}{setDefinition()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::set\+Definition (\begin{DoxyParamCaption}\item[{}]{\$definition }\end{DoxyParamCaption})}
+
+Sets an array of argument and option instances.
+
+
+\begin{DoxyParams}[1]{Parameters}
+array | Input\+Definition & {\em \$definition} & An array of argument and option instances or a definition instance\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_ac2dc559895565412d168a257f4c47706}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_ac2dc559895565412d168a257f4c47706}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!set\+Description@{set\+Description}}
+\index{set\+Description@{set\+Description}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{set\+Description()}{setDescription()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::set\+Description (\begin{DoxyParamCaption}\item[{string}]{\$description }\end{DoxyParamCaption})}
+
+Sets the description for the command.
+
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a4dc8bdb2d7168fd7697d3c7a4c5aecf4}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a4dc8bdb2d7168fd7697d3c7a4c5aecf4}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!set\+Help@{set\+Help}}
+\index{set\+Help@{set\+Help}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{set\+Help()}{setHelp()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::set\+Help (\begin{DoxyParamCaption}\item[{string}]{\$help }\end{DoxyParamCaption})}
+
+Sets the help for the command.
+
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a6af449013f5131a0e19ab70a817cc433}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a6af449013f5131a0e19ab70a817cc433}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!set\+Hidden@{set\+Hidden}}
+\index{set\+Hidden@{set\+Hidden}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{set\+Hidden()}{setHidden()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::set\+Hidden (\begin{DoxyParamCaption}\item[{bool}]{\$hidden }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+bool & {\em \$hidden} & Whether or not the command should be hidden from the list of commands The default value will be true in Symfony 6.\+0\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\$this
+\end{DoxyReturn}
+since Symfony 5.\+1 \mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a6834724ffae37816c891bde10b54f224}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a6834724ffae37816c891bde10b54f224}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!set\+Name@{set\+Name}}
+\index{set\+Name@{set\+Name}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{set\+Name()}{setName()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::set\+Name (\begin{DoxyParamCaption}\item[{string}]{\$name }\end{DoxyParamCaption})}
+
+Sets the name of the command.
+
+This method can set both the namespace and the name if you separate them by a colon (\+:) \begin{DoxyVerb}$command->setName('foo:bar');
+\end{DoxyVerb}
+
+
+\begin{DoxyReturn}{Returns}
+\$this
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Invalid\+Argument\+Exception} & When the name is invalid \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a8662930651c31360d250391f3999d467}\label{classSymfony_1_1Component_1_1Console_1_1Command_1_1Command_a8662930651c31360d250391f3999d467}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}!set\+Process\+Title@{set\+Process\+Title}}
+\index{set\+Process\+Title@{set\+Process\+Title}!Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command@{Symfony\+::\+Component\+::\+Console\+::\+Command\+::\+Command}}
+\subsubsection{\texorpdfstring{set\+Process\+Title()}{setProcessTitle()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\textbackslash{}\+Command\+::set\+Process\+Title (\begin{DoxyParamCaption}\item[{string}]{\$title }\end{DoxyParamCaption})}
+
+Sets the process title of the command.
+
+This feature should be used only when creating a long process command, like a daemon.
+
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/console/\+Command/Command.\+php\end{DoxyCompactItemize}

@@ -1,0 +1,36 @@
+\hypertarget{classReact_1_1Http_1_1Io_1_1Clock}{}\section{React\textbackslash{}Http\textbackslash{}Io\textbackslash{}Clock Class Reference}
+\label{classReact_1_1Http_1_1Io_1_1Clock}\index{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Clock@{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Clock}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1Clock_afe8e2194c25dac7092320c99b584563a}\label{classReact_1_1Http_1_1Io_1_1Clock_afe8e2194c25dac7092320c99b584563a}} 
+{\bfseries \+\_\+\+\_\+construct} (\hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface}{Loop\+Interface} \$loop)
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1Clock_a026e21e30037a3eb6529f38a20404495}{now} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+\mbox{[}internal\mbox{]} \hyperlink{classReact_1_1Http_1_1Io_1_1Clock}{Clock} source that returns current timestamp and memoize clock for same tick
+
+This is mostly used as an internal optimization to avoid unneeded syscalls to get the current system time multiple times within the same loop tick. For the purpose of the H\+T\+TP server, the clock is assumed to not change to a significant degree within the same loop tick. If you need a high precision clock source, you may want to use {\ttfamily \textbackslash{}hrtime()} instead (P\+HP 7.\+3+).
+
+The A\+PI is modelled to resemble the P\+S\+R-\/20 {\ttfamily Clock\+Interface} (in draft at the time of writing this), but uses a {\ttfamily float} return value for performance reasons instead.
+
+Note that this is an internal class only and nothing you should usually care about for outside use. 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1Clock_a026e21e30037a3eb6529f38a20404495}\label{classReact_1_1Http_1_1Io_1_1Clock_a026e21e30037a3eb6529f38a20404495}} 
+\index{React\+::\+Http\+::\+Io\+::\+Clock@{React\+::\+Http\+::\+Io\+::\+Clock}!now@{now}}
+\index{now@{now}!React\+::\+Http\+::\+Io\+::\+Clock@{React\+::\+Http\+::\+Io\+::\+Clock}}
+\subsubsection{\texorpdfstring{now()}{now()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Clock\+::now (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+float 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/http/src/\+Io/Clock.\+php\end{DoxyCompactItemize}

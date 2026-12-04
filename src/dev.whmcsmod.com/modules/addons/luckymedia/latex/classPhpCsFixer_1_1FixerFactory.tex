@@ -1,0 +1,87 @@
+\hypertarget{classPhpCsFixer_1_1FixerFactory}{}\section{Php\+Cs\+Fixer\textbackslash{}Fixer\+Factory Class Reference}
+\label{classPhpCsFixer_1_1FixerFactory}\index{Php\+Cs\+Fixer\textbackslash{}\+Fixer\+Factory@{Php\+Cs\+Fixer\textbackslash{}\+Fixer\+Factory}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1FixerFactory_ad65e225d0585f3c539144980a346bfc6}\label{classPhpCsFixer_1_1FixerFactory_ad65e225d0585f3c539144980a346bfc6}} 
+{\bfseries set\+Whitespaces\+Config} (\hyperlink{classPhpCsFixer_1_1WhitespacesFixerConfig}{Whitespaces\+Fixer\+Config} \$config)
+\item 
+\hyperlink{classPhpCsFixer_1_1FixerFactory_af7f6e8b4e0bb3095b9f7af8c2496962c}{get\+Fixers} ()
+\item 
+\hyperlink{classPhpCsFixer_1_1FixerFactory_a774630d21b76c2afea30b3689f688fb4}{register\+Custom\+Fixers} (iterable \$fixers)
+\item 
+\hyperlink{classPhpCsFixer_1_1FixerFactory_acceb9426e124539efa328ad8e52391c5}{register\+Fixer} (\hyperlink{interfacePhpCsFixer_1_1Fixer_1_1FixerInterface}{Fixer\+Interface} \$fixer, bool \$is\+Custom)
+\item 
+\hyperlink{classPhpCsFixer_1_1FixerFactory_ab699eb1f459c5a9e231408511b8fb423}{use\+Rule\+Set} (\hyperlink{interfacePhpCsFixer_1_1RuleSet_1_1RuleSetInterface}{Rule\+Set\+Interface} \$rule\+Set)
+\item 
+\hyperlink{classPhpCsFixer_1_1FixerFactory_a5d09acf07d6bae478c6a3d865711f62a}{has\+Rule} (string \$name)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Class provides a way to create a group of fixers.
+
+Fixers may be registered (made the factory aware of them) by registering a custom fixer and default, built in fixers. Then, one can attach \hyperlink{classPhpCsFixer_1_1Config}{Config} instance to fixer instances.
+
+Finally factory creates a ready to use group of fixers.
+
+\begin{DoxyAuthor}{Author}
+Dariusz Rumiński \href{mailto:dariusz.ruminski@gmail.com}{\tt dariusz.\+ruminski@gmail.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1FixerFactory_af7f6e8b4e0bb3095b9f7af8c2496962c}\label{classPhpCsFixer_1_1FixerFactory_af7f6e8b4e0bb3095b9f7af8c2496962c}} 
+\index{Php\+Cs\+Fixer\+::\+Fixer\+Factory@{Php\+Cs\+Fixer\+::\+Fixer\+Factory}!get\+Fixers@{get\+Fixers}}
+\index{get\+Fixers@{get\+Fixers}!Php\+Cs\+Fixer\+::\+Fixer\+Factory@{Php\+Cs\+Fixer\+::\+Fixer\+Factory}}
+\subsubsection{\texorpdfstring{get\+Fixers()}{getFixers()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Fixer\+Factory\+::get\+Fixers (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+list$<$\+Fixer\+Interface$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classPhpCsFixer_1_1FixerFactory_a5d09acf07d6bae478c6a3d865711f62a}\label{classPhpCsFixer_1_1FixerFactory_a5d09acf07d6bae478c6a3d865711f62a}} 
+\index{Php\+Cs\+Fixer\+::\+Fixer\+Factory@{Php\+Cs\+Fixer\+::\+Fixer\+Factory}!has\+Rule@{has\+Rule}}
+\index{has\+Rule@{has\+Rule}!Php\+Cs\+Fixer\+::\+Fixer\+Factory@{Php\+Cs\+Fixer\+::\+Fixer\+Factory}}
+\subsubsection{\texorpdfstring{has\+Rule()}{hasRule()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Fixer\+Factory\+::has\+Rule (\begin{DoxyParamCaption}\item[{string}]{\$name }\end{DoxyParamCaption})}
+
+Check if fixer exists. \mbox{\Hypertarget{classPhpCsFixer_1_1FixerFactory_a774630d21b76c2afea30b3689f688fb4}\label{classPhpCsFixer_1_1FixerFactory_a774630d21b76c2afea30b3689f688fb4}} 
+\index{Php\+Cs\+Fixer\+::\+Fixer\+Factory@{Php\+Cs\+Fixer\+::\+Fixer\+Factory}!register\+Custom\+Fixers@{register\+Custom\+Fixers}}
+\index{register\+Custom\+Fixers@{register\+Custom\+Fixers}!Php\+Cs\+Fixer\+::\+Fixer\+Factory@{Php\+Cs\+Fixer\+::\+Fixer\+Factory}}
+\subsubsection{\texorpdfstring{register\+Custom\+Fixers()}{registerCustomFixers()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Fixer\+Factory\+::register\+Custom\+Fixers (\begin{DoxyParamCaption}\item[{iterable}]{\$fixers }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}{Parameters}
+{\em iterable$<$\+Fixer\+Interface$>$} & \$fixers\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classPhpCsFixer_1_1FixerFactory_acceb9426e124539efa328ad8e52391c5}\label{classPhpCsFixer_1_1FixerFactory_acceb9426e124539efa328ad8e52391c5}} 
+\index{Php\+Cs\+Fixer\+::\+Fixer\+Factory@{Php\+Cs\+Fixer\+::\+Fixer\+Factory}!register\+Fixer@{register\+Fixer}}
+\index{register\+Fixer@{register\+Fixer}!Php\+Cs\+Fixer\+::\+Fixer\+Factory@{Php\+Cs\+Fixer\+::\+Fixer\+Factory}}
+\subsubsection{\texorpdfstring{register\+Fixer()}{registerFixer()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Fixer\+Factory\+::register\+Fixer (\begin{DoxyParamCaption}\item[{\hyperlink{interfacePhpCsFixer_1_1Fixer_1_1FixerInterface}{Fixer\+Interface}}]{\$fixer,  }\item[{bool}]{\$is\+Custom }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classPhpCsFixer_1_1FixerFactory_ab699eb1f459c5a9e231408511b8fb423}\label{classPhpCsFixer_1_1FixerFactory_ab699eb1f459c5a9e231408511b8fb423}} 
+\index{Php\+Cs\+Fixer\+::\+Fixer\+Factory@{Php\+Cs\+Fixer\+::\+Fixer\+Factory}!use\+Rule\+Set@{use\+Rule\+Set}}
+\index{use\+Rule\+Set@{use\+Rule\+Set}!Php\+Cs\+Fixer\+::\+Fixer\+Factory@{Php\+Cs\+Fixer\+::\+Fixer\+Factory}}
+\subsubsection{\texorpdfstring{use\+Rule\+Set()}{useRuleSet()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Fixer\+Factory\+::use\+Rule\+Set (\begin{DoxyParamCaption}\item[{\hyperlink{interfacePhpCsFixer_1_1RuleSet_1_1RuleSetInterface}{Rule\+Set\+Interface}}]{\$rule\+Set }\end{DoxyParamCaption})}
+
+Apply Rule\+Set on fixers to filter out all unwanted fixers.
+
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/friendsofphp/php-\/cs-\/fixer/src/Fixer\+Factory.\+php\end{DoxyCompactItemize}

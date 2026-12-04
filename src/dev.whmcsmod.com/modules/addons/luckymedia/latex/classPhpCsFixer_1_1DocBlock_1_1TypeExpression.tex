@@ -1,0 +1,128 @@
+\hypertarget{classPhpCsFixer_1_1DocBlock_1_1TypeExpression}{}\section{Php\+Cs\+Fixer\textbackslash{}Doc\+Block\textbackslash{}Type\+Expression Class Reference}
+\label{classPhpCsFixer_1_1DocBlock_1_1TypeExpression}\index{Php\+Cs\+Fixer\textbackslash{}\+Doc\+Block\textbackslash{}\+Type\+Expression@{Php\+Cs\+Fixer\textbackslash{}\+Doc\+Block\textbackslash{}\+Type\+Expression}}
+
+
+Collaboration diagram for Php\+Cs\+Fixer\textbackslash{}Doc\+Block\textbackslash{}Type\+Expression\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=236pt]{classPhpCsFixer_1_1DocBlock_1_1TypeExpression__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_a8184f3971a2e04bb871b34b91b29096a}{\+\_\+\+\_\+construct} (string \$value, ?\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1Analysis_1_1NamespaceAnalysis}{Namespace\+Analysis} \$namespace, array \$namespace\+Uses)
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_a300933762a88b6cac5eb3cf744423a41}\label{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_a300933762a88b6cac5eb3cf744423a41}} 
+{\bfseries to\+String} ()
+\item 
+\hyperlink{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_a1a63c23904f218bd860d47eb61e69477}{get\+Types} ()
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_a42091ab16899db3e68d531d4894f8dac}\label{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_a42091ab16899db3e68d531d4894f8dac}} 
+{\bfseries is\+Union\+Type} ()
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_afc8029769d0c2231756225966ecfdd08}\label{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_afc8029769d0c2231756225966ecfdd08}} 
+{\bfseries get\+Types\+Glue} ()
+\item 
+\hyperlink{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_abba288d6476e82dc300940e45bddc077}{walk\+Types} (\textbackslash{}Closure \$callback)
+\item 
+\hyperlink{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_a2c72250886a04b1047023dbbb4dc80cf}{sort\+Types} (\textbackslash{}Closure \$compare\+Callback)
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_aff309e82edfc75c8253019dba7d55935}\label{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_aff309e82edfc75c8253019dba7d55935}} 
+{\bfseries get\+Common\+Type} ()
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_ae81499a769ef47ff004dd8607da1c1bc}\label{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_ae81499a769ef47ff004dd8607da1c1bc}} 
+{\bfseries allows\+Null} ()
+\end{DoxyCompactItemize}
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+const \hyperlink{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_ade02745a85d7db0cdeeb3dc1cb206718}{R\+E\+G\+E\+X\+\_\+\+I\+D\+E\+N\+T\+I\+F\+I\+ER} = \textquotesingle{}(?\+:(?!(?$<$!\textbackslash{}$\ast$)\textbackslash{}d)\mbox{[}$^\wedge$\textbackslash{}x00-\/\textbackslash{}x2f\textbackslash{}x3a-\/\textbackslash{}x40\textbackslash{}x5b-\/\textbackslash{}x5e\textbackslash{}x60\textbackslash{}x7b-\/\textbackslash{}x7f\mbox{]}++)\textquotesingle{}
+\item 
+const \hyperlink{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_a82f507359e50c86872b8e1b09e637882}{R\+E\+G\+E\+X\+\_\+\+T\+Y\+P\+ES}
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+\begin{DoxyAuthor}{Author}
+Michael Vorisek \href{https://github.com/mvorisek}{\tt https\+://github.\+com/mvorisek} 
+\end{DoxyAuthor}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_a8184f3971a2e04bb871b34b91b29096a}\label{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_a8184f3971a2e04bb871b34b91b29096a}} 
+\index{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Type\+Expression@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Type\+Expression}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Type\+Expression@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Type\+Expression}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Doc\+Block\textbackslash{}\+Type\+Expression\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{string}]{\$value,  }\item[{?\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1Analysis_1_1NamespaceAnalysis}{Namespace\+Analysis}}]{\$namespace,  }\item[{array}]{\$namespace\+Uses }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}{Parameters}
+{\em list$<$\+Namespace\+Use\+Analysis$>$} & \$namespace\+Uses \\
+\hline
+\end{DoxyParams}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_a1a63c23904f218bd860d47eb61e69477}\label{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_a1a63c23904f218bd860d47eb61e69477}} 
+\index{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Type\+Expression@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Type\+Expression}!get\+Types@{get\+Types}}
+\index{get\+Types@{get\+Types}!Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Type\+Expression@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Type\+Expression}}
+\subsubsection{\texorpdfstring{get\+Types()}{getTypes()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Doc\+Block\textbackslash{}\+Type\+Expression\+::get\+Types (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+list$<$string$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_a2c72250886a04b1047023dbbb4dc80cf}\label{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_a2c72250886a04b1047023dbbb4dc80cf}} 
+\index{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Type\+Expression@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Type\+Expression}!sort\+Types@{sort\+Types}}
+\index{sort\+Types@{sort\+Types}!Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Type\+Expression@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Type\+Expression}}
+\subsubsection{\texorpdfstring{sort\+Types()}{sortTypes()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Doc\+Block\textbackslash{}\+Type\+Expression\+::sort\+Types (\begin{DoxyParamCaption}\item[{\textbackslash{}Closure}]{\$compare\+Callback }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}{Parameters}
+{\em } & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_abba288d6476e82dc300940e45bddc077}\label{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_abba288d6476e82dc300940e45bddc077}} 
+\index{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Type\+Expression@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Type\+Expression}!walk\+Types@{walk\+Types}}
+\index{walk\+Types@{walk\+Types}!Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Type\+Expression@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Type\+Expression}}
+\subsubsection{\texorpdfstring{walk\+Types()}{walkTypes()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Doc\+Block\textbackslash{}\+Type\+Expression\+::walk\+Types (\begin{DoxyParamCaption}\item[{\textbackslash{}Closure}]{\$callback }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}{Parameters}
+{\em } & \\
+\hline
+\end{DoxyParams}
+
+
+\subsection{Member Data Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_ade02745a85d7db0cdeeb3dc1cb206718}\label{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_ade02745a85d7db0cdeeb3dc1cb206718}} 
+\index{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Type\+Expression@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Type\+Expression}!R\+E\+G\+E\+X\+\_\+\+I\+D\+E\+N\+T\+I\+F\+I\+ER@{R\+E\+G\+E\+X\+\_\+\+I\+D\+E\+N\+T\+I\+F\+I\+ER}}
+\index{R\+E\+G\+E\+X\+\_\+\+I\+D\+E\+N\+T\+I\+F\+I\+ER@{R\+E\+G\+E\+X\+\_\+\+I\+D\+E\+N\+T\+I\+F\+I\+ER}!Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Type\+Expression@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Type\+Expression}}
+\subsubsection{\texorpdfstring{R\+E\+G\+E\+X\+\_\+\+I\+D\+E\+N\+T\+I\+F\+I\+ER}{REGEX\_IDENTIFIER}}
+{\footnotesize\ttfamily const Php\+Cs\+Fixer\textbackslash{}\+Doc\+Block\textbackslash{}\+Type\+Expression\+::\+R\+E\+G\+E\+X\+\_\+\+I\+D\+E\+N\+T\+I\+F\+I\+ER = \textquotesingle{}(?\+:(?!(?$<$!\textbackslash{}$\ast$)\textbackslash{}d)\mbox{[}$^\wedge$\textbackslash{}x00-\/\textbackslash{}x2f\textbackslash{}x3a-\/\textbackslash{}x40\textbackslash{}x5b-\/\textbackslash{}x5e\textbackslash{}x60\textbackslash{}x7b-\/\textbackslash{}x7f\mbox{]}++)\textquotesingle{}}
+
+Regex to match any P\+HP identifier. \mbox{\Hypertarget{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_a82f507359e50c86872b8e1b09e637882}\label{classPhpCsFixer_1_1DocBlock_1_1TypeExpression_a82f507359e50c86872b8e1b09e637882}} 
+\index{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Type\+Expression@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Type\+Expression}!R\+E\+G\+E\+X\+\_\+\+T\+Y\+P\+ES@{R\+E\+G\+E\+X\+\_\+\+T\+Y\+P\+ES}}
+\index{R\+E\+G\+E\+X\+\_\+\+T\+Y\+P\+ES@{R\+E\+G\+E\+X\+\_\+\+T\+Y\+P\+ES}!Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Type\+Expression@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Type\+Expression}}
+\subsubsection{\texorpdfstring{R\+E\+G\+E\+X\+\_\+\+T\+Y\+P\+ES}{REGEX\_TYPES}}
+{\footnotesize\ttfamily const Php\+Cs\+Fixer\textbackslash{}\+Doc\+Block\textbackslash{}\+Type\+Expression\+::\+R\+E\+G\+E\+X\+\_\+\+T\+Y\+P\+ES}
+
+{\bfseries Initial value\+:}
+\begin{DoxyCode}
+= \textcolor{stringliteral}{'(?<types>(?x) # one or several types separated by `|` or `&`}
+\textcolor{stringliteral}{'}.self::REGEX\_TYPE.\textcolor{stringliteral}{'}
+\textcolor{stringliteral}{        (?:}
+\textcolor{stringliteral}{            \(\backslash\)h*(?<glue>[|&])\(\backslash\)h*}
+\textcolor{stringliteral}{            (?&type)}
+\textcolor{stringliteral}{        )*+}
+\textcolor{stringliteral}{    )'}
+\end{DoxyCode}
+Regex to match any P\+H\+P\+Doc type. 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/friendsofphp/php-\/cs-\/fixer/src/\+Doc\+Block/Type\+Expression.\+php\end{DoxyCompactItemize}

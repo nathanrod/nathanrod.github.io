@@ -1,0 +1,77 @@
+\hypertarget{classReact_1_1Http_1_1Io_1_1Sender}{}\section{React\textbackslash{}Http\textbackslash{}Io\textbackslash{}Sender Class Reference}
+\label{classReact_1_1Http_1_1Io_1_1Sender}\index{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Sender@{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Sender}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1Sender_a5e2cf9b5b3e4251ed087c8eebb961ace}{\+\_\+\+\_\+construct} (Http\+Client \$http)
+\item 
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1Sender_af2eac53b05fb4e5378cc2a4d1fa35210}\label{classReact_1_1Http_1_1Io_1_1Sender_af2eac53b05fb4e5378cc2a4d1fa35210}} 
+{\bfseries send} (\hyperlink{interfacePsr_1_1Http_1_1Message_1_1RequestInterface}{Request\+Interface} \$request)
+\end{DoxyCompactItemize}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{classReact_1_1Http_1_1Io_1_1Sender_ac75225ae8fa909d4b2146c187685fe2f}{create\+From\+Loop} (\hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface}{Loop\+Interface} \$loop, \hyperlink{interfaceReact_1_1Socket_1_1ConnectorInterface}{Connector\+Interface} \$connector=null)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+\mbox{[}Internal\mbox{]} Sends requests and receives responses
+
+The {\ttfamily \hyperlink{classReact_1_1Http_1_1Io_1_1Sender}{Sender}} is responsible for passing the \href{#requestinterface}{\tt {\ttfamily Request\+Interface}} objects to the underlying \href{https://github.com/reactphp/http-client}{\tt {\ttfamily Http\+Client}} library and keeps track of its transmission and converts its reponses back to \href{#responseinterface}{\tt {\ttfamily Response\+Interface}} objects.
+
+It also registers everything with the main \href{https://github.com/reactphp/event-loop#usage}{\tt {\ttfamily Event\+Loop}} and the default \href{https://github.com/reactphp/socket-client}{\tt {\ttfamily Connector}} and \href{https://github.com/reactphp/dns}{\tt D\+NS {\ttfamily Resolver}}.
+
+The {\ttfamily \hyperlink{classReact_1_1Http_1_1Io_1_1Sender}{Sender}} class mostly exists in order to abstract changes on the underlying components away from this package in order to provide backwards and forwards compatibility. 
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1Sender_a5e2cf9b5b3e4251ed087c8eebb961ace}\label{classReact_1_1Http_1_1Io_1_1Sender_a5e2cf9b5b3e4251ed087c8eebb961ace}} 
+\index{React\+::\+Http\+::\+Io\+::\+Sender@{React\+::\+Http\+::\+Io\+::\+Sender}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!React\+::\+Http\+::\+Io\+::\+Sender@{React\+::\+Http\+::\+Io\+::\+Sender}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Sender\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{Http\+Client}]{\$http }\end{DoxyParamCaption})}
+
+\mbox{[}internal\mbox{]} Instantiate \hyperlink{classReact_1_1Http_1_1Io_1_1Sender}{Sender}
+
+
+\begin{DoxyParams}[1]{Parameters}
+Http\+Client & {\em \$http} & \\
+\hline
+\end{DoxyParams}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1Sender_ac75225ae8fa909d4b2146c187685fe2f}\label{classReact_1_1Http_1_1Io_1_1Sender_ac75225ae8fa909d4b2146c187685fe2f}} 
+\index{React\+::\+Http\+::\+Io\+::\+Sender@{React\+::\+Http\+::\+Io\+::\+Sender}!create\+From\+Loop@{create\+From\+Loop}}
+\index{create\+From\+Loop@{create\+From\+Loop}!React\+::\+Http\+::\+Io\+::\+Sender@{React\+::\+Http\+::\+Io\+::\+Sender}}
+\subsubsection{\texorpdfstring{create\+From\+Loop()}{createFromLoop()}}
+{\footnotesize\ttfamily static React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Sender\+::create\+From\+Loop (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface}{Loop\+Interface}}]{\$loop,  }\item[{\hyperlink{interfaceReact_1_1Socket_1_1ConnectorInterface}{Connector\+Interface}}]{\$connector = {\ttfamily null} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+create a new default sender attached to the given event loop
+
+This method is used internally to create the \char`\"{}default sender\char`\"{}.
+
+You may also use this method if you need custom D\+NS or connector settings. You can use this method manually like this\+:
+
+
+\begin{DoxyCode}
+$connector = new \(\backslash\)React\(\backslash\)Socket\(\backslash\)Connector(array(), $loop);
+$sender = \hyperlink{classReact_1_1Http_1_1Io_1_1Sender_ac75225ae8fa909d4b2146c187685fe2f}{\(\backslash\)React\(\backslash\)Http\(\backslash\)Io\(\backslash\)Sender::createFromLoop}($loop, $connector);
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+Loop\+Interface & {\em \$loop} & \\
+\hline
+Connector\+Interface | null & {\em \$connector} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+self 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/http/src/\+Io/Sender.\+php\end{DoxyCompactItemize}

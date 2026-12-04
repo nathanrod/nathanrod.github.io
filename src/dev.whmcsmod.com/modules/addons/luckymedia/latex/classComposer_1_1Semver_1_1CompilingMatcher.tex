@@ -1,0 +1,51 @@
+\hypertarget{classComposer_1_1Semver_1_1CompilingMatcher}{}\section{Composer\textbackslash{}Semver\textbackslash{}Compiling\+Matcher Class Reference}
+\label{classComposer_1_1Semver_1_1CompilingMatcher}\index{Composer\textbackslash{}\+Semver\textbackslash{}\+Compiling\+Matcher@{Composer\textbackslash{}\+Semver\textbackslash{}\+Compiling\+Matcher}}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{classComposer_1_1Semver_1_1CompilingMatcher_a4cc2e75b7f7d28790368e8193460f96d}{clear} ()
+\item 
+static \hyperlink{classComposer_1_1Semver_1_1CompilingMatcher_a0989e973f68b3abbc31575c3ce488b6e}{match} (\hyperlink{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface}{Constraint\+Interface} \$constraint, \$operator, \$version)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Helper class to evaluate constraint by compiling and reusing the code to evaluate 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classComposer_1_1Semver_1_1CompilingMatcher_a4cc2e75b7f7d28790368e8193460f96d}\label{classComposer_1_1Semver_1_1CompilingMatcher_a4cc2e75b7f7d28790368e8193460f96d}} 
+\index{Composer\+::\+Semver\+::\+Compiling\+Matcher@{Composer\+::\+Semver\+::\+Compiling\+Matcher}!clear@{clear}}
+\index{clear@{clear}!Composer\+::\+Semver\+::\+Compiling\+Matcher@{Composer\+::\+Semver\+::\+Compiling\+Matcher}}
+\subsubsection{\texorpdfstring{clear()}{clear()}}
+{\footnotesize\ttfamily static Composer\textbackslash{}\+Semver\textbackslash{}\+Compiling\+Matcher\+::clear (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Clears the memoization cache once you are done
+
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classComposer_1_1Semver_1_1CompilingMatcher_a0989e973f68b3abbc31575c3ce488b6e}\label{classComposer_1_1Semver_1_1CompilingMatcher_a0989e973f68b3abbc31575c3ce488b6e}} 
+\index{Composer\+::\+Semver\+::\+Compiling\+Matcher@{Composer\+::\+Semver\+::\+Compiling\+Matcher}!match@{match}}
+\index{match@{match}!Composer\+::\+Semver\+::\+Compiling\+Matcher@{Composer\+::\+Semver\+::\+Compiling\+Matcher}}
+\subsubsection{\texorpdfstring{match()}{match()}}
+{\footnotesize\ttfamily static Composer\textbackslash{}\+Semver\textbackslash{}\+Compiling\+Matcher\+::match (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface}{Constraint\+Interface}}]{\$constraint,  }\item[{}]{\$operator,  }\item[{}]{\$version }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Evaluates the expression\+: \$constraint match \$operator \$version
+
+
+\begin{DoxyParams}[1]{Parameters}
+Constraint\+Interface & {\em \$constraint} & \\
+\hline
+int & {\em \$operator} & -\/param Constraint\+::\+O\+P\+\_\+$\ast$ \$operator \\
+\hline
+string & {\em \$version} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+mixed 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/composer/semver/src/Compiling\+Matcher.\+php\end{DoxyCompactItemize}

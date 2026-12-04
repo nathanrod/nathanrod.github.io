@@ -1,0 +1,86 @@
+\hypertarget{classReact_1_1Socket_1_1DnsConnector}{}\section{React\textbackslash{}Socket\textbackslash{}Dns\+Connector Class Reference}
+\label{classReact_1_1Socket_1_1DnsConnector}\index{React\textbackslash{}\+Socket\textbackslash{}\+Dns\+Connector@{React\textbackslash{}\+Socket\textbackslash{}\+Dns\+Connector}}
+
+
+Inheritance diagram for React\textbackslash{}Socket\textbackslash{}Dns\+Connector\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=256pt]{classReact_1_1Socket_1_1DnsConnector__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Socket\textbackslash{}Dns\+Connector\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=256pt]{classReact_1_1Socket_1_1DnsConnector__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classReact_1_1Socket_1_1DnsConnector_aa309b84bd301757d9fd201aa27076b7a}\label{classReact_1_1Socket_1_1DnsConnector_aa309b84bd301757d9fd201aa27076b7a}} 
+{\bfseries \+\_\+\+\_\+construct} (\hyperlink{interfaceReact_1_1Socket_1_1ConnectorInterface}{Connector\+Interface} \$connector, \hyperlink{interfaceReact_1_1Dns_1_1Resolver_1_1ResolverInterface}{Resolver\+Interface} \$resolver)
+\item 
+\hyperlink{classReact_1_1Socket_1_1DnsConnector_ad180c178bb5b00962b94a8f7cbe86059}{connect} (\$uri)
+\end{DoxyCompactItemize}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Socket_1_1DnsConnector_ad180c178bb5b00962b94a8f7cbe86059}\label{classReact_1_1Socket_1_1DnsConnector_ad180c178bb5b00962b94a8f7cbe86059}} 
+\index{React\+::\+Socket\+::\+Dns\+Connector@{React\+::\+Socket\+::\+Dns\+Connector}!connect@{connect}}
+\index{connect@{connect}!React\+::\+Socket\+::\+Dns\+Connector@{React\+::\+Socket\+::\+Dns\+Connector}}
+\subsubsection{\texorpdfstring{connect()}{connect()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Dns\+Connector\+::connect (\begin{DoxyParamCaption}\item[{}]{\$uri }\end{DoxyParamCaption})}
+
+Creates a streaming connection to the given remote address
+
+If returns a Promise which either fulfills with a stream implementing {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface}} on success or rejects with an {\ttfamily Exception} if the connection is not successful.
+
+
+\begin{DoxyCode}
+$connector->connect(\textcolor{stringliteral}{'google.com:443'})->then(
+    \textcolor{keyword}{function} (\hyperlink{namespaceReact}{React}\(\backslash\)Socket\(\backslash\)ConnectionInterface $connection) \{
+        \textcolor{comment}{// connection successfully established}
+    \},
+    \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $error) \{
+        \textcolor{comment}{// failed to connect due to $error}
+    \}
+);
+\end{DoxyCode}
+
+
+The returned Promise M\+U\+ST be implemented in such a way that it can be cancelled when it is still pending. Cancelling a pending promise M\+U\+ST reject its value with an Exception. It S\+H\+O\+U\+LD clean up any underlying resources and references as applicable.
+
+
+\begin{DoxyCode}
+$promise = $connector->connect($uri);
+
+$promise->cancel();
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$uri} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+$<$\+Connection\+Interface$>$ Resolves with a {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface}} on success or rejects with an {\ttfamily Exception} on error. 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface} 
+\end{DoxySeeAlso}
+
+
+Implements \hyperlink{interfaceReact_1_1Socket_1_1ConnectorInterface_a30c9dc9d2d70a27c0d5069ba89a04826}{React\textbackslash{}\+Socket\textbackslash{}\+Connector\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/socket/src/Dns\+Connector.\+php\end{DoxyCompactItemize}

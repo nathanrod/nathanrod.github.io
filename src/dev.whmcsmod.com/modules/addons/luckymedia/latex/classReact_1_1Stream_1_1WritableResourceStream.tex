@@ -1,0 +1,254 @@
+\hypertarget{classReact_1_1Stream_1_1WritableResourceStream}{}\section{React\textbackslash{}Stream\textbackslash{}Writable\+Resource\+Stream Class Reference}
+\label{classReact_1_1Stream_1_1WritableResourceStream}\index{React\textbackslash{}\+Stream\textbackslash{}\+Writable\+Resource\+Stream@{React\textbackslash{}\+Stream\textbackslash{}\+Writable\+Resource\+Stream}}
+
+
+Inheritance diagram for React\textbackslash{}Stream\textbackslash{}Writable\+Resource\+Stream\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classReact_1_1Stream_1_1WritableResourceStream__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Stream\textbackslash{}Writable\+Resource\+Stream\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classReact_1_1Stream_1_1WritableResourceStream__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classReact_1_1Stream_1_1WritableResourceStream_a6f2a6c89f386736056e25eec5a08b8fb}{\+\_\+\+\_\+construct} (\$stream, \$loop=null, \$write\+Buffer\+Soft\+Limit=null, \$write\+Chunk\+Size=null)
+\item 
+\hyperlink{classReact_1_1Stream_1_1WritableResourceStream_a63a19423f20999c256b3ff31bd0db4c2}{is\+Writable} ()
+\item 
+\hyperlink{classReact_1_1Stream_1_1WritableResourceStream_a65947f47d8db637e8810be1ed526bdf2}{write} (\$data)
+\item 
+\hyperlink{classReact_1_1Stream_1_1WritableResourceStream_a067bec2eda8de18e4ed359238da76676}{end} (\$data=null)
+\item 
+\hyperlink{classReact_1_1Stream_1_1WritableResourceStream_abed586f5e22ea9c801f846db222df0f6}{close} ()
+\item 
+\mbox{\Hypertarget{classReact_1_1Stream_1_1WritableResourceStream_a5501dbb9ac440d64020334fe399d4f79}\label{classReact_1_1Stream_1_1WritableResourceStream_a5501dbb9ac440d64020334fe399d4f79}} 
+{\bfseries handle\+Write} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classReact_1_1Stream_1_1WritableResourceStream_a6f2a6c89f386736056e25eec5a08b8fb}\label{classReact_1_1Stream_1_1WritableResourceStream_a6f2a6c89f386736056e25eec5a08b8fb}} 
+\index{React\+::\+Stream\+::\+Writable\+Resource\+Stream@{React\+::\+Stream\+::\+Writable\+Resource\+Stream}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!React\+::\+Stream\+::\+Writable\+Resource\+Stream@{React\+::\+Stream\+::\+Writable\+Resource\+Stream}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Stream\textbackslash{}\+Writable\+Resource\+Stream\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{}]{\$stream,  }\item[{}]{\$loop = {\ttfamily null},  }\item[{}]{\$write\+Buffer\+Soft\+Limit = {\ttfamily null},  }\item[{}]{\$write\+Chunk\+Size = {\ttfamily null} }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+resource & {\em \$stream} & \\
+\hline
+ & {\em ?\+Loop\+Interface} & \$loop \\
+\hline
+ & {\em ?int} & \$write\+Buffer\+Soft\+Limit \\
+\hline
+ & {\em ?int} & \$write\+Chunk\+Size \\
+\hline
+\end{DoxyParams}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Stream_1_1WritableResourceStream_abed586f5e22ea9c801f846db222df0f6}\label{classReact_1_1Stream_1_1WritableResourceStream_abed586f5e22ea9c801f846db222df0f6}} 
+\index{React\+::\+Stream\+::\+Writable\+Resource\+Stream@{React\+::\+Stream\+::\+Writable\+Resource\+Stream}!close@{close}}
+\index{close@{close}!React\+::\+Stream\+::\+Writable\+Resource\+Stream@{React\+::\+Stream\+::\+Writable\+Resource\+Stream}}
+\subsubsection{\texorpdfstring{close()}{close()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Stream\textbackslash{}\+Writable\+Resource\+Stream\+::close (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Closes the stream (forcefully).
+
+This method can be used to forcefully close the stream, i.\+e. close the stream without waiting for any buffered data to be flushed. If there\textquotesingle{}s still data in the buffer, this data S\+H\+O\+U\+LD be discarded.
+
+
+\begin{DoxyCode}
+$stream->close();
+\end{DoxyCode}
+
+
+Once the stream is closed, it S\+H\+O\+U\+LD emit a {\ttfamily close} event. Note that this event S\+H\+O\+U\+LD N\+OT be emitted more than once, in particular if this method is called multiple times.
+
+After calling this method, the stream M\+U\+ST switch into a non-\/writable mode, see also {\ttfamily \hyperlink{classReact_1_1Stream_1_1WritableResourceStream_a63a19423f20999c256b3ff31bd0db4c2}{is\+Writable()}}. This means that no further writes are possible, so any additional {\ttfamily \hyperlink{classReact_1_1Stream_1_1WritableResourceStream_a65947f47d8db637e8810be1ed526bdf2}{write()}} or {\ttfamily \hyperlink{classReact_1_1Stream_1_1WritableResourceStream_a067bec2eda8de18e4ed359238da76676}{end()}} calls have no effect.
+
+
+\begin{DoxyCode}
+$stream->close();
+assert($stream->isWritable() === \textcolor{keyword}{false});
+
+$stream->write(\textcolor{stringliteral}{'nope'}); \textcolor{comment}{// NO-OP}
+$stream->end(); \textcolor{comment}{// NO-OP}
+\end{DoxyCode}
+
+
+Note that this method should not be confused with the {\ttfamily \hyperlink{classReact_1_1Stream_1_1WritableResourceStream_a067bec2eda8de18e4ed359238da76676}{end()}} method. Unlike the {\ttfamily \hyperlink{classReact_1_1Stream_1_1WritableResourceStream_a067bec2eda8de18e4ed359238da76676}{end()}} method, this method does not take care of any existing buffers and simply discards any buffer contents. Likewise, this method may also be called after calling {\ttfamily \hyperlink{classReact_1_1Stream_1_1WritableResourceStream_a067bec2eda8de18e4ed359238da76676}{end()}} on a stream in order to stop waiting for the stream to flush its final data.
+
+
+\begin{DoxyCode}
+$stream->end();
+\hyperlink{classReact_1_1EventLoop_1_1Loop_a42c08c7b01ed5b04b79b75d8d40a48b8}{Loop::addTimer}(1.0, \textcolor{keyword}{function} () use ($stream) \{
+    $stream->close();
+\});
+\end{DoxyCode}
+
+
+If this stream is a {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1DuplexStreamInterface}{Duplex\+Stream\+Interface}}, you should also notice how the readable side of the stream also implements a {\ttfamily \hyperlink{classReact_1_1Stream_1_1WritableResourceStream_abed586f5e22ea9c801f846db222df0f6}{close()}} method. In other words, after calling this method, the stream M\+U\+ST switch into non-\/writable A\+ND non-\/readable mode, see also {\ttfamily is\+Readable()}.
+
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a62aeeef98d31ba049d05478583108900}{Readable\+Stream\+Interface\+::close()} 
+\end{DoxySeeAlso}
+
+
+Implements \hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface_a6bcf90af5cf8572f547d43b295ad5d7f}{React\textbackslash{}\+Stream\textbackslash{}\+Writable\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Stream_1_1WritableResourceStream_a067bec2eda8de18e4ed359238da76676}\label{classReact_1_1Stream_1_1WritableResourceStream_a067bec2eda8de18e4ed359238da76676}} 
+\index{React\+::\+Stream\+::\+Writable\+Resource\+Stream@{React\+::\+Stream\+::\+Writable\+Resource\+Stream}!end@{end}}
+\index{end@{end}!React\+::\+Stream\+::\+Writable\+Resource\+Stream@{React\+::\+Stream\+::\+Writable\+Resource\+Stream}}
+\subsubsection{\texorpdfstring{end()}{end()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Stream\textbackslash{}\+Writable\+Resource\+Stream\+::end (\begin{DoxyParamCaption}\item[{}]{\$data = {\ttfamily null} }\end{DoxyParamCaption})}
+
+Successfully ends the stream (after optionally sending some final data).
+
+This method can be used to successfully end the stream, i.\+e. close the stream after sending out all data that is currently buffered.
+
+
+\begin{DoxyCode}
+$stream->write(\textcolor{stringliteral}{'hello'});
+$stream->write(\textcolor{stringliteral}{'world'});
+$stream->end();
+\end{DoxyCode}
+
+
+If there\textquotesingle{}s no data currently buffered and nothing to be flushed, then this method M\+AY {\ttfamily \hyperlink{classReact_1_1Stream_1_1WritableResourceStream_abed586f5e22ea9c801f846db222df0f6}{close()}} the stream immediately.
+
+If there\textquotesingle{}s still data in the buffer that needs to be flushed first, then this method S\+H\+O\+U\+LD try to write out this data and only then {\ttfamily \hyperlink{classReact_1_1Stream_1_1WritableResourceStream_abed586f5e22ea9c801f846db222df0f6}{close()}} the stream. Once the stream is closed, it S\+H\+O\+U\+LD emit a {\ttfamily close} event.
+
+Note that this interface gives you no control over explicitly flushing the buffered data, as finding the appropriate time for this is beyond the scope of this interface and left up to the implementation of this interface.
+
+Many common streams (such as a T\+C\+P/\+IP connection or file-\/based stream) may choose to buffer all given data and schedule a future flush by using an underlying Event\+Loop to check when the resource is actually writable.
+
+You can optionally pass some final data that is written to the stream before ending the stream. If a non-\/{\ttfamily null} value is given as {\ttfamily \$data}, then this method will behave just like calling {\ttfamily write(\$data)} before ending with no data.
+
+
+\begin{DoxyCode}
+\textcolor{comment}{// shorter version}
+$stream->end(\textcolor{stringliteral}{'bye'});
+
+\textcolor{comment}{// same as longer version}
+$stream->write(\textcolor{stringliteral}{'bye'});
+$stream->end();
+\end{DoxyCode}
+
+
+After calling this method, the stream M\+U\+ST switch into a non-\/writable mode, see also {\ttfamily \hyperlink{classReact_1_1Stream_1_1WritableResourceStream_a63a19423f20999c256b3ff31bd0db4c2}{is\+Writable()}}. This means that no further writes are possible, so any additional {\ttfamily \hyperlink{classReact_1_1Stream_1_1WritableResourceStream_a65947f47d8db637e8810be1ed526bdf2}{write()}} or {\ttfamily \hyperlink{classReact_1_1Stream_1_1WritableResourceStream_a067bec2eda8de18e4ed359238da76676}{end()}} calls have no effect.
+
+
+\begin{DoxyCode}
+$stream->end();
+assert($stream->isWritable() === \textcolor{keyword}{false});
+
+$stream->write(\textcolor{stringliteral}{'nope'}); \textcolor{comment}{// NO-OP}
+$stream->end(); \textcolor{comment}{// NO-OP}
+\end{DoxyCode}
+
+
+If this stream is a {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1DuplexStreamInterface}{Duplex\+Stream\+Interface}}, calling this method S\+H\+O\+U\+LD also end its readable side, unless the stream supports half-\/open mode. In other words, after calling this method, these streams S\+H\+O\+U\+LD switch into non-\/writable A\+ND non-\/readable mode, see also {\ttfamily is\+Readable()}. This implies that in this case, the stream S\+H\+O\+U\+LD N\+OT emit any {\ttfamily data} or {\ttfamily end} events anymore. Streams M\+AY choose to use the {\ttfamily pause()} method logic for this, but special care may have to be taken to ensure a following call to the {\ttfamily resume()} method S\+H\+O\+U\+LD N\+OT continue emitting readable events.
+
+Note that this method should not be confused with the {\ttfamily \hyperlink{classReact_1_1Stream_1_1WritableResourceStream_abed586f5e22ea9c801f846db222df0f6}{close()}} method.
+
+
+\begin{DoxyParams}[1]{Parameters}
+mixed | string | null & {\em \$data} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface_af27a966f935ec09e60521d33b65644c0}{React\textbackslash{}\+Stream\textbackslash{}\+Writable\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Stream_1_1WritableResourceStream_a63a19423f20999c256b3ff31bd0db4c2}\label{classReact_1_1Stream_1_1WritableResourceStream_a63a19423f20999c256b3ff31bd0db4c2}} 
+\index{React\+::\+Stream\+::\+Writable\+Resource\+Stream@{React\+::\+Stream\+::\+Writable\+Resource\+Stream}!is\+Writable@{is\+Writable}}
+\index{is\+Writable@{is\+Writable}!React\+::\+Stream\+::\+Writable\+Resource\+Stream@{React\+::\+Stream\+::\+Writable\+Resource\+Stream}}
+\subsubsection{\texorpdfstring{is\+Writable()}{isWritable()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Stream\textbackslash{}\+Writable\+Resource\+Stream\+::is\+Writable (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Checks whether this stream is in a writable state (not closed already).
+
+This method can be used to check if the stream still accepts writing any data or if it is ended or closed already. Writing any data to a non-\/writable stream is a N\+O-\/\+OP\+:
+
+
+\begin{DoxyCode}
+assert($stream->isWritable() === \textcolor{keyword}{false});
+
+$stream->write(\textcolor{stringliteral}{'end'}); \textcolor{comment}{// NO-OP}
+$stream->end(\textcolor{stringliteral}{'end'}); \textcolor{comment}{// NO-OP}
+\end{DoxyCode}
+
+
+A successfully opened stream always M\+U\+ST start in writable mode.
+
+Once the stream ends or closes, it M\+U\+ST switch to non-\/writable mode. This can happen any time, explicitly through {\ttfamily \hyperlink{classReact_1_1Stream_1_1WritableResourceStream_a067bec2eda8de18e4ed359238da76676}{end()}} or {\ttfamily \hyperlink{classReact_1_1Stream_1_1WritableResourceStream_abed586f5e22ea9c801f846db222df0f6}{close()}} or implicitly due to a remote close or an unrecoverable transmission error. Once a stream has switched to non-\/writable mode, it M\+U\+ST N\+OT transition back to writable mode.
+
+If this stream is a {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1DuplexStreamInterface}{Duplex\+Stream\+Interface}}, you should also notice how the readable side of the stream also implements an {\ttfamily is\+Readable()} method. Unless this is a half-\/open duplex stream, they S\+H\+O\+U\+LD usually have the same return value.
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface_a9f3008f9992de3f438cb3cd260e6549c}{React\textbackslash{}\+Stream\textbackslash{}\+Writable\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Stream_1_1WritableResourceStream_a65947f47d8db637e8810be1ed526bdf2}\label{classReact_1_1Stream_1_1WritableResourceStream_a65947f47d8db637e8810be1ed526bdf2}} 
+\index{React\+::\+Stream\+::\+Writable\+Resource\+Stream@{React\+::\+Stream\+::\+Writable\+Resource\+Stream}!write@{write}}
+\index{write@{write}!React\+::\+Stream\+::\+Writable\+Resource\+Stream@{React\+::\+Stream\+::\+Writable\+Resource\+Stream}}
+\subsubsection{\texorpdfstring{write()}{write()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Stream\textbackslash{}\+Writable\+Resource\+Stream\+::write (\begin{DoxyParamCaption}\item[{}]{\$data }\end{DoxyParamCaption})}
+
+Write some data into the stream.
+
+A successful write M\+U\+ST be confirmed with a boolean {\ttfamily true}, which means that either the data was written (flushed) immediately or is buffered and scheduled for a future write. Note that this interface gives you no control over explicitly flushing the buffered data, as finding the appropriate time for this is beyond the scope of this interface and left up to the implementation of this interface.
+
+Many common streams (such as a T\+C\+P/\+IP connection or file-\/based stream) may choose to buffer all given data and schedule a future flush by using an underlying Event\+Loop to check when the resource is actually writable.
+
+If a stream cannot handle writing (or flushing) the data, it S\+H\+O\+U\+LD emit an {\ttfamily error} event and M\+AY {\ttfamily \hyperlink{classReact_1_1Stream_1_1WritableResourceStream_abed586f5e22ea9c801f846db222df0f6}{close()}} the stream if it can not recover from this error.
+
+If the internal buffer is full after adding {\ttfamily \$data}, then {\ttfamily \hyperlink{classReact_1_1Stream_1_1WritableResourceStream_a65947f47d8db637e8810be1ed526bdf2}{write()}} S\+H\+O\+U\+LD return {\ttfamily false}, indicating that the caller should stop sending data until the buffer drains. The stream S\+H\+O\+U\+LD send a {\ttfamily drain} event once the buffer is ready to accept more data.
+
+Similarly, if the stream is not writable (already in a closed state) it M\+U\+ST N\+OT process the given {\ttfamily \$data} and S\+H\+O\+U\+LD return {\ttfamily false}, indicating that the caller should stop sending data.
+
+The given {\ttfamily \$data} argument M\+AY be of mixed type, but it\textquotesingle{}s usually recommended it S\+H\+O\+U\+LD be a {\ttfamily string} value or M\+AY use a type that allows representation as a {\ttfamily string} for maximum compatibility.
+
+Many common streams (such as a T\+C\+P/\+IP connection or a file-\/based stream) will only accept the raw (binary) payload data that is transferred over the wire as chunks of {\ttfamily string} values.
+
+Due to the stream-\/based nature of this, the sender may send any number of chunks with varying sizes. There are no guarantees that these chunks will be received with the exact same framing the sender intended to send. In other words, many lower-\/level protocols (such as T\+C\+P/\+IP) transfer the data in chunks that may be anywhere between single-\/byte values to several dozens of kilobytes. You may want to apply a higher-\/level protocol to these low-\/level data chunks in order to achieve proper message framing.
+
+
+\begin{DoxyParams}[1]{Parameters}
+mixed | string & {\em \$data} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface_aa0183ccc1fe95c502f58dc925ae743ee}{React\textbackslash{}\+Stream\textbackslash{}\+Writable\+Stream\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/stream/src/Writable\+Resource\+Stream.\+php\end{DoxyCompactItemize}

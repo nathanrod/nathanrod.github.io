@@ -1,0 +1,69 @@
+\hypertarget{classPsr_1_1Log_1_1NullLogger}{}\section{Psr\textbackslash{}Log\textbackslash{}Null\+Logger Class Reference}
+\label{classPsr_1_1Log_1_1NullLogger}\index{Psr\textbackslash{}\+Log\textbackslash{}\+Null\+Logger@{Psr\textbackslash{}\+Log\textbackslash{}\+Null\+Logger}}
+
+
+Inheritance diagram for Psr\textbackslash{}Log\textbackslash{}Null\+Logger\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=211pt]{classPsr_1_1Log_1_1NullLogger__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Psr\textbackslash{}Log\textbackslash{}Null\+Logger\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=211pt]{classPsr_1_1Log_1_1NullLogger__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classPsr_1_1Log_1_1NullLogger_acb83ac6b83932e7b4de85fa60728d5ef}{log} (\$level, \$message, array \$context=array())
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+This Logger can be used to avoid conditional log calls.
+
+Logging should always be optional, and if no logger is provided to your library creating a \hyperlink{classPsr_1_1Log_1_1NullLogger}{Null\+Logger} instance to have something to throw logs at is a good way to avoid littering your code with {\ttfamily if (\$this-\/$>$logger) \{ \}} blocks. 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classPsr_1_1Log_1_1NullLogger_acb83ac6b83932e7b4de85fa60728d5ef}\label{classPsr_1_1Log_1_1NullLogger_acb83ac6b83932e7b4de85fa60728d5ef}} 
+\index{Psr\+::\+Log\+::\+Null\+Logger@{Psr\+::\+Log\+::\+Null\+Logger}!log@{log}}
+\index{log@{log}!Psr\+::\+Log\+::\+Null\+Logger@{Psr\+::\+Log\+::\+Null\+Logger}}
+\subsubsection{\texorpdfstring{log()}{log()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Log\textbackslash{}\+Null\+Logger\+::log (\begin{DoxyParamCaption}\item[{}]{\$level,  }\item[{}]{\$message,  }\item[{array}]{\$context = {\ttfamily array()} }\end{DoxyParamCaption})}
+
+Logs with an arbitrary level.
+
+
+\begin{DoxyParams}[1]{Parameters}
+mixed & {\em \$level} & \\
+\hline
+string & {\em \$message} & \\
+\hline
+array & {\em \$context} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+
+
+Implements \hyperlink{interfacePsr_1_1Log_1_1LoggerInterface_a10d23c9a1cf2d5dca305285efb7e3c0d}{Psr\textbackslash{}\+Log\textbackslash{}\+Logger\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/psr/log/\+Psr/\+Log/Null\+Logger.\+php\end{DoxyCompactItemize}

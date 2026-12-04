@@ -1,0 +1,69 @@
+\hypertarget{classReact_1_1Dns_1_1Resolver_1_1Factory}{}\section{React\textbackslash{}Dns\textbackslash{}Resolver\textbackslash{}Factory Class Reference}
+\label{classReact_1_1Dns_1_1Resolver_1_1Factory}\index{React\textbackslash{}\+Dns\textbackslash{}\+Resolver\textbackslash{}\+Factory@{React\textbackslash{}\+Dns\textbackslash{}\+Resolver\textbackslash{}\+Factory}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classReact_1_1Dns_1_1Resolver_1_1Factory_afa7ffe3cb6aa7976dedd8522f4c3d5c6}{create} (\$config, \$loop=null)
+\item 
+\hyperlink{classReact_1_1Dns_1_1Resolver_1_1Factory_a71536b0f7007df5dbb53fade17cf7d04}{create\+Cached} (\$config, \$loop=null, \$cache=null)
+\end{DoxyCompactItemize}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Resolver_1_1Factory_afa7ffe3cb6aa7976dedd8522f4c3d5c6}\label{classReact_1_1Dns_1_1Resolver_1_1Factory_afa7ffe3cb6aa7976dedd8522f4c3d5c6}} 
+\index{React\+::\+Dns\+::\+Resolver\+::\+Factory@{React\+::\+Dns\+::\+Resolver\+::\+Factory}!create@{create}}
+\index{create@{create}!React\+::\+Dns\+::\+Resolver\+::\+Factory@{React\+::\+Dns\+::\+Resolver\+::\+Factory}}
+\subsubsection{\texorpdfstring{create()}{create()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Dns\textbackslash{}\+Resolver\textbackslash{}\+Factory\+::create (\begin{DoxyParamCaption}\item[{}]{\$config,  }\item[{}]{\$loop = {\ttfamily null} }\end{DoxyParamCaption})}
+
+Creates a D\+NS resolver instance for the given D\+NS config
+
+As of v1.\+7.\+0 it\textquotesingle{}s recommended to pass a {\ttfamily Config} object instead of a single nameserver address. If the given config contains more than one D\+NS nameserver, all D\+NS nameservers will be used in order. The primary D\+NS server will always be used first before falling back to the secondary or tertiary D\+NS server.
+
+
+\begin{DoxyParams}[1]{Parameters}
+Config | string & {\em \$config} & D\+NS Config object (recommended) or single nameserver address \\
+\hline
+ & {\em ?\+Loop\+Interface} & \$loop \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Resolver_1_1Factory_a71536b0f7007df5dbb53fade17cf7d04}\label{classReact_1_1Dns_1_1Resolver_1_1Factory_a71536b0f7007df5dbb53fade17cf7d04}} 
+\index{React\+::\+Dns\+::\+Resolver\+::\+Factory@{React\+::\+Dns\+::\+Resolver\+::\+Factory}!create\+Cached@{create\+Cached}}
+\index{create\+Cached@{create\+Cached}!React\+::\+Dns\+::\+Resolver\+::\+Factory@{React\+::\+Dns\+::\+Resolver\+::\+Factory}}
+\subsubsection{\texorpdfstring{create\+Cached()}{createCached()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Dns\textbackslash{}\+Resolver\textbackslash{}\+Factory\+::create\+Cached (\begin{DoxyParamCaption}\item[{}]{\$config,  }\item[{}]{\$loop = {\ttfamily null},  }\item[{}]{\$cache = {\ttfamily null} }\end{DoxyParamCaption})}
+
+Creates a cached D\+NS resolver instance for the given D\+NS config and cache
+
+As of v1.\+7.\+0 it\textquotesingle{}s recommended to pass a {\ttfamily Config} object instead of a single nameserver address. If the given config contains more than one D\+NS nameserver, all D\+NS nameservers will be used in order. The primary D\+NS server will always be used first before falling back to the secondary or tertiary D\+NS server.
+
+
+\begin{DoxyParams}[1]{Parameters}
+Config | string & {\em \$config} & D\+NS Config object (recommended) or single nameserver address \\
+\hline
+ & {\em ?\+Loop\+Interface} & \$loop \\
+\hline
+ & {\em ?\+Cache\+Interface} & \$cache \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/dns/src/\+Resolver/Factory.\+php\end{DoxyCompactItemize}

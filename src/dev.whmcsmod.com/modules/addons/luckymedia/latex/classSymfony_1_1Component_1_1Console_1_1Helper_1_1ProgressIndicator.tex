@@ -1,0 +1,108 @@
+\hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator}{}\section{Symfony\textbackslash{}Component\textbackslash{}Console\textbackslash{}Helper\textbackslash{}Progress\+Indicator Class Reference}
+\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Progress\+Indicator@{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Progress\+Indicator}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator_a437367c53150907220ecc79c93a27326}{\+\_\+\+\_\+construct} (\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface}{Output\+Interface} \$output, ?string \$format=null, int \$indicator\+Change\+Interval=100, ?array \$indicator\+Values=null)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator_abdcd182b7244778a99c3364a29f352d0}{set\+Message} (?string \$message)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator_ad48a2128a141d96ed19995b7efe1756a}{start} (string \$message)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator_ad9806a0987d569c449700d80586f4b70}{advance} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator_a2e6966d018a6b1e9d278b6cd0e3ee70a}{finish} (string \$message)
+\end{DoxyCompactItemize}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator_adc2a24feb4b5e45f0be5ebe8146e468a}{get\+Format\+Definition} (string \$name)
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator_a2705aa1f60c110d96315f57064d4fd4a}{set\+Placeholder\+Formatter\+Definition} (string \$name, callable \$callable)
+\item 
+static \hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator_adc3b0a7a2d8dd0fdbd43e776b38fb59f}{get\+Placeholder\+Formatter\+Definition} (string \$name)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+\begin{DoxyAuthor}{Author}
+Kevin Bond \href{mailto:kevinbond@gmail.com}{\tt kevinbond@gmail.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator_a437367c53150907220ecc79c93a27326}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator_a437367c53150907220ecc79c93a27326}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Progress\+Indicator\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface}{Output\+Interface}}]{\$output,  }\item[{?string}]{\$format = {\ttfamily null},  }\item[{int}]{\$indicator\+Change\+Interval = {\ttfamily 100},  }\item[{?array}]{\$indicator\+Values = {\ttfamily null} }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+int & {\em \$indicator\+Change\+Interval} & Change interval in milliseconds \\
+\hline
+array | null & {\em \$indicator\+Values} & Animated indicator characters \\
+\hline
+\end{DoxyParams}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator_ad9806a0987d569c449700d80586f4b70}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator_ad9806a0987d569c449700d80586f4b70}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator}!advance@{advance}}
+\index{advance@{advance}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator}}
+\subsubsection{\texorpdfstring{advance()}{advance()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Progress\+Indicator\+::advance (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Advances the indicator. \mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator_a2e6966d018a6b1e9d278b6cd0e3ee70a}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator_a2e6966d018a6b1e9d278b6cd0e3ee70a}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator}!finish@{finish}}
+\index{finish@{finish}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator}}
+\subsubsection{\texorpdfstring{finish()}{finish()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Progress\+Indicator\+::finish (\begin{DoxyParamCaption}\item[{string}]{\$message }\end{DoxyParamCaption})}
+
+Finish the indicator with message. \mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator_adc2a24feb4b5e45f0be5ebe8146e468a}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator_adc2a24feb4b5e45f0be5ebe8146e468a}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator}!get\+Format\+Definition@{get\+Format\+Definition}}
+\index{get\+Format\+Definition@{get\+Format\+Definition}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator}}
+\subsubsection{\texorpdfstring{get\+Format\+Definition()}{getFormatDefinition()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Progress\+Indicator\+::get\+Format\+Definition (\begin{DoxyParamCaption}\item[{string}]{\$name }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Gets the format for a given name.
+
+\begin{DoxyReturn}{Returns}
+string$\vert$null 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator_adc3b0a7a2d8dd0fdbd43e776b38fb59f}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator_adc3b0a7a2d8dd0fdbd43e776b38fb59f}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator}!get\+Placeholder\+Formatter\+Definition@{get\+Placeholder\+Formatter\+Definition}}
+\index{get\+Placeholder\+Formatter\+Definition@{get\+Placeholder\+Formatter\+Definition}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator}}
+\subsubsection{\texorpdfstring{get\+Placeholder\+Formatter\+Definition()}{getPlaceholderFormatterDefinition()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Progress\+Indicator\+::get\+Placeholder\+Formatter\+Definition (\begin{DoxyParamCaption}\item[{string}]{\$name }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Gets the placeholder formatter for a given name (including the delimiter char like \%).
+
+\begin{DoxyReturn}{Returns}
+callable$\vert$null 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator_abdcd182b7244778a99c3364a29f352d0}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator_abdcd182b7244778a99c3364a29f352d0}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator}!set\+Message@{set\+Message}}
+\index{set\+Message@{set\+Message}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator}}
+\subsubsection{\texorpdfstring{set\+Message()}{setMessage()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Progress\+Indicator\+::set\+Message (\begin{DoxyParamCaption}\item[{?string}]{\$message }\end{DoxyParamCaption})}
+
+Sets the current indicator message. \mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator_a2705aa1f60c110d96315f57064d4fd4a}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator_a2705aa1f60c110d96315f57064d4fd4a}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator}!set\+Placeholder\+Formatter\+Definition@{set\+Placeholder\+Formatter\+Definition}}
+\index{set\+Placeholder\+Formatter\+Definition@{set\+Placeholder\+Formatter\+Definition}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator}}
+\subsubsection{\texorpdfstring{set\+Placeholder\+Formatter\+Definition()}{setPlaceholderFormatterDefinition()}}
+{\footnotesize\ttfamily static Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Progress\+Indicator\+::set\+Placeholder\+Formatter\+Definition (\begin{DoxyParamCaption}\item[{string}]{\$name,  }\item[{callable}]{\$callable }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Sets a placeholder formatter for a given name.
+
+This method also allow you to override an existing placeholder. \mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator_ad48a2128a141d96ed19995b7efe1756a}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1ProgressIndicator_ad48a2128a141d96ed19995b7efe1756a}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator}!start@{start}}
+\index{start@{start}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Progress\+Indicator}}
+\subsubsection{\texorpdfstring{start()}{start()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Progress\+Indicator\+::start (\begin{DoxyParamCaption}\item[{string}]{\$message }\end{DoxyParamCaption})}
+
+Starts the indicator output. 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/console/\+Helper/Progress\+Indicator.\+php\end{DoxyCompactItemize}

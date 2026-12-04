@@ -1,0 +1,135 @@
+\hypertarget{classOpenApi_1_1Context}{}\section{Open\+Api\textbackslash{}Context Class Reference}
+\label{classOpenApi_1_1Context}\index{Open\+Api\textbackslash{}\+Context@{Open\+Api\textbackslash{}\+Context}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classOpenApi_1_1Context_aa10532dce418988b76ba66734e186695}{clone} ()
+\item 
+\mbox{\Hypertarget{classOpenApi_1_1Context_ab84b20cd973d67c76b79fce4dcfd9127}\label{classOpenApi_1_1Context_ab84b20cd973d67c76b79fce4dcfd9127}} 
+{\bfseries \+\_\+\+\_\+construct} (array \$properties=\mbox{[}$\,$\mbox{]}, ?\hyperlink{classOpenApi_1_1Context}{Context} \$parent=null)
+\item 
+\hyperlink{classOpenApi_1_1Context_ae76261f05856f7a51ca7b1b6ab869753}{ensure\+Root} (?\hyperlink{classOpenApi_1_1Context}{Context} \$root\+Context)
+\item 
+\hyperlink{classOpenApi_1_1Context_a2bb8fec14c362c8b62df2ff669f1327f}{is} (string \$property)
+\item 
+\hyperlink{classOpenApi_1_1Context_ac1292fc70eb52a33e74731566328ec9d}{not} (string \$property)
+\item 
+\hyperlink{classOpenApi_1_1Context_a7f6c24998427394033611df63870acd5}{with} (string \$property)
+\item 
+\hyperlink{classOpenApi_1_1Context_a2d2b9d5e2332f847f718f2166413d8d0}{root} ()
+\item 
+\hyperlink{classOpenApi_1_1Context_afd81c4deb5d3ebe952b7058b813068bc}{is\+Version} (\$versions)
+\item 
+\hyperlink{classOpenApi_1_1Context_a58b5c765915344841f42651e6309a63d}{get\+Debug\+Location} ()
+\item 
+\hyperlink{classOpenApi_1_1Context_a974e17b52cbf5a9bb95f3f8d9fab6792}{\+\_\+\+\_\+get} (string \$property)
+\item 
+\mbox{\Hypertarget{classOpenApi_1_1Context_acaa46d5a83a56552b663ac016df800f8}\label{classOpenApi_1_1Context_acaa46d5a83a56552b663ac016df800f8}} 
+{\bfseries \+\_\+\+\_\+to\+String} ()
+\item 
+\mbox{\Hypertarget{classOpenApi_1_1Context_aa37bbd9e7070dc83cadaec753a9cf866}\label{classOpenApi_1_1Context_aa37bbd9e7070dc83cadaec753a9cf866}} 
+{\bfseries \+\_\+\+\_\+debug\+Info} ()
+\item 
+\hyperlink{classOpenApi_1_1Context_ab83e021cf68ec84ed6ec4d18c1e0f8ca}{fully\+Qualified\+Name} (?string \$source)
+\end{DoxyCompactItemize}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{classOpenApi_1_1Context_ad39c621401cd36095ba41e13d63e4cad}{detect} (int \$index=0)
+\end{DoxyCompactItemize}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classOpenApi_1_1Context_a974e17b52cbf5a9bb95f3f8d9fab6792}\label{classOpenApi_1_1Context_a974e17b52cbf5a9bb95f3f8d9fab6792}} 
+\index{Open\+Api\+::\+Context@{Open\+Api\+::\+Context}!\+\_\+\+\_\+get@{\+\_\+\+\_\+get}}
+\index{\+\_\+\+\_\+get@{\+\_\+\+\_\+get}!Open\+Api\+::\+Context@{Open\+Api\+::\+Context}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+get()}{\_\_get()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Context\+::\+\_\+\+\_\+get (\begin{DoxyParamCaption}\item[{string}]{\$property }\end{DoxyParamCaption})}
+
+Traverse the context tree to get the property value. \mbox{\Hypertarget{classOpenApi_1_1Context_aa10532dce418988b76ba66734e186695}\label{classOpenApi_1_1Context_aa10532dce418988b76ba66734e186695}} 
+\index{Open\+Api\+::\+Context@{Open\+Api\+::\+Context}!clone@{clone}}
+\index{clone@{clone}!Open\+Api\+::\+Context@{Open\+Api\+::\+Context}}
+\subsubsection{\texorpdfstring{clone()}{clone()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Context\+::clone (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\begin{DoxyRefDesc}{Deprecated}
+\item[\hyperlink{deprecated__deprecated000019}{Deprecated}]\end{DoxyRefDesc}
+\mbox{\Hypertarget{classOpenApi_1_1Context_ad39c621401cd36095ba41e13d63e4cad}\label{classOpenApi_1_1Context_ad39c621401cd36095ba41e13d63e4cad}} 
+\index{Open\+Api\+::\+Context@{Open\+Api\+::\+Context}!detect@{detect}}
+\index{detect@{detect}!Open\+Api\+::\+Context@{Open\+Api\+::\+Context}}
+\subsubsection{\texorpdfstring{detect()}{detect()}}
+{\footnotesize\ttfamily static Open\+Api\textbackslash{}\+Context\+::detect (\begin{DoxyParamCaption}\item[{int}]{\$index = {\ttfamily 0} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Create a \hyperlink{classOpenApi_1_1Context}{Context} based on {\ttfamily debug\+\_\+backtrace}.
+
+\begin{DoxyRefDesc}{Deprecated}
+\item[\hyperlink{deprecated__deprecated000020}{Deprecated}]\end{DoxyRefDesc}
+\mbox{\Hypertarget{classOpenApi_1_1Context_ae76261f05856f7a51ca7b1b6ab869753}\label{classOpenApi_1_1Context_ae76261f05856f7a51ca7b1b6ab869753}} 
+\index{Open\+Api\+::\+Context@{Open\+Api\+::\+Context}!ensure\+Root@{ensure\+Root}}
+\index{ensure\+Root@{ensure\+Root}!Open\+Api\+::\+Context@{Open\+Api\+::\+Context}}
+\subsubsection{\texorpdfstring{ensure\+Root()}{ensureRoot()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Context\+::ensure\+Root (\begin{DoxyParamCaption}\item[{?\hyperlink{classOpenApi_1_1Context}{Context}}]{\$root\+Context }\end{DoxyParamCaption})}
+
+Ensure this context is part of the context tree. \mbox{\Hypertarget{classOpenApi_1_1Context_ab83e021cf68ec84ed6ec4d18c1e0f8ca}\label{classOpenApi_1_1Context_ab83e021cf68ec84ed6ec4d18c1e0f8ca}} 
+\index{Open\+Api\+::\+Context@{Open\+Api\+::\+Context}!fully\+Qualified\+Name@{fully\+Qualified\+Name}}
+\index{fully\+Qualified\+Name@{fully\+Qualified\+Name}!Open\+Api\+::\+Context@{Open\+Api\+::\+Context}}
+\subsubsection{\texorpdfstring{fully\+Qualified\+Name()}{fullyQualifiedName()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Context\+::fully\+Qualified\+Name (\begin{DoxyParamCaption}\item[{?string}]{\$source }\end{DoxyParamCaption})}
+
+Resolve the fully qualified name. \mbox{\Hypertarget{classOpenApi_1_1Context_a58b5c765915344841f42651e6309a63d}\label{classOpenApi_1_1Context_a58b5c765915344841f42651e6309a63d}} 
+\index{Open\+Api\+::\+Context@{Open\+Api\+::\+Context}!get\+Debug\+Location@{get\+Debug\+Location}}
+\index{get\+Debug\+Location@{get\+Debug\+Location}!Open\+Api\+::\+Context@{Open\+Api\+::\+Context}}
+\subsubsection{\texorpdfstring{get\+Debug\+Location()}{getDebugLocation()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Context\+::get\+Debug\+Location (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Export location for debugging.
+
+\begin{DoxyReturn}{Returns}
+string Example\+: \char`\"{}file1.\+php on line 12\char`\"{} 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classOpenApi_1_1Context_a2bb8fec14c362c8b62df2ff669f1327f}\label{classOpenApi_1_1Context_a2bb8fec14c362c8b62df2ff669f1327f}} 
+\index{Open\+Api\+::\+Context@{Open\+Api\+::\+Context}!is@{is}}
+\index{is@{is}!Open\+Api\+::\+Context@{Open\+Api\+::\+Context}}
+\subsubsection{\texorpdfstring{is()}{is()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Context\+::is (\begin{DoxyParamCaption}\item[{string}]{\$property }\end{DoxyParamCaption})}
+
+Check if a property is set directly on this context and not its parent context.
+
+Example\+: \$c-\/$>$is(\textquotesingle{}method\textquotesingle{}) or \$c-\/$>$is(\textquotesingle{}class\textquotesingle{}) \mbox{\Hypertarget{classOpenApi_1_1Context_afd81c4deb5d3ebe952b7058b813068bc}\label{classOpenApi_1_1Context_afd81c4deb5d3ebe952b7058b813068bc}} 
+\index{Open\+Api\+::\+Context@{Open\+Api\+::\+Context}!is\+Version@{is\+Version}}
+\index{is\+Version@{is\+Version}!Open\+Api\+::\+Context@{Open\+Api\+::\+Context}}
+\subsubsection{\texorpdfstring{is\+Version()}{isVersion()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Context\+::is\+Version (\begin{DoxyParamCaption}\item[{}]{\$versions }\end{DoxyParamCaption})}
+
+Check if one of the given version numbers matches the current Open\+A\+PI version.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | array & {\em \$versions} & One or more version numbers \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classOpenApi_1_1Context_ac1292fc70eb52a33e74731566328ec9d}\label{classOpenApi_1_1Context_ac1292fc70eb52a33e74731566328ec9d}} 
+\index{Open\+Api\+::\+Context@{Open\+Api\+::\+Context}!not@{not}}
+\index{not@{not}!Open\+Api\+::\+Context@{Open\+Api\+::\+Context}}
+\subsubsection{\texorpdfstring{not()}{not()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Context\+::not (\begin{DoxyParamCaption}\item[{string}]{\$property }\end{DoxyParamCaption})}
+
+Check if a property is N\+OT set directly on this context and its parent context.
+
+Example\+: \$c-\/$>$not(\textquotesingle{}method\textquotesingle{}) or \$c-\/$>$not(\textquotesingle{}class\textquotesingle{}) \mbox{\Hypertarget{classOpenApi_1_1Context_a2d2b9d5e2332f847f718f2166413d8d0}\label{classOpenApi_1_1Context_a2d2b9d5e2332f847f718f2166413d8d0}} 
+\index{Open\+Api\+::\+Context@{Open\+Api\+::\+Context}!root@{root}}
+\index{root@{root}!Open\+Api\+::\+Context@{Open\+Api\+::\+Context}}
+\subsubsection{\texorpdfstring{root()}{root()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Context\+::root (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Get the root context. \mbox{\Hypertarget{classOpenApi_1_1Context_a7f6c24998427394033611df63870acd5}\label{classOpenApi_1_1Context_a7f6c24998427394033611df63870acd5}} 
+\index{Open\+Api\+::\+Context@{Open\+Api\+::\+Context}!with@{with}}
+\index{with@{with}!Open\+Api\+::\+Context@{Open\+Api\+::\+Context}}
+\subsubsection{\texorpdfstring{with()}{with()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Context\+::with (\begin{DoxyParamCaption}\item[{string}]{\$property }\end{DoxyParamCaption})}
+
+Return the context containing the specified property. 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/zircote/swagger-\/php/src/Context.\+php\end{DoxyCompactItemize}

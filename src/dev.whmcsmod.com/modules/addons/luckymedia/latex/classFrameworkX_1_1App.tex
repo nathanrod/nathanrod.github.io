@@ -1,0 +1,283 @@
+\hypertarget{classFrameworkX_1_1App}{}\section{FrameworkX\textbackslash{}App Class Reference}
+\label{classFrameworkX_1_1App}\index{Framework\+X\textbackslash{}\+App@{Framework\+X\textbackslash{}\+App}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classFrameworkX_1_1App_a8a4cd143b6d3a8650ae3e4c9756f76a1}{\+\_\+\+\_\+construct} (... \$middleware)
+\item 
+\hyperlink{classFrameworkX_1_1App_a66b118a8933ed76a8ceb0ff9e67ff1d1}{get} (string \$route, \$handler,... \$handlers)
+\item 
+\hyperlink{classFrameworkX_1_1App_aa8872126bf965639f3381127b64a5a28}{head} (string \$route, \$handler,... \$handlers)
+\item 
+\hyperlink{classFrameworkX_1_1App_aee58d207f15cafdad55e5cb4c0d4fda8}{post} (string \$route, \$handler,... \$handlers)
+\item 
+\hyperlink{classFrameworkX_1_1App_a605156dbf550e4717299bf2d126137be}{put} (string \$route, \$handler,... \$handlers)
+\item 
+\hyperlink{classFrameworkX_1_1App_ad39ba910f1155b1782df221738168af3}{patch} (string \$route, \$handler,... \$handlers)
+\item 
+\hyperlink{classFrameworkX_1_1App_ac148845b7feba53790e7e6d7355ed02d}{delete} (string \$route, \$handler,... \$handlers)
+\item 
+\hyperlink{classFrameworkX_1_1App_a508c76948d52451668bab7c351d54e84}{options} (string \$route, \$handler,... \$handlers)
+\item 
+\hyperlink{classFrameworkX_1_1App_ab2e3b096a3fc1f6a1ff81b296e254310}{any} (string \$route, \$handler,... \$handlers)
+\item 
+\hyperlink{classFrameworkX_1_1App_ae16f98f8aef1f87497c6d2bf36fc2b2e}{map} (array \$methods, string \$route, \$handler,... \$handlers)
+\item 
+\hyperlink{classFrameworkX_1_1App_a00dd4b76f81bc9be3ac750a516daf419}{redirect} (string \$route, string \$target, int \$code=Response\+::\+S\+T\+A\+T\+U\+S\+\_\+\+F\+O\+U\+ND)
+\item 
+\hyperlink{classFrameworkX_1_1App_a48b4c66d8d2bb498066dc3696367ea2b}{run} ()
+\item 
+\hyperlink{classFrameworkX_1_1App_af9898935f9fca9376436fdf2cf1b9337}{\+\_\+\+\_\+invoke} (\hyperlink{interfacePsr_1_1Http_1_1Message_1_1ServerRequestInterface}{Server\+Request\+Interface} \$request)
+\end{DoxyCompactItemize}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classFrameworkX_1_1App_a8a4cd143b6d3a8650ae3e4c9756f76a1}\label{classFrameworkX_1_1App_a8a4cd143b6d3a8650ae3e4c9756f76a1}} 
+\index{Framework\+X\+::\+App@{Framework\+X\+::\+App}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!Framework\+X\+::\+App@{Framework\+X\+::\+App}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily Framework\+X\textbackslash{}\+App\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{}]{\$middleware }\end{DoxyParamCaption})}
+
+Instantiate new X application
+
+
+\begin{DoxyCode}
+\textcolor{comment}{// instantiate}
+$app = \textcolor{keyword}{new} App();
+
+\textcolor{comment}{// instantiate with global middleware}
+$app = \textcolor{keyword}{new} App($middleware);
+$app = \textcolor{keyword}{new} App($middleware1, $middleware2);
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}{Parameters}
+{\em callable$\vert$class-\/string} & ...\$middleware \\
+\hline
+\end{DoxyParams}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classFrameworkX_1_1App_af9898935f9fca9376436fdf2cf1b9337}\label{classFrameworkX_1_1App_af9898935f9fca9376436fdf2cf1b9337}} 
+\index{Framework\+X\+::\+App@{Framework\+X\+::\+App}!\+\_\+\+\_\+invoke@{\+\_\+\+\_\+invoke}}
+\index{\+\_\+\+\_\+invoke@{\+\_\+\+\_\+invoke}!Framework\+X\+::\+App@{Framework\+X\+::\+App}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+invoke()}{\_\_invoke()}}
+{\footnotesize\ttfamily Framework\+X\textbackslash{}\+App\+::\+\_\+\+\_\+invoke (\begin{DoxyParamCaption}\item[{\hyperlink{interfacePsr_1_1Http_1_1Message_1_1ServerRequestInterface}{Server\+Request\+Interface}}]{\$request }\end{DoxyParamCaption})}
+
+Invokes the app to handle a single H\+T\+TP request according to any registered routes and middleware.
+
+This method allows you to pass in a single H\+T\+TP request object that will be processed according to any registered routes and middleware and will return an H\+T\+TP response object as a result.
+
+
+\begin{DoxyCode}
+$app = \textcolor{keyword}{new} \hyperlink{classFrameworkX_1_1App}{FrameworkX\(\backslash\)App}();
+$app->get(\textcolor{charliteral}{'/'}, fn() => \hyperlink{namespaceReact}{React}\(\backslash\)Http\(\backslash\)Message\(\backslash\)\hyperlink{classReact_1_1Http_1_1Message_1_1Response_a461f088624da3e0acd6af1d788d2b62b}{Response::plaintext}(\textcolor{stringliteral}{"Hello!\(\backslash\)n"}));
+
+$request = \textcolor{keyword}{new} \hyperlink{namespaceReact_1_1Http_1_1Message_1_1ServerRequest}{React\(\backslash\)Http\(\backslash\)Message\(\backslash\)ServerRequest}(\textcolor{stringliteral}{'GET'}, \textcolor{stringliteral}{'
+      https://example.com/'});
+$response = $app($request);
+
+assert($response instanceof \hyperlink{namespacePsr}{Psr}\(\backslash\)Http\(\backslash\)Message\(\backslash\)ResponseInterface);
+assert($response->getStatusCode() === 200);
+assert($response->getBody()->getContents() === \textcolor{stringliteral}{"Hello\(\backslash\)n"});
+\end{DoxyCode}
+
+
+This is particularly useful for higher-\/level integration test suites and for custom integrations with other runtime environments like serverless functions or other frameworks. Otherwise, most applications would likely want to use the {\ttfamily \hyperlink{classFrameworkX_1_1App_a48b4c66d8d2bb498066dc3696367ea2b}{run()}} method to run the application and automatically accept incoming H\+T\+TP requests according to the P\+HP S\+A\+PI in use.
+
+
+\begin{DoxyParams}[1]{Parameters}
+Server\+Request\+Interface & {\em \$request} & The H\+T\+TP request object to process. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Response\+Interface This method returns an H\+T\+TP response object according to any registered routes and middleware. If any handler is async, it will await its execution before returning, running the event loop as needed. If the request can not be routed or any handler fails, it will return a matching H\+T\+TP error response object. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em void} & This method never throws. If the request can not be routed or any handler fails, it will be turned into a valid error response before returning. \\
+\hline
+\end{DoxyExceptions}
+\begin{DoxySeeAlso}{See also}
+self\+::run() 
+\end{DoxySeeAlso}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em void} & \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classFrameworkX_1_1App_ab2e3b096a3fc1f6a1ff81b296e254310}\label{classFrameworkX_1_1App_ab2e3b096a3fc1f6a1ff81b296e254310}} 
+\index{Framework\+X\+::\+App@{Framework\+X\+::\+App}!any@{any}}
+\index{any@{any}!Framework\+X\+::\+App@{Framework\+X\+::\+App}}
+\subsubsection{\texorpdfstring{any()}{any()}}
+{\footnotesize\ttfamily Framework\+X\textbackslash{}\+App\+::any (\begin{DoxyParamCaption}\item[{string}]{\$route,  }\item[{}]{\$handler,  }\item[{}]{\$handlers }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$route} & \\
+\hline
+callable | class-\/string & {\em \$handler} & \\
+\hline
+ & {\em callable$\vert$class-\/string} & ...\$handlers \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classFrameworkX_1_1App_ac148845b7feba53790e7e6d7355ed02d}\label{classFrameworkX_1_1App_ac148845b7feba53790e7e6d7355ed02d}} 
+\index{Framework\+X\+::\+App@{Framework\+X\+::\+App}!delete@{delete}}
+\index{delete@{delete}!Framework\+X\+::\+App@{Framework\+X\+::\+App}}
+\subsubsection{\texorpdfstring{delete()}{delete()}}
+{\footnotesize\ttfamily Framework\+X\textbackslash{}\+App\+::delete (\begin{DoxyParamCaption}\item[{string}]{\$route,  }\item[{}]{\$handler,  }\item[{}]{\$handlers }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$route} & \\
+\hline
+callable | class-\/string & {\em \$handler} & \\
+\hline
+ & {\em callable$\vert$class-\/string} & ...\$handlers \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classFrameworkX_1_1App_a66b118a8933ed76a8ceb0ff9e67ff1d1}\label{classFrameworkX_1_1App_a66b118a8933ed76a8ceb0ff9e67ff1d1}} 
+\index{Framework\+X\+::\+App@{Framework\+X\+::\+App}!get@{get}}
+\index{get@{get}!Framework\+X\+::\+App@{Framework\+X\+::\+App}}
+\subsubsection{\texorpdfstring{get()}{get()}}
+{\footnotesize\ttfamily Framework\+X\textbackslash{}\+App\+::get (\begin{DoxyParamCaption}\item[{string}]{\$route,  }\item[{}]{\$handler,  }\item[{}]{\$handlers }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$route} & \\
+\hline
+callable | class-\/string & {\em \$handler} & \\
+\hline
+ & {\em callable$\vert$class-\/string} & ...\$handlers \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classFrameworkX_1_1App_aa8872126bf965639f3381127b64a5a28}\label{classFrameworkX_1_1App_aa8872126bf965639f3381127b64a5a28}} 
+\index{Framework\+X\+::\+App@{Framework\+X\+::\+App}!head@{head}}
+\index{head@{head}!Framework\+X\+::\+App@{Framework\+X\+::\+App}}
+\subsubsection{\texorpdfstring{head()}{head()}}
+{\footnotesize\ttfamily Framework\+X\textbackslash{}\+App\+::head (\begin{DoxyParamCaption}\item[{string}]{\$route,  }\item[{}]{\$handler,  }\item[{}]{\$handlers }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$route} & \\
+\hline
+callable | class-\/string & {\em \$handler} & \\
+\hline
+ & {\em callable$\vert$class-\/string} & ...\$handlers \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classFrameworkX_1_1App_ae16f98f8aef1f87497c6d2bf36fc2b2e}\label{classFrameworkX_1_1App_ae16f98f8aef1f87497c6d2bf36fc2b2e}} 
+\index{Framework\+X\+::\+App@{Framework\+X\+::\+App}!map@{map}}
+\index{map@{map}!Framework\+X\+::\+App@{Framework\+X\+::\+App}}
+\subsubsection{\texorpdfstring{map()}{map()}}
+{\footnotesize\ttfamily Framework\+X\textbackslash{}\+App\+::map (\begin{DoxyParamCaption}\item[{array}]{\$methods,  }\item[{string}]{\$route,  }\item[{}]{\$handler,  }\item[{}]{\$handlers }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+ & {\em string\mbox{[}$\,$\mbox{]}} & \$methods \\
+\hline
+string & {\em \$route} & \\
+\hline
+callable | class-\/string & {\em \$handler} & \\
+\hline
+ & {\em callable$\vert$class-\/string} & ...\$handlers \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classFrameworkX_1_1App_a508c76948d52451668bab7c351d54e84}\label{classFrameworkX_1_1App_a508c76948d52451668bab7c351d54e84}} 
+\index{Framework\+X\+::\+App@{Framework\+X\+::\+App}!options@{options}}
+\index{options@{options}!Framework\+X\+::\+App@{Framework\+X\+::\+App}}
+\subsubsection{\texorpdfstring{options()}{options()}}
+{\footnotesize\ttfamily Framework\+X\textbackslash{}\+App\+::options (\begin{DoxyParamCaption}\item[{string}]{\$route,  }\item[{}]{\$handler,  }\item[{}]{\$handlers }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$route} & \\
+\hline
+callable | class-\/string & {\em \$handler} & \\
+\hline
+ & {\em callable$\vert$class-\/string} & ...\$handlers \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classFrameworkX_1_1App_ad39ba910f1155b1782df221738168af3}\label{classFrameworkX_1_1App_ad39ba910f1155b1782df221738168af3}} 
+\index{Framework\+X\+::\+App@{Framework\+X\+::\+App}!patch@{patch}}
+\index{patch@{patch}!Framework\+X\+::\+App@{Framework\+X\+::\+App}}
+\subsubsection{\texorpdfstring{patch()}{patch()}}
+{\footnotesize\ttfamily Framework\+X\textbackslash{}\+App\+::patch (\begin{DoxyParamCaption}\item[{string}]{\$route,  }\item[{}]{\$handler,  }\item[{}]{\$handlers }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$route} & \\
+\hline
+callable | class-\/string & {\em \$handler} & \\
+\hline
+ & {\em callable$\vert$class-\/string} & ...\$handlers \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classFrameworkX_1_1App_aee58d207f15cafdad55e5cb4c0d4fda8}\label{classFrameworkX_1_1App_aee58d207f15cafdad55e5cb4c0d4fda8}} 
+\index{Framework\+X\+::\+App@{Framework\+X\+::\+App}!post@{post}}
+\index{post@{post}!Framework\+X\+::\+App@{Framework\+X\+::\+App}}
+\subsubsection{\texorpdfstring{post()}{post()}}
+{\footnotesize\ttfamily Framework\+X\textbackslash{}\+App\+::post (\begin{DoxyParamCaption}\item[{string}]{\$route,  }\item[{}]{\$handler,  }\item[{}]{\$handlers }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$route} & \\
+\hline
+callable | class-\/string & {\em \$handler} & \\
+\hline
+ & {\em callable$\vert$class-\/string} & ...\$handlers \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classFrameworkX_1_1App_a605156dbf550e4717299bf2d126137be}\label{classFrameworkX_1_1App_a605156dbf550e4717299bf2d126137be}} 
+\index{Framework\+X\+::\+App@{Framework\+X\+::\+App}!put@{put}}
+\index{put@{put}!Framework\+X\+::\+App@{Framework\+X\+::\+App}}
+\subsubsection{\texorpdfstring{put()}{put()}}
+{\footnotesize\ttfamily Framework\+X\textbackslash{}\+App\+::put (\begin{DoxyParamCaption}\item[{string}]{\$route,  }\item[{}]{\$handler,  }\item[{}]{\$handlers }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$route} & \\
+\hline
+callable | class-\/string & {\em \$handler} & \\
+\hline
+ & {\em callable$\vert$class-\/string} & ...\$handlers \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classFrameworkX_1_1App_a00dd4b76f81bc9be3ac750a516daf419}\label{classFrameworkX_1_1App_a00dd4b76f81bc9be3ac750a516daf419}} 
+\index{Framework\+X\+::\+App@{Framework\+X\+::\+App}!redirect@{redirect}}
+\index{redirect@{redirect}!Framework\+X\+::\+App@{Framework\+X\+::\+App}}
+\subsubsection{\texorpdfstring{redirect()}{redirect()}}
+{\footnotesize\ttfamily Framework\+X\textbackslash{}\+App\+::redirect (\begin{DoxyParamCaption}\item[{string}]{\$route,  }\item[{string}]{\$target,  }\item[{int}]{\$code = {\ttfamily Response\+:\+:STATUS\+\_\+FOUND} }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$route} & \\
+\hline
+string & {\em \$target} & \\
+\hline
+int & {\em \$code} & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classFrameworkX_1_1App_a48b4c66d8d2bb498066dc3696367ea2b}\label{classFrameworkX_1_1App_a48b4c66d8d2bb498066dc3696367ea2b}} 
+\index{Framework\+X\+::\+App@{Framework\+X\+::\+App}!run@{run}}
+\index{run@{run}!Framework\+X\+::\+App@{Framework\+X\+::\+App}}
+\subsubsection{\texorpdfstring{run()}{run()}}
+{\footnotesize\ttfamily Framework\+X\textbackslash{}\+App\+::run (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Runs the app to handle H\+T\+TP requests according to any registered routes and middleware.
+
+This is where the magic happens\+: When executed on the command line (C\+LI), this will run the powerful reactive request handler built on top of React\+P\+HP. This works by running the efficient built-\/in H\+T\+TP web server to handle incoming H\+T\+TP requests through React\+P\+HP\textquotesingle{}s H\+T\+TP and socket server. This async execution mode is usually recommended as it can efficiently process a large number of concurrent connections and process multiple incoming requests simultaneously. The long-\/running server process will continue to run until it is interrupted by a signal.
+
+When executed behind traditional P\+HP S\+A\+P\+Is (P\+H\+P-\/\+F\+PM, Fast\+C\+GI, Apache, etc.), this will handle a single request and run until a single response is sent. This is particularly useful because it allows you to run the exact same app in any environment.
+
+\begin{DoxySeeAlso}{See also}
+Reactive\+Handler\+::run() 
+
+Sapi\+Handler\+::run() 
+\end{DoxySeeAlso}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/clue/framework-\/x/src/App.\+php\end{DoxyCompactItemize}

@@ -1,0 +1,90 @@
+\hypertarget{classPhpCsFixer_1_1ToolInfo}{}\section{Php\+Cs\+Fixer\textbackslash{}Tool\+Info Class Reference}
+\label{classPhpCsFixer_1_1ToolInfo}\index{Php\+Cs\+Fixer\textbackslash{}\+Tool\+Info@{Php\+Cs\+Fixer\textbackslash{}\+Tool\+Info}}
+
+
+Inheritance diagram for Php\+Cs\+Fixer\textbackslash{}Tool\+Info\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=235pt]{classPhpCsFixer_1_1ToolInfo__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Php\+Cs\+Fixer\textbackslash{}Tool\+Info\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classPhpCsFixer_1_1ToolInfo__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classPhpCsFixer_1_1ToolInfo_a171ada420e697981c391d1e36a3b4e16}{get\+Composer\+Installation\+Details} ()
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1ToolInfo_aea5c81e02970ce5c6f2035f66d224de4}\label{classPhpCsFixer_1_1ToolInfo_aea5c81e02970ce5c6f2035f66d224de4}} 
+{\bfseries get\+Composer\+Version} ()
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1ToolInfo_ae25caa3f1d423f9200516fb526312f52}\label{classPhpCsFixer_1_1ToolInfo_ae25caa3f1d423f9200516fb526312f52}} 
+{\bfseries get\+Version} ()
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1ToolInfo_a43cde26217b52129a222b7ab82df0bce}\label{classPhpCsFixer_1_1ToolInfo_a43cde26217b52129a222b7ab82df0bce}} 
+{\bfseries is\+Installed\+As\+Phar} ()
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1ToolInfo_a9e35831cac7d2bb98eb4b2040028baa5}\label{classPhpCsFixer_1_1ToolInfo_a9e35831cac7d2bb98eb4b2040028baa5}} 
+{\bfseries is\+Installed\+By\+Composer} ()
+\item 
+\hyperlink{classPhpCsFixer_1_1ToolInfo_af854a701af317adb5d46cf0e6f2c9653}{is\+Run\+Inside\+Docker} ()
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1ToolInfo_a47d843b06b3fcd89c02c1b831a9665df}\label{classPhpCsFixer_1_1ToolInfo_a47d843b06b3fcd89c02c1b831a9665df}} 
+{\bfseries get\+Phar\+Download\+Uri} (string \$version)
+\end{DoxyCompactItemize}
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1ToolInfo_a1db105aa7597c2126b0fee82efca0a15}\label{classPhpCsFixer_1_1ToolInfo_a1db105aa7597c2126b0fee82efca0a15}} 
+const {\bfseries C\+O\+M\+P\+O\+S\+E\+R\+\_\+\+P\+A\+C\+K\+A\+G\+E\+\_\+\+N\+A\+ME} = \textquotesingle{}friendsofphp/php-\/cs-\/fixer\textquotesingle{}
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1ToolInfo_a261600699257d79bb7c0d4ce4104b4f9}\label{classPhpCsFixer_1_1ToolInfo_a261600699257d79bb7c0d4ce4104b4f9}} 
+const {\bfseries C\+O\+M\+P\+O\+S\+E\+R\+\_\+\+L\+E\+G\+A\+C\+Y\+\_\+\+P\+A\+C\+K\+A\+G\+E\+\_\+\+N\+A\+ME} = \textquotesingle{}fabpot/php-\/cs-\/fixer\textquotesingle{}
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Obtain information about using version of tool.
+
+\begin{DoxyAuthor}{Author}
+Dariusz Rumiński \href{mailto:dariusz.ruminski@gmail.com}{\tt dariusz.\+ruminski@gmail.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1ToolInfo_a171ada420e697981c391d1e36a3b4e16}\label{classPhpCsFixer_1_1ToolInfo_a171ada420e697981c391d1e36a3b4e16}} 
+\index{Php\+Cs\+Fixer\+::\+Tool\+Info@{Php\+Cs\+Fixer\+::\+Tool\+Info}!get\+Composer\+Installation\+Details@{get\+Composer\+Installation\+Details}}
+\index{get\+Composer\+Installation\+Details@{get\+Composer\+Installation\+Details}!Php\+Cs\+Fixer\+::\+Tool\+Info@{Php\+Cs\+Fixer\+::\+Tool\+Info}}
+\subsubsection{\texorpdfstring{get\+Composer\+Installation\+Details()}{getComposerInstallationDetails()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Tool\+Info\+::get\+Composer\+Installation\+Details (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+array\{name\+: string, version\+: string, dist\+: array\{reference?\+: string\}\} 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfacePhpCsFixer_1_1ToolInfoInterface_abb9d49c2349c5a793450f3248d26cb48}{Php\+Cs\+Fixer\textbackslash{}\+Tool\+Info\+Interface}.
+
+\mbox{\Hypertarget{classPhpCsFixer_1_1ToolInfo_af854a701af317adb5d46cf0e6f2c9653}\label{classPhpCsFixer_1_1ToolInfo_af854a701af317adb5d46cf0e6f2c9653}} 
+\index{Php\+Cs\+Fixer\+::\+Tool\+Info@{Php\+Cs\+Fixer\+::\+Tool\+Info}!is\+Run\+Inside\+Docker@{is\+Run\+Inside\+Docker}}
+\index{is\+Run\+Inside\+Docker@{is\+Run\+Inside\+Docker}!Php\+Cs\+Fixer\+::\+Tool\+Info@{Php\+Cs\+Fixer\+::\+Tool\+Info}}
+\subsubsection{\texorpdfstring{is\+Run\+Inside\+Docker()}{isRunInsideDocker()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Tool\+Info\+::is\+Run\+Inside\+Docker (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Determines if the tool is run inside our pre-\/built Docker image. The {\ttfamily /fixer/} path comes from our Dockerfile, tool is installed there and added to global P\+A\+TH via symlinked binary. 
+
+Implements \hyperlink{interfacePhpCsFixer_1_1ToolInfoInterface}{Php\+Cs\+Fixer\textbackslash{}\+Tool\+Info\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/friendsofphp/php-\/cs-\/fixer/src/Tool\+Info.\+php\end{DoxyCompactItemize}

@@ -1,0 +1,122 @@
+\hypertarget{classReact_1_1EventLoop_1_1Timer_1_1Timer}{}\section{React\textbackslash{}Event\+Loop\textbackslash{}Timer\textbackslash{}Timer Class Reference}
+\label{classReact_1_1EventLoop_1_1Timer_1_1Timer}\index{React\textbackslash{}\+Event\+Loop\textbackslash{}\+Timer\textbackslash{}\+Timer@{React\textbackslash{}\+Event\+Loop\textbackslash{}\+Timer\textbackslash{}\+Timer}}
+
+
+Inheritance diagram for React\textbackslash{}Event\+Loop\textbackslash{}Timer\textbackslash{}Timer\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=253pt]{classReact_1_1EventLoop_1_1Timer_1_1Timer__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Event\+Loop\textbackslash{}Timer\textbackslash{}Timer\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=253pt]{classReact_1_1EventLoop_1_1Timer_1_1Timer__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classReact_1_1EventLoop_1_1Timer_1_1Timer_a98f933414178125bba7c532db2c228da}{\+\_\+\+\_\+construct} (\$interval, \$callback, \$periodic=false)
+\item 
+\hyperlink{classReact_1_1EventLoop_1_1Timer_1_1Timer_abfa7e32b31477d422a02fc225209e960}{get\+Interval} ()
+\item 
+\hyperlink{classReact_1_1EventLoop_1_1Timer_1_1Timer_a6892d4d52df94b36ae3602d1c101a0d8}{get\+Callback} ()
+\item 
+\hyperlink{classReact_1_1EventLoop_1_1Timer_1_1Timer_a23d4ff7d4359090252e79ba272c75ff2}{is\+Periodic} ()
+\end{DoxyCompactItemize}
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1Timer_1_1Timer_aef46a870d6ddd947d1d5fa24699fae2a}\label{classReact_1_1EventLoop_1_1Timer_1_1Timer_aef46a870d6ddd947d1d5fa24699fae2a}} 
+const {\bfseries M\+I\+N\+\_\+\+I\+N\+T\+E\+R\+V\+AL} = 0.\+000001
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+The actual connection implementation for \hyperlink{interfaceReact_1_1EventLoop_1_1TimerInterface}{Timer\+Interface}
+
+This class should only be used internally, see \hyperlink{interfaceReact_1_1EventLoop_1_1TimerInterface}{Timer\+Interface} instead.
+
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1EventLoop_1_1TimerInterface}{Timer\+Interface} 
+\end{DoxySeeAlso}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1Timer_1_1Timer_a98f933414178125bba7c532db2c228da}\label{classReact_1_1EventLoop_1_1Timer_1_1Timer_a98f933414178125bba7c532db2c228da}} 
+\index{React\+::\+Event\+Loop\+::\+Timer\+::\+Timer@{React\+::\+Event\+Loop\+::\+Timer\+::\+Timer}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!React\+::\+Event\+Loop\+::\+Timer\+::\+Timer@{React\+::\+Event\+Loop\+::\+Timer\+::\+Timer}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Event\+Loop\textbackslash{}\+Timer\textbackslash{}\+Timer\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{}]{\$interval,  }\item[{}]{\$callback,  }\item[{}]{\$periodic = {\ttfamily false} }\end{DoxyParamCaption})}
+
+Constructor initializes the fields of the \hyperlink{classReact_1_1EventLoop_1_1Timer_1_1Timer}{Timer}
+
+
+\begin{DoxyParams}[1]{Parameters}
+float & {\em \$interval} & The interval after which this timer will execute, in seconds \\
+\hline
+callable & {\em \$callback} & The callback that will be executed when this timer elapses \\
+\hline
+bool & {\em \$periodic} & Whether the time is periodic \\
+\hline
+\end{DoxyParams}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1Timer_1_1Timer_a6892d4d52df94b36ae3602d1c101a0d8}\label{classReact_1_1EventLoop_1_1Timer_1_1Timer_a6892d4d52df94b36ae3602d1c101a0d8}} 
+\index{React\+::\+Event\+Loop\+::\+Timer\+::\+Timer@{React\+::\+Event\+Loop\+::\+Timer\+::\+Timer}!get\+Callback@{get\+Callback}}
+\index{get\+Callback@{get\+Callback}!React\+::\+Event\+Loop\+::\+Timer\+::\+Timer@{React\+::\+Event\+Loop\+::\+Timer\+::\+Timer}}
+\subsubsection{\texorpdfstring{get\+Callback()}{getCallback()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Event\+Loop\textbackslash{}\+Timer\textbackslash{}\+Timer\+::get\+Callback (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Get the callback that will be executed when this timer elapses
+
+\begin{DoxyReturn}{Returns}
+callable 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1EventLoop_1_1TimerInterface_a5cfcfc88ae08aba7d7d2460a000cb57f}{React\textbackslash{}\+Event\+Loop\textbackslash{}\+Timer\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1Timer_1_1Timer_abfa7e32b31477d422a02fc225209e960}\label{classReact_1_1EventLoop_1_1Timer_1_1Timer_abfa7e32b31477d422a02fc225209e960}} 
+\index{React\+::\+Event\+Loop\+::\+Timer\+::\+Timer@{React\+::\+Event\+Loop\+::\+Timer\+::\+Timer}!get\+Interval@{get\+Interval}}
+\index{get\+Interval@{get\+Interval}!React\+::\+Event\+Loop\+::\+Timer\+::\+Timer@{React\+::\+Event\+Loop\+::\+Timer\+::\+Timer}}
+\subsubsection{\texorpdfstring{get\+Interval()}{getInterval()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Event\+Loop\textbackslash{}\+Timer\textbackslash{}\+Timer\+::get\+Interval (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Get the interval after which this timer will execute, in seconds
+
+\begin{DoxyReturn}{Returns}
+float 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1EventLoop_1_1TimerInterface_a97ab2740fa0de8a3f68fb02eb27381ad}{React\textbackslash{}\+Event\+Loop\textbackslash{}\+Timer\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1Timer_1_1Timer_a23d4ff7d4359090252e79ba272c75ff2}\label{classReact_1_1EventLoop_1_1Timer_1_1Timer_a23d4ff7d4359090252e79ba272c75ff2}} 
+\index{React\+::\+Event\+Loop\+::\+Timer\+::\+Timer@{React\+::\+Event\+Loop\+::\+Timer\+::\+Timer}!is\+Periodic@{is\+Periodic}}
+\index{is\+Periodic@{is\+Periodic}!React\+::\+Event\+Loop\+::\+Timer\+::\+Timer@{React\+::\+Event\+Loop\+::\+Timer\+::\+Timer}}
+\subsubsection{\texorpdfstring{is\+Periodic()}{isPeriodic()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Event\+Loop\textbackslash{}\+Timer\textbackslash{}\+Timer\+::is\+Periodic (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Determine whether the time is periodic
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1EventLoop_1_1TimerInterface_acf8b2f9d6fa7d50cbddd9258082d4faf}{React\textbackslash{}\+Event\+Loop\textbackslash{}\+Timer\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/event-\/loop/src/\+Timer/Timer.\+php\end{DoxyCompactItemize}

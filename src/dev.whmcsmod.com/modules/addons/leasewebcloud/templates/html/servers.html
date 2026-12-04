@@ -1,0 +1,12 @@
+<div class="lwc-alert lwc-alert-info">{{info_msg}}</div>
+{{deleted_notice}}
+<div class="lwc-region-select">
+    <form method="get" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+        <input type="hidden" name="module" value="leasewebcloud">
+        <input type="hidden" name="action" value="servers">
+        <label style="font-size:13px;font-weight:600;color:#374151;margin:0;">Region:</label>
+        <select name="region" class="lwc-input" style="width:auto;">{{region_options}}</select>
+        <button type="submit" class="lwc-btn lwc-btn-outline"><i class="fa fa-refresh"></i> Load</button>
+    </form>
+</div>
+{{server_content}}

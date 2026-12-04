@@ -1,0 +1,106 @@
+\hypertarget{classOpenApi_1_1Annotations_1_1Discriminator}{}\section{Open\+Api\textbackslash{}Annotations\textbackslash{}Discriminator Class Reference}
+\label{classOpenApi_1_1Annotations_1_1Discriminator}\index{Open\+Api\textbackslash{}\+Annotations\textbackslash{}\+Discriminator@{Open\+Api\textbackslash{}\+Annotations\textbackslash{}\+Discriminator}}
+
+
+Inheritance diagram for Open\+Api\textbackslash{}Annotations\textbackslash{}Discriminator\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=199pt]{classOpenApi_1_1Annotations_1_1Discriminator__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Open\+Api\textbackslash{}Annotations\textbackslash{}Discriminator\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=199pt]{classOpenApi_1_1Annotations_1_1Discriminator__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classOpenApi_1_1Annotations_1_1Discriminator_a478bbe14c02c4042850909ae366c0e44}\label{classOpenApi_1_1Annotations_1_1Discriminator_a478bbe14c02c4042850909ae366c0e44}} 
+{\bfseries \$property\+Name} = Generator\+::\+U\+N\+D\+E\+F\+I\+N\+ED
+\item 
+\mbox{\Hypertarget{classOpenApi_1_1Annotations_1_1Discriminator_a1c6564061f69b73b86e4502394ba62e8}\label{classOpenApi_1_1Annotations_1_1Discriminator_a1c6564061f69b73b86e4502394ba62e8}} 
+{\bfseries \$mapping} = Generator\+::\+U\+N\+D\+E\+F\+I\+N\+ED
+\end{DoxyCompactItemize}
+\subsection*{Static Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{classOpenApi_1_1Annotations_1_1Discriminator_a3aa5329000379e84ad30af3c609d9580}{\$\+\_\+required} = \mbox{[}\textquotesingle{}property\+Name\textquotesingle{}\mbox{]}
+\item 
+static \hyperlink{classOpenApi_1_1Annotations_1_1Discriminator_ae2094ef1c1205b035fe6d72a0069edaa}{\$\+\_\+types}
+\item 
+static static \hyperlink{classOpenApi_1_1Annotations_1_1Discriminator_a6463809ce5334a5f24d1c2e2c036059b}{\$\+\_\+parents}
+\item 
+static \hyperlink{classOpenApi_1_1Annotations_1_1Discriminator_aa109263aa6cc67aca9b4e3683c83e29e}{\$\+\_\+nested}
+\end{DoxyCompactItemize}
+\subsection*{Additional Inherited Members}
+
+
+\subsection{Detailed Description}
+The discriminator is a specific object in a schema which is used to inform the consumer of the specification of an alternative schema based on the value associated with it.
+
+This object is based on the \href{http://json-schema.org}{\tt J\+S\+ON Schema Specification} and uses a predefined subset of it. On top of this subset, there are extensions provided by this specification to allow for more complete documentation.
+
+\begin{DoxySeeAlso}{See also}
+\href{https://github.com/OAI/OpenAPI-Specification/blob/main/versions/3.1.0.md#discriminatorObject}{\tt O\+AI Discriminator Object} 
+
+\href{http://json-schema.org/}{\tt J\+S\+ON Schema}
+\end{DoxySeeAlso}
+
+
+\subsection{Member Data Documentation}
+\mbox{\Hypertarget{classOpenApi_1_1Annotations_1_1Discriminator_aa109263aa6cc67aca9b4e3683c83e29e}\label{classOpenApi_1_1Annotations_1_1Discriminator_aa109263aa6cc67aca9b4e3683c83e29e}} 
+\index{Open\+Api\+::\+Annotations\+::\+Discriminator@{Open\+Api\+::\+Annotations\+::\+Discriminator}!\$\+\_\+nested@{\$\+\_\+nested}}
+\index{\$\+\_\+nested@{\$\+\_\+nested}!Open\+Api\+::\+Annotations\+::\+Discriminator@{Open\+Api\+::\+Annotations\+::\+Discriminator}}
+\subsubsection{\texorpdfstring{\$\+\_\+nested}{$\_nested}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Annotations\textbackslash{}\+Discriminator\+::\$\+\_\+nested\hspace{0.3cm}{\ttfamily [static]}}
+
+{\bfseries Initial value\+:}
+\begin{DoxyCode}
+= [
+        Attachable::class => [\textcolor{stringliteral}{'attachables'}]
+\end{DoxyCode}
+\mbox{\Hypertarget{classOpenApi_1_1Annotations_1_1Discriminator_a6463809ce5334a5f24d1c2e2c036059b}\label{classOpenApi_1_1Annotations_1_1Discriminator_a6463809ce5334a5f24d1c2e2c036059b}} 
+\index{Open\+Api\+::\+Annotations\+::\+Discriminator@{Open\+Api\+::\+Annotations\+::\+Discriminator}!\$\+\_\+parents@{\$\+\_\+parents}}
+\index{\$\+\_\+parents@{\$\+\_\+parents}!Open\+Api\+::\+Annotations\+::\+Discriminator@{Open\+Api\+::\+Annotations\+::\+Discriminator}}
+\subsubsection{\texorpdfstring{\$\+\_\+parents}{$\_parents}}
+{\footnotesize\ttfamily static Open\+Api\textbackslash{}\+Annotations\textbackslash{}\+Discriminator\+::\$\+\_\+parents\hspace{0.3cm}{\ttfamily [static]}}
+
+{\bfseries Initial value\+:}
+\begin{DoxyCode}
+= [
+        Schema::class,
+        Property::class,
+        AdditionalProperties::class,
+        Items::class,
+        JsonContent::class,
+        XmlContent::class,
+    ]
+\end{DoxyCode}
+\mbox{\Hypertarget{classOpenApi_1_1Annotations_1_1Discriminator_a3aa5329000379e84ad30af3c609d9580}\label{classOpenApi_1_1Annotations_1_1Discriminator_a3aa5329000379e84ad30af3c609d9580}} 
+\index{Open\+Api\+::\+Annotations\+::\+Discriminator@{Open\+Api\+::\+Annotations\+::\+Discriminator}!\$\+\_\+required@{\$\+\_\+required}}
+\index{\$\+\_\+required@{\$\+\_\+required}!Open\+Api\+::\+Annotations\+::\+Discriminator@{Open\+Api\+::\+Annotations\+::\+Discriminator}}
+\subsubsection{\texorpdfstring{\$\+\_\+required}{$\_required}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Annotations\textbackslash{}\+Discriminator\+::\$\+\_\+required = \mbox{[}\textquotesingle{}property\+Name\textquotesingle{}\mbox{]}\hspace{0.3cm}{\ttfamily [static]}}
+
+\mbox{\Hypertarget{classOpenApi_1_1Annotations_1_1Discriminator_ae2094ef1c1205b035fe6d72a0069edaa}\label{classOpenApi_1_1Annotations_1_1Discriminator_ae2094ef1c1205b035fe6d72a0069edaa}} 
+\index{Open\+Api\+::\+Annotations\+::\+Discriminator@{Open\+Api\+::\+Annotations\+::\+Discriminator}!\$\+\_\+types@{\$\+\_\+types}}
+\index{\$\+\_\+types@{\$\+\_\+types}!Open\+Api\+::\+Annotations\+::\+Discriminator@{Open\+Api\+::\+Annotations\+::\+Discriminator}}
+\subsubsection{\texorpdfstring{\$\+\_\+types}{$\_types}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Annotations\textbackslash{}\+Discriminator\+::\$\+\_\+types\hspace{0.3cm}{\ttfamily [static]}}
+
+{\bfseries Initial value\+:}
+\begin{DoxyCode}
+= [
+        \textcolor{stringliteral}{'propertyName'} => \textcolor{stringliteral}{'string'}
+\end{DoxyCode}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/zircote/swagger-\/php/src/\+Annotations/Discriminator.\+php\end{DoxyCompactItemize}

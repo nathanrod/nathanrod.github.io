@@ -1,0 +1,344 @@
+\hypertarget{classReact_1_1Http_1_1Message_1_1ServerRequest}{}\section{React\textbackslash{}Http\textbackslash{}Message\textbackslash{}Server\+Request Class Reference}
+\label{classReact_1_1Http_1_1Message_1_1ServerRequest}\index{React\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Server\+Request@{React\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Server\+Request}}
+
+
+Inheritance diagram for React\textbackslash{}Http\textbackslash{}Message\textbackslash{}Server\+Request\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classReact_1_1Http_1_1Message_1_1ServerRequest__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Http\textbackslash{}Message\textbackslash{}Server\+Request\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classReact_1_1Http_1_1Message_1_1ServerRequest__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classReact_1_1Http_1_1Message_1_1ServerRequest_afcb31da7bcbbb22657b0920c3bba8db1}{\+\_\+\+\_\+construct} ( \$method, \$url, array \$headers=array(), \$body=\textquotesingle{}\textquotesingle{}, \$version=\textquotesingle{}1.\+1\textquotesingle{}, \$server\+Params=array())
+\item 
+\hyperlink{classReact_1_1Http_1_1Message_1_1ServerRequest_a4213f130b2d3388ad8ada7ee5892b9e8}{get\+Server\+Params} ()
+\item 
+\hyperlink{classReact_1_1Http_1_1Message_1_1ServerRequest_a630dab4c24a14e19b50c3b1a8a4f905d}{get\+Cookie\+Params} ()
+\item 
+\hyperlink{classReact_1_1Http_1_1Message_1_1ServerRequest_ae19a826b071d1697a959eea6cc9d506d}{with\+Cookie\+Params} (array \$cookies)
+\item 
+\hyperlink{classReact_1_1Http_1_1Message_1_1ServerRequest_a11814b6a0942e8d7fadb1501bd200cbd}{get\+Query\+Params} ()
+\item 
+\hyperlink{classReact_1_1Http_1_1Message_1_1ServerRequest_a3710c368216f4c024ac0f7bed1855152}{with\+Query\+Params} (array \$query)
+\item 
+\hyperlink{classReact_1_1Http_1_1Message_1_1ServerRequest_a4c593a26635e1850d10be5ba338f6717}{get\+Uploaded\+Files} ()
+\item 
+\hyperlink{classReact_1_1Http_1_1Message_1_1ServerRequest_a13de13ad6ef7b433334bb42df578e01a}{with\+Uploaded\+Files} (array \$uploaded\+Files)
+\item 
+\hyperlink{classReact_1_1Http_1_1Message_1_1ServerRequest_a1397ad5b71ec14412f641ed65cc1115b}{get\+Parsed\+Body} ()
+\item 
+\hyperlink{classReact_1_1Http_1_1Message_1_1ServerRequest_aaa6156be922b94327c281205bd018fe0}{with\+Parsed\+Body} (\$data)
+\item 
+\hyperlink{classReact_1_1Http_1_1Message_1_1ServerRequest_a70ab184761a005f940463dfbbd2c8f6f}{get\+Attributes} ()
+\item 
+\mbox{\Hypertarget{classReact_1_1Http_1_1Message_1_1ServerRequest_a618e6893dc92ded56a3217781a5b0103}\label{classReact_1_1Http_1_1Message_1_1ServerRequest_a618e6893dc92ded56a3217781a5b0103}} 
+{\bfseries get\+Attribute} (\$name, \$default=null)
+\item 
+\mbox{\Hypertarget{classReact_1_1Http_1_1Message_1_1ServerRequest_ab01217b99c29c5474ddda5bc5133cb12}\label{classReact_1_1Http_1_1Message_1_1ServerRequest_ab01217b99c29c5474ddda5bc5133cb12}} 
+{\bfseries with\+Attribute} (\$name, \$value)
+\item 
+\mbox{\Hypertarget{classReact_1_1Http_1_1Message_1_1ServerRequest_a76c4c7fc20e25c606ea678a8067b2fd7}\label{classReact_1_1Http_1_1Message_1_1ServerRequest_a76c4c7fc20e25c606ea678a8067b2fd7}} 
+{\bfseries without\+Attribute} (\$name)
+\end{DoxyCompactItemize}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{classReact_1_1Http_1_1Message_1_1ServerRequest_a4b564bdf487d8676f53ccedaeac6171c}{parse\+Message} (\$message, array \$server\+Params)
+\end{DoxyCompactItemize}
+\subsection*{Additional Inherited Members}
+
+
+\subsection{Detailed Description}
+Respresents an incoming server request message.
+
+This class implements the \href{https://www.php-fig.org/psr/psr-7/#321-psrhttpmessageserverrequestinterface}{\tt P\+S\+R-\/7 {\ttfamily Server\+Request\+Interface}} which extends the \href{https://www.php-fig.org/psr/psr-7/#32-psrhttpmessagerequestinterface}{\tt P\+S\+R-\/7 {\ttfamily Request\+Interface}} which in turn extends the \href{https://www.php-fig.org/psr/psr-7/#31-psrhttpmessagemessageinterface}{\tt P\+S\+R-\/7 {\ttfamily Message\+Interface}}.
+
+This is mostly used internally to represent each incoming request message. Likewise, you can also use this class in test cases to test how your web application reacts to certain H\+T\+TP requests.
+
+\begin{quote}
+Internally, this implementation builds on top of a base class which is \end{quote}
+considered an implementation detail that may change in the future.
+
+\begin{DoxySeeAlso}{See also}
+Server\+Request\+Interface 
+\end{DoxySeeAlso}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Message_1_1ServerRequest_afcb31da7bcbbb22657b0920c3bba8db1}\label{classReact_1_1Http_1_1Message_1_1ServerRequest_afcb31da7bcbbb22657b0920c3bba8db1}} 
+\index{React\+::\+Http\+::\+Message\+::\+Server\+Request@{React\+::\+Http\+::\+Message\+::\+Server\+Request}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!React\+::\+Http\+::\+Message\+::\+Server\+Request@{React\+::\+Http\+::\+Message\+::\+Server\+Request}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Server\+Request\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{}]{\$method,  }\item[{}]{\$url,  }\item[{array}]{\$headers = {\ttfamily array()},  }\item[{}]{\$body = {\ttfamily \textquotesingle{}\textquotesingle{}},  }\item[{}]{\$version = {\ttfamily \textquotesingle{}1.1\textquotesingle{}},  }\item[{}]{\$server\+Params = {\ttfamily array()} }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$method} & H\+T\+TP method for the request. \\
+\hline
+string | Uri\+Interface & {\em \$url} & U\+RL for the request. \\
+\hline
+ & {\em array$<$string,string$\vert$string\mbox{[}$\,$\mbox{]}$>$} & \$headers Headers for the message. \\
+\hline
+string | Readable\+Stream\+Interface | Stream\+Interface & {\em \$body} & Message body. \\
+\hline
+string & {\em \$version} & H\+T\+TP protocol version. \\
+\hline
+ & {\em array$<$string,string$>$} & \$server\+Params server-\/side parameters \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Message_1_1ServerRequest_a70ab184761a005f940463dfbbd2c8f6f}\label{classReact_1_1Http_1_1Message_1_1ServerRequest_a70ab184761a005f940463dfbbd2c8f6f}} 
+\index{React\+::\+Http\+::\+Message\+::\+Server\+Request@{React\+::\+Http\+::\+Message\+::\+Server\+Request}!get\+Attributes@{get\+Attributes}}
+\index{get\+Attributes@{get\+Attributes}!React\+::\+Http\+::\+Message\+::\+Server\+Request@{React\+::\+Http\+::\+Message\+::\+Server\+Request}}
+\subsubsection{\texorpdfstring{get\+Attributes()}{getAttributes()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Server\+Request\+::get\+Attributes (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Retrieve attributes derived from the request.
+
+The request \char`\"{}attributes\char`\"{} may be used to allow injection of any parameters derived from the request\+: e.\+g., the results of path match operations; the results of decrypting cookies; the results of deserializing non-\/form-\/encoded message bodies; etc. Attributes will be application and request specific, and C\+AN be mutable.
+
+\begin{DoxyReturn}{Returns}
+array Attributes derived from the request. 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfacePsr_1_1Http_1_1Message_1_1ServerRequestInterface_a0cda25a9b297c86e7813ffcb98ceb3df}{Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Server\+Request\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Message_1_1ServerRequest_a630dab4c24a14e19b50c3b1a8a4f905d}\label{classReact_1_1Http_1_1Message_1_1ServerRequest_a630dab4c24a14e19b50c3b1a8a4f905d}} 
+\index{React\+::\+Http\+::\+Message\+::\+Server\+Request@{React\+::\+Http\+::\+Message\+::\+Server\+Request}!get\+Cookie\+Params@{get\+Cookie\+Params}}
+\index{get\+Cookie\+Params@{get\+Cookie\+Params}!React\+::\+Http\+::\+Message\+::\+Server\+Request@{React\+::\+Http\+::\+Message\+::\+Server\+Request}}
+\subsubsection{\texorpdfstring{get\+Cookie\+Params()}{getCookieParams()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Server\+Request\+::get\+Cookie\+Params (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Retrieve cookies.
+
+Retrieves cookies sent by the client to the server.
+
+The data M\+U\+ST be compatible with the structure of the \$\+\_\+\+C\+O\+O\+K\+IE superglobal.
+
+\begin{DoxyReturn}{Returns}
+array 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfacePsr_1_1Http_1_1Message_1_1ServerRequestInterface_ab9ba930a8a2d62d54213dc07334fc379}{Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Server\+Request\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Message_1_1ServerRequest_a1397ad5b71ec14412f641ed65cc1115b}\label{classReact_1_1Http_1_1Message_1_1ServerRequest_a1397ad5b71ec14412f641ed65cc1115b}} 
+\index{React\+::\+Http\+::\+Message\+::\+Server\+Request@{React\+::\+Http\+::\+Message\+::\+Server\+Request}!get\+Parsed\+Body@{get\+Parsed\+Body}}
+\index{get\+Parsed\+Body@{get\+Parsed\+Body}!React\+::\+Http\+::\+Message\+::\+Server\+Request@{React\+::\+Http\+::\+Message\+::\+Server\+Request}}
+\subsubsection{\texorpdfstring{get\+Parsed\+Body()}{getParsedBody()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Server\+Request\+::get\+Parsed\+Body (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Retrieve any parameters provided in the request body.
+
+If the request Content-\/\+Type is either application/x-\/www-\/form-\/urlencoded or multipart/form-\/data, and the request method is P\+O\+ST, this method M\+U\+ST return the contents of \$\+\_\+\+P\+O\+ST.
+
+Otherwise, this method may return any results of deserializing the request body content; as parsing returns structured content, the potential types M\+U\+ST be arrays or objects only. A null value indicates the absence of body content.
+
+\begin{DoxyReturn}{Returns}
+null$\vert$array$\vert$object The deserialized body parameters, if any. These will typically be an array or object. 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfacePsr_1_1Http_1_1Message_1_1ServerRequestInterface_adea56ff4819890170ede9220c25cfbb1}{Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Server\+Request\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Message_1_1ServerRequest_a11814b6a0942e8d7fadb1501bd200cbd}\label{classReact_1_1Http_1_1Message_1_1ServerRequest_a11814b6a0942e8d7fadb1501bd200cbd}} 
+\index{React\+::\+Http\+::\+Message\+::\+Server\+Request@{React\+::\+Http\+::\+Message\+::\+Server\+Request}!get\+Query\+Params@{get\+Query\+Params}}
+\index{get\+Query\+Params@{get\+Query\+Params}!React\+::\+Http\+::\+Message\+::\+Server\+Request@{React\+::\+Http\+::\+Message\+::\+Server\+Request}}
+\subsubsection{\texorpdfstring{get\+Query\+Params()}{getQueryParams()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Server\+Request\+::get\+Query\+Params (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Retrieve query string arguments.
+
+Retrieves the deserialized query string arguments, if any.
+
+Note\+: the query params might not be in sync with the U\+RI or server params. If you need to ensure you are only getting the original values, you may need to parse the query string from {\ttfamily \hyperlink{classReact_1_1Http_1_1Io_1_1AbstractRequest_a4f7355397c365061936f4bd34fd9a717}{get\+Uri()}-\/$>$get\+Query()} or from the {\ttfamily Q\+U\+E\+R\+Y\+\_\+\+S\+T\+R\+I\+NG} server param.
+
+\begin{DoxyReturn}{Returns}
+array 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfacePsr_1_1Http_1_1Message_1_1ServerRequestInterface_af4fa67cf103fab09a968c650abea76f2}{Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Server\+Request\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Message_1_1ServerRequest_a4213f130b2d3388ad8ada7ee5892b9e8}\label{classReact_1_1Http_1_1Message_1_1ServerRequest_a4213f130b2d3388ad8ada7ee5892b9e8}} 
+\index{React\+::\+Http\+::\+Message\+::\+Server\+Request@{React\+::\+Http\+::\+Message\+::\+Server\+Request}!get\+Server\+Params@{get\+Server\+Params}}
+\index{get\+Server\+Params@{get\+Server\+Params}!React\+::\+Http\+::\+Message\+::\+Server\+Request@{React\+::\+Http\+::\+Message\+::\+Server\+Request}}
+\subsubsection{\texorpdfstring{get\+Server\+Params()}{getServerParams()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Server\+Request\+::get\+Server\+Params (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Retrieve server parameters.
+
+Retrieves data related to the incoming request environment, typically derived from P\+HP\textquotesingle{}s \$\+\_\+\+S\+E\+R\+V\+ER superglobal. The data IS N\+OT R\+E\+Q\+U\+I\+R\+ED to originate from \$\+\_\+\+S\+E\+R\+V\+ER.
+
+\begin{DoxyReturn}{Returns}
+array 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfacePsr_1_1Http_1_1Message_1_1ServerRequestInterface_a92fa019aa4ebe9839cf931708548879f}{Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Server\+Request\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Message_1_1ServerRequest_a4c593a26635e1850d10be5ba338f6717}\label{classReact_1_1Http_1_1Message_1_1ServerRequest_a4c593a26635e1850d10be5ba338f6717}} 
+\index{React\+::\+Http\+::\+Message\+::\+Server\+Request@{React\+::\+Http\+::\+Message\+::\+Server\+Request}!get\+Uploaded\+Files@{get\+Uploaded\+Files}}
+\index{get\+Uploaded\+Files@{get\+Uploaded\+Files}!React\+::\+Http\+::\+Message\+::\+Server\+Request@{React\+::\+Http\+::\+Message\+::\+Server\+Request}}
+\subsubsection{\texorpdfstring{get\+Uploaded\+Files()}{getUploadedFiles()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Server\+Request\+::get\+Uploaded\+Files (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Retrieve normalized file upload data.
+
+This method returns upload metadata in a normalized tree, with each leaf an instance of Psr.
+
+These values M\+AY be prepared from \$\+\_\+\+F\+I\+L\+ES or the message body during instantiation, or M\+AY be injected via \hyperlink{classReact_1_1Http_1_1Message_1_1ServerRequest_a13de13ad6ef7b433334bb42df578e01a}{with\+Uploaded\+Files()}.
+
+\begin{DoxyReturn}{Returns}
+array An array tree of Uploaded\+File\+Interface instances; an empty array M\+U\+ST be returned if no data is present. 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfacePsr_1_1Http_1_1Message_1_1ServerRequestInterface_ae89e3ec7f266c270ff9e7572c6d4a23f}{Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Server\+Request\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Message_1_1ServerRequest_a4b564bdf487d8676f53ccedaeac6171c}\label{classReact_1_1Http_1_1Message_1_1ServerRequest_a4b564bdf487d8676f53ccedaeac6171c}} 
+\index{React\+::\+Http\+::\+Message\+::\+Server\+Request@{React\+::\+Http\+::\+Message\+::\+Server\+Request}!parse\+Message@{parse\+Message}}
+\index{parse\+Message@{parse\+Message}!React\+::\+Http\+::\+Message\+::\+Server\+Request@{React\+::\+Http\+::\+Message\+::\+Server\+Request}}
+\subsubsection{\texorpdfstring{parse\+Message()}{parseMessage()}}
+{\footnotesize\ttfamily static React\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Server\+Request\+::parse\+Message (\begin{DoxyParamCaption}\item[{}]{\$message,  }\item[{array}]{\$server\+Params }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+\mbox{[}Internal\mbox{]} Parse incoming H\+T\+TP protocol message \mbox{\Hypertarget{classReact_1_1Http_1_1Message_1_1ServerRequest_ae19a826b071d1697a959eea6cc9d506d}\label{classReact_1_1Http_1_1Message_1_1ServerRequest_ae19a826b071d1697a959eea6cc9d506d}} 
+\index{React\+::\+Http\+::\+Message\+::\+Server\+Request@{React\+::\+Http\+::\+Message\+::\+Server\+Request}!with\+Cookie\+Params@{with\+Cookie\+Params}}
+\index{with\+Cookie\+Params@{with\+Cookie\+Params}!React\+::\+Http\+::\+Message\+::\+Server\+Request@{React\+::\+Http\+::\+Message\+::\+Server\+Request}}
+\subsubsection{\texorpdfstring{with\+Cookie\+Params()}{withCookieParams()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Server\+Request\+::with\+Cookie\+Params (\begin{DoxyParamCaption}\item[{array}]{\$cookies }\end{DoxyParamCaption})}
+
+Return an instance with the specified cookies.
+
+The data IS N\+OT R\+E\+Q\+U\+I\+R\+ED to come from the \$\+\_\+\+C\+O\+O\+K\+IE superglobal, but M\+U\+ST be compatible with the structure of \$\+\_\+\+C\+O\+O\+K\+IE. Typically, this data will be injected at instantiation.
+
+This method M\+U\+ST N\+OT update the related Cookie header of the request instance, nor related values in the server params.
+
+This method M\+U\+ST be implemented in such a way as to retain the immutability of the message, and M\+U\+ST return an instance that has the updated cookie values.
+
+
+\begin{DoxyParams}[1]{Parameters}
+array & {\em \$cookies} & Array of key/value pairs representing cookies. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+static 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfacePsr_1_1Http_1_1Message_1_1ServerRequestInterface_a5f7d52160bd70abcc43f5b3940dd14eb}{Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Server\+Request\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Message_1_1ServerRequest_aaa6156be922b94327c281205bd018fe0}\label{classReact_1_1Http_1_1Message_1_1ServerRequest_aaa6156be922b94327c281205bd018fe0}} 
+\index{React\+::\+Http\+::\+Message\+::\+Server\+Request@{React\+::\+Http\+::\+Message\+::\+Server\+Request}!with\+Parsed\+Body@{with\+Parsed\+Body}}
+\index{with\+Parsed\+Body@{with\+Parsed\+Body}!React\+::\+Http\+::\+Message\+::\+Server\+Request@{React\+::\+Http\+::\+Message\+::\+Server\+Request}}
+\subsubsection{\texorpdfstring{with\+Parsed\+Body()}{withParsedBody()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Server\+Request\+::with\+Parsed\+Body (\begin{DoxyParamCaption}\item[{}]{\$data }\end{DoxyParamCaption})}
+
+Return an instance with the specified body parameters.
+
+These M\+AY be injected during instantiation.
+
+If the request Content-\/\+Type is either application/x-\/www-\/form-\/urlencoded or multipart/form-\/data, and the request method is P\+O\+ST, use this method O\+N\+LY to inject the contents of \$\+\_\+\+P\+O\+ST.
+
+The data IS N\+OT R\+E\+Q\+U\+I\+R\+ED to come from \$\+\_\+\+P\+O\+ST, but M\+U\+ST be the results of deserializing the request body content. Deserialization/parsing returns structured data, and, as such, this method O\+N\+LY accepts arrays or objects, or a null value if nothing was available to parse.
+
+As an example, if content negotiation determines that the request data is a J\+S\+ON payload, this method could be used to create a request instance with the deserialized parameters.
+
+This method M\+U\+ST be implemented in such a way as to retain the immutability of the message, and M\+U\+ST return an instance that has the updated body parameters.
+
+
+\begin{DoxyParams}[1]{Parameters}
+null | array | object & {\em \$data} & The deserialized body data. This will typically be in an array or object. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+static 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+
+
+Implements \hyperlink{interfacePsr_1_1Http_1_1Message_1_1ServerRequestInterface_ac8dbe5e28829d7cb0d5b753eb5df8bc9}{Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Server\+Request\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Message_1_1ServerRequest_a3710c368216f4c024ac0f7bed1855152}\label{classReact_1_1Http_1_1Message_1_1ServerRequest_a3710c368216f4c024ac0f7bed1855152}} 
+\index{React\+::\+Http\+::\+Message\+::\+Server\+Request@{React\+::\+Http\+::\+Message\+::\+Server\+Request}!with\+Query\+Params@{with\+Query\+Params}}
+\index{with\+Query\+Params@{with\+Query\+Params}!React\+::\+Http\+::\+Message\+::\+Server\+Request@{React\+::\+Http\+::\+Message\+::\+Server\+Request}}
+\subsubsection{\texorpdfstring{with\+Query\+Params()}{withQueryParams()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Server\+Request\+::with\+Query\+Params (\begin{DoxyParamCaption}\item[{array}]{\$query }\end{DoxyParamCaption})}
+
+Return an instance with the specified query string arguments.
+
+These values S\+H\+O\+U\+LD remain immutable over the course of the incoming request. They M\+AY be injected during instantiation, such as from P\+HP\textquotesingle{}s \$\+\_\+\+G\+ET superglobal, or M\+AY be derived from some other value such as the U\+RI. In cases where the arguments are parsed from the U\+RI, the data M\+U\+ST be compatible with what P\+HP\textquotesingle{}s parse\+\_\+str() would return for purposes of how duplicate query parameters are handled, and how nested sets are handled.
+
+Setting query string arguments M\+U\+ST N\+OT change the U\+RI stored by the request, nor the values in the server params.
+
+This method M\+U\+ST be implemented in such a way as to retain the immutability of the message, and M\+U\+ST return an instance that has the updated query string arguments.
+
+
+\begin{DoxyParams}[1]{Parameters}
+array & {\em \$query} & Array of query string arguments, typically from \$\+\_\+\+G\+ET. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+static 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfacePsr_1_1Http_1_1Message_1_1ServerRequestInterface_aa291bcf612e3f975b929eeb6a23afbf6}{Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Server\+Request\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Message_1_1ServerRequest_a13de13ad6ef7b433334bb42df578e01a}\label{classReact_1_1Http_1_1Message_1_1ServerRequest_a13de13ad6ef7b433334bb42df578e01a}} 
+\index{React\+::\+Http\+::\+Message\+::\+Server\+Request@{React\+::\+Http\+::\+Message\+::\+Server\+Request}!with\+Uploaded\+Files@{with\+Uploaded\+Files}}
+\index{with\+Uploaded\+Files@{with\+Uploaded\+Files}!React\+::\+Http\+::\+Message\+::\+Server\+Request@{React\+::\+Http\+::\+Message\+::\+Server\+Request}}
+\subsubsection{\texorpdfstring{with\+Uploaded\+Files()}{withUploadedFiles()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Server\+Request\+::with\+Uploaded\+Files (\begin{DoxyParamCaption}\item[{array}]{\$uploaded\+Files }\end{DoxyParamCaption})}
+
+Create a new instance with the specified uploaded files.
+
+This method M\+U\+ST be implemented in such a way as to retain the immutability of the message, and M\+U\+ST return an instance that has the updated body parameters.
+
+
+\begin{DoxyParams}[1]{Parameters}
+array & {\em \$uploaded\+Files} & An array tree of Uploaded\+File\+Interface instances. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+static 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+
+
+Implements \hyperlink{interfacePsr_1_1Http_1_1Message_1_1ServerRequestInterface_aeab9588f1afa2cdccd04671260ecaec8}{Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Server\+Request\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/http/src/\+Message/Server\+Request.\+php\end{DoxyCompactItemize}

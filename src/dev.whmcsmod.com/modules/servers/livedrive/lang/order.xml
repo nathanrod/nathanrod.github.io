@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations>
+    <translation id="InvalidResellerId">
+        <english>Invalid reseller id</english>
+        <spanish>Id de reseller inválido</spanish>
+        <french>Blancs id revendeur</french>
+        <german>Ungültige Wiederverkäufer-ID</german>
+        <italian>Id rivenditore non valido</italian>
+        <russian>Неверный идентификатор посредника</russian>
+        <arabic>غير صالح معرف التجزئة</arabic>
+        <croatian>Neispravan ID prodavač</croatian>
+        <czech>Neplatné id prodejce</czech>
+        <danish>Ugyldig forhandler id</danish>
+        <dutch>Ongeldige reseller-ID</dutch>
+        <norwegian>Ugyldig forhandler id</norwegian>
+        <portuguese-br>ID inválida revendedor</portuguese-br>
+        <portuguese-pt>ID inválida revendedor</portuguese-pt>
+        <swedish>Ogiltig återförsäljare id</swedish>
+        <turkish>Geçersiz satıcı kimliği</turkish>
+    </translation>
+    <translation id="InUse">
+        <english>Subdomain in use</english>
+        <spanish>Subdominio en uso</spanish>
+        <french>Un sous-domaine en cours d'utilisation</french>
+        <german>Subdomain im Einsatz</german>
+        <italian>Sottodominio in uso</italian>
+        <russian>Субдомен в использовании</russian>
+        <arabic>المجال الفرعي في استخدام</arabic>
+        <croatian>Poddomena u uporabi</croatian>
+        <czech>Subdoména v provozu</czech>
+        <danish>Underdomæne i brug</danish>
+        <dutch>Subdomein gebruikt</dutch>
+        <norwegian>Underdomene i bruk</norwegian>
+        <portuguese-br>Subdomínio em uso</portuguese-br>
+        <portuguese-pt>Subdomínio em uso</portuguese-pt>
+        <swedish>Underdomän används</swedish>
+        <turkish>Kullanılan alt etki</turkish>
+    </translation>
+    <translation id="ContainsReservedOrOffensiveWord">
+        <english>Subdomain contains reserved or offensive word</english>
+        <spanish>El subdominio contiene palabras reservadas u ofensivas</spanish>
+        <french>Sous-domaine contient le mot réservé ou offensant</french>
+        <german>Subdomain enthält reservierte oder anstößige Wort</german>
+        <italian>Sottodominio contiene parola riservata o offensivo</italian>
+        <russian>Субдомен содержит зарезервированные или оскорбительным словом</russian>
+        <arabic>فرعي يحتوي على كلمة محجوزة أو هجوم</arabic>
+        <croatian>Poddomena sadrži rezervirano ili uvredljiv riječ</croatian>
+        <czech>Subdoména obsahuje vyhrazené nebo urážlivé slovo</czech>
+        <danish>Underdomæne indeholder reserverede eller stødende ord</danish>
+        <dutch>Subdomein bevat gereserveerd of beledigend woord</dutch>
+        <norwegian>Underdomene inneholder reserverte eller støtende ord</norwegian>
+        <portuguese-br>Subdomínio contém palavra reservada ou ofensivo</portuguese-br>
+        <portuguese-pt>Subdomínio contém palavra reservada ou ofensivo</portuguese-pt>
+        <swedish>Underdomän innehåller reserverade eller stötande ord</swedish>
+        <turkish>Subdomain ayrılmış veya saldırgan kelime içerir</turkish>
+    </translation>
+    <translation id="ContainsLessThan4Chars">
+        <english>Subdomain contains less than 4 chars</english>
+        <spanish>El subdominio contiene menos de 4 letras</spanish>
+        <french>Sous-domaine contient moins de 4 caractères</french>
+        <german>Subdomain enthält weniger als 4 Zeichen</german>
+        <italian>Sottodominio contiene meno di 4 caratteri</italian>
+        <russian>Субдомен содержит менее 4 символов</russian>
+        <arabic>فرعي يحتوي على أقل من 4 حروف</arabic>
+        <croatian>Poddomena sadrži manje od 4 znakova</croatian>
+        <czech>Subdoména obsahuje méně než 4 znaků</czech>
+        <danish>Underdomæne indeholder mindre end 4 tegn</danish>
+        <dutch>Subdomein bevat minder dan 4 chars</dutch>
+        <norwegian>Underdomenet inneholder mindre enn 4 tegn</norwegian>
+        <portuguese-br>Subdomínio contém menos do que 4 caracteres</portuguese-br>
+        <portuguese-pt>Subdomínio contém menos do que 4 caracteres</portuguese-pt>
+        <swedish>Underdomän innehåller mindre än 4 tecken</swedish>
+        <turkish>Subdomain az 4 karakter içeriyor</turkish>
+    </translation>
+    <translation id="ContainsMoreThen50Chars">
+        <english>Subdomain contains more than 50 chars</english>
+        <spanish>El subdominio contiene más de 50 letras</spanish>
+        <french>Sous-domaine contient plus de 50 caractères</french>
+        <german>Subdomain enthält mehr als 50 Zeichen</german>
+        <italian>Sottodominio contiene più di 50 caratteri</italian>
+        <russian>Субдомен содержит более 50 символов</russian>
+        <arabic>فرعي يحتوي على أكثر من 50 حرف</arabic>
+        <croatian>Poddomena sadrži više od 50 znakova</croatian>
+        <czech>Subdoména obsahuje více než 50 znaků</czech>
+        <danish>Underdomæne indeholder mere end 50 remanenser</danish>
+        <dutch>Subdomein bevat meer dan 50 tekens</dutch>
+        <norwegian>Underdomenet inneholder mer enn 50 tegn</norwegian>
+        <portuguese-br>Subdomínio contém mais de 50 caracteres</portuguese-br>
+        <portuguese-pt>Subdomínio contém mais de 50 caracteres</portuguese-pt>
+        <swedish>Underdomän innehåller mer än 50 tecken</swedish>
+        <turkish>Subdomain 50'den fazla karakter içeriyor</turkish>
+    </translation>
+    <translation id="InvalidSubDomain">
+        <english>Invalid subdomain</english>
+        <spanish>Subdominio inválido</spanish>
+        <french>Blancs sous-domaine</french>
+        <german>Ungültige Subdomain</german>
+        <italian>valido sottodominio</italian>
+        <russian>Неверное поддомен</russian>
+        <arabic>غير صالحة فرعي</arabic>
+        <croatian>Invalid poddomena</croatian>
+        <czech>neplatný subdoménu</czech>
+        <danish>Ugyldig subdomæne</danish>
+        <dutch>Ongeldige subdomein</dutch>
+        <norwegian>Ugyldig underdomene</norwegian>
+        <portuguese-br>subdomínio inválido</portuguese-br>
+        <portuguese-pt>subdomínio inválido</portuguese-pt>
+        <swedish>ogiltig subdomän</swedish>
+        <turkish>Geçersiz subdomain</turkish>
+    </translation>
+</translations>

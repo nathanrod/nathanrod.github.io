@@ -1,0 +1,119 @@
+\hypertarget{classPhpCsFixer_1_1DocBlock_1_1DocBlock}{}\section{Php\+Cs\+Fixer\textbackslash{}Doc\+Block\textbackslash{}Doc\+Block Class Reference}
+\label{classPhpCsFixer_1_1DocBlock_1_1DocBlock}\index{Php\+Cs\+Fixer\textbackslash{}\+Doc\+Block\textbackslash{}\+Doc\+Block@{Php\+Cs\+Fixer\textbackslash{}\+Doc\+Block\textbackslash{}\+Doc\+Block}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classPhpCsFixer_1_1DocBlock_1_1DocBlock_a758a24ad9a7197227d75c6f4852b87ab}{\+\_\+\+\_\+construct} (string \$content, ?\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1Analysis_1_1NamespaceAnalysis}{Namespace\+Analysis} \$namespace=null, array \$namespace\+Uses=\mbox{[}$\,$\mbox{]})
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1DocBlock_1_1DocBlock_a1ba8e6414878819d4781e46ca8ab7f00}\label{classPhpCsFixer_1_1DocBlock_1_1DocBlock_a1ba8e6414878819d4781e46ca8ab7f00}} 
+{\bfseries \+\_\+\+\_\+to\+String} ()
+\item 
+\hyperlink{classPhpCsFixer_1_1DocBlock_1_1DocBlock_a52503a79969e74e999e38bdee110fef3}{get\+Lines} ()
+\item 
+\hyperlink{classPhpCsFixer_1_1DocBlock_1_1DocBlock_aca74d92d4999754bdcc689aee9b16511}{get\+Line} (int \$pos)
+\item 
+\hyperlink{classPhpCsFixer_1_1DocBlock_1_1DocBlock_aa01a4e0f22c5e233d8406cfba97d7775}{get\+Annotations} ()
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1DocBlock_1_1DocBlock_a7c412d128cd77d0d4a58bf9ce9ed0319}\label{classPhpCsFixer_1_1DocBlock_1_1DocBlock_a7c412d128cd77d0d4a58bf9ce9ed0319}} 
+{\bfseries is\+Multi\+Line} ()
+\item 
+\hyperlink{classPhpCsFixer_1_1DocBlock_1_1DocBlock_a31b8d4fd7290fae7cb25a28960a563b9}{make\+Multi\+Line} (string \$indent, string \$line\+End)
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1DocBlock_1_1DocBlock_ab5bdfbe6e3dd2c8dbf3bc20ca9a2ff20}\label{classPhpCsFixer_1_1DocBlock_1_1DocBlock_ab5bdfbe6e3dd2c8dbf3bc20ca9a2ff20}} 
+{\bfseries make\+Single\+Line} ()
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1DocBlock_1_1DocBlock_aecc0c8b271583259e254a20e9635cf0c}\label{classPhpCsFixer_1_1DocBlock_1_1DocBlock_aecc0c8b271583259e254a20e9635cf0c}} 
+{\bfseries get\+Annotation} (int \$pos)
+\item 
+\hyperlink{classPhpCsFixer_1_1DocBlock_1_1DocBlock_a496ff8fd5768e9ca4d092a44c933fd67}{get\+Annotations\+Of\+Type} (\$types)
+\item 
+\hyperlink{classPhpCsFixer_1_1DocBlock_1_1DocBlock_ac708ef43128c9573c635ef0e6970f008}{get\+Content} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+This class represents a docblock.
+
+It internally splits it up into \char`\"{}lines\char`\"{} that we can manipulate.
+
+\begin{DoxyAuthor}{Author}
+Graham Campbell \href{mailto:hello@gjcampbell.co.uk}{\tt hello@gjcampbell.\+co.\+uk} 
+\end{DoxyAuthor}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1DocBlock_1_1DocBlock_a758a24ad9a7197227d75c6f4852b87ab}\label{classPhpCsFixer_1_1DocBlock_1_1DocBlock_a758a24ad9a7197227d75c6f4852b87ab}} 
+\index{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Doc\+Block\textbackslash{}\+Doc\+Block\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{string}]{\$content,  }\item[{?\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1Analysis_1_1NamespaceAnalysis}{Namespace\+Analysis}}]{\$namespace = {\ttfamily null},  }\item[{array}]{\$namespace\+Uses = {\ttfamily \mbox{[}\mbox{]}} }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}{Parameters}
+{\em list$<$\+Namespace\+Use\+Analysis$>$} & \$namespace\+Uses \\
+\hline
+\end{DoxyParams}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1DocBlock_1_1DocBlock_aa01a4e0f22c5e233d8406cfba97d7775}\label{classPhpCsFixer_1_1DocBlock_1_1DocBlock_aa01a4e0f22c5e233d8406cfba97d7775}} 
+\index{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block}!get\+Annotations@{get\+Annotations}}
+\index{get\+Annotations@{get\+Annotations}!Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block}}
+\subsubsection{\texorpdfstring{get\+Annotations()}{getAnnotations()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Doc\+Block\textbackslash{}\+Doc\+Block\+::get\+Annotations (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Get this docblock\textquotesingle{}s annotations.
+
+\begin{DoxyReturn}{Returns}
+list$<$\+Annotation$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classPhpCsFixer_1_1DocBlock_1_1DocBlock_a496ff8fd5768e9ca4d092a44c933fd67}\label{classPhpCsFixer_1_1DocBlock_1_1DocBlock_a496ff8fd5768e9ca4d092a44c933fd67}} 
+\index{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block}!get\+Annotations\+Of\+Type@{get\+Annotations\+Of\+Type}}
+\index{get\+Annotations\+Of\+Type@{get\+Annotations\+Of\+Type}!Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block}}
+\subsubsection{\texorpdfstring{get\+Annotations\+Of\+Type()}{getAnnotationsOfType()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Doc\+Block\textbackslash{}\+Doc\+Block\+::get\+Annotations\+Of\+Type (\begin{DoxyParamCaption}\item[{}]{\$types }\end{DoxyParamCaption})}
+
+Get specific types of annotations only.
+
+
+\begin{DoxyParams}{Parameters}
+{\em list$<$string$>$$\vert$string} & \$types\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+list$<$\+Annotation$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classPhpCsFixer_1_1DocBlock_1_1DocBlock_ac708ef43128c9573c635ef0e6970f008}\label{classPhpCsFixer_1_1DocBlock_1_1DocBlock_ac708ef43128c9573c635ef0e6970f008}} 
+\index{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block}!get\+Content@{get\+Content}}
+\index{get\+Content@{get\+Content}!Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block}}
+\subsubsection{\texorpdfstring{get\+Content()}{getContent()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Doc\+Block\textbackslash{}\+Doc\+Block\+::get\+Content (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Get the actual content of this docblock. \mbox{\Hypertarget{classPhpCsFixer_1_1DocBlock_1_1DocBlock_aca74d92d4999754bdcc689aee9b16511}\label{classPhpCsFixer_1_1DocBlock_1_1DocBlock_aca74d92d4999754bdcc689aee9b16511}} 
+\index{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block}!get\+Line@{get\+Line}}
+\index{get\+Line@{get\+Line}!Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block}}
+\subsubsection{\texorpdfstring{get\+Line()}{getLine()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Doc\+Block\textbackslash{}\+Doc\+Block\+::get\+Line (\begin{DoxyParamCaption}\item[{int}]{\$pos }\end{DoxyParamCaption})}
+
+Get a single line. \mbox{\Hypertarget{classPhpCsFixer_1_1DocBlock_1_1DocBlock_a52503a79969e74e999e38bdee110fef3}\label{classPhpCsFixer_1_1DocBlock_1_1DocBlock_a52503a79969e74e999e38bdee110fef3}} 
+\index{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block}!get\+Lines@{get\+Lines}}
+\index{get\+Lines@{get\+Lines}!Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block}}
+\subsubsection{\texorpdfstring{get\+Lines()}{getLines()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Doc\+Block\textbackslash{}\+Doc\+Block\+::get\+Lines (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Get this docblock\textquotesingle{}s lines.
+
+\begin{DoxyReturn}{Returns}
+list$<$\+Line$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classPhpCsFixer_1_1DocBlock_1_1DocBlock_a31b8d4fd7290fae7cb25a28960a563b9}\label{classPhpCsFixer_1_1DocBlock_1_1DocBlock_a31b8d4fd7290fae7cb25a28960a563b9}} 
+\index{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block}!make\+Multi\+Line@{make\+Multi\+Line}}
+\index{make\+Multi\+Line@{make\+Multi\+Line}!Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block@{Php\+Cs\+Fixer\+::\+Doc\+Block\+::\+Doc\+Block}}
+\subsubsection{\texorpdfstring{make\+Multi\+Line()}{makeMultiLine()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Doc\+Block\textbackslash{}\+Doc\+Block\+::make\+Multi\+Line (\begin{DoxyParamCaption}\item[{string}]{\$indent,  }\item[{string}]{\$line\+End }\end{DoxyParamCaption})}
+
+Take a one line doc block, and turn it into a multi line doc block. 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/friendsofphp/php-\/cs-\/fixer/src/\+Doc\+Block/Doc\+Block.\+php\end{DoxyCompactItemize}

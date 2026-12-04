@@ -1,0 +1,24 @@
+\hypertarget{classPhpCsFixer_1_1FileReader}{}\section{Php\+Cs\+Fixer\textbackslash{}File\+Reader Class Reference}
+\label{classPhpCsFixer_1_1FileReader}\index{Php\+Cs\+Fixer\textbackslash{}\+File\+Reader@{Php\+Cs\+Fixer\textbackslash{}\+File\+Reader}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1FileReader_acd880a03239ade6c138a54482bc1a479}\label{classPhpCsFixer_1_1FileReader_acd880a03239ade6c138a54482bc1a479}} 
+{\bfseries read} (string \$file\+Path)
+\end{DoxyCompactItemize}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1FileReader_acb6290e2e3bc0e59362a9076225c62e8}\label{classPhpCsFixer_1_1FileReader_acb6290e2e3bc0e59362a9076225c62e8}} 
+static {\bfseries create\+Singleton} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+File reader that unify access to regular file and stdin-\/alike file.
+
+Regular file could be read multiple times with {\ttfamily file\+\_\+get\+\_\+contents}, but file provided on stdin cannot. Consecutive try will provide empty content for stdin-\/alike file. This reader unifies access to them. 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/friendsofphp/php-\/cs-\/fixer/src/File\+Reader.\+php\end{DoxyCompactItemize}

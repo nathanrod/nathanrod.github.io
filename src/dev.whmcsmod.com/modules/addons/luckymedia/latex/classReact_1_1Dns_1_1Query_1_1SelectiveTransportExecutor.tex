@@ -1,0 +1,120 @@
+\hypertarget{classReact_1_1Dns_1_1Query_1_1SelectiveTransportExecutor}{}\section{React\textbackslash{}Dns\textbackslash{}Query\textbackslash{}Selective\+Transport\+Executor Class Reference}
+\label{classReact_1_1Dns_1_1Query_1_1SelectiveTransportExecutor}\index{React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Selective\+Transport\+Executor@{React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Selective\+Transport\+Executor}}
+
+
+Inheritance diagram for React\textbackslash{}Dns\textbackslash{}Query\textbackslash{}Selective\+Transport\+Executor\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=226pt]{classReact_1_1Dns_1_1Query_1_1SelectiveTransportExecutor__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Dns\textbackslash{}Query\textbackslash{}Selective\+Transport\+Executor\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=226pt]{classReact_1_1Dns_1_1Query_1_1SelectiveTransportExecutor__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Query_1_1SelectiveTransportExecutor_acf7affc1c492fd4be67e9431663bf089}\label{classReact_1_1Dns_1_1Query_1_1SelectiveTransportExecutor_acf7affc1c492fd4be67e9431663bf089}} 
+{\bfseries \+\_\+\+\_\+construct} (\hyperlink{interfaceReact_1_1Dns_1_1Query_1_1ExecutorInterface}{Executor\+Interface} \$datagram\+Executor, \hyperlink{interfaceReact_1_1Dns_1_1Query_1_1ExecutorInterface}{Executor\+Interface} \$stream\+Executor)
+\item 
+\hyperlink{classReact_1_1Dns_1_1Query_1_1SelectiveTransportExecutor_ad4d38692697beb545fd79b77740d737a}{query} (\hyperlink{classReact_1_1Dns_1_1Query_1_1Query}{Query} \$query)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Send D\+NS queries over a U\+DP or T\+C\+P/\+IP stream transport.
+
+This class will automatically choose the correct transport protocol to send a D\+NS query to your D\+NS server. It will always try to send it over the more efficient U\+DP transport first. If this query yields a size related issue (truncated messages), it will retry over a streaming T\+C\+P/\+IP transport.
+
+For more advanced usages one can utilize this class directly. The following example looks up the {\ttfamily I\+Pv6} address for {\ttfamily reactphp.\+org}.
+
+
+\begin{DoxyCode}
+$executor = \textcolor{keyword}{new} SelectiveTransportExecutor($udpExecutor, $tcpExecutor);
+
+$executor->query(
+    \textcolor{keyword}{new} Query($name, Message::TYPE\_AAAA, Message::CLASS\_IN)
+)->then(\textcolor{keyword}{function} (Message $message) \{
+    \textcolor{keywordflow}{foreach} ($message->answers as $answer) \{
+        echo \textcolor{stringliteral}{'IPv6: '} . $answer->data . PHP\_EOL;
+    \}
+\}, \textcolor{stringliteral}{'printf'});
+\end{DoxyCode}
+
+
+Note that this executor only implements the logic to select the correct transport for the given D\+NS query. Implementing the correct transport logic, implementing timeouts and any retry logic is left up to the given executors, see also \href{#udptransportexecutor}{\tt {\ttfamily Udp\+Transport\+Executor}} and \href{#tcptransportexecutor}{\tt {\ttfamily Tcp\+Transport\+Executor}} for more details.
+
+Note that this executor is entirely async and as such allows you to execute any number of queries concurrently. You should probably limit the number of concurrent queries in your application or you\textquotesingle{}re very likely going to face rate limitations and bans on the resolver end. For many common applications, you may want to avoid sending the same query multiple times when the first one is still pending, so you will likely want to use this in combination with a {\ttfamily \hyperlink{classReact_1_1Dns_1_1Query_1_1CoopExecutor}{Coop\+Executor}} like this\+:
+
+
+\begin{DoxyCode}
+$executor = \textcolor{keyword}{new} CoopExecutor(
+    \textcolor{keyword}{new} SelectiveTransportExecutor(
+        $datagramExecutor,
+        $streamExecutor
+    )
+);
+\end{DoxyCode}
+ 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Query_1_1SelectiveTransportExecutor_ad4d38692697beb545fd79b77740d737a}\label{classReact_1_1Dns_1_1Query_1_1SelectiveTransportExecutor_ad4d38692697beb545fd79b77740d737a}} 
+\index{React\+::\+Dns\+::\+Query\+::\+Selective\+Transport\+Executor@{React\+::\+Dns\+::\+Query\+::\+Selective\+Transport\+Executor}!query@{query}}
+\index{query@{query}!React\+::\+Dns\+::\+Query\+::\+Selective\+Transport\+Executor@{React\+::\+Dns\+::\+Query\+::\+Selective\+Transport\+Executor}}
+\subsubsection{\texorpdfstring{query()}{query()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Selective\+Transport\+Executor\+::query (\begin{DoxyParamCaption}\item[{\hyperlink{classReact_1_1Dns_1_1Query_1_1Query}{Query}}]{\$query }\end{DoxyParamCaption})}
+
+Executes a query and will return a response message
+
+It returns a Promise which either fulfills with a response {\ttfamily React\textbackslash{}Dns\textbackslash{}Model\textbackslash{}Message} on success or rejects with an {\ttfamily Exception} if the query is not successful. A response message may indicate an error condition in its {\ttfamily rcode}, but this is considered a valid response message.
+
+
+\begin{DoxyCode}
+$executor->query($query)->then(
+    \textcolor{keyword}{function} (\hyperlink{namespaceReact}{React}\(\backslash\)Dns\(\backslash\)Model\(\backslash\)Message $response) \{
+        \textcolor{comment}{// response message successfully received}
+        var\_dump($response->rcode, $response->answers);
+    \},
+    \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $error) \{
+        \textcolor{comment}{// failed to query due to $error}
+    \}
+);
+\end{DoxyCode}
+
+
+The returned Promise M\+U\+ST be implemented in such a way that it can be cancelled when it is still pending. Cancelling a pending promise M\+U\+ST reject its value with an Exception. It S\+H\+O\+U\+LD clean up any underlying resources and references as applicable.
+
+
+\begin{DoxyCode}
+$promise = $executor->query($query);
+
+$promise->cancel();
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+\hyperlink{classReact_1_1Dns_1_1Query_1_1Query}{Query} & {\em \$query} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+$<$$>$ resolves with response message on success or rejects with an Exception on error 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Dns_1_1Query_1_1ExecutorInterface_a6bceabb367e4a2628c875c41956eebd2}{React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Executor\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/dns/src/\+Query/Selective\+Transport\+Executor.\+php\end{DoxyCompactItemize}

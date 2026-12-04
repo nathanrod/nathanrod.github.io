@@ -1,0 +1,95 @@
+\hypertarget{classComposer_1_1Semver_1_1Intervals}{}\section{Composer\textbackslash{}Semver\textbackslash{}Intervals Class Reference}
+\label{classComposer_1_1Semver_1_1Intervals}\index{Composer\textbackslash{}\+Semver\textbackslash{}\+Intervals@{Composer\textbackslash{}\+Semver\textbackslash{}\+Intervals}}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{classComposer_1_1Semver_1_1Intervals_adfd02755ce0ce705fc1b74990771ee62}{clear} ()
+\item 
+static \hyperlink{classComposer_1_1Semver_1_1Intervals_a96aab7cb185eac86741eb4336736b576}{is\+Subset\+Of} (\hyperlink{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface}{Constraint\+Interface} \$candidate, \hyperlink{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface}{Constraint\+Interface} \$constraint)
+\item 
+static \hyperlink{classComposer_1_1Semver_1_1Intervals_a1b9f55356aa4d947afa7526f105380f9}{have\+Intersections} (\hyperlink{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface}{Constraint\+Interface} \$a, \hyperlink{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface}{Constraint\+Interface} \$b)
+\item 
+static \hyperlink{classComposer_1_1Semver_1_1Intervals_a78ddf05c5ce2e23b570e2ce35a34562a}{compact\+Constraint} (\hyperlink{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface}{Constraint\+Interface} \$constraint)
+\item 
+static \hyperlink{classComposer_1_1Semver_1_1Intervals_a3fbbb75044627e4e7106943fa8a9a1a7}{get} (\hyperlink{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface}{Constraint\+Interface} \$constraint)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Helper class generating intervals from constraints
+
+This contains utilities for\+:
+
+
+\begin{DoxyItemize}
+\item compacting an existing constraint which can be used to combine several into one by creating a Multi\+Constraint out of the many constraints you have.
+\item checking whether one subset is a subset of another.
+\end{DoxyItemize}
+
+Note\+: You should call clear to free memoization memory usage when you are done using this class 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classComposer_1_1Semver_1_1Intervals_adfd02755ce0ce705fc1b74990771ee62}\label{classComposer_1_1Semver_1_1Intervals_adfd02755ce0ce705fc1b74990771ee62}} 
+\index{Composer\+::\+Semver\+::\+Intervals@{Composer\+::\+Semver\+::\+Intervals}!clear@{clear}}
+\index{clear@{clear}!Composer\+::\+Semver\+::\+Intervals@{Composer\+::\+Semver\+::\+Intervals}}
+\subsubsection{\texorpdfstring{clear()}{clear()}}
+{\footnotesize\ttfamily static Composer\textbackslash{}\+Semver\textbackslash{}\+Intervals\+::clear (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Clears the memoization cache once you are done
+
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classComposer_1_1Semver_1_1Intervals_a78ddf05c5ce2e23b570e2ce35a34562a}\label{classComposer_1_1Semver_1_1Intervals_a78ddf05c5ce2e23b570e2ce35a34562a}} 
+\index{Composer\+::\+Semver\+::\+Intervals@{Composer\+::\+Semver\+::\+Intervals}!compact\+Constraint@{compact\+Constraint}}
+\index{compact\+Constraint@{compact\+Constraint}!Composer\+::\+Semver\+::\+Intervals@{Composer\+::\+Semver\+::\+Intervals}}
+\subsubsection{\texorpdfstring{compact\+Constraint()}{compactConstraint()}}
+{\footnotesize\ttfamily static Composer\textbackslash{}\+Semver\textbackslash{}\+Intervals\+::compact\+Constraint (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface}{Constraint\+Interface}}]{\$constraint }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Attempts to optimize a Multi\+Constraint
+
+When merging Multi\+Constraints together they can get very large, this will compact it by looking at the real intervals covered by all the constraints and then creates a new constraint containing only the smallest amount of rules to match the same intervals.
+
+\begin{DoxyReturn}{Returns}
+Constraint\+Interface 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classComposer_1_1Semver_1_1Intervals_a3fbbb75044627e4e7106943fa8a9a1a7}\label{classComposer_1_1Semver_1_1Intervals_a3fbbb75044627e4e7106943fa8a9a1a7}} 
+\index{Composer\+::\+Semver\+::\+Intervals@{Composer\+::\+Semver\+::\+Intervals}!get@{get}}
+\index{get@{get}!Composer\+::\+Semver\+::\+Intervals@{Composer\+::\+Semver\+::\+Intervals}}
+\subsubsection{\texorpdfstring{get()}{get()}}
+{\footnotesize\ttfamily static Composer\textbackslash{}\+Semver\textbackslash{}\+Intervals\+::get (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface}{Constraint\+Interface}}]{\$constraint }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Creates an array of numeric intervals and branch constraints representing a given constraint
+
+if the returned numeric array is empty it means the constraint matches nothing in the numeric range (0 -\/ +inf) if the returned branches array is empty it means no dev-\/$\ast$ versions are matched if a constraint matches all possible dev-\/$\ast$ versions, branches will contain \hyperlink{classComposer_1_1Semver_1_1Interval_a460434804c3d54d8035ffd5135a3172d}{Interval\+::any\+Dev()}
+
+\begin{DoxyReturn}{Returns}
+array -\/return array\{\textquotesingle{}numeric\textquotesingle{}\+: \hyperlink{classComposer_1_1Semver_1_1Interval}{Interval}\mbox{[}\mbox{]}, \textquotesingle{}branches\textquotesingle{}\+: array\{\textquotesingle{}names\textquotesingle{}\+: string\mbox{[}\mbox{]}, \textquotesingle{}exclude\textquotesingle{}\+: bool\}\} 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classComposer_1_1Semver_1_1Intervals_a1b9f55356aa4d947afa7526f105380f9}\label{classComposer_1_1Semver_1_1Intervals_a1b9f55356aa4d947afa7526f105380f9}} 
+\index{Composer\+::\+Semver\+::\+Intervals@{Composer\+::\+Semver\+::\+Intervals}!have\+Intersections@{have\+Intersections}}
+\index{have\+Intersections@{have\+Intersections}!Composer\+::\+Semver\+::\+Intervals@{Composer\+::\+Semver\+::\+Intervals}}
+\subsubsection{\texorpdfstring{have\+Intersections()}{haveIntersections()}}
+{\footnotesize\ttfamily static Composer\textbackslash{}\+Semver\textbackslash{}\+Intervals\+::have\+Intersections (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface}{Constraint\+Interface}}]{\$a,  }\item[{\hyperlink{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface}{Constraint\+Interface}}]{\$b }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Checks whether \$a and \$b have any intersection, equivalent to \$a-\/$>$matches(\$b)
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classComposer_1_1Semver_1_1Intervals_a96aab7cb185eac86741eb4336736b576}\label{classComposer_1_1Semver_1_1Intervals_a96aab7cb185eac86741eb4336736b576}} 
+\index{Composer\+::\+Semver\+::\+Intervals@{Composer\+::\+Semver\+::\+Intervals}!is\+Subset\+Of@{is\+Subset\+Of}}
+\index{is\+Subset\+Of@{is\+Subset\+Of}!Composer\+::\+Semver\+::\+Intervals@{Composer\+::\+Semver\+::\+Intervals}}
+\subsubsection{\texorpdfstring{is\+Subset\+Of()}{isSubsetOf()}}
+{\footnotesize\ttfamily static Composer\textbackslash{}\+Semver\textbackslash{}\+Intervals\+::is\+Subset\+Of (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface}{Constraint\+Interface}}]{\$candidate,  }\item[{\hyperlink{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface}{Constraint\+Interface}}]{\$constraint }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Checks whether \$candidate is a subset of \$constraint
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/composer/semver/src/Intervals.\+php\end{DoxyCompactItemize}

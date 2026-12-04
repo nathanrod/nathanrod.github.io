@@ -1,0 +1,238 @@
+\hypertarget{classPsr_1_1Log_1_1AbstractLogger}{}\section{Psr\textbackslash{}Log\textbackslash{}Abstract\+Logger Class Reference}
+\label{classPsr_1_1Log_1_1AbstractLogger}\index{Psr\textbackslash{}\+Log\textbackslash{}\+Abstract\+Logger@{Psr\textbackslash{}\+Log\textbackslash{}\+Abstract\+Logger}}
+
+
+Inheritance diagram for Psr\textbackslash{}Log\textbackslash{}Abstract\+Logger\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classPsr_1_1Log_1_1AbstractLogger__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Psr\textbackslash{}Log\textbackslash{}Abstract\+Logger\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=211pt]{classPsr_1_1Log_1_1AbstractLogger__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classPsr_1_1Log_1_1AbstractLogger_a764e674efac84838693871e7cf442d10}{emergency} (\$message, array \$context=array())
+\item 
+\hyperlink{classPsr_1_1Log_1_1AbstractLogger_a034a4d0f8091c7bd9906a06bb68c6822}{alert} (\$message, array \$context=array())
+\item 
+\hyperlink{classPsr_1_1Log_1_1AbstractLogger_a0a84f40791f9404160f3a3dee53d85d4}{critical} (\$message, array \$context=array())
+\item 
+\hyperlink{classPsr_1_1Log_1_1AbstractLogger_a7baa293e10760d6e55f89c54dce7f7eb}{error} (\$message, array \$context=array())
+\item 
+\hyperlink{classPsr_1_1Log_1_1AbstractLogger_a2152c0a1d5cf25808ee1b3a977f40976}{warning} (\$message, array \$context=array())
+\item 
+\hyperlink{classPsr_1_1Log_1_1AbstractLogger_aec9b9f7df26b9f4197ea5be59a34c275}{notice} (\$message, array \$context=array())
+\item 
+\hyperlink{classPsr_1_1Log_1_1AbstractLogger_adc596338d3a71cc3d57805738f521dfe}{info} (\$message, array \$context=array())
+\item 
+\hyperlink{classPsr_1_1Log_1_1AbstractLogger_a3d870d278e17778035b78f548a9f0ecd}{debug} (\$message, array \$context=array())
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+This is a simple Logger implementation that other Loggers can inherit from.
+
+It simply delegates all log-\/level-\/specific methods to the {\ttfamily log} method to reduce boilerplate code that a simple Logger that does the same thing with messages regardless of the error level has to implement. 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classPsr_1_1Log_1_1AbstractLogger_a034a4d0f8091c7bd9906a06bb68c6822}\label{classPsr_1_1Log_1_1AbstractLogger_a034a4d0f8091c7bd9906a06bb68c6822}} 
+\index{Psr\+::\+Log\+::\+Abstract\+Logger@{Psr\+::\+Log\+::\+Abstract\+Logger}!alert@{alert}}
+\index{alert@{alert}!Psr\+::\+Log\+::\+Abstract\+Logger@{Psr\+::\+Log\+::\+Abstract\+Logger}}
+\subsubsection{\texorpdfstring{alert()}{alert()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Log\textbackslash{}\+Abstract\+Logger\+::alert (\begin{DoxyParamCaption}\item[{}]{\$message,  }\item[{array}]{\$context = {\ttfamily array()} }\end{DoxyParamCaption})}
+
+Action must be taken immediately.
+
+Example\+: Entire website down, database unavailable, etc. This should trigger the S\+MS alerts and wake you up.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$message} & \\
+\hline
+ & {\em mixed\mbox{[}$\,$\mbox{]}} & \$context\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfacePsr_1_1Log_1_1LoggerInterface_a957d0328d4e0ebc013b8df027148d2bf}{Psr\textbackslash{}\+Log\textbackslash{}\+Logger\+Interface}.
+
+\mbox{\Hypertarget{classPsr_1_1Log_1_1AbstractLogger_a0a84f40791f9404160f3a3dee53d85d4}\label{classPsr_1_1Log_1_1AbstractLogger_a0a84f40791f9404160f3a3dee53d85d4}} 
+\index{Psr\+::\+Log\+::\+Abstract\+Logger@{Psr\+::\+Log\+::\+Abstract\+Logger}!critical@{critical}}
+\index{critical@{critical}!Psr\+::\+Log\+::\+Abstract\+Logger@{Psr\+::\+Log\+::\+Abstract\+Logger}}
+\subsubsection{\texorpdfstring{critical()}{critical()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Log\textbackslash{}\+Abstract\+Logger\+::critical (\begin{DoxyParamCaption}\item[{}]{\$message,  }\item[{array}]{\$context = {\ttfamily array()} }\end{DoxyParamCaption})}
+
+Critical conditions.
+
+Example\+: Application component unavailable, unexpected exception.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$message} & \\
+\hline
+ & {\em mixed\mbox{[}$\,$\mbox{]}} & \$context\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfacePsr_1_1Log_1_1LoggerInterface_a83e55a657304050b536411399b93f128}{Psr\textbackslash{}\+Log\textbackslash{}\+Logger\+Interface}.
+
+\mbox{\Hypertarget{classPsr_1_1Log_1_1AbstractLogger_a3d870d278e17778035b78f548a9f0ecd}\label{classPsr_1_1Log_1_1AbstractLogger_a3d870d278e17778035b78f548a9f0ecd}} 
+\index{Psr\+::\+Log\+::\+Abstract\+Logger@{Psr\+::\+Log\+::\+Abstract\+Logger}!debug@{debug}}
+\index{debug@{debug}!Psr\+::\+Log\+::\+Abstract\+Logger@{Psr\+::\+Log\+::\+Abstract\+Logger}}
+\subsubsection{\texorpdfstring{debug()}{debug()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Log\textbackslash{}\+Abstract\+Logger\+::debug (\begin{DoxyParamCaption}\item[{}]{\$message,  }\item[{array}]{\$context = {\ttfamily array()} }\end{DoxyParamCaption})}
+
+Detailed debug information.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$message} & \\
+\hline
+ & {\em mixed\mbox{[}$\,$\mbox{]}} & \$context\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfacePsr_1_1Log_1_1LoggerInterface_a5659ed2af93e0152981f3c0cee8c329e}{Psr\textbackslash{}\+Log\textbackslash{}\+Logger\+Interface}.
+
+\mbox{\Hypertarget{classPsr_1_1Log_1_1AbstractLogger_a764e674efac84838693871e7cf442d10}\label{classPsr_1_1Log_1_1AbstractLogger_a764e674efac84838693871e7cf442d10}} 
+\index{Psr\+::\+Log\+::\+Abstract\+Logger@{Psr\+::\+Log\+::\+Abstract\+Logger}!emergency@{emergency}}
+\index{emergency@{emergency}!Psr\+::\+Log\+::\+Abstract\+Logger@{Psr\+::\+Log\+::\+Abstract\+Logger}}
+\subsubsection{\texorpdfstring{emergency()}{emergency()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Log\textbackslash{}\+Abstract\+Logger\+::emergency (\begin{DoxyParamCaption}\item[{}]{\$message,  }\item[{array}]{\$context = {\ttfamily array()} }\end{DoxyParamCaption})}
+
+System is unusable.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$message} & \\
+\hline
+ & {\em mixed\mbox{[}$\,$\mbox{]}} & \$context\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfacePsr_1_1Log_1_1LoggerInterface_a274d0a800dac32d011d4a441d1fe5680}{Psr\textbackslash{}\+Log\textbackslash{}\+Logger\+Interface}.
+
+\mbox{\Hypertarget{classPsr_1_1Log_1_1AbstractLogger_a7baa293e10760d6e55f89c54dce7f7eb}\label{classPsr_1_1Log_1_1AbstractLogger_a7baa293e10760d6e55f89c54dce7f7eb}} 
+\index{Psr\+::\+Log\+::\+Abstract\+Logger@{Psr\+::\+Log\+::\+Abstract\+Logger}!error@{error}}
+\index{error@{error}!Psr\+::\+Log\+::\+Abstract\+Logger@{Psr\+::\+Log\+::\+Abstract\+Logger}}
+\subsubsection{\texorpdfstring{error()}{error()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Log\textbackslash{}\+Abstract\+Logger\+::error (\begin{DoxyParamCaption}\item[{}]{\$message,  }\item[{array}]{\$context = {\ttfamily array()} }\end{DoxyParamCaption})}
+
+Runtime errors that do not require immediate action but should typically be logged and monitored.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$message} & \\
+\hline
+ & {\em mixed\mbox{[}$\,$\mbox{]}} & \$context\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfacePsr_1_1Log_1_1LoggerInterface_a98c3f600f3f01f5d5afe9cb3057c735c}{Psr\textbackslash{}\+Log\textbackslash{}\+Logger\+Interface}.
+
+\mbox{\Hypertarget{classPsr_1_1Log_1_1AbstractLogger_adc596338d3a71cc3d57805738f521dfe}\label{classPsr_1_1Log_1_1AbstractLogger_adc596338d3a71cc3d57805738f521dfe}} 
+\index{Psr\+::\+Log\+::\+Abstract\+Logger@{Psr\+::\+Log\+::\+Abstract\+Logger}!info@{info}}
+\index{info@{info}!Psr\+::\+Log\+::\+Abstract\+Logger@{Psr\+::\+Log\+::\+Abstract\+Logger}}
+\subsubsection{\texorpdfstring{info()}{info()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Log\textbackslash{}\+Abstract\+Logger\+::info (\begin{DoxyParamCaption}\item[{}]{\$message,  }\item[{array}]{\$context = {\ttfamily array()} }\end{DoxyParamCaption})}
+
+Interesting events.
+
+Example\+: User logs in, S\+QL logs.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$message} & \\
+\hline
+ & {\em mixed\mbox{[}$\,$\mbox{]}} & \$context\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfacePsr_1_1Log_1_1LoggerInterface_ad653b1161ba33b54bdfb63e7848e8dd8}{Psr\textbackslash{}\+Log\textbackslash{}\+Logger\+Interface}.
+
+\mbox{\Hypertarget{classPsr_1_1Log_1_1AbstractLogger_aec9b9f7df26b9f4197ea5be59a34c275}\label{classPsr_1_1Log_1_1AbstractLogger_aec9b9f7df26b9f4197ea5be59a34c275}} 
+\index{Psr\+::\+Log\+::\+Abstract\+Logger@{Psr\+::\+Log\+::\+Abstract\+Logger}!notice@{notice}}
+\index{notice@{notice}!Psr\+::\+Log\+::\+Abstract\+Logger@{Psr\+::\+Log\+::\+Abstract\+Logger}}
+\subsubsection{\texorpdfstring{notice()}{notice()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Log\textbackslash{}\+Abstract\+Logger\+::notice (\begin{DoxyParamCaption}\item[{}]{\$message,  }\item[{array}]{\$context = {\ttfamily array()} }\end{DoxyParamCaption})}
+
+Normal but significant events.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$message} & \\
+\hline
+ & {\em mixed\mbox{[}$\,$\mbox{]}} & \$context\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfacePsr_1_1Log_1_1LoggerInterface_a230d886d26128d4e8ccba1de42b686ab}{Psr\textbackslash{}\+Log\textbackslash{}\+Logger\+Interface}.
+
+\mbox{\Hypertarget{classPsr_1_1Log_1_1AbstractLogger_a2152c0a1d5cf25808ee1b3a977f40976}\label{classPsr_1_1Log_1_1AbstractLogger_a2152c0a1d5cf25808ee1b3a977f40976}} 
+\index{Psr\+::\+Log\+::\+Abstract\+Logger@{Psr\+::\+Log\+::\+Abstract\+Logger}!warning@{warning}}
+\index{warning@{warning}!Psr\+::\+Log\+::\+Abstract\+Logger@{Psr\+::\+Log\+::\+Abstract\+Logger}}
+\subsubsection{\texorpdfstring{warning()}{warning()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Log\textbackslash{}\+Abstract\+Logger\+::warning (\begin{DoxyParamCaption}\item[{}]{\$message,  }\item[{array}]{\$context = {\ttfamily array()} }\end{DoxyParamCaption})}
+
+Exceptional occurrences that are not errors.
+
+Example\+: Use of deprecated A\+P\+Is, poor use of an A\+PI, undesirable things that are not necessarily wrong.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$message} & \\
+\hline
+ & {\em mixed\mbox{[}$\,$\mbox{]}} & \$context\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfacePsr_1_1Log_1_1LoggerInterface_a3f8f3287b007ef73738d81e0ffd8127f}{Psr\textbackslash{}\+Log\textbackslash{}\+Logger\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/psr/log/\+Psr/\+Log/Abstract\+Logger.\+php\end{DoxyCompactItemize}

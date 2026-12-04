@@ -1,0 +1,130 @@
+\hypertarget{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface}{}\section{Composer\textbackslash{}Semver\textbackslash{}Constraint\textbackslash{}Constraint\+Interface Interface Reference}
+\label{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface}\index{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Constraint\+Interface@{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Constraint\+Interface}}
+
+
+Inheritance diagram for Composer\textbackslash{}Semver\textbackslash{}Constraint\textbackslash{}Constraint\+Interface\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface__inherit__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface_a358e756fba059fdf26041b147ba38514}{matches} (\hyperlink{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface}{Constraint\+Interface} \$provider)
+\item 
+\mbox{\Hypertarget{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface_a624d9ff94366346586011214fddbd555}\label{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface_a624d9ff94366346586011214fddbd555}} 
+{\bfseries compile} (\$other\+Operator)
+\item 
+\hyperlink{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface_a7c63018ae4ef68c20f2193e1671fc82d}{get\+Upper\+Bound} ()
+\item 
+\hyperlink{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface_a7ce30010fd1087605b0126c3c21a846c}{get\+Lower\+Bound} ()
+\item 
+\hyperlink{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface_abd41e2ecbd782e2ebde3711ce3eacd8b}{get\+Pretty\+String} ()
+\item 
+\hyperlink{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface_a7ad277151443f76c745dbb9d52bc469d}{set\+Pretty\+String} (\$pretty\+String)
+\item 
+\hyperlink{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface_a5e54956aaf95a02e41b55dec39578e59}{\+\_\+\+\_\+to\+String} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+DO N\+OT I\+M\+P\+L\+E\+M\+E\+NT this interface. It is only meant for usage as a type hint in libraries relying on composer/semver but creating your own constraint class that implements this interface is not a supported use case and will cause the composer/semver components to return unexpected results. 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface_a5e54956aaf95a02e41b55dec39578e59}\label{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface_a5e54956aaf95a02e41b55dec39578e59}} 
+\index{Composer\+::\+Semver\+::\+Constraint\+::\+Constraint\+Interface@{Composer\+::\+Semver\+::\+Constraint\+::\+Constraint\+Interface}!\+\_\+\+\_\+to\+String@{\+\_\+\+\_\+to\+String}}
+\index{\+\_\+\+\_\+to\+String@{\+\_\+\+\_\+to\+String}!Composer\+::\+Semver\+::\+Constraint\+::\+Constraint\+Interface@{Composer\+::\+Semver\+::\+Constraint\+::\+Constraint\+Interface}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+to\+String()}{\_\_toString()}}
+{\footnotesize\ttfamily Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Constraint\+Interface\+::\+\_\+\+\_\+to\+String (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+string 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classComposer_1_1Semver_1_1Constraint_1_1Constraint_a211d0b3171efe963ddc8498d13e2c540}{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Constraint}, \hyperlink{classComposer_1_1Semver_1_1Constraint_1_1MultiConstraint_a205d30e262fe9c70a52065ff5ac9441b}{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Multi\+Constraint}, \hyperlink{classComposer_1_1Semver_1_1Constraint_1_1MatchAllConstraint_aecc44e2782729c87b17cf3251ba6c20e}{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Match\+All\+Constraint}, and \hyperlink{classComposer_1_1Semver_1_1Constraint_1_1MatchNoneConstraint_a046f1932d5b93798fc3f8dd02e3db62f}{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Match\+None\+Constraint}.
+
+\mbox{\Hypertarget{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface_a7ce30010fd1087605b0126c3c21a846c}\label{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface_a7ce30010fd1087605b0126c3c21a846c}} 
+\index{Composer\+::\+Semver\+::\+Constraint\+::\+Constraint\+Interface@{Composer\+::\+Semver\+::\+Constraint\+::\+Constraint\+Interface}!get\+Lower\+Bound@{get\+Lower\+Bound}}
+\index{get\+Lower\+Bound@{get\+Lower\+Bound}!Composer\+::\+Semver\+::\+Constraint\+::\+Constraint\+Interface@{Composer\+::\+Semver\+::\+Constraint\+::\+Constraint\+Interface}}
+\subsubsection{\texorpdfstring{get\+Lower\+Bound()}{getLowerBound()}}
+{\footnotesize\ttfamily Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Constraint\+Interface\+::get\+Lower\+Bound (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+\hyperlink{classComposer_1_1Semver_1_1Constraint_1_1Bound}{Bound} 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classComposer_1_1Semver_1_1Constraint_1_1Constraint_a6bfee0d804525a569f6f33ee951fe5fb}{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Constraint}, \hyperlink{classComposer_1_1Semver_1_1Constraint_1_1MultiConstraint_a0982f59c00f82adcf03707f4712b40a5}{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Multi\+Constraint}, \hyperlink{classComposer_1_1Semver_1_1Constraint_1_1MatchAllConstraint_ab97ed4a5f70ff09190fa06be47fc359b}{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Match\+All\+Constraint}, and \hyperlink{classComposer_1_1Semver_1_1Constraint_1_1MatchNoneConstraint_ad16b0879f58cdcd613969f45492adf9e}{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Match\+None\+Constraint}.
+
+\mbox{\Hypertarget{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface_abd41e2ecbd782e2ebde3711ce3eacd8b}\label{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface_abd41e2ecbd782e2ebde3711ce3eacd8b}} 
+\index{Composer\+::\+Semver\+::\+Constraint\+::\+Constraint\+Interface@{Composer\+::\+Semver\+::\+Constraint\+::\+Constraint\+Interface}!get\+Pretty\+String@{get\+Pretty\+String}}
+\index{get\+Pretty\+String@{get\+Pretty\+String}!Composer\+::\+Semver\+::\+Constraint\+::\+Constraint\+Interface@{Composer\+::\+Semver\+::\+Constraint\+::\+Constraint\+Interface}}
+\subsubsection{\texorpdfstring{get\+Pretty\+String()}{getPrettyString()}}
+{\footnotesize\ttfamily Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Constraint\+Interface\+::get\+Pretty\+String (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+string 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classComposer_1_1Semver_1_1Constraint_1_1MultiConstraint_a6bdbfa2bb6f5557e54f6e6e737b4d6b4}{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Multi\+Constraint}, \hyperlink{classComposer_1_1Semver_1_1Constraint_1_1Constraint_aa8c096a38a6f7823628547d8322c7da4}{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Constraint}, \hyperlink{classComposer_1_1Semver_1_1Constraint_1_1MatchAllConstraint_a77cbd4a18b10c675caf9ab04a6ded9bf}{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Match\+All\+Constraint}, and \hyperlink{classComposer_1_1Semver_1_1Constraint_1_1MatchNoneConstraint_a1411d84c05b7a5512d7be7e238f65373}{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Match\+None\+Constraint}.
+
+\mbox{\Hypertarget{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface_a7c63018ae4ef68c20f2193e1671fc82d}\label{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface_a7c63018ae4ef68c20f2193e1671fc82d}} 
+\index{Composer\+::\+Semver\+::\+Constraint\+::\+Constraint\+Interface@{Composer\+::\+Semver\+::\+Constraint\+::\+Constraint\+Interface}!get\+Upper\+Bound@{get\+Upper\+Bound}}
+\index{get\+Upper\+Bound@{get\+Upper\+Bound}!Composer\+::\+Semver\+::\+Constraint\+::\+Constraint\+Interface@{Composer\+::\+Semver\+::\+Constraint\+::\+Constraint\+Interface}}
+\subsubsection{\texorpdfstring{get\+Upper\+Bound()}{getUpperBound()}}
+{\footnotesize\ttfamily Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Constraint\+Interface\+::get\+Upper\+Bound (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+\hyperlink{classComposer_1_1Semver_1_1Constraint_1_1Bound}{Bound} 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classComposer_1_1Semver_1_1Constraint_1_1Constraint_afe33570241b564675de23b81ff9afa4f}{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Constraint}, \hyperlink{classComposer_1_1Semver_1_1Constraint_1_1MultiConstraint_a7b3f8761bd826f4a51a49390330d572d}{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Multi\+Constraint}, \hyperlink{classComposer_1_1Semver_1_1Constraint_1_1MatchAllConstraint_a85a807afe2e2e918bc9f696f26c42c3d}{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Match\+All\+Constraint}, and \hyperlink{classComposer_1_1Semver_1_1Constraint_1_1MatchNoneConstraint_ab9cadae36cd6811f4b30e955a9bd4935}{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Match\+None\+Constraint}.
+
+\mbox{\Hypertarget{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface_a358e756fba059fdf26041b147ba38514}\label{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface_a358e756fba059fdf26041b147ba38514}} 
+\index{Composer\+::\+Semver\+::\+Constraint\+::\+Constraint\+Interface@{Composer\+::\+Semver\+::\+Constraint\+::\+Constraint\+Interface}!matches@{matches}}
+\index{matches@{matches}!Composer\+::\+Semver\+::\+Constraint\+::\+Constraint\+Interface@{Composer\+::\+Semver\+::\+Constraint\+::\+Constraint\+Interface}}
+\subsubsection{\texorpdfstring{matches()}{matches()}}
+{\footnotesize\ttfamily Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Constraint\+Interface\+::matches (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface}{Constraint\+Interface}}]{\$provider }\end{DoxyParamCaption})}
+
+Checks whether the given constraint intersects in any way with this constraint
+
+
+\begin{DoxyParams}[1]{Parameters}
+\hyperlink{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface}{Constraint\+Interface} & {\em \$provider} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classComposer_1_1Semver_1_1Constraint_1_1Constraint_af19a3ffe09acb3ecd7f6cfef10a41007}{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Constraint}, \hyperlink{classComposer_1_1Semver_1_1Constraint_1_1MultiConstraint_ac72ffc549a57b4247c116e4a9faf56c5}{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Multi\+Constraint}, \hyperlink{classComposer_1_1Semver_1_1Constraint_1_1MatchAllConstraint_a58b4b86421e84121e5f3b48a1acabc07}{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Match\+All\+Constraint}, and \hyperlink{classComposer_1_1Semver_1_1Constraint_1_1MatchNoneConstraint_a9eb6188021ccc6dcba037bead8677f11}{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Match\+None\+Constraint}.
+
+\mbox{\Hypertarget{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface_a7ad277151443f76c745dbb9d52bc469d}\label{interfaceComposer_1_1Semver_1_1Constraint_1_1ConstraintInterface_a7ad277151443f76c745dbb9d52bc469d}} 
+\index{Composer\+::\+Semver\+::\+Constraint\+::\+Constraint\+Interface@{Composer\+::\+Semver\+::\+Constraint\+::\+Constraint\+Interface}!set\+Pretty\+String@{set\+Pretty\+String}}
+\index{set\+Pretty\+String@{set\+Pretty\+String}!Composer\+::\+Semver\+::\+Constraint\+::\+Constraint\+Interface@{Composer\+::\+Semver\+::\+Constraint\+::\+Constraint\+Interface}}
+\subsubsection{\texorpdfstring{set\+Pretty\+String()}{setPrettyString()}}
+{\footnotesize\ttfamily Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Constraint\+Interface\+::set\+Pretty\+String (\begin{DoxyParamCaption}\item[{}]{\$pretty\+String }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | null & {\em \$pretty\+String} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classComposer_1_1Semver_1_1Constraint_1_1MultiConstraint_afa5a395abb181c1a7b585c56e7126700}{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Multi\+Constraint}, \hyperlink{classComposer_1_1Semver_1_1Constraint_1_1Constraint_a22492d0ad69fb7f2dadf13f3f72f03db}{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Constraint}, \hyperlink{classComposer_1_1Semver_1_1Constraint_1_1MatchAllConstraint_afd543a0d028799ce298a025bb6b313d0}{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Match\+All\+Constraint}, and \hyperlink{classComposer_1_1Semver_1_1Constraint_1_1MatchNoneConstraint_a0acf6c86652f81e07dfe84bd1b98a6d3}{Composer\textbackslash{}\+Semver\textbackslash{}\+Constraint\textbackslash{}\+Match\+None\+Constraint}.
+
+
+
+The documentation for this interface was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/composer/semver/src/\+Constraint/Constraint\+Interface.\+php\end{DoxyCompactItemize}

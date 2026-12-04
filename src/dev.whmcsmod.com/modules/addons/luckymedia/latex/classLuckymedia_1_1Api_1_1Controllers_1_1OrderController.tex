@@ -1,0 +1,68 @@
+\hypertarget{classLuckymedia_1_1Api_1_1Controllers_1_1OrderController}{}\section{Luckymedia\textbackslash{}Api\textbackslash{}Controllers\textbackslash{}Order\+Controller Class Reference}
+\label{classLuckymedia_1_1Api_1_1Controllers_1_1OrderController}\index{Luckymedia\textbackslash{}\+Api\textbackslash{}\+Controllers\textbackslash{}\+Order\+Controller@{Luckymedia\textbackslash{}\+Api\textbackslash{}\+Controllers\textbackslash{}\+Order\+Controller}}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static static \hyperlink{classLuckymedia_1_1Api_1_1Controllers_1_1OrderController_a145085cef19f7f1686f0279ee5221530}{process} (Server\+Request\+Interface \$request)
+\item 
+static \hyperlink{classLuckymedia_1_1Api_1_1Controllers_1_1OrderController_a30d2d0df715328bd3ffa5f94041625fa}{calculate} (Server\+Request\+Interface \$request)
+\end{DoxyCompactItemize}
+\subsection*{Static Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+static {\bfseries \$domain\+Types}
+\end{DoxyCompactItemize}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Controllers_1_1OrderController_a30d2d0df715328bd3ffa5f94041625fa}\label{classLuckymedia_1_1Api_1_1Controllers_1_1OrderController_a30d2d0df715328bd3ffa5f94041625fa}} 
+\index{Luckymedia\+::\+Api\+::\+Controllers\+::\+Order\+Controller@{Luckymedia\+::\+Api\+::\+Controllers\+::\+Order\+Controller}!calculate@{calculate}}
+\index{calculate@{calculate}!Luckymedia\+::\+Api\+::\+Controllers\+::\+Order\+Controller@{Luckymedia\+::\+Api\+::\+Controllers\+::\+Order\+Controller}}
+\subsubsection{\texorpdfstring{calculate()}{calculate()}}
+{\footnotesize\ttfamily static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Controllers\textbackslash{}\+Order\+Controller\+::calculate (\begin{DoxyParamCaption}\item[{Server\+Request\+Interface}]{\$request }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Calculate the price of an order without processing it.
+
+
+\begin{DoxyParams}[1]{Parameters}
+Server\+Request\+Interface & {\em \$request} & The server request. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Response The response indicating the calculated price or error message. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Controllers_1_1OrderController_a145085cef19f7f1686f0279ee5221530}\label{classLuckymedia_1_1Api_1_1Controllers_1_1OrderController_a145085cef19f7f1686f0279ee5221530}} 
+\index{Luckymedia\+::\+Api\+::\+Controllers\+::\+Order\+Controller@{Luckymedia\+::\+Api\+::\+Controllers\+::\+Order\+Controller}!process@{process}}
+\index{process@{process}!Luckymedia\+::\+Api\+::\+Controllers\+::\+Order\+Controller@{Luckymedia\+::\+Api\+::\+Controllers\+::\+Order\+Controller}}
+\subsubsection{\texorpdfstring{process()}{process()}}
+{\footnotesize\ttfamily static static Luckymedia\textbackslash{}\+Api\textbackslash{}\+Controllers\textbackslash{}\+Order\+Controller\+::process (\begin{DoxyParamCaption}\item[{Server\+Request\+Interface}]{\$request }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Process an order request.
+
+
+\begin{DoxyParams}[1]{Parameters}
+Server\+Request\+Interface & {\em \$request} & The server request. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Response The response indicating the result of the order processing. 
+\end{DoxyReturn}
+
+
+\subsection{Member Data Documentation}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Controllers_1_1OrderController_ae4f1da9f88f62f6696859a6682dcef45}\label{classLuckymedia_1_1Api_1_1Controllers_1_1OrderController_ae4f1da9f88f62f6696859a6682dcef45}} 
+\index{Luckymedia\+::\+Api\+::\+Controllers\+::\+Order\+Controller@{Luckymedia\+::\+Api\+::\+Controllers\+::\+Order\+Controller}!\$domain\+Types@{\$domain\+Types}}
+\index{\$domain\+Types@{\$domain\+Types}!Luckymedia\+::\+Api\+::\+Controllers\+::\+Order\+Controller@{Luckymedia\+::\+Api\+::\+Controllers\+::\+Order\+Controller}}
+\subsubsection{\texorpdfstring{\$domain\+Types}{$domainTypes}}
+{\footnotesize\ttfamily Luckymedia\textbackslash{}\+Api\textbackslash{}\+Controllers\textbackslash{}\+Order\+Controller\+::\$domain\+Types\hspace{0.3cm}{\ttfamily [static]}}
+
+{\bfseries Initial value\+:}
+\begin{DoxyCode}
+= [
+        \textcolor{stringliteral}{'domainregister'} => \textcolor{stringliteral}{'register'}
+\end{DoxyCode}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/controllers/Order\+Controller.\+php\end{DoxyCompactItemize}

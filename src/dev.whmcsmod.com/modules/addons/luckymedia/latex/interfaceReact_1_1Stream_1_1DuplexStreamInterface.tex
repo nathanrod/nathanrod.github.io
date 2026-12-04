@@ -1,0 +1,50 @@
+\hypertarget{interfaceReact_1_1Stream_1_1DuplexStreamInterface}{}\section{React\textbackslash{}Stream\textbackslash{}Duplex\+Stream\+Interface Interface Reference}
+\label{interfaceReact_1_1Stream_1_1DuplexStreamInterface}\index{React\textbackslash{}\+Stream\textbackslash{}\+Duplex\+Stream\+Interface@{React\textbackslash{}\+Stream\textbackslash{}\+Duplex\+Stream\+Interface}}
+
+
+Inheritance diagram for React\textbackslash{}Stream\textbackslash{}Duplex\+Stream\+Interface\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{interfaceReact_1_1Stream_1_1DuplexStreamInterface__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Stream\textbackslash{}Duplex\+Stream\+Interface\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{interfaceReact_1_1Stream_1_1DuplexStreamInterface__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Additional Inherited Members}
+
+
+\subsection{Detailed Description}
+The {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1DuplexStreamInterface}{Duplex\+Stream\+Interface}} is responsible for providing an interface for duplex streams (both readable and writable).
+
+It builds on top of the existing interfaces for readable and writable streams and follows the exact same method and event semantics. If you\textquotesingle{}re new to this concept, you should look into the {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface}{Readable\+Stream\+Interface}} and {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface}{Writable\+Stream\+Interface}} first.
+
+Besides defining a few methods, this interface also implements the {\ttfamily Event\+Emitter\+Interface} which allows you to react to the same events defined on the {\ttfamily Readble\+Stream\+Interface} and {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface}{Writable\+Stream\+Interface}}.
+
+The event callback functions M\+U\+ST be a valid {\ttfamily callable} that obeys strict parameter definitions and M\+U\+ST accept event parameters exactly as documented. The event callback functions M\+U\+ST N\+OT throw an {\ttfamily Exception}. The return value of the event callback functions will be ignored and has no effect, so for performance reasons you\textquotesingle{}re recommended to not return any excessive data structures.
+
+Every implementation of this interface M\+U\+ST follow these event semantics in order to be considered a well-\/behaving stream.
+
+\begin{quote}
+Note that higher-\/level implementations of this interface may choose to \end{quote}
+define additional events with dedicated semantics not defined as part of this low-\/level stream specification. Conformance with these event semantics is out of scope for this interface, so you may also have to refer to the documentation of such a higher-\/level implementation.
+
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface}{Readable\+Stream\+Interface} 
+
+\hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface}{Writable\+Stream\+Interface} 
+\end{DoxySeeAlso}
+
+
+The documentation for this interface was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/stream/src/Duplex\+Stream\+Interface.\+php\end{DoxyCompactItemize}

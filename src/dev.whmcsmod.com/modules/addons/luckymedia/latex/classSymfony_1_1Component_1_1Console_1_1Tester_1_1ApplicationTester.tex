@@ -1,0 +1,52 @@
+\hypertarget{classSymfony_1_1Component_1_1Console_1_1Tester_1_1ApplicationTester}{}\section{Symfony\textbackslash{}Component\textbackslash{}Console\textbackslash{}Tester\textbackslash{}Application\+Tester Class Reference}
+\label{classSymfony_1_1Component_1_1Console_1_1Tester_1_1ApplicationTester}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Tester\textbackslash{}\+Application\+Tester@{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Tester\textbackslash{}\+Application\+Tester}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Tester_1_1ApplicationTester_a0f1f092943af571012442b5b4ce53827}\label{classSymfony_1_1Component_1_1Console_1_1Tester_1_1ApplicationTester_a0f1f092943af571012442b5b4ce53827}} 
+{\bfseries \+\_\+\+\_\+construct} (\hyperlink{classSymfony_1_1Component_1_1Console_1_1Application}{Application} \$application)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Tester_1_1ApplicationTester_a42d073f20d609c60ffaa23e1f6d86f07}{run} (array \$input, array \$options=\mbox{[}$\,$\mbox{]})
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Eases the testing of console applications.
+
+When testing an application, don\textquotesingle{}t forget to disable the auto exit flag\+: \begin{DoxyVerb}$application = new Application();
+$application->setAutoExit(false);
+\end{DoxyVerb}
+
+
+\begin{DoxyAuthor}{Author}
+Fabien Potencier \href{mailto:fabien@symfony.com}{\tt fabien@symfony.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Tester_1_1ApplicationTester_a42d073f20d609c60ffaa23e1f6d86f07}\label{classSymfony_1_1Component_1_1Console_1_1Tester_1_1ApplicationTester_a42d073f20d609c60ffaa23e1f6d86f07}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Tester\+::\+Application\+Tester@{Symfony\+::\+Component\+::\+Console\+::\+Tester\+::\+Application\+Tester}!run@{run}}
+\index{run@{run}!Symfony\+::\+Component\+::\+Console\+::\+Tester\+::\+Application\+Tester@{Symfony\+::\+Component\+::\+Console\+::\+Tester\+::\+Application\+Tester}}
+\subsubsection{\texorpdfstring{run()}{run()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Tester\textbackslash{}\+Application\+Tester\+::run (\begin{DoxyParamCaption}\item[{array}]{\$input,  }\item[{array}]{\$options = {\ttfamily \mbox{[}\mbox{]}} }\end{DoxyParamCaption})}
+
+Executes the application.
+
+Available options\+:
+
+
+\begin{DoxyItemize}
+\item interactive\+: Sets the input interactive flag
+\item decorated\+: Sets the output decorated flag
+\item verbosity\+: Sets the output verbosity flag
+\item capture\+\_\+stderr\+\_\+separately\+: Make output of std\+Out and std\+Err separately available
+\end{DoxyItemize}
+
+\begin{DoxyReturn}{Returns}
+int The command exit code 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/console/\+Tester/Application\+Tester.\+php\end{DoxyCompactItemize}

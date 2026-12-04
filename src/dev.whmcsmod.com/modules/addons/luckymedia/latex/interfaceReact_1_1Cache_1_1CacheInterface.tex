@@ -1,0 +1,283 @@
+\hypertarget{interfaceReact_1_1Cache_1_1CacheInterface}{}\section{React\textbackslash{}Cache\textbackslash{}Cache\+Interface Interface Reference}
+\label{interfaceReact_1_1Cache_1_1CacheInterface}\index{React\textbackslash{}\+Cache\textbackslash{}\+Cache\+Interface@{React\textbackslash{}\+Cache\textbackslash{}\+Cache\+Interface}}
+
+
+Inheritance diagram for React\textbackslash{}Cache\textbackslash{}Cache\+Interface\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=233pt]{interfaceReact_1_1Cache_1_1CacheInterface__inherit__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{interfaceReact_1_1Cache_1_1CacheInterface_a8c9587c6ebad80233cf08c65787b29a9}{get} (\$key, \$default=null)
+\item 
+\hyperlink{interfaceReact_1_1Cache_1_1CacheInterface_ac0ab8f547c5af37a3b821a5490f5f1c1}{set} (\$key, \$value, \$ttl=null)
+\item 
+\hyperlink{interfaceReact_1_1Cache_1_1CacheInterface_af1fc0dc506fd5ed77fc14c7a4211ab53}{delete} (\$key)
+\item 
+\hyperlink{interfaceReact_1_1Cache_1_1CacheInterface_aebe674b2ae78b81113876b861006ceae}{get\+Multiple} (array \$keys, \$default=null)
+\item 
+\hyperlink{interfaceReact_1_1Cache_1_1CacheInterface_aa041f9fb0a630480ce79eab4429cd4d6}{set\+Multiple} (array \$values, \$ttl=null)
+\item 
+\hyperlink{interfaceReact_1_1Cache_1_1CacheInterface_a15739ec701df74b3f87acdd769b383ca}{delete\+Multiple} (array \$keys)
+\item 
+\hyperlink{interfaceReact_1_1Cache_1_1CacheInterface_a3d04577817faf334e5b9a719fd415144}{clear} ()
+\item 
+\hyperlink{interfaceReact_1_1Cache_1_1CacheInterface_aeecfe97e989af2c2916f3447f170cbb8}{has} (\$key)
+\end{DoxyCompactItemize}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{interfaceReact_1_1Cache_1_1CacheInterface_a3d04577817faf334e5b9a719fd415144}\label{interfaceReact_1_1Cache_1_1CacheInterface_a3d04577817faf334e5b9a719fd415144}} 
+\index{React\+::\+Cache\+::\+Cache\+Interface@{React\+::\+Cache\+::\+Cache\+Interface}!clear@{clear}}
+\index{clear@{clear}!React\+::\+Cache\+::\+Cache\+Interface@{React\+::\+Cache\+::\+Cache\+Interface}}
+\subsubsection{\texorpdfstring{clear()}{clear()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Cache\textbackslash{}\+Cache\+Interface\+::clear (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Wipes clean the entire cache.
+
+\begin{DoxyReturn}{Returns}
+Promise\+Interface$<$bool$>$ Returns a promise which resolves to {\ttfamily true} on success or {\ttfamily false} on error 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Cache_1_1ArrayCache_a6b50b9bbd667bb805dae30cb7c83ae42}{React\textbackslash{}\+Cache\textbackslash{}\+Array\+Cache}.
+
+\mbox{\Hypertarget{interfaceReact_1_1Cache_1_1CacheInterface_af1fc0dc506fd5ed77fc14c7a4211ab53}\label{interfaceReact_1_1Cache_1_1CacheInterface_af1fc0dc506fd5ed77fc14c7a4211ab53}} 
+\index{React\+::\+Cache\+::\+Cache\+Interface@{React\+::\+Cache\+::\+Cache\+Interface}!delete@{delete}}
+\index{delete@{delete}!React\+::\+Cache\+::\+Cache\+Interface@{React\+::\+Cache\+::\+Cache\+Interface}}
+\subsubsection{\texorpdfstring{delete()}{delete()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Cache\textbackslash{}\+Cache\+Interface\+::delete (\begin{DoxyParamCaption}\item[{}]{\$key }\end{DoxyParamCaption})}
+
+Deletes an item from the cache.
+
+This method will resolve with {\ttfamily true} on success or {\ttfamily false} when an error occurs. When no item for {\ttfamily \$key} is found in the cache, it also resolves to {\ttfamily true}. If the cache implementation has to go over the network to delete it, it may take a while.
+
+
+\begin{DoxyCode}
+$cache->delete(\textcolor{stringliteral}{'foo'});
+\end{DoxyCode}
+
+
+This example eventually deletes the key {\ttfamily foo} from the cache. As with {\ttfamily \hyperlink{interfaceReact_1_1Cache_1_1CacheInterface_ac0ab8f547c5af37a3b821a5490f5f1c1}{set()}}, this may not happen instantly and a promise is returned to provide guarantees whether or not the item has been removed from cache.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$key} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Promise\+Interface$<$bool$>$ Returns a promise which resolves to {\ttfamily true} on success or {\ttfamily false} on error 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Cache_1_1ArrayCache_aceecf7d972ac251da1110aa5724db03e}{React\textbackslash{}\+Cache\textbackslash{}\+Array\+Cache}.
+
+\mbox{\Hypertarget{interfaceReact_1_1Cache_1_1CacheInterface_a15739ec701df74b3f87acdd769b383ca}\label{interfaceReact_1_1Cache_1_1CacheInterface_a15739ec701df74b3f87acdd769b383ca}} 
+\index{React\+::\+Cache\+::\+Cache\+Interface@{React\+::\+Cache\+::\+Cache\+Interface}!delete\+Multiple@{delete\+Multiple}}
+\index{delete\+Multiple@{delete\+Multiple}!React\+::\+Cache\+::\+Cache\+Interface@{React\+::\+Cache\+::\+Cache\+Interface}}
+\subsubsection{\texorpdfstring{delete\+Multiple()}{deleteMultiple()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Cache\textbackslash{}\+Cache\+Interface\+::delete\+Multiple (\begin{DoxyParamCaption}\item[{array}]{\$keys }\end{DoxyParamCaption})}
+
+Deletes multiple cache items in a single operation.
+
+
+\begin{DoxyParams}{Parameters}
+{\em string\mbox{[}$\,$\mbox{]}} & \$keys A list of string-\/based keys to be deleted. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Promise\+Interface$<$bool$>$ Returns a promise which resolves to {\ttfamily true} on success or {\ttfamily false} on error 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Cache_1_1ArrayCache_a0b7accac3605c7f3c1d5639f13c74a7c}{React\textbackslash{}\+Cache\textbackslash{}\+Array\+Cache}.
+
+\mbox{\Hypertarget{interfaceReact_1_1Cache_1_1CacheInterface_a8c9587c6ebad80233cf08c65787b29a9}\label{interfaceReact_1_1Cache_1_1CacheInterface_a8c9587c6ebad80233cf08c65787b29a9}} 
+\index{React\+::\+Cache\+::\+Cache\+Interface@{React\+::\+Cache\+::\+Cache\+Interface}!get@{get}}
+\index{get@{get}!React\+::\+Cache\+::\+Cache\+Interface@{React\+::\+Cache\+::\+Cache\+Interface}}
+\subsubsection{\texorpdfstring{get()}{get()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Cache\textbackslash{}\+Cache\+Interface\+::get (\begin{DoxyParamCaption}\item[{}]{\$key,  }\item[{}]{\$default = {\ttfamily null} }\end{DoxyParamCaption})}
+
+Retrieves an item from the cache.
+
+This method will resolve with the cached value on success or with the given {\ttfamily \$default} value when no item can be found or when an error occurs. Similarly, an expired cache item (once the time-\/to-\/live is expired) is considered a cache miss.
+
+
+\begin{DoxyCode}
+$cache
+    ->get(\textcolor{stringliteral}{'foo'})
+    ->then(\textcolor{stringliteral}{'var\_dump'});
+\end{DoxyCode}
+
+
+This example fetches the value of the key {\ttfamily foo} and passes it to the {\ttfamily var\+\_\+dump} function. You can use any of the composition provided by \href{https://github.com/reactphp/promise}{\tt promises}.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$key} & \\
+\hline
+mixed & {\em \$default} & Default value to return for cache miss or null if not given. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Promise\+Interface$<$mixed$>$ 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Cache_1_1ArrayCache_a9459b529901ef21a297454a12b2f0858}{React\textbackslash{}\+Cache\textbackslash{}\+Array\+Cache}.
+
+\mbox{\Hypertarget{interfaceReact_1_1Cache_1_1CacheInterface_aebe674b2ae78b81113876b861006ceae}\label{interfaceReact_1_1Cache_1_1CacheInterface_aebe674b2ae78b81113876b861006ceae}} 
+\index{React\+::\+Cache\+::\+Cache\+Interface@{React\+::\+Cache\+::\+Cache\+Interface}!get\+Multiple@{get\+Multiple}}
+\index{get\+Multiple@{get\+Multiple}!React\+::\+Cache\+::\+Cache\+Interface@{React\+::\+Cache\+::\+Cache\+Interface}}
+\subsubsection{\texorpdfstring{get\+Multiple()}{getMultiple()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Cache\textbackslash{}\+Cache\+Interface\+::get\+Multiple (\begin{DoxyParamCaption}\item[{array}]{\$keys,  }\item[{}]{\$default = {\ttfamily null} }\end{DoxyParamCaption})}
+
+Retrieves multiple cache items by their unique keys.
+
+This method will resolve with an array of cached values on success or with the given {\ttfamily \$default} value when an item can not be found or when an error occurs. Similarly, an expired cache item (once the time-\/to-\/live is expired) is considered a cache miss.
+
+
+\begin{DoxyCode}
+$cache->getMultiple(array(\textcolor{stringliteral}{'name'}, \textcolor{stringliteral}{'age'}))->then(\textcolor{keyword}{function} (array $values) \{
+    $name = $values[\textcolor{stringliteral}{'name'}] ?? \textcolor{stringliteral}{'User'};
+    $age = $values[\textcolor{stringliteral}{'age'}] ?? \textcolor{stringliteral}{'n/a'};
+
+    echo $name . \textcolor{stringliteral}{' is '} . $age . PHP\_EOL;
+\});
+\end{DoxyCode}
+
+
+This example fetches the cache items for the {\ttfamily name} and {\ttfamily age} keys and prints some example output. You can use any of the composition provided by \href{https://github.com/reactphp/promise}{\tt promises}.
+
+
+\begin{DoxyParams}[1]{Parameters}
+ & {\em string\mbox{[}$\,$\mbox{]}} & \$keys A list of keys that can obtained in a single operation. \\
+\hline
+mixed & {\em \$default} & Default value to return for keys that do not exist. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Promise\+Interface$<$array$>$ Returns a promise which resolves to an {\ttfamily array} of cached values 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Cache_1_1ArrayCache_a5c57107ac219722c3cc9306883d973d9}{React\textbackslash{}\+Cache\textbackslash{}\+Array\+Cache}.
+
+\mbox{\Hypertarget{interfaceReact_1_1Cache_1_1CacheInterface_aeecfe97e989af2c2916f3447f170cbb8}\label{interfaceReact_1_1Cache_1_1CacheInterface_aeecfe97e989af2c2916f3447f170cbb8}} 
+\index{React\+::\+Cache\+::\+Cache\+Interface@{React\+::\+Cache\+::\+Cache\+Interface}!has@{has}}
+\index{has@{has}!React\+::\+Cache\+::\+Cache\+Interface@{React\+::\+Cache\+::\+Cache\+Interface}}
+\subsubsection{\texorpdfstring{has()}{has()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Cache\textbackslash{}\+Cache\+Interface\+::has (\begin{DoxyParamCaption}\item[{}]{\$key }\end{DoxyParamCaption})}
+
+Determines whether an item is present in the cache.
+
+This method will resolve with {\ttfamily true} on success or {\ttfamily false} when no item can be found or when an error occurs. Similarly, an expired cache item (once the time-\/to-\/live is expired) is considered a cache miss.
+
+
+\begin{DoxyCode}
+$cache
+    ->has(\textcolor{stringliteral}{'foo'})
+    ->then(\textcolor{stringliteral}{'var\_dump'});
+\end{DoxyCode}
+
+
+This example checks if the value of the key {\ttfamily foo} is set in the cache and passes the result to the {\ttfamily var\+\_\+dump} function. You can use any of the composition provided by \href{https://github.com/reactphp/promise}{\tt promises}.
+
+N\+O\+TE\+: It is recommended that \hyperlink{interfaceReact_1_1Cache_1_1CacheInterface_aeecfe97e989af2c2916f3447f170cbb8}{has()} is only to be used for cache warming type purposes and not to be used within your live applications operations for get/set, as this method is subject to a race condition where your \hyperlink{interfaceReact_1_1Cache_1_1CacheInterface_aeecfe97e989af2c2916f3447f170cbb8}{has()} will return true and immediately after, another script can remove it making the state of your app out of date.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$key} & The cache item key. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Promise\+Interface$<$bool$>$ Returns a promise which resolves to {\ttfamily true} on success or {\ttfamily false} on error 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Cache_1_1ArrayCache_a483f0a0e1810b9be4a9d77387f3a1184}{React\textbackslash{}\+Cache\textbackslash{}\+Array\+Cache}.
+
+\mbox{\Hypertarget{interfaceReact_1_1Cache_1_1CacheInterface_ac0ab8f547c5af37a3b821a5490f5f1c1}\label{interfaceReact_1_1Cache_1_1CacheInterface_ac0ab8f547c5af37a3b821a5490f5f1c1}} 
+\index{React\+::\+Cache\+::\+Cache\+Interface@{React\+::\+Cache\+::\+Cache\+Interface}!set@{set}}
+\index{set@{set}!React\+::\+Cache\+::\+Cache\+Interface@{React\+::\+Cache\+::\+Cache\+Interface}}
+\subsubsection{\texorpdfstring{set()}{set()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Cache\textbackslash{}\+Cache\+Interface\+::set (\begin{DoxyParamCaption}\item[{}]{\$key,  }\item[{}]{\$value,  }\item[{}]{\$ttl = {\ttfamily null} }\end{DoxyParamCaption})}
+
+Stores an item in the cache.
+
+This method will resolve with {\ttfamily true} on success or {\ttfamily false} when an error occurs. If the cache implementation has to go over the network to store it, it may take a while.
+
+The optional {\ttfamily \$ttl} parameter sets the maximum time-\/to-\/live in seconds for this cache item. If this parameter is omitted (or {\ttfamily null}), the item will stay in the cache for as long as the underlying implementation supports. Trying to access an expired cache item results in a cache miss, see also \href{#get}{\tt {\ttfamily get()}}.
+
+
+\begin{DoxyCode}
+$cache->set(\textcolor{stringliteral}{'foo'}, \textcolor{stringliteral}{'bar'}, 60);
+\end{DoxyCode}
+
+
+This example eventually sets the value of the key {\ttfamily foo} to {\ttfamily bar}. If it already exists, it is overridden.
+
+This interface does not enforce any particular T\+TL resolution, so special care may have to be taken if you rely on very high precision with millisecond accuracy or below. Cache implementations S\+H\+O\+U\+LD work on a best effort basis and S\+H\+O\+U\+LD provide at least second accuracy unless otherwise noted. Many existing cache implementations are known to provide microsecond or millisecond accuracy, but it\textquotesingle{}s generally not recommended to rely on this high precision.
+
+This interface suggests that cache implementations S\+H\+O\+U\+LD use a monotonic time source if available. Given that a monotonic time source is only available as of P\+HP 7.\+3 by default, cache implementations M\+AY fall back to using wall-\/clock time. While this does not affect many common use cases, this is an important distinction for programs that rely on a high time precision or on systems that are subject to discontinuous time adjustments (time jumps). This means that if you store a cache item with a T\+TL of 30s and then adjust your system time forward by 20s, the cache item S\+H\+O\+U\+LD still expire in 30s.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$key} & \\
+\hline
+mixed & {\em \$value} & \\
+\hline
+ & {\em ?float} & \$ttl \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Promise\+Interface$<$bool$>$ Returns a promise which resolves to {\ttfamily true} on success or {\ttfamily false} on error 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Cache_1_1ArrayCache_ab95606f43ddfd535dfb19a1f5d755fec}{React\textbackslash{}\+Cache\textbackslash{}\+Array\+Cache}.
+
+\mbox{\Hypertarget{interfaceReact_1_1Cache_1_1CacheInterface_aa041f9fb0a630480ce79eab4429cd4d6}\label{interfaceReact_1_1Cache_1_1CacheInterface_aa041f9fb0a630480ce79eab4429cd4d6}} 
+\index{React\+::\+Cache\+::\+Cache\+Interface@{React\+::\+Cache\+::\+Cache\+Interface}!set\+Multiple@{set\+Multiple}}
+\index{set\+Multiple@{set\+Multiple}!React\+::\+Cache\+::\+Cache\+Interface@{React\+::\+Cache\+::\+Cache\+Interface}}
+\subsubsection{\texorpdfstring{set\+Multiple()}{setMultiple()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Cache\textbackslash{}\+Cache\+Interface\+::set\+Multiple (\begin{DoxyParamCaption}\item[{array}]{\$values,  }\item[{}]{\$ttl = {\ttfamily null} }\end{DoxyParamCaption})}
+
+Persists a set of key =$>$ value pairs in the cache, with an optional T\+TL.
+
+This method will resolve with {\ttfamily true} on success or {\ttfamily false} when an error occurs. If the cache implementation has to go over the network to store it, it may take a while.
+
+The optional {\ttfamily \$ttl} parameter sets the maximum time-\/to-\/live in seconds for these cache items. If this parameter is omitted (or {\ttfamily null}), these items will stay in the cache for as long as the underlying implementation supports. Trying to access an expired cache items results in a cache miss, see also \href{#get}{\tt {\ttfamily get()}}.
+
+
+\begin{DoxyCode}
+$cache->setMultiple(array(\textcolor{stringliteral}{'foo'} => 1, \textcolor{stringliteral}{'bar'} => 2), 60);
+\end{DoxyCode}
+
+
+This example eventually sets the list of values -\/ the key {\ttfamily foo} to 1 value and the key {\ttfamily bar} to 2. If some of the keys already exist, they are overridden.
+
+
+\begin{DoxyParams}[1]{Parameters}
+array & {\em \$values} & A list of key =$>$ value pairs for a multiple-\/set operation. \\
+\hline
+ & {\em ?float} & \$ttl Optional. The T\+TL value of this item. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Promise\+Interface$<$bool$>$ Returns a promise which resolves to {\ttfamily true} on success or {\ttfamily false} on error 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Cache_1_1ArrayCache_a8bf7eb50f5c7e0ae869d3a3035606531}{React\textbackslash{}\+Cache\textbackslash{}\+Array\+Cache}.
+
+
+
+The documentation for this interface was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/cache/src/Cache\+Interface.\+php\end{DoxyCompactItemize}

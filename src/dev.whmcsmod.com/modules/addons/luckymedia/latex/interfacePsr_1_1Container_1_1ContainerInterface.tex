@@ -1,0 +1,70 @@
+\hypertarget{interfacePsr_1_1Container_1_1ContainerInterface}{}\section{Psr\textbackslash{}Container\textbackslash{}Container\+Interface Interface Reference}
+\label{interfacePsr_1_1Container_1_1ContainerInterface}\index{Psr\textbackslash{}\+Container\textbackslash{}\+Container\+Interface@{Psr\textbackslash{}\+Container\textbackslash{}\+Container\+Interface}}
+
+
+Inheritance diagram for Psr\textbackslash{}Container\textbackslash{}Container\+Interface\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=256pt]{interfacePsr_1_1Container_1_1ContainerInterface__inherit__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{interfacePsr_1_1Container_1_1ContainerInterface_ad43698d92a5bf6eab0bf802075294b69}{get} (string \$id)
+\item 
+\hyperlink{interfacePsr_1_1Container_1_1ContainerInterface_ac398ea118ff73ea76b459b552cb9c450}{has} (string \$id)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Describes the interface of a container that exposes methods to read its entries. 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{interfacePsr_1_1Container_1_1ContainerInterface_ad43698d92a5bf6eab0bf802075294b69}\label{interfacePsr_1_1Container_1_1ContainerInterface_ad43698d92a5bf6eab0bf802075294b69}} 
+\index{Psr\+::\+Container\+::\+Container\+Interface@{Psr\+::\+Container\+::\+Container\+Interface}!get@{get}}
+\index{get@{get}!Psr\+::\+Container\+::\+Container\+Interface@{Psr\+::\+Container\+::\+Container\+Interface}}
+\subsubsection{\texorpdfstring{get()}{get()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Container\textbackslash{}\+Container\+Interface\+::get (\begin{DoxyParamCaption}\item[{string}]{\$id }\end{DoxyParamCaption})}
+
+Finds an entry of the container by its identifier and returns it.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$id} & Identifier of the entry to look for.\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em \hyperlink{interfacePsr_1_1Container_1_1NotFoundExceptionInterface}{Not\+Found\+Exception\+Interface}} & No entry was found for {\bfseries this} identifier. \\
+\hline
+{\em \hyperlink{interfacePsr_1_1Container_1_1ContainerExceptionInterface}{Container\+Exception\+Interface}} & Error while retrieving the entry.\\
+\hline
+\end{DoxyExceptions}
+\begin{DoxyReturn}{Returns}
+mixed Entry. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{interfacePsr_1_1Container_1_1ContainerInterface_ac398ea118ff73ea76b459b552cb9c450}\label{interfacePsr_1_1Container_1_1ContainerInterface_ac398ea118ff73ea76b459b552cb9c450}} 
+\index{Psr\+::\+Container\+::\+Container\+Interface@{Psr\+::\+Container\+::\+Container\+Interface}!has@{has}}
+\index{has@{has}!Psr\+::\+Container\+::\+Container\+Interface@{Psr\+::\+Container\+::\+Container\+Interface}}
+\subsubsection{\texorpdfstring{has()}{has()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Container\textbackslash{}\+Container\+Interface\+::has (\begin{DoxyParamCaption}\item[{string}]{\$id }\end{DoxyParamCaption})}
+
+Returns true if the container can return an entry for the given identifier. Returns false otherwise.
+
+{\ttfamily has(\$id)} returning true does not mean that {\ttfamily get(\$id)} will not throw an exception. It does however mean that {\ttfamily get(\$id)} will not throw a {\ttfamily \hyperlink{interfacePsr_1_1Container_1_1NotFoundExceptionInterface}{Not\+Found\+Exception\+Interface}}.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$id} & Identifier of the entry to look for.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+
+
+The documentation for this interface was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/psr/container/src/Container\+Interface.\+php\end{DoxyCompactItemize}

@@ -1,0 +1,140 @@
+/* ────────────────────────────────────────────────────────────
+   Global Design Tokens — Light (default) & Dark
+   Dark activates via [data-theme="dark"] set by useTheme.js,
+   which automatically mirrors the OS preference on first visit.
+──────────────────────────────────────────────────────────── */
+
+:root {
+  --color-bg:          #ffffff;
+  --color-bg-alt:      #f8fafc;
+  --color-bg-card:     #ffffff;
+  --color-bg-card-alt: #f1f5f9;
+  --color-text:        #0f172a;
+  --color-text-muted:  #475569;
+  --color-border:      #e2e8f0;
+  --color-blue:        #4f46e5;
+  --color-blue-dk:     #4338ca;
+  --color-blue-lt:     #818cf8;
+  --color-shadow:      0 4px 24px rgba(79, 70, 229, 0.10);
+  --color-shadow-lg:   0 12px 40px rgba(79, 70, 229, 0.16);
+  /* Theme toggle button */
+  --toggle-color:      #0f172a;
+  --toggle-bg:         rgba(15, 23, 42, 0.07);
+  --toggle-border:     rgba(15, 23, 42, 0.22);
+  --toggle-bg-hover:   rgba(15, 23, 42, 0.14);
+  --toggle-border-hover: rgba(15, 23, 42, 0.45);
+}
+
+[data-theme="dark"] {
+  --color-bg:          #0f172a;
+  --color-bg-alt:      #1e293b;
+  --color-bg-card:     #1e293b;
+  --color-bg-card-alt: #293548;
+  --color-text:        #e2e8f0;
+  --color-text-muted:  #94a3b8;
+  --color-border:      #334155;
+  --color-blue:        #818cf8;
+  --color-blue-dk:     #6366f1;
+  --color-blue-lt:     #a5b4fc;
+  --color-shadow:      0 4px 24px rgba(0, 0, 0, 0.35);
+  --color-shadow-lg:   0 12px 40px rgba(0, 0, 0, 0.50);
+  /* Theme toggle button */
+  --toggle-color:      #ffffff;
+  --toggle-bg:         rgba(255, 255, 255, 0.10);
+  --toggle-border:     rgba(255, 255, 255, 0.35);
+  --toggle-bg-hover:   rgba(255, 255, 255, 0.22);
+  --toggle-border-hover: rgba(255, 255, 255, 0.60);
+}
+
+/* ── Base ──────────────────────────────────────────────────── */
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* ── Smooth transitions on header ───────────────────────────── */
+.header,
+.header-spacer {
+  transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   LIGHT THEME
+   The legacy theme ships with header--dark (dark bg) always on.
+   These rules undo that so the header is white in light mode.
+══════════════════════════════════════════════════════════════ */
+[data-theme="light"] .header {
+  background-color: #ffffff !important;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.06) !important;
+  border-bottom: 1px solid #e2e8f0;
+}
+[data-theme="light"] .header--dark .logo-title {
+  color: #0f172a !important;
+}
+[data-theme="light"] .header--dark .logo-sub-title {
+  color: #4f46e5 !important;
+}
+[data-theme="light"] .header--dark .mob-menu--title {
+  color: #0f172a !important;
+}
+[data-theme="light"] .primary-menu-menu > li > a {
+  color: #0f172a !important;
+}
+[data-theme="light"] .primary-menu-menu > li > a:hover,
+[data-theme="light"] .primary-menu-menu > li.current-menu-item > a {
+  color: #4f46e5 !important;
+  background-color: #eef2ff !important;
+}
+[data-theme="light"] .header-spacer {
+  background: #ffffff;
+}
+[data-theme="light"] .megamenu,
+[data-theme="light"] .megamenu.with-products {
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 12px 40px rgba(79, 70, 229, 0.10) !important;
+}
+[data-theme="light"] .product-item-content .title,
+[data-theme="light"] .product-item-content a {
+  color: #0f172a !important;
+}
+/* ══════════════════════════════════════════════════════════════
+   DARK THEME
+══════════════════════════════════════════════════════════════ */
+[data-theme="dark"] .header {
+  background-color: #0f172a !important;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.4) !important;
+  border-bottom: 1px solid #334155;
+}
+[data-theme="dark"] .header .logo-title,
+[data-theme="dark"] .header .logo-sub-title,
+[data-theme="dark"] .primary-menu-menu > li > a,
+[data-theme="dark"] .primary-menu-menu > li > span {
+  color: #e2e8f0 !important;
+}
+[data-theme="dark"] .primary-menu-menu > li > a:hover,
+[data-theme="dark"] .primary-menu-menu > li.current-menu-item > a {
+  color: #818cf8 !important;
+  background-color: rgba(129, 140, 248, 0.12) !important;
+}
+[data-theme="dark"] .megamenu,
+[data-theme="dark"] .megamenu.with-products {
+  background: #1e293b !important;
+  border: 1px solid #334155 !important;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.5) !important;
+}
+[data-theme="dark"] .product-item-content .title,
+[data-theme="dark"] .product-item-content a {
+  color: #e2e8f0 !important;
+}
+[data-theme="dark"] .megamenu .product-item {
+  border-color: #334155 !important;
+}
+[data-theme="dark"] .header-spacer {
+  background: #0f172a;
+}
+[data-theme="dark"] .cd-overlay-nav,
+[data-theme="dark"] .cd-overlay-content {
+  background: rgba(15, 23, 42, 0.92);
+}

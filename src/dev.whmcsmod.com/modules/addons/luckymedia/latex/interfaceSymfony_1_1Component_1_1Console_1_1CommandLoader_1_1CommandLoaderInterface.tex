@@ -1,0 +1,82 @@
+\hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1CommandLoader_1_1CommandLoaderInterface}{}\section{Symfony\textbackslash{}Component\textbackslash{}Console\textbackslash{}Command\+Loader\textbackslash{}Command\+Loader\+Interface Interface Reference}
+\label{interfaceSymfony_1_1Component_1_1Console_1_1CommandLoader_1_1CommandLoaderInterface}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\+Loader\textbackslash{}\+Command\+Loader\+Interface@{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\+Loader\textbackslash{}\+Command\+Loader\+Interface}}
+
+
+Inheritance diagram for Symfony\textbackslash{}Component\textbackslash{}Console\textbackslash{}Command\+Loader\textbackslash{}Command\+Loader\+Interface\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{interfaceSymfony_1_1Component_1_1Console_1_1CommandLoader_1_1CommandLoaderInterface__inherit__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1CommandLoader_1_1CommandLoaderInterface_aff92b8adb9a66b177c3f042697b517ea}{get} (string \$name)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1CommandLoader_1_1CommandLoaderInterface_ac594a79a0177c6342d9dfb4ac46922fb}{has} (string \$name)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1CommandLoader_1_1CommandLoaderInterface_a8d8b805e4b4588442746d7092cea6b87}{get\+Names} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+\begin{DoxyAuthor}{Author}
+Robin Chalas \href{mailto:robin.chalas@gmail.com}{\tt robin.\+chalas@gmail.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1CommandLoader_1_1CommandLoaderInterface_aff92b8adb9a66b177c3f042697b517ea}\label{interfaceSymfony_1_1Component_1_1Console_1_1CommandLoader_1_1CommandLoaderInterface_aff92b8adb9a66b177c3f042697b517ea}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+Loader\+::\+Command\+Loader\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Command\+Loader\+::\+Command\+Loader\+Interface}!get@{get}}
+\index{get@{get}!Symfony\+::\+Component\+::\+Console\+::\+Command\+Loader\+::\+Command\+Loader\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Command\+Loader\+::\+Command\+Loader\+Interface}}
+\subsubsection{\texorpdfstring{get()}{get()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\+Loader\textbackslash{}\+Command\+Loader\+Interface\+::get (\begin{DoxyParamCaption}\item[{string}]{\$name }\end{DoxyParamCaption})}
+
+Loads a command.
+
+\begin{DoxyReturn}{Returns}
+Command
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Command\+Not\+Found\+Exception} & \\
+\hline
+\end{DoxyExceptions}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1CommandLoader_1_1FactoryCommandLoader_a4175c9f7d9cbd03c2e31685ea166aa1f}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\+Loader\textbackslash{}\+Factory\+Command\+Loader}, and \hyperlink{classSymfony_1_1Component_1_1Console_1_1CommandLoader_1_1ContainerCommandLoader_a950d18878a0d1876fee88fc6f177a0a8}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\+Loader\textbackslash{}\+Container\+Command\+Loader}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1CommandLoader_1_1CommandLoaderInterface_a8d8b805e4b4588442746d7092cea6b87}\label{interfaceSymfony_1_1Component_1_1Console_1_1CommandLoader_1_1CommandLoaderInterface_a8d8b805e4b4588442746d7092cea6b87}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+Loader\+::\+Command\+Loader\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Command\+Loader\+::\+Command\+Loader\+Interface}!get\+Names@{get\+Names}}
+\index{get\+Names@{get\+Names}!Symfony\+::\+Component\+::\+Console\+::\+Command\+Loader\+::\+Command\+Loader\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Command\+Loader\+::\+Command\+Loader\+Interface}}
+\subsubsection{\texorpdfstring{get\+Names()}{getNames()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\+Loader\textbackslash{}\+Command\+Loader\+Interface\+::get\+Names (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+string\mbox{[}\mbox{]} 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1CommandLoader_1_1ContainerCommandLoader_ae477a6ed202d9552c243a8bd5d678343}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\+Loader\textbackslash{}\+Container\+Command\+Loader}, and \hyperlink{classSymfony_1_1Component_1_1Console_1_1CommandLoader_1_1FactoryCommandLoader_a881397a6ba63386512ae6a612e78dc53}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\+Loader\textbackslash{}\+Factory\+Command\+Loader}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1CommandLoader_1_1CommandLoaderInterface_ac594a79a0177c6342d9dfb4ac46922fb}\label{interfaceSymfony_1_1Component_1_1Console_1_1CommandLoader_1_1CommandLoaderInterface_ac594a79a0177c6342d9dfb4ac46922fb}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Command\+Loader\+::\+Command\+Loader\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Command\+Loader\+::\+Command\+Loader\+Interface}!has@{has}}
+\index{has@{has}!Symfony\+::\+Component\+::\+Console\+::\+Command\+Loader\+::\+Command\+Loader\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Command\+Loader\+::\+Command\+Loader\+Interface}}
+\subsubsection{\texorpdfstring{has()}{has()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\+Loader\textbackslash{}\+Command\+Loader\+Interface\+::has (\begin{DoxyParamCaption}\item[{string}]{\$name }\end{DoxyParamCaption})}
+
+Checks if a command exists.
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1CommandLoader_1_1ContainerCommandLoader_a7c828c2e9c8cad8d31777f6d48faecad}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\+Loader\textbackslash{}\+Container\+Command\+Loader}, and \hyperlink{classSymfony_1_1Component_1_1Console_1_1CommandLoader_1_1FactoryCommandLoader_ae5d9aa3d6eb14552acc6f6525b419226}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Command\+Loader\textbackslash{}\+Factory\+Command\+Loader}.
+
+
+
+The documentation for this interface was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/console/\+Command\+Loader/Command\+Loader\+Interface.\+php\end{DoxyCompactItemize}

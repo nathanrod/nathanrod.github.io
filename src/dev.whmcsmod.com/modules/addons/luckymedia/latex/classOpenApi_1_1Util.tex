@@ -1,0 +1,95 @@
+\hypertarget{classOpenApi_1_1Util}{}\section{Open\+Api\textbackslash{}Util Class Reference}
+\label{classOpenApi_1_1Util}\index{Open\+Api\textbackslash{}\+Util@{Open\+Api\textbackslash{}\+Util}}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{classOpenApi_1_1Util_a71195c4048ded68d139349288f3f3803}{get\+Relative\+Path} (string \$full\+Path, \$base\+Paths)
+\item 
+static \hyperlink{classOpenApi_1_1Util_a67c684be399fdfd5a257270379448669}{finder} (\$directory, \$exclude=null, \$pattern=null)
+\item 
+static \hyperlink{classOpenApi_1_1Util_aa7efcd97f17457dabfa3f7360fa981f1}{ref\+Encode} (string \$raw)
+\item 
+static \hyperlink{classOpenApi_1_1Util_a0a61e74d1f4fe0437aea755af17428a8}{ref\+Decode} (string \$encoded)
+\item 
+static \hyperlink{classOpenApi_1_1Util_ad7869270676535a6e8280b2a604a9e99}{shorten} (\$classes)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Convenient utility functions that don\textquotesingle{}t neatly fit anywhere else. 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classOpenApi_1_1Util_a67c684be399fdfd5a257270379448669}\label{classOpenApi_1_1Util_a67c684be399fdfd5a257270379448669}} 
+\index{Open\+Api\+::\+Util@{Open\+Api\+::\+Util}!finder@{finder}}
+\index{finder@{finder}!Open\+Api\+::\+Util@{Open\+Api\+::\+Util}}
+\subsubsection{\texorpdfstring{finder()}{finder()}}
+{\footnotesize\ttfamily static Open\+Api\textbackslash{}\+Util\+::finder (\begin{DoxyParamCaption}\item[{}]{\$directory,  }\item[{}]{\$exclude = {\ttfamily null},  }\item[{}]{\$pattern = {\ttfamily null} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Build a Symfony Finder object that scans the given \$directory.
+
+
+\begin{DoxyParams}[1]{Parameters}
+array | Finder | string & {\em \$directory} & The directory(s) or filename(s) \\
+\hline
+null | array | string & {\em \$exclude} & The directory(s) or filename(s) to exclude (as absolute or relative paths) \\
+\hline
+null | string & {\em \$pattern} & The pattern of the files to scan\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classOpenApi_1_1Util_a71195c4048ded68d139349288f3f3803}\label{classOpenApi_1_1Util_a71195c4048ded68d139349288f3f3803}} 
+\index{Open\+Api\+::\+Util@{Open\+Api\+::\+Util}!get\+Relative\+Path@{get\+Relative\+Path}}
+\index{get\+Relative\+Path@{get\+Relative\+Path}!Open\+Api\+::\+Util@{Open\+Api\+::\+Util}}
+\subsubsection{\texorpdfstring{get\+Relative\+Path()}{getRelativePath()}}
+{\footnotesize\ttfamily static Open\+Api\textbackslash{}\+Util\+::get\+Relative\+Path (\begin{DoxyParamCaption}\item[{string}]{\$full\+Path,  }\item[{}]{\$base\+Paths }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Turns the given \$full\+Path into a relative path based on \$base\+Paths, which can either be a single string path, or a list of possible paths. If a list is given, the first matching base\+Path in the list will be used to compute the relative path. If no relative path could be computed, the original string will be returned because there is always a chance it was a valid relative path to begin with.
+
+It should be noted that these are \char`\"{}relative paths\char`\"{} primarily in Finder\textquotesingle{}s sense of them, and conform specifically to what is expected by functions like {\ttfamily exclude()} and {\ttfamily not\+Path()}. In particular, leading and trailing slashes are removed.
+
+
+\begin{DoxyParams}[1]{Parameters}
+array | string & {\em \$base\+Paths} & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classOpenApi_1_1Util_a0a61e74d1f4fe0437aea755af17428a8}\label{classOpenApi_1_1Util_a0a61e74d1f4fe0437aea755af17428a8}} 
+\index{Open\+Api\+::\+Util@{Open\+Api\+::\+Util}!ref\+Decode@{ref\+Decode}}
+\index{ref\+Decode@{ref\+Decode}!Open\+Api\+::\+Util@{Open\+Api\+::\+Util}}
+\subsubsection{\texorpdfstring{ref\+Decode()}{refDecode()}}
+{\footnotesize\ttfamily static Open\+Api\textbackslash{}\+Util\+::ref\+Decode (\begin{DoxyParamCaption}\item[{string}]{\$encoded }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Converted the escaped characters \char`\"{}$\sim$1\char`\"{} and \char`\"{}$\sim$\char`\"{} back to \char`\"{}/\char`\"{} and \char`\"{}$\sim$\char`\"{}.
+
+\href{https://swagger.io/docs/specification/using-ref/}{\tt https\+://swagger.\+io/docs/specification/using-\/ref/} \href{https://tools.ietf.org/html/rfc6901#page-3}{\tt https\+://tools.\+ietf.\+org/html/rfc6901\#page-\/3} \mbox{\Hypertarget{classOpenApi_1_1Util_aa7efcd97f17457dabfa3f7360fa981f1}\label{classOpenApi_1_1Util_aa7efcd97f17457dabfa3f7360fa981f1}} 
+\index{Open\+Api\+::\+Util@{Open\+Api\+::\+Util}!ref\+Encode@{ref\+Encode}}
+\index{ref\+Encode@{ref\+Encode}!Open\+Api\+::\+Util@{Open\+Api\+::\+Util}}
+\subsubsection{\texorpdfstring{ref\+Encode()}{refEncode()}}
+{\footnotesize\ttfamily static Open\+Api\textbackslash{}\+Util\+::ref\+Encode (\begin{DoxyParamCaption}\item[{string}]{\$raw }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Escapes the special characters \char`\"{}/\char`\"{} and \char`\"{}$\sim$\char`\"{}.
+
+\href{https://swagger.io/docs/specification/using-ref/}{\tt https\+://swagger.\+io/docs/specification/using-\/ref/} \href{https://tools.ietf.org/html/rfc6901#page-3}{\tt https\+://tools.\+ietf.\+org/html/rfc6901\#page-\/3} \mbox{\Hypertarget{classOpenApi_1_1Util_ad7869270676535a6e8280b2a604a9e99}\label{classOpenApi_1_1Util_ad7869270676535a6e8280b2a604a9e99}} 
+\index{Open\+Api\+::\+Util@{Open\+Api\+::\+Util}!shorten@{shorten}}
+\index{shorten@{shorten}!Open\+Api\+::\+Util@{Open\+Api\+::\+Util}}
+\subsubsection{\texorpdfstring{shorten()}{shorten()}}
+{\footnotesize\ttfamily static Open\+Api\textbackslash{}\+Util\+::shorten (\begin{DoxyParamCaption}\item[{}]{\$classes }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Shorten class name(s).
+
+
+\begin{DoxyParams}[1]{Parameters}
+array | object | string & {\em \$classes} & Class(es) to shorten\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+string$\vert$string\mbox{[}\mbox{]} One or more shortened class names 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/zircote/swagger-\/php/src/Util.\+php\end{DoxyCompactItemize}

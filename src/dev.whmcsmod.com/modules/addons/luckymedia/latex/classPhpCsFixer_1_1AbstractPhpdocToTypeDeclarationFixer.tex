@@ -1,0 +1,122 @@
+\hypertarget{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer}{}\section{Php\+Cs\+Fixer\textbackslash{}Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer Class Reference}
+\label{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer}\index{Php\+Cs\+Fixer\textbackslash{}\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer@{Php\+Cs\+Fixer\textbackslash{}\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer}}
+
+
+Inheritance diagram for Php\+Cs\+Fixer\textbackslash{}Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Php\+Cs\+Fixer\textbackslash{}Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_ad6aea9aa418f811ec1fa34a159d7d55e}{is\+Risky} ()
+\end{DoxyCompactItemize}
+\subsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_a1e5b40cffee79e110acc1bfee5a70530}\label{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_a1e5b40cffee79e110acc1bfee5a70530}} 
+{\bfseries is\+Skipped\+Type} (string \$type)
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_a3da11f6f77321f7a7797c85970201fcb}\label{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_a3da11f6f77321f7a7797c85970201fcb}} 
+{\bfseries create\+Configuration\+Definition} ()
+\item 
+\hyperlink{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_aeb5a35c3c734e59428f4ba8c4c78e374}{find\+Function\+Doc\+Comment} (\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens, int \$index)
+\item 
+\hyperlink{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_a15d08be97d7380d893c9d9b7653817e1}{get\+Annotations\+From\+Doc\+Comment} (string \$name, \hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens, int \$doc\+Comment\+Index)
+\item 
+\hyperlink{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_acf6a491ff9caec1894e645aead1616dd}{create\+Type\+Declaration\+Tokens} (string \$type, bool \$is\+Nullable)
+\item 
+\hyperlink{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_ad832158bd71b8cda78f44ac458f43061}{create\+Tokens\+From\+Raw\+Type} (string \$type)
+\item 
+\hyperlink{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_af3885ef777917075a1083abdb2018e72}{get\+Common\+Type\+Info} (\hyperlink{classPhpCsFixer_1_1DocBlock_1_1TypeExpression}{Type\+Expression} \$types\+Expression, bool \$is\+Return\+Type)
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_a741ed5ebf6f5356f330078ba5c0a9820}\label{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_a741ed5ebf6f5356f330078ba5c0a9820}} 
+{\bfseries get\+Union\+Types} (\hyperlink{classPhpCsFixer_1_1DocBlock_1_1TypeExpression}{Type\+Expression} \$types\+Expression, bool \$is\+Return\+Type)
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_a58c35e905efdd0fc93eea74c56b3510a}\label{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_a58c35e905efdd0fc93eea74c56b3510a}} 
+{\bfseries is\+Valid\+Syntax} (string \$code)
+\end{DoxyCompactItemize}
+\subsection*{Additional Inherited Members}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_ad832158bd71b8cda78f44ac458f43061}\label{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_ad832158bd71b8cda78f44ac458f43061}} 
+\index{Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer}!create\+Tokens\+From\+Raw\+Type@{create\+Tokens\+From\+Raw\+Type}}
+\index{create\+Tokens\+From\+Raw\+Type@{create\+Tokens\+From\+Raw\+Type}!Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer}}
+\subsubsection{\texorpdfstring{create\+Tokens\+From\+Raw\+Type()}{createTokensFromRawType()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer\+::create\+Tokens\+From\+Raw\+Type (\begin{DoxyParamCaption}\item[{string}]{\$type }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [abstract]}, {\ttfamily [protected]}}
+
+Each fixer inheriting from this class must define a way of creating token collection representing type gathered from php\+Doc, e.\+g. {\ttfamily Foo$\vert$\+Bar} should be transformed into 3 tokens ({\ttfamily Foo}, {\ttfamily $\vert$} and {\ttfamily Bar}). This can\textquotesingle{}t be standardised, because some types may be allowed in one place, and invalid in others.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$type} & Type determined (and simplified) from php\+Doc \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_acf6a491ff9caec1894e645aead1616dd}\label{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_acf6a491ff9caec1894e645aead1616dd}} 
+\index{Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer}!create\+Type\+Declaration\+Tokens@{create\+Type\+Declaration\+Tokens}}
+\index{create\+Type\+Declaration\+Tokens@{create\+Type\+Declaration\+Tokens}!Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer}}
+\subsubsection{\texorpdfstring{create\+Type\+Declaration\+Tokens()}{createTypeDeclarationTokens()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer\+::create\+Type\+Declaration\+Tokens (\begin{DoxyParamCaption}\item[{string}]{\$type,  }\item[{bool}]{\$is\+Nullable }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+\begin{DoxyReturn}{Returns}
+list$<$\+Token$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_aeb5a35c3c734e59428f4ba8c4c78e374}\label{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_aeb5a35c3c734e59428f4ba8c4c78e374}} 
+\index{Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer}!find\+Function\+Doc\+Comment@{find\+Function\+Doc\+Comment}}
+\index{find\+Function\+Doc\+Comment@{find\+Function\+Doc\+Comment}!Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer}}
+\subsubsection{\texorpdfstring{find\+Function\+Doc\+Comment()}{findFunctionDocComment()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer\+::find\+Function\+Doc\+Comment (\begin{DoxyParamCaption}\item[{\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens}}]{\$tokens,  }\item[{int}]{\$index }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+\begin{DoxyParams}[1]{Parameters}
+int & {\em \$index} & The index of the function token \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_a15d08be97d7380d893c9d9b7653817e1}\label{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_a15d08be97d7380d893c9d9b7653817e1}} 
+\index{Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer}!get\+Annotations\+From\+Doc\+Comment@{get\+Annotations\+From\+Doc\+Comment}}
+\index{get\+Annotations\+From\+Doc\+Comment@{get\+Annotations\+From\+Doc\+Comment}!Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer}}
+\subsubsection{\texorpdfstring{get\+Annotations\+From\+Doc\+Comment()}{getAnnotationsFromDocComment()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer\+::get\+Annotations\+From\+Doc\+Comment (\begin{DoxyParamCaption}\item[{string}]{\$name,  }\item[{\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens}}]{\$tokens,  }\item[{int}]{\$doc\+Comment\+Index }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+\begin{DoxyReturn}{Returns}
+list$<$\+Annotation$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_af3885ef777917075a1083abdb2018e72}\label{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_af3885ef777917075a1083abdb2018e72}} 
+\index{Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer}!get\+Common\+Type\+Info@{get\+Common\+Type\+Info}}
+\index{get\+Common\+Type\+Info@{get\+Common\+Type\+Info}!Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer}}
+\subsubsection{\texorpdfstring{get\+Common\+Type\+Info()}{getCommonTypeInfo()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer\+::get\+Common\+Type\+Info (\begin{DoxyParamCaption}\item[{\hyperlink{classPhpCsFixer_1_1DocBlock_1_1TypeExpression}{Type\+Expression}}]{\$types\+Expression,  }\item[{bool}]{\$is\+Return\+Type }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+\begin{DoxyReturn}{Returns}
+?\+\_\+\+Common\+Type\+Info 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_ad6aea9aa418f811ec1fa34a159d7d55e}\label{classPhpCsFixer_1_1AbstractPhpdocToTypeDeclarationFixer_ad6aea9aa418f811ec1fa34a159d7d55e}} 
+\index{Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer}!is\+Risky@{is\+Risky}}
+\index{is\+Risky@{is\+Risky}!Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer}}
+\subsubsection{\texorpdfstring{is\+Risky()}{isRisky()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer\+::is\+Risky (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Check if fixer is risky or not.
+
+Risky fixer could change code behavior! 
+
+Implements \hyperlink{interfacePhpCsFixer_1_1Fixer_1_1FixerInterface_ab90c6120cd2cc863bf0b5c7d673eafd6}{Php\+Cs\+Fixer\textbackslash{}\+Fixer\textbackslash{}\+Fixer\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/friendsofphp/php-\/cs-\/fixer/src/Abstract\+Phpdoc\+To\+Type\+Declaration\+Fixer.\+php\end{DoxyCompactItemize}

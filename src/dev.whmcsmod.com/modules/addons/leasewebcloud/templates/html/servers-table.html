@@ -1,0 +1,31 @@
+<div class="lwc-card">
+    <div class="lwc-card-header"><i class="fa fa-server"></i> Instances &mdash; {{region_label}}</div>
+    <form>
+        <input type="hidden" name="module" value="leasewebcloud">
+        <input type="hidden" name="action" value="servers">
+        <input type="hidden" name="region" value="{{safe_region}}">
+        <div style="overflow-x:auto;">
+            <table class="lwc-table">
+                <thead>
+                    <tr>
+                        <th>Instance ID</th>
+                        <th>Type</th>
+                        <th>Region</th>
+                        <th>State</th>
+                        <th>IP</th>
+                        <th>Client</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>{{rows}}</tbody>
+            </table>
+        </div>
+        {{pagination}}
+        <div style="padding:14px 20px;border-top:1px solid #f0f0f0;">
+            <button type="submit" id="lwc-view-details-btn" class="lwc-btn lwc-btn-primary"
+                    disabled style="opacity:.45;cursor:not-allowed;">
+                <i class="fa fa-info-circle"></i> View Details
+            </button>
+        </div>
+    </form>
+</div>

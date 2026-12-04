@@ -1,0 +1,29 @@
+\hypertarget{classPhpCsFixer_1_1Indicator_1_1PhpUnitTestCaseIndicator}{}\section{Php\+Cs\+Fixer\textbackslash{}Indicator\textbackslash{}Php\+Unit\+Test\+Case\+Indicator Class Reference}
+\label{classPhpCsFixer_1_1Indicator_1_1PhpUnitTestCaseIndicator}\index{Php\+Cs\+Fixer\textbackslash{}\+Indicator\textbackslash{}\+Php\+Unit\+Test\+Case\+Indicator@{Php\+Cs\+Fixer\textbackslash{}\+Indicator\textbackslash{}\+Php\+Unit\+Test\+Case\+Indicator}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1Indicator_1_1PhpUnitTestCaseIndicator_ab51d707cba5d536526424fd2eabcbc74}\label{classPhpCsFixer_1_1Indicator_1_1PhpUnitTestCaseIndicator_ab51d707cba5d536526424fd2eabcbc74}} 
+{\bfseries is\+Php\+Unit\+Class} (\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens, int \$index)
+\item 
+\hyperlink{classPhpCsFixer_1_1Indicator_1_1PhpUnitTestCaseIndicator_a3578c7e16121c4259232410ee403d1bb}{find\+Php\+Unit\+Classes} (\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens)
+\end{DoxyCompactItemize}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Indicator_1_1PhpUnitTestCaseIndicator_a3578c7e16121c4259232410ee403d1bb}\label{classPhpCsFixer_1_1Indicator_1_1PhpUnitTestCaseIndicator_a3578c7e16121c4259232410ee403d1bb}} 
+\index{Php\+Cs\+Fixer\+::\+Indicator\+::\+Php\+Unit\+Test\+Case\+Indicator@{Php\+Cs\+Fixer\+::\+Indicator\+::\+Php\+Unit\+Test\+Case\+Indicator}!find\+Php\+Unit\+Classes@{find\+Php\+Unit\+Classes}}
+\index{find\+Php\+Unit\+Classes@{find\+Php\+Unit\+Classes}!Php\+Cs\+Fixer\+::\+Indicator\+::\+Php\+Unit\+Test\+Case\+Indicator@{Php\+Cs\+Fixer\+::\+Indicator\+::\+Php\+Unit\+Test\+Case\+Indicator}}
+\subsubsection{\texorpdfstring{find\+Php\+Unit\+Classes()}{findPhpUnitClasses()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Indicator\textbackslash{}\+Php\+Unit\+Test\+Case\+Indicator\+::find\+Php\+Unit\+Classes (\begin{DoxyParamCaption}\item[{\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens}}]{\$tokens }\end{DoxyParamCaption})}
+
+Returns an indices of P\+H\+P\+Unit classes in reverse appearance order. Order is important -\/ it\textquotesingle{}s reverted, so if we inject tokens into collection, we do it for bottom of file first, and then to the top of the file, so we mitigate risk of not visiting whole collections (final indices).
+
+\begin{DoxyReturn}{Returns}
+iterable$<$array\{0\+: int, 1\+: int\}$>$ array of \mbox{[}int start, int end\mbox{]} indices from later to earlier classes 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/friendsofphp/php-\/cs-\/fixer/src/\+Indicator/Php\+Unit\+Test\+Case\+Indicator.\+php\end{DoxyCompactItemize}

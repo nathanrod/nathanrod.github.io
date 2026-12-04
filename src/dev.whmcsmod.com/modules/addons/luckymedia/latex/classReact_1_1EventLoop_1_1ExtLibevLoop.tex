@@ -1,0 +1,559 @@
+\hypertarget{classReact_1_1EventLoop_1_1ExtLibevLoop}{}\section{React\textbackslash{}Event\+Loop\textbackslash{}Ext\+Libev\+Loop Class Reference}
+\label{classReact_1_1EventLoop_1_1ExtLibevLoop}\index{React\textbackslash{}\+Event\+Loop\textbackslash{}\+Ext\+Libev\+Loop@{React\textbackslash{}\+Event\+Loop\textbackslash{}\+Ext\+Libev\+Loop}}
+
+
+Inheritance diagram for React\textbackslash{}Event\+Loop\textbackslash{}Ext\+Libev\+Loop\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=247pt]{classReact_1_1EventLoop_1_1ExtLibevLoop__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Event\+Loop\textbackslash{}Ext\+Libev\+Loop\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=247pt]{classReact_1_1EventLoop_1_1ExtLibevLoop__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classReact_1_1EventLoop_1_1ExtLibevLoop_a8030d6442654bf5613d3fdded6b3267c}{add\+Read\+Stream} (\$stream, \$listener)
+\item 
+\hyperlink{classReact_1_1EventLoop_1_1ExtLibevLoop_a76d7f316ae9ee7ede0c311d94338d110}{add\+Write\+Stream} (\$stream, \$listener)
+\item 
+\hyperlink{classReact_1_1EventLoop_1_1ExtLibevLoop_a76cc52335d6ee2b36352f26d2cb7b239}{remove\+Read\+Stream} (\$stream)
+\item 
+\hyperlink{classReact_1_1EventLoop_1_1ExtLibevLoop_abb425ef24b8602b4c4f73b92b878cb27}{remove\+Write\+Stream} (\$stream)
+\item 
+\hyperlink{classReact_1_1EventLoop_1_1ExtLibevLoop_a269b56edf44f99be6390321ae79dd933}{add\+Timer} (\$interval, \$callback)
+\item 
+\hyperlink{classReact_1_1EventLoop_1_1ExtLibevLoop_aa5fa506e6c1e97325ef727c81ceb7c02}{add\+Periodic\+Timer} (\$interval, \$callback)
+\item 
+\hyperlink{classReact_1_1EventLoop_1_1ExtLibevLoop_ad79c9d31c4c633a8282cf9a62c8fadf4}{cancel\+Timer} (\hyperlink{interfaceReact_1_1EventLoop_1_1TimerInterface}{Timer\+Interface} \$timer)
+\item 
+\hyperlink{classReact_1_1EventLoop_1_1ExtLibevLoop_aa8bed12585b892a28699212456accdb6}{future\+Tick} (\$listener)
+\item 
+\hyperlink{classReact_1_1EventLoop_1_1ExtLibevLoop_a9fb3d19ec7792b4941da408578426d85}{add\+Signal} (\$signal, \$listener)
+\item 
+\hyperlink{classReact_1_1EventLoop_1_1ExtLibevLoop_ab42e93fc6d1b9a3fdce89b4b8d2e9939}{remove\+Signal} (\$signal, \$listener)
+\item 
+\hyperlink{classReact_1_1EventLoop_1_1ExtLibevLoop_ae77fbf8212f310381100a400cc1fb27c}{run} ()
+\item 
+\hyperlink{classReact_1_1EventLoop_1_1ExtLibevLoop_a04e2cd142465ccc895d8b7f727d1fb39}{stop} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+\mbox{[}Deprecated\mbox{]} An {\ttfamily ext-\/libev} based event loop.
+
+This uses an \href{https://github.com/m4rw3r/php-libev}{\tt unofficial {\ttfamily libev} extension}, that provides an interface to {\ttfamily libev} library. {\ttfamily libev} itself supports a number of system-\/specific backends (epoll, kqueue).
+
+This loop does only work with P\+HP 5. An update for P\+HP 7 is \href{https://github.com/m4rw3r/php-libev/issues/8}{\tt unlikely} to happen any time soon.
+
+\begin{DoxySeeAlso}{See also}
+\href{https://github.com/m4rw3r/php-libev}{\tt https\+://github.\+com/m4rw3r/php-\/libev} 
+
+\href{https://gist.github.com/1688204}{\tt https\+://gist.\+github.\+com/1688204} 
+\end{DoxySeeAlso}
+\begin{DoxyRefDesc}{Deprecated}
+\item[\hyperlink{deprecated__deprecated000003}{Deprecated}]1.\+2.\+0, use \href{#extevloop}{\tt {\ttfamily Ext\+Ev\+Loop}} instead. \end{DoxyRefDesc}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1ExtLibevLoop_aa5fa506e6c1e97325ef727c81ceb7c02}\label{classReact_1_1EventLoop_1_1ExtLibevLoop_aa5fa506e6c1e97325ef727c81ceb7c02}} 
+\index{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop@{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop}!add\+Periodic\+Timer@{add\+Periodic\+Timer}}
+\index{add\+Periodic\+Timer@{add\+Periodic\+Timer}!React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop@{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop}}
+\subsubsection{\texorpdfstring{add\+Periodic\+Timer()}{addPeriodicTimer()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Event\+Loop\textbackslash{}\+Ext\+Libev\+Loop\+::add\+Periodic\+Timer (\begin{DoxyParamCaption}\item[{}]{\$interval,  }\item[{}]{\$callback }\end{DoxyParamCaption})}
+
+Enqueue a callback to be invoked repeatedly after the given interval.
+
+The second parameter M\+U\+ST be a timer callback function that accepts the timer instance as its only parameter. If you don\textquotesingle{}t use the timer instance inside your timer callback function you M\+AY use a function which has no parameters at all.
+
+The timer callback function M\+U\+ST N\+OT throw an {\ttfamily Exception}. The return value of the timer callback function will be ignored and has no effect, so for performance reasons you\textquotesingle{}re recommended to not return any excessive data structures.
+
+This method returns a timer instance. The same timer instance will also be passed into the timer callback function as described above. Unlike \href{#addtimer}{\tt {\ttfamily add\+Timer()}}, this method will ensure the callback will be invoked infinitely after the given interval or until you invoke \href{#canceltimer}{\tt {\ttfamily cancel\+Timer}}.
+
+
+\begin{DoxyCode}
+$timer = $loop->addPeriodicTimer(0.1, \textcolor{keyword}{function} () \{
+    echo \textcolor{stringliteral}{'tick!'} . PHP\_EOL;
+\});
+
+$loop->addTimer(1.0, \textcolor{keyword}{function} () use ($loop, $timer) \{
+    $loop->cancelTimer($timer);
+    echo \textcolor{stringliteral}{'Done'} . PHP\_EOL;
+\});
+\end{DoxyCode}
+
+
+See also \mbox{[}example \#2\mbox{]}(examples).
+
+If you want to limit the number of executions, you can bind arbitrary data to a callback closure like this\+:
+
+
+\begin{DoxyCode}
+\textcolor{keyword}{function} hello($name, LoopInterface $loop)
+\{
+    $n = 3;
+    $loop->addPeriodicTimer(1.0, \textcolor{keyword}{function} ($timer) use ($name, $loop, &$n) \{
+        \textcolor{keywordflow}{if} ($n > 0) \{
+            --$n;
+            echo \textcolor{stringliteral}{"hello $name\(\backslash\)n"};
+        \} \textcolor{keywordflow}{else} \{
+            $loop->cancelTimer($timer);
+        \}
+    \});
+\}
+
+hello(\textcolor{stringliteral}{'Tester'}, $loop);
+\end{DoxyCode}
+
+
+This interface does not enforce any particular timer resolution, so special care may have to be taken if you rely on very high precision with millisecond accuracy or below. Event loop implementations S\+H\+O\+U\+LD work on a best effort basis and S\+H\+O\+U\+LD provide at least millisecond accuracy unless otherwise noted. Many existing event loop implementations are known to provide microsecond accuracy, but it\textquotesingle{}s generally not recommended to rely on this high precision.
+
+Similarly, the execution order of timers scheduled to execute at the same time (within its possible accuracy) is not guaranteed.
+
+This interface suggests that event loop implementations S\+H\+O\+U\+LD use a monotonic time source if available. Given that a monotonic time source is only available as of P\+HP 7.\+3 by default, event loop implementations M\+AY fall back to using wall-\/clock time. While this does not affect many common use cases, this is an important distinction for programs that rely on a high time precision or on systems that are subject to discontinuous time adjustments (time jumps). This means that if you schedule a timer to trigger in 30s and then adjust your system time forward by 20s, the timer S\+H\+O\+U\+LD still trigger in 30s. See also \href{#loop-implementations}{\tt event loop implementations} for more details.
+
+Additionally, periodic timers may be subject to timer drift due to re-\/scheduling after each invocation. As such, it\textquotesingle{}s generally not recommended to rely on this for high precision intervals with millisecond accuracy or below.
+
+
+\begin{DoxyParams}[1]{Parameters}
+int | float & {\em \$interval} & The number of seconds to wait before execution. \\
+\hline
+callable & {\em \$callback} & The callback to invoke.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\hyperlink{interfaceReact_1_1EventLoop_1_1TimerInterface}{Timer\+Interface} 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface_ac4242d43729fe28814a61ec3baa62c1c}{React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1ExtLibevLoop_a8030d6442654bf5613d3fdded6b3267c}\label{classReact_1_1EventLoop_1_1ExtLibevLoop_a8030d6442654bf5613d3fdded6b3267c}} 
+\index{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop@{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop}!add\+Read\+Stream@{add\+Read\+Stream}}
+\index{add\+Read\+Stream@{add\+Read\+Stream}!React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop@{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop}}
+\subsubsection{\texorpdfstring{add\+Read\+Stream()}{addReadStream()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Event\+Loop\textbackslash{}\+Ext\+Libev\+Loop\+::add\+Read\+Stream (\begin{DoxyParamCaption}\item[{}]{\$stream,  }\item[{}]{\$listener }\end{DoxyParamCaption})}
+
+\mbox{[}Advanced\mbox{]} Register a listener to be notified when a stream is ready to read.
+
+Note that this low-\/level A\+PI is considered advanced usage. Most use cases should probably use the higher-\/level \href{https://github.com/reactphp/stream#readablestreaminterface}{\tt readable Stream A\+PI} instead.
+
+The first parameter M\+U\+ST be a valid stream resource that supports checking whether it is ready to read by this loop implementation. A single stream resource M\+U\+ST N\+OT be added more than once. Instead, either call \href{#removereadstream}{\tt {\ttfamily remove\+Read\+Stream()}} first or react to this event with a single listener and then dispatch from this listener. This method M\+AY throw an {\ttfamily Exception} if the given resource type is not supported by this loop implementation.
+
+The second parameter M\+U\+ST be a listener callback function that accepts the stream resource as its only parameter. If you don\textquotesingle{}t use the stream resource inside your listener callback function you M\+AY use a function which has no parameters at all.
+
+The listener callback function M\+U\+ST N\+OT throw an {\ttfamily Exception}. The return value of the listener callback function will be ignored and has no effect, so for performance reasons you\textquotesingle{}re recommended to not return any excessive data structures.
+
+If you want to access any variables within your callback function, you can bind arbitrary data to a callback closure like this\+:
+
+
+\begin{DoxyCode}
+$loop->addReadStream($stream, \textcolor{keyword}{function} ($stream) use ($name) \{
+    echo $name . \textcolor{stringliteral}{' said: '} . fread($stream);
+\});
+\end{DoxyCode}
+
+
+See also \mbox{[}example \#11\mbox{]}(examples).
+
+You can invoke \href{#removereadstream}{\tt {\ttfamily remove\+Read\+Stream()}} to remove the read event listener for this stream.
+
+The execution order of listeners when multiple streams become ready at the same time is not guaranteed.
+
+
+\begin{DoxyParams}[1]{Parameters}
+resource & {\em \$stream} & The P\+HP stream resource to check. \\
+\hline
+callable & {\em \$listener} & Invoked when the stream is ready. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+
+
+Implements \hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface_a026151d267022b8d04096c52480671b7}{React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1ExtLibevLoop_a9fb3d19ec7792b4941da408578426d85}\label{classReact_1_1EventLoop_1_1ExtLibevLoop_a9fb3d19ec7792b4941da408578426d85}} 
+\index{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop@{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop}!add\+Signal@{add\+Signal}}
+\index{add\+Signal@{add\+Signal}!React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop@{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop}}
+\subsubsection{\texorpdfstring{add\+Signal()}{addSignal()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Event\+Loop\textbackslash{}\+Ext\+Libev\+Loop\+::add\+Signal (\begin{DoxyParamCaption}\item[{}]{\$signal,  }\item[{}]{\$listener }\end{DoxyParamCaption})}
+
+Register a listener to be notified when a signal has been caught by this process.
+
+This is useful to catch user interrupt signals or shutdown signals from tools like {\ttfamily supervisor} or {\ttfamily systemd}.
+
+The second parameter M\+U\+ST be a listener callback function that accepts the signal as its only parameter. If you don\textquotesingle{}t use the signal inside your listener callback function you M\+AY use a function which has no parameters at all.
+
+The listener callback function M\+U\+ST N\+OT throw an {\ttfamily Exception}. The return value of the listener callback function will be ignored and has no effect, so for performance reasons you\textquotesingle{}re recommended to not return any excessive data structures.
+
+
+\begin{DoxyCode}
+$loop->addSignal(SIGINT, \textcolor{keyword}{function} (\textcolor{keywordtype}{int} $signal) \{
+    echo \textcolor{stringliteral}{'Caught user interrupt signal'} . PHP\_EOL;
+\});
+\end{DoxyCode}
+
+
+See also \mbox{[}example \#4\mbox{]}(examples).
+
+Signaling is only available on Unix-\/like platforms, Windows isn\textquotesingle{}t supported due to operating system limitations. This method may throw a {\ttfamily Bad\+Method\+Call\+Exception} if signals aren\textquotesingle{}t supported on this platform, for example when required extensions are missing.
+
+{\bfseries Note\+: A listener can only be added once to the same signal, any attempts to add it more than once will be ignored.}
+
+
+\begin{DoxyParams}[1]{Parameters}
+int & {\em \$signal} & \\
+\hline
+callable & {\em \$listener} & \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+
+
+Implements \hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface_a0208f286fdd898dad263f7a7450a6422}{React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1ExtLibevLoop_a269b56edf44f99be6390321ae79dd933}\label{classReact_1_1EventLoop_1_1ExtLibevLoop_a269b56edf44f99be6390321ae79dd933}} 
+\index{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop@{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop}!add\+Timer@{add\+Timer}}
+\index{add\+Timer@{add\+Timer}!React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop@{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop}}
+\subsubsection{\texorpdfstring{add\+Timer()}{addTimer()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Event\+Loop\textbackslash{}\+Ext\+Libev\+Loop\+::add\+Timer (\begin{DoxyParamCaption}\item[{}]{\$interval,  }\item[{}]{\$callback }\end{DoxyParamCaption})}
+
+Enqueue a callback to be invoked once after the given interval.
+
+The second parameter M\+U\+ST be a timer callback function that accepts the timer instance as its only parameter. If you don\textquotesingle{}t use the timer instance inside your timer callback function you M\+AY use a function which has no parameters at all.
+
+The timer callback function M\+U\+ST N\+OT throw an {\ttfamily Exception}. The return value of the timer callback function will be ignored and has no effect, so for performance reasons you\textquotesingle{}re recommended to not return any excessive data structures.
+
+This method returns a timer instance. The same timer instance will also be passed into the timer callback function as described above. You can invoke \href{#canceltimer}{\tt {\ttfamily cancel\+Timer}} to cancel a pending timer. Unlike \href{#addperiodictimer}{\tt {\ttfamily add\+Periodic\+Timer()}}, this method will ensure the callback will be invoked only once after the given interval.
+
+
+\begin{DoxyCode}
+$loop->addTimer(0.8, \textcolor{keyword}{function} () \{
+    echo \textcolor{stringliteral}{'world!'} . PHP\_EOL;
+\});
+
+$loop->addTimer(0.3, \textcolor{keyword}{function} () \{
+    echo \textcolor{stringliteral}{'hello '};
+\});
+\end{DoxyCode}
+
+
+See also \mbox{[}example \#1\mbox{]}(examples).
+
+If you want to access any variables within your callback function, you can bind arbitrary data to a callback closure like this\+:
+
+
+\begin{DoxyCode}
+\textcolor{keyword}{function} hello($name, LoopInterface $loop)
+\{
+    $loop->addTimer(1.0, \textcolor{keyword}{function} () use ($name) \{
+        echo \textcolor{stringliteral}{"hello $name\(\backslash\)n"};
+    \});
+\}
+
+hello(\textcolor{stringliteral}{'Tester'}, $loop);
+\end{DoxyCode}
+
+
+This interface does not enforce any particular timer resolution, so special care may have to be taken if you rely on very high precision with millisecond accuracy or below. Event loop implementations S\+H\+O\+U\+LD work on a best effort basis and S\+H\+O\+U\+LD provide at least millisecond accuracy unless otherwise noted. Many existing event loop implementations are known to provide microsecond accuracy, but it\textquotesingle{}s generally not recommended to rely on this high precision.
+
+Similarly, the execution order of timers scheduled to execute at the same time (within its possible accuracy) is not guaranteed.
+
+This interface suggests that event loop implementations S\+H\+O\+U\+LD use a monotonic time source if available. Given that a monotonic time source is only available as of P\+HP 7.\+3 by default, event loop implementations M\+AY fall back to using wall-\/clock time. While this does not affect many common use cases, this is an important distinction for programs that rely on a high time precision or on systems that are subject to discontinuous time adjustments (time jumps). This means that if you schedule a timer to trigger in 30s and then adjust your system time forward by 20s, the timer S\+H\+O\+U\+LD still trigger in 30s. See also \href{#loop-implementations}{\tt event loop implementations} for more details.
+
+
+\begin{DoxyParams}[1]{Parameters}
+int | float & {\em \$interval} & The number of seconds to wait before execution. \\
+\hline
+callable & {\em \$callback} & The callback to invoke.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\hyperlink{interfaceReact_1_1EventLoop_1_1TimerInterface}{Timer\+Interface} 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface_a0b52a6138d62bc4fbee692c729504be4}{React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1ExtLibevLoop_a76d7f316ae9ee7ede0c311d94338d110}\label{classReact_1_1EventLoop_1_1ExtLibevLoop_a76d7f316ae9ee7ede0c311d94338d110}} 
+\index{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop@{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop}!add\+Write\+Stream@{add\+Write\+Stream}}
+\index{add\+Write\+Stream@{add\+Write\+Stream}!React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop@{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop}}
+\subsubsection{\texorpdfstring{add\+Write\+Stream()}{addWriteStream()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Event\+Loop\textbackslash{}\+Ext\+Libev\+Loop\+::add\+Write\+Stream (\begin{DoxyParamCaption}\item[{}]{\$stream,  }\item[{}]{\$listener }\end{DoxyParamCaption})}
+
+\mbox{[}Advanced\mbox{]} Register a listener to be notified when a stream is ready to write.
+
+Note that this low-\/level A\+PI is considered advanced usage. Most use cases should probably use the higher-\/level \href{https://github.com/reactphp/stream#writablestreaminterface}{\tt writable Stream A\+PI} instead.
+
+The first parameter M\+U\+ST be a valid stream resource that supports checking whether it is ready to write by this loop implementation. A single stream resource M\+U\+ST N\+OT be added more than once. Instead, either call \href{#removewritestream}{\tt {\ttfamily remove\+Write\+Stream()}} first or react to this event with a single listener and then dispatch from this listener. This method M\+AY throw an {\ttfamily Exception} if the given resource type is not supported by this loop implementation.
+
+The second parameter M\+U\+ST be a listener callback function that accepts the stream resource as its only parameter. If you don\textquotesingle{}t use the stream resource inside your listener callback function you M\+AY use a function which has no parameters at all.
+
+The listener callback function M\+U\+ST N\+OT throw an {\ttfamily Exception}. The return value of the listener callback function will be ignored and has no effect, so for performance reasons you\textquotesingle{}re recommended to not return any excessive data structures.
+
+If you want to access any variables within your callback function, you can bind arbitrary data to a callback closure like this\+:
+
+
+\begin{DoxyCode}
+$loop->addWriteStream($stream, \textcolor{keyword}{function} ($stream) use ($name) \{
+    fwrite($stream, \textcolor{stringliteral}{'Hello '} . $name);
+\});
+\end{DoxyCode}
+
+
+See also \mbox{[}example \#12\mbox{]}(examples).
+
+You can invoke \href{#removewritestream}{\tt {\ttfamily remove\+Write\+Stream()}} to remove the write event listener for this stream.
+
+The execution order of listeners when multiple streams become ready at the same time is not guaranteed.
+
+Some event loop implementations are known to only trigger the listener if the stream {\itshape becomes} readable (edge-\/triggered) and may not trigger if the stream has already been readable from the beginning. This also implies that a stream may not be recognized as readable when data is still left in P\+HP\textquotesingle{}s internal stream buffers. As such, it\textquotesingle{}s recommended to use {\ttfamily stream\+\_\+set\+\_\+read\+\_\+buffer(\$stream, 0);} to disable P\+HP\textquotesingle{}s internal read buffer in this case.
+
+
+\begin{DoxyParams}[1]{Parameters}
+resource & {\em \$stream} & The P\+HP stream resource to check. \\
+\hline
+callable & {\em \$listener} & Invoked when the stream is ready. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+
+
+Implements \hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface_a94f0f6323e8ec64d318be395a0855ac4}{React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1ExtLibevLoop_ad79c9d31c4c633a8282cf9a62c8fadf4}\label{classReact_1_1EventLoop_1_1ExtLibevLoop_ad79c9d31c4c633a8282cf9a62c8fadf4}} 
+\index{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop@{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop}!cancel\+Timer@{cancel\+Timer}}
+\index{cancel\+Timer@{cancel\+Timer}!React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop@{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop}}
+\subsubsection{\texorpdfstring{cancel\+Timer()}{cancelTimer()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Event\+Loop\textbackslash{}\+Ext\+Libev\+Loop\+::cancel\+Timer (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceReact_1_1EventLoop_1_1TimerInterface}{Timer\+Interface}}]{\$timer }\end{DoxyParamCaption})}
+
+Cancel a pending timer.
+
+See also \href{#addperiodictimer}{\tt {\ttfamily add\+Periodic\+Timer()}} and \mbox{[}example \#2\mbox{]}(examples).
+
+Calling this method on a timer instance that has not been added to this loop instance or on a timer that has already been cancelled has no effect.
+
+
+\begin{DoxyParams}[1]{Parameters}
+\hyperlink{interfaceReact_1_1EventLoop_1_1TimerInterface}{Timer\+Interface} & {\em \$timer} & The timer to cancel.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface_ac0bacfa3a51108e08b497d074c9ef417}{React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1ExtLibevLoop_aa8bed12585b892a28699212456accdb6}\label{classReact_1_1EventLoop_1_1ExtLibevLoop_aa8bed12585b892a28699212456accdb6}} 
+\index{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop@{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop}!future\+Tick@{future\+Tick}}
+\index{future\+Tick@{future\+Tick}!React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop@{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop}}
+\subsubsection{\texorpdfstring{future\+Tick()}{futureTick()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Event\+Loop\textbackslash{}\+Ext\+Libev\+Loop\+::future\+Tick (\begin{DoxyParamCaption}\item[{}]{\$listener }\end{DoxyParamCaption})}
+
+Schedule a callback to be invoked on a future tick of the event loop.
+
+This works very much similar to timers with an interval of zero seconds, but does not require the overhead of scheduling a timer queue.
+
+The tick callback function M\+U\+ST be able to accept zero parameters.
+
+The tick callback function M\+U\+ST N\+OT throw an {\ttfamily Exception}. The return value of the tick callback function will be ignored and has no effect, so for performance reasons you\textquotesingle{}re recommended to not return any excessive data structures.
+
+If you want to access any variables within your callback function, you can bind arbitrary data to a callback closure like this\+:
+
+
+\begin{DoxyCode}
+\textcolor{keyword}{function} hello($name, LoopInterface $loop)
+\{
+    $loop->futureTick(\textcolor{keyword}{function} () use ($name) \{
+        echo \textcolor{stringliteral}{"hello $name\(\backslash\)n"};
+    \});
+\}
+
+hello(\textcolor{stringliteral}{'Tester'}, $loop);
+\end{DoxyCode}
+
+
+Unlike timers, tick callbacks are guaranteed to be executed in the order they are enqueued. Also, once a callback is enqueued, there\textquotesingle{}s no way to cancel this operation.
+
+This is often used to break down bigger tasks into smaller steps (a form of cooperative multitasking).
+
+
+\begin{DoxyCode}
+$loop->futureTick(\textcolor{keyword}{function} () \{
+    echo \textcolor{charliteral}{'b'};
+\});
+$loop->futureTick(\textcolor{keyword}{function} () \{
+    echo \textcolor{charliteral}{'c'};
+\});
+echo \textcolor{charliteral}{'a'};
+\end{DoxyCode}
+
+
+See also \mbox{[}example \#3\mbox{]}(examples).
+
+
+\begin{DoxyParams}[1]{Parameters}
+callable & {\em \$listener} & The callback to invoke.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface_a126b16d9ec1380275d655741b8b4cb09}{React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1ExtLibevLoop_a76cc52335d6ee2b36352f26d2cb7b239}\label{classReact_1_1EventLoop_1_1ExtLibevLoop_a76cc52335d6ee2b36352f26d2cb7b239}} 
+\index{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop@{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop}!remove\+Read\+Stream@{remove\+Read\+Stream}}
+\index{remove\+Read\+Stream@{remove\+Read\+Stream}!React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop@{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop}}
+\subsubsection{\texorpdfstring{remove\+Read\+Stream()}{removeReadStream()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Event\+Loop\textbackslash{}\+Ext\+Libev\+Loop\+::remove\+Read\+Stream (\begin{DoxyParamCaption}\item[{}]{\$stream }\end{DoxyParamCaption})}
+
+Remove the read event listener for the given stream.
+
+Removing a stream from the loop that has already been removed or trying to remove a stream that was never added or is invalid has no effect.
+
+
+\begin{DoxyParams}[1]{Parameters}
+resource & {\em \$stream} & The P\+HP stream resource. \\
+\hline
+\end{DoxyParams}
+
+
+Implements \hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface_a9c9b60b7da6c1668e4727791e23e834d}{React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1ExtLibevLoop_ab42e93fc6d1b9a3fdce89b4b8d2e9939}\label{classReact_1_1EventLoop_1_1ExtLibevLoop_ab42e93fc6d1b9a3fdce89b4b8d2e9939}} 
+\index{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop@{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop}!remove\+Signal@{remove\+Signal}}
+\index{remove\+Signal@{remove\+Signal}!React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop@{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop}}
+\subsubsection{\texorpdfstring{remove\+Signal()}{removeSignal()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Event\+Loop\textbackslash{}\+Ext\+Libev\+Loop\+::remove\+Signal (\begin{DoxyParamCaption}\item[{}]{\$signal,  }\item[{}]{\$listener }\end{DoxyParamCaption})}
+
+Removes a previously added signal listener.
+
+
+\begin{DoxyCode}
+$loop->removeSignal(SIGINT, $listener);
+\end{DoxyCode}
+
+
+Any attempts to remove listeners that aren\textquotesingle{}t registered will be ignored.
+
+
+\begin{DoxyParams}[1]{Parameters}
+int & {\em \$signal} & \\
+\hline
+callable & {\em \$listener} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface_a00d488c64d1acb8c5d5a5b549f7b4d4d}{React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1ExtLibevLoop_abb425ef24b8602b4c4f73b92b878cb27}\label{classReact_1_1EventLoop_1_1ExtLibevLoop_abb425ef24b8602b4c4f73b92b878cb27}} 
+\index{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop@{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop}!remove\+Write\+Stream@{remove\+Write\+Stream}}
+\index{remove\+Write\+Stream@{remove\+Write\+Stream}!React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop@{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop}}
+\subsubsection{\texorpdfstring{remove\+Write\+Stream()}{removeWriteStream()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Event\+Loop\textbackslash{}\+Ext\+Libev\+Loop\+::remove\+Write\+Stream (\begin{DoxyParamCaption}\item[{}]{\$stream }\end{DoxyParamCaption})}
+
+Remove the write event listener for the given stream.
+
+Removing a stream from the loop that has already been removed or trying to remove a stream that was never added or is invalid has no effect.
+
+
+\begin{DoxyParams}[1]{Parameters}
+resource & {\em \$stream} & The P\+HP stream resource. \\
+\hline
+\end{DoxyParams}
+
+
+Implements \hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface_ac8b349a2f6bcbe543bacbeb737625df8}{React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1ExtLibevLoop_ae77fbf8212f310381100a400cc1fb27c}\label{classReact_1_1EventLoop_1_1ExtLibevLoop_ae77fbf8212f310381100a400cc1fb27c}} 
+\index{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop@{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop}!run@{run}}
+\index{run@{run}!React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop@{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop}}
+\subsubsection{\texorpdfstring{run()}{run()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Event\+Loop\textbackslash{}\+Ext\+Libev\+Loop\+::run (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Run the event loop until there are no more tasks to perform.
+
+For many applications, this method is the only directly visible invocation on the event loop. As a rule of thumb, it is usually recommended to attach everything to the same loop instance and then run the loop once at the bottom end of the application.
+
+
+\begin{DoxyCode}
+$loop->run();
+\end{DoxyCode}
+
+
+This method will keep the loop running until there are no more tasks to perform. In other words\+: This method will block until the last timer, stream and/or signal has been removed.
+
+Likewise, it is imperative to ensure the application actually invokes this method once. Adding listeners to the loop and missing to actually run it will result in the application exiting without actually waiting for any of the attached listeners.
+
+This method M\+U\+ST N\+OT be called while the loop is already running. This method M\+AY be called more than once after it has explicitly been \href{#stop}{\tt {\ttfamily stop()}ped} or after it automatically stopped because it previously did no longer have anything to do.
+
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface_a4f580504c892a2b4811729c1a06aaaf4}{React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1ExtLibevLoop_a04e2cd142465ccc895d8b7f727d1fb39}\label{classReact_1_1EventLoop_1_1ExtLibevLoop_a04e2cd142465ccc895d8b7f727d1fb39}} 
+\index{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop@{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop}!stop@{stop}}
+\index{stop@{stop}!React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop@{React\+::\+Event\+Loop\+::\+Ext\+Libev\+Loop}}
+\subsubsection{\texorpdfstring{stop()}{stop()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Event\+Loop\textbackslash{}\+Ext\+Libev\+Loop\+::stop (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Instruct a running event loop to stop.
+
+This method is considered advanced usage and should be used with care. As a rule of thumb, it is usually recommended to let the loop stop only automatically when it no longer has anything to do.
+
+This method can be used to explicitly instruct the event loop to stop\+:
+
+
+\begin{DoxyCode}
+$loop->addTimer(3.0, \textcolor{keyword}{function} () use ($loop) \{
+    $loop->stop();
+\});
+\end{DoxyCode}
+
+
+Calling this method on a loop instance that is not currently running or on a loop instance that has already been stopped has no effect.
+
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface_a388f5481614e403c963f0a86f75edf57}{React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/event-\/loop/src/Ext\+Libev\+Loop.\+php\end{DoxyCompactItemize}

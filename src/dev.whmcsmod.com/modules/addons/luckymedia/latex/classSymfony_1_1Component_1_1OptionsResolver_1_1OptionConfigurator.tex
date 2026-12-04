@@ -1,0 +1,164 @@
+\hypertarget{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator}{}\section{Symfony\textbackslash{}Component\textbackslash{}Options\+Resolver\textbackslash{}Option\+Configurator Class Reference}
+\label{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+Options\+Resolver\textbackslash{}\+Option\+Configurator@{Symfony\textbackslash{}\+Component\textbackslash{}\+Options\+Resolver\textbackslash{}\+Option\+Configurator}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_a8ebd3d06b2f9c60fd859e5e435e68565}\label{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_a8ebd3d06b2f9c60fd859e5e435e68565}} 
+{\bfseries \+\_\+\+\_\+construct} (string \$name, \hyperlink{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionsResolver}{Options\+Resolver} \$resolver)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_a196549f6a9af9f238c5d2737d221f2b4}{allowed\+Types} (string ... \$types)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_a98e8d10241c5a7718175b87279fccf0b}{allowed\+Values} (... \$values)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_a7871398086aae689ecee70e71d77a54c}{default} (\$value)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_aff4ece83f82baaaeab7991446ea16f4e}{define} (string \$option)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_ac6ef104c92f27eff7a4cd8c457ac0451}{deprecated} (string \$package, string \$version, \$message=\textquotesingle{}The option \char`\"{}\%name\%\char`\"{} is deprecated.\textquotesingle{})
+\item 
+\hyperlink{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_a4d707fee00e14d0019f28f5ba0104e8b}{normalize} (\textbackslash{}Closure \$normalizer)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_af1f761f3fc3fa039040c00d99397aeae}{required} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_a1114f80c072f9a249350e06e3263b403}{info} (string \$info)
+\end{DoxyCompactItemize}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_a196549f6a9af9f238c5d2737d221f2b4}\label{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_a196549f6a9af9f238c5d2737d221f2b4}} 
+\index{Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator@{Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator}!allowed\+Types@{allowed\+Types}}
+\index{allowed\+Types@{allowed\+Types}!Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator@{Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator}}
+\subsubsection{\texorpdfstring{allowed\+Types()}{allowedTypes()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Options\+Resolver\textbackslash{}\+Option\+Configurator\+::allowed\+Types (\begin{DoxyParamCaption}\item[{string ...}]{\$types }\end{DoxyParamCaption})}
+
+Adds allowed types for this option.
+
+\begin{DoxyReturn}{Returns}
+\$this
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Access\+Exception} & If called from a lazy option or normalizer \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_a98e8d10241c5a7718175b87279fccf0b}\label{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_a98e8d10241c5a7718175b87279fccf0b}} 
+\index{Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator@{Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator}!allowed\+Values@{allowed\+Values}}
+\index{allowed\+Values@{allowed\+Values}!Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator@{Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator}}
+\subsubsection{\texorpdfstring{allowed\+Values()}{allowedValues()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Options\+Resolver\textbackslash{}\+Option\+Configurator\+::allowed\+Values (\begin{DoxyParamCaption}\item[{}]{\$values }\end{DoxyParamCaption})}
+
+Sets allowed values for this option.
+
+
+\begin{DoxyParams}{Parameters}
+{\em mixed} & ...\$values One or more acceptable values/closures\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\$this
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Access\+Exception} & If called from a lazy option or normalizer \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_a7871398086aae689ecee70e71d77a54c}\label{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_a7871398086aae689ecee70e71d77a54c}} 
+\index{Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator@{Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator}!default@{default}}
+\index{default@{default}!Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator@{Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator}}
+\subsubsection{\texorpdfstring{default()}{default()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Options\+Resolver\textbackslash{}\+Option\+Configurator\+::default (\begin{DoxyParamCaption}\item[{}]{\$value }\end{DoxyParamCaption})}
+
+Sets the default value for this option.
+
+
+\begin{DoxyParams}[1]{Parameters}
+mixed & {\em \$value} & The default value of the option\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\$this
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Access\+Exception} & If called from a lazy option or normalizer \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_aff4ece83f82baaaeab7991446ea16f4e}\label{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_aff4ece83f82baaaeab7991446ea16f4e}} 
+\index{Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator@{Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator}!define@{define}}
+\index{define@{define}!Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator@{Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator}}
+\subsubsection{\texorpdfstring{define()}{define()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Options\+Resolver\textbackslash{}\+Option\+Configurator\+::define (\begin{DoxyParamCaption}\item[{string}]{\$option }\end{DoxyParamCaption})}
+
+Defines an option configurator with the given name. \mbox{\Hypertarget{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_ac6ef104c92f27eff7a4cd8c457ac0451}\label{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_ac6ef104c92f27eff7a4cd8c457ac0451}} 
+\index{Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator@{Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator}!deprecated@{deprecated}}
+\index{deprecated@{deprecated}!Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator@{Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator}}
+\subsubsection{\texorpdfstring{deprecated()}{deprecated()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Options\+Resolver\textbackslash{}\+Option\+Configurator\+::deprecated (\begin{DoxyParamCaption}\item[{string}]{\$package,  }\item[{string}]{\$version,  }\item[{}]{\$message = {\ttfamily \textquotesingle{}The~option~\char`\"{}\%name\%\char`\"{}~is~deprecated.\textquotesingle{}} }\end{DoxyParamCaption})}
+
+Marks this option as deprecated.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$package} & The name of the composer package that is triggering the deprecation \\
+\hline
+string & {\em \$version} & The version of the package that introduced the deprecation \\
+\hline
+string | \textbackslash{}\+Closure & {\em \$message} & The deprecation message to use\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_a1114f80c072f9a249350e06e3263b403}\label{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_a1114f80c072f9a249350e06e3263b403}} 
+\index{Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator@{Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator}!info@{info}}
+\index{info@{info}!Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator@{Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator}}
+\subsubsection{\texorpdfstring{info()}{info()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Options\+Resolver\textbackslash{}\+Option\+Configurator\+::info (\begin{DoxyParamCaption}\item[{string}]{\$info }\end{DoxyParamCaption})}
+
+Sets an info message for an option.
+
+\begin{DoxyReturn}{Returns}
+\$this
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Access\+Exception} & If called from a lazy option or normalizer \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_a4d707fee00e14d0019f28f5ba0104e8b}\label{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_a4d707fee00e14d0019f28f5ba0104e8b}} 
+\index{Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator@{Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator}!normalize@{normalize}}
+\index{normalize@{normalize}!Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator@{Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator}}
+\subsubsection{\texorpdfstring{normalize()}{normalize()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Options\+Resolver\textbackslash{}\+Option\+Configurator\+::normalize (\begin{DoxyParamCaption}\item[{\textbackslash{}Closure}]{\$normalizer }\end{DoxyParamCaption})}
+
+Sets the normalizer for this option.
+
+\begin{DoxyReturn}{Returns}
+\$this
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Access\+Exception} & If called from a lazy option or normalizer \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_af1f761f3fc3fa039040c00d99397aeae}\label{classSymfony_1_1Component_1_1OptionsResolver_1_1OptionConfigurator_af1f761f3fc3fa039040c00d99397aeae}} 
+\index{Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator@{Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator}!required@{required}}
+\index{required@{required}!Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator@{Symfony\+::\+Component\+::\+Options\+Resolver\+::\+Option\+Configurator}}
+\subsubsection{\texorpdfstring{required()}{required()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Options\+Resolver\textbackslash{}\+Option\+Configurator\+::required (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Marks this option as required.
+
+\begin{DoxyReturn}{Returns}
+\$this
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Access\+Exception} & If called from a lazy option or normalizer \\
+\hline
+\end{DoxyExceptions}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/options-\/resolver/Option\+Configurator.\+php\end{DoxyCompactItemize}

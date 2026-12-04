@@ -1,0 +1,254 @@
+\hypertarget{classReact_1_1Socket_1_1FdServer}{}\section{React\textbackslash{}Socket\textbackslash{}Fd\+Server Class Reference}
+\label{classReact_1_1Socket_1_1FdServer}\index{React\textbackslash{}\+Socket\textbackslash{}\+Fd\+Server@{React\textbackslash{}\+Socket\textbackslash{}\+Fd\+Server}}
+
+
+Inheritance diagram for React\textbackslash{}Socket\textbackslash{}Fd\+Server\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classReact_1_1Socket_1_1FdServer__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Socket\textbackslash{}Fd\+Server\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classReact_1_1Socket_1_1FdServer__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classReact_1_1Socket_1_1FdServer_af85b1498977cdcdde7cff09f90e250a8}{\+\_\+\+\_\+construct} (\$fd, \hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface}{Loop\+Interface} \$loop=null)
+\item 
+\hyperlink{classReact_1_1Socket_1_1FdServer_aa21199d43ad045a07eca1038ffb6d7e1}{get\+Address} ()
+\item 
+\hyperlink{classReact_1_1Socket_1_1FdServer_ae160b3273341bb40629c28144191fce0}{pause} ()
+\item 
+\hyperlink{classReact_1_1Socket_1_1FdServer_a69abe6c28293f0fdaf1bb1aae1e37d67}{resume} ()
+\item 
+\hyperlink{classReact_1_1Socket_1_1FdServer_a9145da491115fc648e649d3fed72d37a}{close} ()
+\item 
+\mbox{\Hypertarget{classReact_1_1Socket_1_1FdServer_a09c84e31abc31b6987887ee37c97a3b3}\label{classReact_1_1Socket_1_1FdServer_a09c84e31abc31b6987887ee37c97a3b3}} 
+{\bfseries handle\+Connection} (\$socket)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+\mbox{[}Internal\mbox{]} The {\ttfamily \hyperlink{classReact_1_1Socket_1_1FdServer}{Fd\+Server}} class implements the {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface}} and is responsible for accepting connections from an existing file descriptor.
+
+
+\begin{DoxyCode}
+$socket = \textcolor{keyword}{new} \hyperlink{classReact_1_1Socket_1_1FdServer}{React\(\backslash\)Socket\(\backslash\)FdServer}(3);
+\end{DoxyCode}
+
+
+Whenever a client connects, it will emit a {\ttfamily connection} event with a connection instance implementing {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface}}\+:
+
+
+\begin{DoxyCode}
+$socket->on(\textcolor{stringliteral}{'connection'}, \textcolor{keyword}{function} (ConnectionInterface $connection) \{
+    echo \textcolor{stringliteral}{'Plaintext connection from '} . $connection->getRemoteAddress() . PHP\_EOL;
+    $connection->write(\textcolor{stringliteral}{'hello there!'} . PHP\_EOL);
+    …
+\});
+\end{DoxyCode}
+
+
+See also the {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface}} for more details.
+
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface} 
+
+\hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface} 
+\end{DoxySeeAlso}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classReact_1_1Socket_1_1FdServer_af85b1498977cdcdde7cff09f90e250a8}\label{classReact_1_1Socket_1_1FdServer_af85b1498977cdcdde7cff09f90e250a8}} 
+\index{React\+::\+Socket\+::\+Fd\+Server@{React\+::\+Socket\+::\+Fd\+Server}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!React\+::\+Socket\+::\+Fd\+Server@{React\+::\+Socket\+::\+Fd\+Server}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Fd\+Server\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{}]{\$fd,  }\item[{\hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface}{Loop\+Interface}}]{\$loop = {\ttfamily null} }\end{DoxyParamCaption})}
+
+Creates a socket server and starts listening on the given file descriptor
+
+This starts accepting new incoming connections on the given file descriptor. See also the {\ttfamily connection event} documented in the {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface}} for more details.
+
+
+\begin{DoxyCode}
+$socket = \textcolor{keyword}{new} \hyperlink{classReact_1_1Socket_1_1FdServer}{React\(\backslash\)Socket\(\backslash\)FdServer}(3);
+\end{DoxyCode}
+
+
+If the given FD is invalid or out of range, it will throw an {\ttfamily Invalid\+Argument\+Exception}\+:
+
+
+\begin{DoxyCode}
+\textcolor{comment}{// throws InvalidArgumentException}
+$socket = \textcolor{keyword}{new} \hyperlink{classReact_1_1Socket_1_1FdServer}{React\(\backslash\)Socket\(\backslash\)FdServer}(-1);
+\end{DoxyCode}
+
+
+If the given FD appears to be valid, but listening on it fails (such as if the FD does not exist or does not refer to a socket server), it will throw a {\ttfamily Runtime\+Exception}\+:
+
+
+\begin{DoxyCode}
+\textcolor{comment}{// throws RuntimeException because FD does not reference a socket server}
+$socket = \textcolor{keyword}{new} \hyperlink{classReact_1_1Socket_1_1FdServer}{React\(\backslash\)Socket\(\backslash\)FdServer}(0, $loop);
+\end{DoxyCode}
+
+
+Note that these error conditions may vary depending on your system and/or configuration. See the exception message and code for more details about the actual error condition.
+
+
+\begin{DoxyParams}[1]{Parameters}
+int | string & {\em \$fd} & FD number such as {\ttfamily 3} or as U\+RL in the form of {\ttfamily php\+://fd/3} \\
+\hline
+ & {\em ?\+Loop\+Interface} & \$loop \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Socket_1_1FdServer_a9145da491115fc648e649d3fed72d37a}\label{classReact_1_1Socket_1_1FdServer_a9145da491115fc648e649d3fed72d37a}} 
+\index{React\+::\+Socket\+::\+Fd\+Server@{React\+::\+Socket\+::\+Fd\+Server}!close@{close}}
+\index{close@{close}!React\+::\+Socket\+::\+Fd\+Server@{React\+::\+Socket\+::\+Fd\+Server}}
+\subsubsection{\texorpdfstring{close()}{close()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Fd\+Server\+::close (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Shuts down this listening socket
+
+This will stop listening for new incoming connections on this socket.
+
+Calling this method more than once on the same instance is a N\+O-\/\+OP.
+
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_a64ff72c408077232d095940f9d9925bd}{React\textbackslash{}\+Socket\textbackslash{}\+Server\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Socket_1_1FdServer_aa21199d43ad045a07eca1038ffb6d7e1}\label{classReact_1_1Socket_1_1FdServer_aa21199d43ad045a07eca1038ffb6d7e1}} 
+\index{React\+::\+Socket\+::\+Fd\+Server@{React\+::\+Socket\+::\+Fd\+Server}!get\+Address@{get\+Address}}
+\index{get\+Address@{get\+Address}!React\+::\+Socket\+::\+Fd\+Server@{React\+::\+Socket\+::\+Fd\+Server}}
+\subsubsection{\texorpdfstring{get\+Address()}{getAddress()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Fd\+Server\+::get\+Address (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns the full address (U\+RI) this server is currently listening on
+
+
+\begin{DoxyCode}
+$address = $socket->getAddress();
+echo \textcolor{stringliteral}{'Server listening on '} . $address . PHP\_EOL;
+\end{DoxyCode}
+
+
+If the address can not be determined or is unknown at this time (such as after the socket has been closed), it M\+AY return a {\ttfamily N\+U\+LL} value instead.
+
+Otherwise, it will return the full address (U\+RI) as a string value, such as {\ttfamily tcp\+://127.0.\+0.\+1\+:8080}, {\ttfamily tcp\+://\mbox{[}\+:\+:1\mbox{]}\+:80} or {\ttfamily tls\+://127.0.\+0.\+1\+:443}. Note that individual U\+RI components are application specific and depend on the underlying transport protocol.
+
+If this is a T\+C\+P/\+IP based server and you only want the local port, you may use something like this\+:
+
+
+\begin{DoxyCode}
+$address = $socket->getAddress();
+$port = parse\_url($address, PHP\_URL\_PORT);
+echo \textcolor{stringliteral}{'Server listening on port '} . $port . PHP\_EOL;
+\end{DoxyCode}
+
+
+\begin{DoxyReturn}{Returns}
+?string the full listening address (U\+RI) or N\+U\+LL if it is unknown (not applicable to this server socket or already closed) 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_a00be8b4a84ddf01fa536b13e7cd0555f}{React\textbackslash{}\+Socket\textbackslash{}\+Server\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Socket_1_1FdServer_ae160b3273341bb40629c28144191fce0}\label{classReact_1_1Socket_1_1FdServer_ae160b3273341bb40629c28144191fce0}} 
+\index{React\+::\+Socket\+::\+Fd\+Server@{React\+::\+Socket\+::\+Fd\+Server}!pause@{pause}}
+\index{pause@{pause}!React\+::\+Socket\+::\+Fd\+Server@{React\+::\+Socket\+::\+Fd\+Server}}
+\subsubsection{\texorpdfstring{pause()}{pause()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Fd\+Server\+::pause (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Pauses accepting new incoming connections.
+
+Removes the socket resource from the Event\+Loop and thus stop accepting new connections. Note that the listening socket stays active and is not closed.
+
+This means that new incoming connections will stay pending in the operating system backlog until its configurable backlog is filled. Once the backlog is filled, the operating system may reject further incoming connections until the backlog is drained again by resuming to accept new connections.
+
+Once the server is paused, no futher {\ttfamily connection} events S\+H\+O\+U\+LD be emitted.
+
+
+\begin{DoxyCode}
+$socket->pause();
+
+$socket->on(\textcolor{stringliteral}{'connection'}, assertShouldNeverCalled());
+\end{DoxyCode}
+
+
+This method is advisory-\/only, though generally not recommended, the server M\+AY continue emitting {\ttfamily connection} events.
+
+Unless otherwise noted, a successfully opened server S\+H\+O\+U\+LD N\+OT start in paused state.
+
+You can continue processing events by calling {\ttfamily \hyperlink{classReact_1_1Socket_1_1FdServer_a69abe6c28293f0fdaf1bb1aae1e37d67}{resume()}} again.
+
+Note that both methods can be called any number of times, in particular calling {\ttfamily \hyperlink{classReact_1_1Socket_1_1FdServer_ae160b3273341bb40629c28144191fce0}{pause()}} more than once S\+H\+O\+U\+LD N\+OT have any effect. Similarly, calling this after {\ttfamily \hyperlink{classReact_1_1Socket_1_1FdServer_a9145da491115fc648e649d3fed72d37a}{close()}} is a N\+O-\/\+OP.
+
+\begin{DoxySeeAlso}{See also}
+self\+::resume() 
+\end{DoxySeeAlso}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_a495906f6aad0e859b464793918dad851}{React\textbackslash{}\+Socket\textbackslash{}\+Server\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Socket_1_1FdServer_a69abe6c28293f0fdaf1bb1aae1e37d67}\label{classReact_1_1Socket_1_1FdServer_a69abe6c28293f0fdaf1bb1aae1e37d67}} 
+\index{React\+::\+Socket\+::\+Fd\+Server@{React\+::\+Socket\+::\+Fd\+Server}!resume@{resume}}
+\index{resume@{resume}!React\+::\+Socket\+::\+Fd\+Server@{React\+::\+Socket\+::\+Fd\+Server}}
+\subsubsection{\texorpdfstring{resume()}{resume()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Fd\+Server\+::resume (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Resumes accepting new incoming connections.
+
+Re-\/attach the socket resource to the Event\+Loop after a previous {\ttfamily \hyperlink{classReact_1_1Socket_1_1FdServer_ae160b3273341bb40629c28144191fce0}{pause()}}.
+
+
+\begin{DoxyCode}
+$socket->pause();
+
+\hyperlink{classReact_1_1EventLoop_1_1Loop_a42c08c7b01ed5b04b79b75d8d40a48b8}{Loop::addTimer}(1.0, \textcolor{keyword}{function} () use ($socket) \{
+    $socket->resume();
+\});
+\end{DoxyCode}
+
+
+Note that both methods can be called any number of times, in particular calling {\ttfamily \hyperlink{classReact_1_1Socket_1_1FdServer_a69abe6c28293f0fdaf1bb1aae1e37d67}{resume()}} without a prior {\ttfamily \hyperlink{classReact_1_1Socket_1_1FdServer_ae160b3273341bb40629c28144191fce0}{pause()}} S\+H\+O\+U\+LD N\+OT have any effect. Similarly, calling this after {\ttfamily \hyperlink{classReact_1_1Socket_1_1FdServer_a9145da491115fc648e649d3fed72d37a}{close()}} is a N\+O-\/\+OP.
+
+\begin{DoxySeeAlso}{See also}
+self\+::pause() 
+\end{DoxySeeAlso}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_abec36533b2587ff4450f1fb198715b1b}{React\textbackslash{}\+Socket\textbackslash{}\+Server\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/socket/src/Fd\+Server.\+php\end{DoxyCompactItemize}

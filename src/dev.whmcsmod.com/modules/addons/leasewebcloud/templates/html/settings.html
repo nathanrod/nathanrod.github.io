@@ -1,0 +1,20 @@
+{{saved_success}}
+<div class="lwc-card">
+    <div class="lwc-card-header"><i class="fa fa-key"></i> Region API Keys</div>
+    <div class="lwc-card-body">
+        <p style="color:#6b7280;font-size:13px;margin:0 0 16px;">Enter a Leaseweb API key for each region. Leave a field blank to disable that region.</p>
+        <form method="post" action="{{modulelink}}&action=settings">
+            <table class="lwc-table">
+                <thead>
+                    <tr><th>Region</th><th>API Key</th></tr>
+                </thead>
+                <tbody>
+                    {{rows}}
+                </tbody>
+            </table>
+            <div style="margin-top:16px;">
+                <button type="submit" class="lwc-btn lwc-btn-primary"><i class="fa fa-save"></i> Save API Keys</button>
+            </div>
+        </form>
+    </div>
+</div>

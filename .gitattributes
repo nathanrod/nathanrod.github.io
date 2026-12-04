@@ -1,0 +1,6 @@
+* text=auto
+# Mark vendored static assets so they don't skew GitHub language stats
+public/css/* linguist-vendored
+public/js/* linguist-vendored
+public/fonts/* linguist-vendored
+

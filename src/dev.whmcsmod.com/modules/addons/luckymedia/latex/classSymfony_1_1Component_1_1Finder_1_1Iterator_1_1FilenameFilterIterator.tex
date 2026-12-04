@@ -1,0 +1,78 @@
+\hypertarget{classSymfony_1_1Component_1_1Finder_1_1Iterator_1_1FilenameFilterIterator}{}\section{Symfony\textbackslash{}Component\textbackslash{}Finder\textbackslash{}Iterator\textbackslash{}Filename\+Filter\+Iterator Class Reference}
+\label{classSymfony_1_1Component_1_1Finder_1_1Iterator_1_1FilenameFilterIterator}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+Finder\textbackslash{}\+Iterator\textbackslash{}\+Filename\+Filter\+Iterator@{Symfony\textbackslash{}\+Component\textbackslash{}\+Finder\textbackslash{}\+Iterator\textbackslash{}\+Filename\+Filter\+Iterator}}
+
+
+Inheritance diagram for Symfony\textbackslash{}Component\textbackslash{}Finder\textbackslash{}Iterator\textbackslash{}Filename\+Filter\+Iterator\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=259pt]{classSymfony_1_1Component_1_1Finder_1_1Iterator_1_1FilenameFilterIterator__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Symfony\textbackslash{}Component\textbackslash{}Finder\textbackslash{}Iterator\textbackslash{}Filename\+Filter\+Iterator\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=259pt]{classSymfony_1_1Component_1_1Finder_1_1Iterator_1_1FilenameFilterIterator__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Finder_1_1Iterator_1_1FilenameFilterIterator_a9d050d4574910acc53ee1dc0a8e96d75}{accept} ()
+\end{DoxyCompactItemize}
+\subsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Finder_1_1Iterator_1_1FilenameFilterIterator_a5784083cb209f8c12048684ada862694}{to\+Regex} (string \$str)
+\end{DoxyCompactItemize}
+\subsection*{Additional Inherited Members}
+
+
+\subsection{Detailed Description}
+\hyperlink{classSymfony_1_1Component_1_1Finder_1_1Iterator_1_1FilenameFilterIterator}{Filename\+Filter\+Iterator} filters files by patterns (a regexp, a glob, or a string).
+
+\begin{DoxyAuthor}{Author}
+Fabien Potencier \href{mailto:fabien@symfony.com}{\tt fabien@symfony.\+com}
+\end{DoxyAuthor}
+$<$string, $>$ 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Finder_1_1Iterator_1_1FilenameFilterIterator_a9d050d4574910acc53ee1dc0a8e96d75}\label{classSymfony_1_1Component_1_1Finder_1_1Iterator_1_1FilenameFilterIterator_a9d050d4574910acc53ee1dc0a8e96d75}} 
+\index{Symfony\+::\+Component\+::\+Finder\+::\+Iterator\+::\+Filename\+Filter\+Iterator@{Symfony\+::\+Component\+::\+Finder\+::\+Iterator\+::\+Filename\+Filter\+Iterator}!accept@{accept}}
+\index{accept@{accept}!Symfony\+::\+Component\+::\+Finder\+::\+Iterator\+::\+Filename\+Filter\+Iterator@{Symfony\+::\+Component\+::\+Finder\+::\+Iterator\+::\+Filename\+Filter\+Iterator}}
+\subsubsection{\texorpdfstring{accept()}{accept()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Finder\textbackslash{}\+Iterator\textbackslash{}\+Filename\+Filter\+Iterator\+::accept (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Filters the iterator values.
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Finder_1_1Iterator_1_1FilenameFilterIterator_a5784083cb209f8c12048684ada862694}\label{classSymfony_1_1Component_1_1Finder_1_1Iterator_1_1FilenameFilterIterator_a5784083cb209f8c12048684ada862694}} 
+\index{Symfony\+::\+Component\+::\+Finder\+::\+Iterator\+::\+Filename\+Filter\+Iterator@{Symfony\+::\+Component\+::\+Finder\+::\+Iterator\+::\+Filename\+Filter\+Iterator}!to\+Regex@{to\+Regex}}
+\index{to\+Regex@{to\+Regex}!Symfony\+::\+Component\+::\+Finder\+::\+Iterator\+::\+Filename\+Filter\+Iterator@{Symfony\+::\+Component\+::\+Finder\+::\+Iterator\+::\+Filename\+Filter\+Iterator}}
+\subsubsection{\texorpdfstring{to\+Regex()}{toRegex()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Finder\textbackslash{}\+Iterator\textbackslash{}\+Filename\+Filter\+Iterator\+::to\+Regex (\begin{DoxyParamCaption}\item[{string}]{\$str }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+Converts glob to regexp.
+
+P\+C\+RE patterns are left unchanged. \hyperlink{classSymfony_1_1Component_1_1Finder_1_1Glob}{Glob} strings are transformed with \hyperlink{classSymfony_1_1Component_1_1Finder_1_1Glob_ac83e1b565d200097bc6af7d2e6a31307}{Glob\+::to\+Regex()}.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$str} & Pattern\+: glob or regexp\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+string 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/symfony/finder/\+Iterator/Filename\+Filter\+Iterator.\+php\end{DoxyCompactItemize}

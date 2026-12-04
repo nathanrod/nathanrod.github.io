@@ -1,0 +1,97 @@
+\hypertarget{classOpenApi_1_1Analysers_1_1TokenAnalyser}{}\section{Open\+Api\textbackslash{}Analysers\textbackslash{}Token\+Analyser Class Reference}
+\label{classOpenApi_1_1Analysers_1_1TokenAnalyser}\index{Open\+Api\textbackslash{}\+Analysers\textbackslash{}\+Token\+Analyser@{Open\+Api\textbackslash{}\+Analysers\textbackslash{}\+Token\+Analyser}}
+
+
+Inheritance diagram for Open\+Api\textbackslash{}Analysers\textbackslash{}Token\+Analyser\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=263pt]{classOpenApi_1_1Analysers_1_1TokenAnalyser__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Open\+Api\textbackslash{}Analysers\textbackslash{}Token\+Analyser\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=263pt]{classOpenApi_1_1Analysers_1_1TokenAnalyser__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classOpenApi_1_1Analysers_1_1TokenAnalyser_a86f31fec815d0aa59ff53cea84e946c9}\label{classOpenApi_1_1Analysers_1_1TokenAnalyser_a86f31fec815d0aa59ff53cea84e946c9}} 
+{\bfseries set\+Generator} (\hyperlink{classOpenApi_1_1Generator}{Generator} \$generator)
+\item 
+\hyperlink{classOpenApi_1_1Analysers_1_1TokenAnalyser_a1c2bc5f94dfa4ca2d8433753d782cde6}{from\+File} (string \$filename, \hyperlink{classOpenApi_1_1Context}{Context} \$context)
+\item 
+\hyperlink{classOpenApi_1_1Analysers_1_1TokenAnalyser_a565b68e42d9765aa8b824e5ca4e15be2}{from\+Code} (string \$code, \hyperlink{classOpenApi_1_1Context}{Context} \$context)
+\end{DoxyCompactItemize}
+\subsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classOpenApi_1_1Analysers_1_1TokenAnalyser_ab70c96c6ea8ac13850ff979493709a27}{from\+Tokens} (array \$tokens, \hyperlink{classOpenApi_1_1Context}{Context} \$parse\+Context)
+\end{DoxyCompactItemize}
+\subsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classOpenApi_1_1Analysers_1_1TokenAnalyser_a9c06d890663fe8487128b18f962d3ebb}\label{classOpenApi_1_1Analysers_1_1TokenAnalyser_a9c06d890663fe8487128b18f962d3ebb}} 
+{\bfseries \$generator}
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Extracts swagger-\/php annotations from php code using static analysis. 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classOpenApi_1_1Analysers_1_1TokenAnalyser_a565b68e42d9765aa8b824e5ca4e15be2}\label{classOpenApi_1_1Analysers_1_1TokenAnalyser_a565b68e42d9765aa8b824e5ca4e15be2}} 
+\index{Open\+Api\+::\+Analysers\+::\+Token\+Analyser@{Open\+Api\+::\+Analysers\+::\+Token\+Analyser}!from\+Code@{from\+Code}}
+\index{from\+Code@{from\+Code}!Open\+Api\+::\+Analysers\+::\+Token\+Analyser@{Open\+Api\+::\+Analysers\+::\+Token\+Analyser}}
+\subsubsection{\texorpdfstring{from\+Code()}{fromCode()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Analysers\textbackslash{}\+Token\+Analyser\+::from\+Code (\begin{DoxyParamCaption}\item[{string}]{\$code,  }\item[{\hyperlink{classOpenApi_1_1Context}{Context}}]{\$context }\end{DoxyParamCaption})}
+
+Extract and process all doc-\/comments from the contents.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$code} & P\+HP code. (including $<$?php tags) \\
+\hline
+\hyperlink{classOpenApi_1_1Context}{Context} & {\em \$context} & the original location of the contents \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classOpenApi_1_1Analysers_1_1TokenAnalyser_a1c2bc5f94dfa4ca2d8433753d782cde6}\label{classOpenApi_1_1Analysers_1_1TokenAnalyser_a1c2bc5f94dfa4ca2d8433753d782cde6}} 
+\index{Open\+Api\+::\+Analysers\+::\+Token\+Analyser@{Open\+Api\+::\+Analysers\+::\+Token\+Analyser}!from\+File@{from\+File}}
+\index{from\+File@{from\+File}!Open\+Api\+::\+Analysers\+::\+Token\+Analyser@{Open\+Api\+::\+Analysers\+::\+Token\+Analyser}}
+\subsubsection{\texorpdfstring{from\+File()}{fromFile()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Analysers\textbackslash{}\+Token\+Analyser\+::from\+File (\begin{DoxyParamCaption}\item[{string}]{\$filename,  }\item[{\hyperlink{classOpenApi_1_1Context}{Context}}]{\$context }\end{DoxyParamCaption})}
+
+Extract and process all doc-\/comments from a file.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$filename} & path to a php file \\
+\hline
+\end{DoxyParams}
+
+
+Implements \hyperlink{interfaceOpenApi_1_1Analysers_1_1AnalyserInterface}{Open\+Api\textbackslash{}\+Analysers\textbackslash{}\+Analyser\+Interface}.
+
+\mbox{\Hypertarget{classOpenApi_1_1Analysers_1_1TokenAnalyser_ab70c96c6ea8ac13850ff979493709a27}\label{classOpenApi_1_1Analysers_1_1TokenAnalyser_ab70c96c6ea8ac13850ff979493709a27}} 
+\index{Open\+Api\+::\+Analysers\+::\+Token\+Analyser@{Open\+Api\+::\+Analysers\+::\+Token\+Analyser}!from\+Tokens@{from\+Tokens}}
+\index{from\+Tokens@{from\+Tokens}!Open\+Api\+::\+Analysers\+::\+Token\+Analyser@{Open\+Api\+::\+Analysers\+::\+Token\+Analyser}}
+\subsubsection{\texorpdfstring{from\+Tokens()}{fromTokens()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Analysers\textbackslash{}\+Token\+Analyser\+::from\+Tokens (\begin{DoxyParamCaption}\item[{array}]{\$tokens,  }\item[{\hyperlink{classOpenApi_1_1Context}{Context}}]{\$parse\+Context }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+Shared implementation for parse\+File() \& parse\+Contents().
+
+
+\begin{DoxyParams}[1]{Parameters}
+array & {\em \$tokens} & The result of a token\+\_\+get\+\_\+all() \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/zircote/swagger-\/php/src/\+Analysers/Token\+Analyser.\+php\end{DoxyCompactItemize}

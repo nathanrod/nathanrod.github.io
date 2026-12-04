@@ -1,0 +1,19 @@
+<?php
+$db_tls_verify_cert = '';
+$db_tls_key = '';
+$db_tls_cipher = '';
+$db_tls_cert = '';
+$db_tls_ca_path = '';
+$db_tls_ca = '';
+$license ="Dev-30a2e1af67f518093b56";
+$db_host = "dev-db";
+$db_username = "whmcsdevuser";
+$db_password = "estafil0c0c0";
+$db_name = "whmcsdev";
+//$db_name = "whmcsdev_bug";
+$cc_encryption_hash = "p4XLgRmPE48MnL9sJifWXEZm3edzZCLfwyQCg2iLWhn9Tnssvxei24vV9zlY2X3o";
+$templates_compiledir = "templates_c/";
+$display_errors=true;
+$customadminpath = "admin";
+$autoauthkey = "abcXYZ123";
+$overidephptimelimit = 50000;

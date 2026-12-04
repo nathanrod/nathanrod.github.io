@@ -1,0 +1,153 @@
+\hypertarget{interfaceReact_1_1Socket_1_1ConnectionInterface}{}\section{React\textbackslash{}Socket\textbackslash{}Connection\+Interface Interface Reference}
+\label{interfaceReact_1_1Socket_1_1ConnectionInterface}\index{React\textbackslash{}\+Socket\textbackslash{}\+Connection\+Interface@{React\textbackslash{}\+Socket\textbackslash{}\+Connection\+Interface}}
+
+
+Inheritance diagram for React\textbackslash{}Socket\textbackslash{}Connection\+Interface\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{interfaceReact_1_1Socket_1_1ConnectionInterface__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Socket\textbackslash{}Connection\+Interface\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{interfaceReact_1_1Socket_1_1ConnectionInterface__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface_a50b8c197eb4036772a0dd49afb1d9dd1}{get\+Remote\+Address} ()
+\item 
+\hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface_aa3c14308368f9b0b03b6ee970474e6d0}{get\+Local\+Address} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Any incoming and outgoing connection is represented by this interface, such as a normal T\+C\+P/\+IP connection.
+
+An incoming or outgoing connection is a duplex stream (both readable and writable) that implements React\textquotesingle{}s \href{https://github.com/reactphp/stream#duplexstreaminterface}{\tt {\ttfamily Duplex\+Stream\+Interface}}. It contains additional properties for the local and remote address (client IP) where this connection has been established to/from.
+
+Most commonly, instances implementing this {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface}} are emitted by all classes implementing the \href{#serverinterface}{\tt {\ttfamily Server\+Interface}} and used by all classes implementing the \href{#connectorinterface}{\tt {\ttfamily Connector\+Interface}}.
+
+Because the {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface}} implements the underlying \href{https://github.com/reactphp/stream#duplexstreaminterface}{\tt {\ttfamily Duplex\+Stream\+Interface}} you can use any of its events and methods as usual\+:
+
+
+\begin{DoxyCode}
+$connection->on(\textcolor{stringliteral}{'data'}, \textcolor{keyword}{function} ($chunk) \{
+    echo $chunk;
+\});
+
+$connection->on(\textcolor{stringliteral}{'end'}, \textcolor{keyword}{function} () \{
+    echo \textcolor{stringliteral}{'ended'};
+\});
+
+$connection->on(\textcolor{stringliteral}{'error'}, \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $e) \{
+    echo \textcolor{stringliteral}{'error: '} . $e->getMessage();
+\});
+
+$connection->on(\textcolor{stringliteral}{'close'}, \textcolor{keyword}{function} () \{
+    echo \textcolor{stringliteral}{'closed'};
+\});
+
+$connection->write($data);
+$connection->end($data = null);
+$connection->close();
+\textcolor{comment}{// …}
+\end{DoxyCode}
+
+
+For more details, see the \href{https://github.com/reactphp/stream#duplexstreaminterface}{\tt {\ttfamily Duplex\+Stream\+Interface}}.
+
+\begin{DoxySeeAlso}{See also}
+Duplex\+Stream\+Interface 
+
+\hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface} 
+
+\hyperlink{interfaceReact_1_1Socket_1_1ConnectorInterface}{Connector\+Interface} 
+\end{DoxySeeAlso}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{interfaceReact_1_1Socket_1_1ConnectionInterface_aa3c14308368f9b0b03b6ee970474e6d0}\label{interfaceReact_1_1Socket_1_1ConnectionInterface_aa3c14308368f9b0b03b6ee970474e6d0}} 
+\index{React\+::\+Socket\+::\+Connection\+Interface@{React\+::\+Socket\+::\+Connection\+Interface}!get\+Local\+Address@{get\+Local\+Address}}
+\index{get\+Local\+Address@{get\+Local\+Address}!React\+::\+Socket\+::\+Connection\+Interface@{React\+::\+Socket\+::\+Connection\+Interface}}
+\subsubsection{\texorpdfstring{get\+Local\+Address()}{getLocalAddress()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Connection\+Interface\+::get\+Local\+Address (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns the full local address (full U\+RI with scheme, IP and port) where this connection has been established with
+
+
+\begin{DoxyCode}
+$address = $connection->getLocalAddress();
+echo \textcolor{stringliteral}{'Connection with '} . $address . PHP\_EOL;
+\end{DoxyCode}
+
+
+If the local address can not be determined or is unknown at this time (such as after the connection has been closed), it M\+AY return a {\ttfamily N\+U\+LL} value instead.
+
+Otherwise, it will return the full address (U\+RI) as a string value, such as {\ttfamily tcp\+://127.0.\+0.\+1\+:8080}, {\ttfamily tcp\+://\mbox{[}\+:\+:1\mbox{]}\+:80}, {\ttfamily tls\+://127.0.\+0.\+1\+:443}, {\ttfamily unix\+://example.sock} or {\ttfamily unix\+:///path/to/example.sock}. Note that individual U\+RI components are application specific and depend on the underlying transport protocol.
+
+This method complements the \href{#getremoteaddress}{\tt {\ttfamily get\+Remote\+Address()}} method, so they should not be confused.
+
+If your {\ttfamily \hyperlink{classReact_1_1Socket_1_1TcpServer}{Tcp\+Server}} instance is listening on multiple interfaces (e.\+g. using the address {\ttfamily 0.\+0.\+0.\+0}), you can use this method to find out which interface actually accepted this connection (such as a public or local interface).
+
+If your system has multiple interfaces (e.\+g. a W\+AN and a L\+AN interface), you can use this method to find out which interface was actually used for this connection.
+
+\begin{DoxyReturn}{Returns}
+?string local address (U\+RI) or null if unknown 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+self\+::get\+Remote\+Address() 
+\end{DoxySeeAlso}
+
+
+Implemented in \hyperlink{classReact_1_1Socket_1_1Connection_a8f5f6602eb9fbe2ad1923104c59fce4f}{React\textbackslash{}\+Socket\textbackslash{}\+Connection}.
+
+\mbox{\Hypertarget{interfaceReact_1_1Socket_1_1ConnectionInterface_a50b8c197eb4036772a0dd49afb1d9dd1}\label{interfaceReact_1_1Socket_1_1ConnectionInterface_a50b8c197eb4036772a0dd49afb1d9dd1}} 
+\index{React\+::\+Socket\+::\+Connection\+Interface@{React\+::\+Socket\+::\+Connection\+Interface}!get\+Remote\+Address@{get\+Remote\+Address}}
+\index{get\+Remote\+Address@{get\+Remote\+Address}!React\+::\+Socket\+::\+Connection\+Interface@{React\+::\+Socket\+::\+Connection\+Interface}}
+\subsubsection{\texorpdfstring{get\+Remote\+Address()}{getRemoteAddress()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Connection\+Interface\+::get\+Remote\+Address (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns the full remote address (U\+RI) where this connection has been established with
+
+
+\begin{DoxyCode}
+$address = $connection->getRemoteAddress();
+echo \textcolor{stringliteral}{'Connection with '} . $address . PHP\_EOL;
+\end{DoxyCode}
+
+
+If the remote address can not be determined or is unknown at this time (such as after the connection has been closed), it M\+AY return a {\ttfamily N\+U\+LL} value instead.
+
+Otherwise, it will return the full address (U\+RI) as a string value, such as {\ttfamily tcp\+://127.0.\+0.\+1\+:8080}, {\ttfamily tcp\+://\mbox{[}\+:\+:1\mbox{]}\+:80}, {\ttfamily tls\+://127.0.\+0.\+1\+:443}, {\ttfamily unix\+://example.sock} or {\ttfamily unix\+:///path/to/example.sock}. Note that individual U\+RI components are application specific and depend on the underlying transport protocol.
+
+If this is a T\+C\+P/\+IP based connection and you only want the remote IP, you may use something like this\+:
+
+
+\begin{DoxyCode}
+$address = $connection->getRemoteAddress();
+$ip = trim(parse\_url($address, PHP\_URL\_HOST), \textcolor{stringliteral}{'[]'});
+echo \textcolor{stringliteral}{'Connection with '} . $ip . PHP\_EOL;
+\end{DoxyCode}
+
+
+\begin{DoxyReturn}{Returns}
+?string remote address (U\+RI) or null if unknown 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Socket_1_1Connection_a002a762afc586e1e33458fc5fb76e831}{React\textbackslash{}\+Socket\textbackslash{}\+Connection}.
+
+
+
+The documentation for this interface was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/socket/src/Connection\+Interface.\+php\end{DoxyCompactItemize}

@@ -1,0 +1,32 @@
+{
+    "schema": "1.0",
+    "type": "whmcs-addons",
+    "name": "Magic Links",
+    "license": "MIT",
+    "category": "addon",
+    "description": {
+        "name": "Magic Links",
+        "tagline": "Automatically generate RapidWeaver links",
+        "long": "Automatically generate RapidWeaver links.",
+        "features": [
+            "Provide client user interfaces",
+            "Utilize hook functionality within WHMCS"
+        ]
+    },
+    "logo": {
+        "filename": "logo.png"
+    },
+    "support": {
+        "homepage": "https:\/\/www.luckymedia.dev\/", 
+        "learn_more": "https:\/\/www.luckymedia.dev\/tour", 
+        "email": "support@luckymedia.dev", 
+        "support_url": "https:\/\/www.luckymedia.dev\/",
+        "docs_url": "https:\/\/www.luckymedia.dev\/"
+    },
+    "authors": [
+        {
+            "name": "Luckymedia",
+            "homepage": "https:\/\/www.luckymedia.dev\/"
+        }
+    ]
+}

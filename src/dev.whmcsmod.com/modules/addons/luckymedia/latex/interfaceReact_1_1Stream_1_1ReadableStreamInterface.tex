@@ -1,0 +1,352 @@
+\hypertarget{interfaceReact_1_1Stream_1_1ReadableStreamInterface}{}\section{React\textbackslash{}Stream\textbackslash{}Readable\+Stream\+Interface Interface Reference}
+\label{interfaceReact_1_1Stream_1_1ReadableStreamInterface}\index{React\textbackslash{}\+Stream\textbackslash{}\+Readable\+Stream\+Interface@{React\textbackslash{}\+Stream\textbackslash{}\+Readable\+Stream\+Interface}}
+
+
+Inheritance diagram for React\textbackslash{}Stream\textbackslash{}Readable\+Stream\+Interface\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{interfaceReact_1_1Stream_1_1ReadableStreamInterface__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Stream\textbackslash{}Readable\+Stream\+Interface\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=262pt]{interfaceReact_1_1Stream_1_1ReadableStreamInterface__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a51a3d42ecc7b3d154275f4c4be604ffa}{is\+Readable} ()
+\item 
+\hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_afbc0986482cc995f106c78d5c8d9b74c}{pause} ()
+\item 
+\hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a1d98153d259a808d59ef763bff80fd20}{resume} ()
+\item 
+\hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_af5b55e30aa579910730bd13418acba98}{pipe} (\hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface}{Writable\+Stream\+Interface} \$dest, array \$options=array())
+\item 
+\hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a62aeeef98d31ba049d05478583108900}{close} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+The {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface}{Readable\+Stream\+Interface}} is responsible for providing an interface for read-\/only streams and the readable side of duplex streams.
+
+Besides defining a few methods, this interface also implements the {\ttfamily Event\+Emitter\+Interface} which allows you to react to certain events\+:
+
+data event\+: The {\ttfamily data} event will be emitted whenever some data was read/received from this source stream. The event receives a single mixed argument for incoming data.
+
+```php \$stream-\/$>$on(\textquotesingle{}data\textquotesingle{}, function (\$data) \{ echo \$data; \}); ```
+
+This event M\+AY be emitted any number of times, which may be zero times if this stream does not send any data at all. It S\+H\+O\+U\+LD not be emitted after an {\ttfamily end} or {\ttfamily close} event.
+
+The given {\ttfamily \$data} argument may be of mixed type, but it\textquotesingle{}s usually recommended it S\+H\+O\+U\+LD be a {\ttfamily string} value or M\+AY use a type that allows representation as a {\ttfamily string} for maximum compatibility.
+
+Many common streams (such as a T\+C\+P/\+IP connection or a file-\/based stream) will emit the raw (binary) payload data that is received over the wire as chunks of {\ttfamily string} values.
+
+Due to the stream-\/based nature of this, the sender may send any number of chunks with varying sizes. There are no guarantees that these chunks will be received with the exact same framing the sender intended to send. In other words, many lower-\/level protocols (such as T\+C\+P/\+IP) transfer the data in chunks that may be anywhere between single-\/byte values to several dozens of kilobytes. You may want to apply a higher-\/level protocol to these low-\/level data chunks in order to achieve proper message framing.
+
+end event\+: The {\ttfamily end} event will be emitted once the source stream has successfully reached the end of the stream (E\+OF).
+
+```php \$stream-\/$>$on(\textquotesingle{}end\textquotesingle{}, function () \{ echo \textquotesingle{}E\+ND\textquotesingle{}; \}); ```
+
+This event S\+H\+O\+U\+LD be emitted once or never at all, depending on whether a successful end was detected. It S\+H\+O\+U\+LD N\+OT be emitted after a previous {\ttfamily end} or {\ttfamily close} event. It M\+U\+ST N\+OT be emitted if the stream closes due to a non-\/successful end, such as after a previous {\ttfamily error} event.
+
+After the stream is ended, it M\+U\+ST switch to non-\/readable mode, see also {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a51a3d42ecc7b3d154275f4c4be604ffa}{is\+Readable()}}.
+
+This event will only be emitted if the {\itshape end} was reached successfully, not if the stream was interrupted by an unrecoverable error or explicitly closed. Not all streams know this concept of a \char`\"{}successful end\char`\"{}. Many use-\/cases involve detecting when the stream closes (terminates) instead, in this case you should use the {\ttfamily close} event. After the stream emits an {\ttfamily end} event, it S\+H\+O\+U\+LD usually be followed by a {\ttfamily close} event.
+
+Many common streams (such as a T\+C\+P/\+IP connection or a file-\/based stream) will emit this event if either the remote side closes the connection or a file handle was successfully read until reaching its end (E\+OF).
+
+Note that this event should not be confused with the {\ttfamily end()} method. This event defines a successful end {\itshape reading} from a source stream, while the {\ttfamily end()} method defines {\itshape writing} a successful end to a destination stream.
+
+error event\+: The {\ttfamily error} event will be emitted once a fatal error occurs, usually while trying to read from this stream. The event receives a single {\ttfamily Exception} argument for the error instance.
+
+```php \$stream-\/$>$on(\textquotesingle{}error\textquotesingle{}, function (Exception \$e) \{ echo \textquotesingle{}Error\+: \textquotesingle{} . \$e-\/$>$get\+Message() . P\+H\+P\+\_\+\+E\+OL; \}); ```
+
+This event S\+H\+O\+U\+LD be emitted once the stream detects a fatal error, such as a fatal transmission error or after an unexpected {\ttfamily data} or premature {\ttfamily end} event. It S\+H\+O\+U\+LD N\+OT be emitted after a previous {\ttfamily error}, {\ttfamily end} or {\ttfamily close} event. It M\+U\+ST N\+OT be emitted if this is not a fatal error condition, such as a temporary network issue that did not cause any data to be lost.
+
+After the stream errors, it M\+U\+ST close the stream and S\+H\+O\+U\+LD thus be followed by a {\ttfamily close} event and then switch to non-\/readable mode, see also {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a62aeeef98d31ba049d05478583108900}{close()}} and {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a51a3d42ecc7b3d154275f4c4be604ffa}{is\+Readable()}}.
+
+Many common streams (such as a T\+C\+P/\+IP connection or a file-\/based stream) only deal with data transmission and do not make assumption about data boundaries (such as unexpected {\ttfamily data} or premature {\ttfamily end} events). In other words, many lower-\/level protocols (such as T\+C\+P/\+IP) may choose to only emit this for a fatal transmission error once and will then close (terminate) the stream in response.
+
+If this stream is a {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1DuplexStreamInterface}{Duplex\+Stream\+Interface}}, you should also notice how the writable side of the stream also implements an {\ttfamily error} event. In other words, an error may occur while either reading or writing the stream which should result in the same error processing.
+
+close event\+: The {\ttfamily close} event will be emitted once the stream closes (terminates).
+
+```php \$stream-\/$>$on(\textquotesingle{}close\textquotesingle{}, function () \{ echo \textquotesingle{}C\+L\+O\+S\+ED\textquotesingle{}; \}); ```
+
+This event S\+H\+O\+U\+LD be emitted once or never at all, depending on whether the stream ever terminates. It S\+H\+O\+U\+LD N\+OT be emitted after a previous {\ttfamily close} event.
+
+After the stream is closed, it M\+U\+ST switch to non-\/readable mode, see also {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a51a3d42ecc7b3d154275f4c4be604ffa}{is\+Readable()}}.
+
+Unlike the {\ttfamily end} event, this event S\+H\+O\+U\+LD be emitted whenever the stream closes, irrespective of whether this happens implicitly due to an unrecoverable error or explicitly when either side closes the stream. If you only want to detect a {\itshape successful} end, you should use the {\ttfamily end} event instead.
+
+Many common streams (such as a T\+C\+P/\+IP connection or a file-\/based stream) will likely choose to emit this event after reading a {\itshape successful} {\ttfamily end} event or after a fatal transmission {\ttfamily error} event.
+
+If this stream is a {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1DuplexStreamInterface}{Duplex\+Stream\+Interface}}, you should also notice how the writable side of the stream also implements a {\ttfamily close} event. In other words, after receiving this event, the stream M\+U\+ST switch into non-\/writable A\+ND non-\/readable mode, see also {\ttfamily is\+Writable()}. Note that this event should not be confused with the {\ttfamily end} event.
+
+The event callback functions M\+U\+ST be a valid {\ttfamily callable} that obeys strict parameter definitions and M\+U\+ST accept event parameters exactly as documented. The event callback functions M\+U\+ST N\+OT throw an {\ttfamily Exception}. The return value of the event callback functions will be ignored and has no effect, so for performance reasons you\textquotesingle{}re recommended to not return any excessive data structures.
+
+Every implementation of this interface M\+U\+ST follow these event semantics in order to be considered a well-\/behaving stream.
+
+\begin{quote}
+Note that higher-\/level implementations of this interface may choose to \end{quote}
+define additional events with dedicated semantics not defined as part of this low-\/level stream specification. Conformance with these event semantics is out of scope for this interface, so you may also have to refer to the documentation of such a higher-\/level implementation.
+
+\begin{DoxySeeAlso}{See also}
+Event\+Emitter\+Interface 
+\end{DoxySeeAlso}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a62aeeef98d31ba049d05478583108900}\label{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a62aeeef98d31ba049d05478583108900}} 
+\index{React\+::\+Stream\+::\+Readable\+Stream\+Interface@{React\+::\+Stream\+::\+Readable\+Stream\+Interface}!close@{close}}
+\index{close@{close}!React\+::\+Stream\+::\+Readable\+Stream\+Interface@{React\+::\+Stream\+::\+Readable\+Stream\+Interface}}
+\subsubsection{\texorpdfstring{close()}{close()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Stream\textbackslash{}\+Readable\+Stream\+Interface\+::close (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Closes the stream (forcefully).
+
+This method can be used to (forcefully) close the stream.
+
+
+\begin{DoxyCode}
+$stream->close();
+\end{DoxyCode}
+
+
+Once the stream is closed, it S\+H\+O\+U\+LD emit a {\ttfamily close} event. Note that this event S\+H\+O\+U\+LD N\+OT be emitted more than once, in particular if this method is called multiple times.
+
+After calling this method, the stream M\+U\+ST switch into a non-\/readable mode, see also {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a51a3d42ecc7b3d154275f4c4be604ffa}{is\+Readable()}}. This means that no further {\ttfamily data} or {\ttfamily end} events S\+H\+O\+U\+LD be emitted.
+
+
+\begin{DoxyCode}
+$stream->close();
+assert($stream->isReadable() === \textcolor{keyword}{false});
+
+$stream->on(\textcolor{stringliteral}{'data'}, assertNeverCalled());
+$stream->on(\textcolor{stringliteral}{'end'}, assertNeverCalled());
+\end{DoxyCode}
+
+
+If this stream is a {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1DuplexStreamInterface}{Duplex\+Stream\+Interface}}, you should also notice how the writable side of the stream also implements a {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a62aeeef98d31ba049d05478583108900}{close()}} method. In other words, after calling this method, the stream M\+U\+ST switch into non-\/writable A\+ND non-\/readable mode, see also {\ttfamily is\+Writable()}. Note that this method should not be confused with the {\ttfamily end()} method.
+
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface_a6bcf90af5cf8572f547d43b295ad5d7f}{Writable\+Stream\+Interface\+::close()} 
+\end{DoxySeeAlso}
+
+
+Implemented in \hyperlink{classReact_1_1Stream_1_1ThroughStream_ade3893858b8dd92face75fba811064f5}{React\textbackslash{}\+Stream\textbackslash{}\+Through\+Stream}, \hyperlink{classReact_1_1Stream_1_1DuplexResourceStream_aadad00fd0172055151ee5dd429883584}{React\textbackslash{}\+Stream\textbackslash{}\+Duplex\+Resource\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1PauseBufferStream_aeca1f365c43614cbbee5a6d471604f42}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Pause\+Buffer\+Stream}, \hyperlink{classReact_1_1Socket_1_1Connection_aafea80abb0dfb36e7010080a33682ce0}{React\textbackslash{}\+Socket\textbackslash{}\+Connection}, \hyperlink{classReact_1_1Stream_1_1ReadableResourceStream_a14cb5412e3432c8aaee963a3efcfa800}{React\textbackslash{}\+Stream\textbackslash{}\+Readable\+Resource\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1HttpBodyStream_affb57063851ed9d4e1e98de41d8383e0}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Http\+Body\+Stream}, \hyperlink{classReact_1_1Stream_1_1CompositeStream_a8efb6b8f737940b19fbf83c3798af28c}{React\textbackslash{}\+Stream\textbackslash{}\+Composite\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1CloseProtectionStream_a1e151e7fecddecf98d579b51f0e36eed}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Close\+Protection\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a78d0d19b417aef7d35dd1d252f1ef481}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Chunked\+Decoder}, \hyperlink{classReact_1_1Http_1_1Io_1_1LengthLimitedStream_a92224fcf57342d1aab2550b252e04878}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Length\+Limited\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_aaa87ebded754418080dace62903c969e}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1ChunkedEncoder_a94509953aeaacb0336152fddfb38c91e}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Chunked\+Encoder}, and \hyperlink{classReact_1_1Http_1_1Io_1_1ReadableBodyStream_a69f88c04741ec6898f57620dfa6feb1a}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Readable\+Body\+Stream}.
+
+\mbox{\Hypertarget{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a51a3d42ecc7b3d154275f4c4be604ffa}\label{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a51a3d42ecc7b3d154275f4c4be604ffa}} 
+\index{React\+::\+Stream\+::\+Readable\+Stream\+Interface@{React\+::\+Stream\+::\+Readable\+Stream\+Interface}!is\+Readable@{is\+Readable}}
+\index{is\+Readable@{is\+Readable}!React\+::\+Stream\+::\+Readable\+Stream\+Interface@{React\+::\+Stream\+::\+Readable\+Stream\+Interface}}
+\subsubsection{\texorpdfstring{is\+Readable()}{isReadable()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Stream\textbackslash{}\+Readable\+Stream\+Interface\+::is\+Readable (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Checks whether this stream is in a readable state (not closed already).
+
+This method can be used to check if the stream still accepts incoming data events or if it is ended or closed already. Once the stream is non-\/readable, no further {\ttfamily data} or {\ttfamily end} events S\+H\+O\+U\+LD be emitted.
+
+
+\begin{DoxyCode}
+assert($stream->isReadable() === \textcolor{keyword}{false});
+
+$stream->on(\textcolor{stringliteral}{'data'}, assertNeverCalled());
+$stream->on(\textcolor{stringliteral}{'end'}, assertNeverCalled());
+\end{DoxyCode}
+
+
+A successfully opened stream always M\+U\+ST start in readable mode.
+
+Once the stream ends or closes, it M\+U\+ST switch to non-\/readable mode. This can happen any time, explicitly through {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a62aeeef98d31ba049d05478583108900}{close()}} or implicitly due to a remote close or an unrecoverable transmission error. Once a stream has switched to non-\/readable mode, it M\+U\+ST N\+OT transition back to readable mode.
+
+If this stream is a {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1DuplexStreamInterface}{Duplex\+Stream\+Interface}}, you should also notice how the writable side of the stream also implements an {\ttfamily is\+Writable()} method. Unless this is a half-\/open duplex stream, they S\+H\+O\+U\+LD usually have the same return value.
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Stream_1_1ThroughStream_aacb10a61fc676a259c844740e43857a5}{React\textbackslash{}\+Stream\textbackslash{}\+Through\+Stream}, \hyperlink{classReact_1_1Stream_1_1DuplexResourceStream_ac41c06e95b674ff39a13636114147873}{React\textbackslash{}\+Stream\textbackslash{}\+Duplex\+Resource\+Stream}, \hyperlink{classReact_1_1Stream_1_1ReadableResourceStream_ac81175d2e07625ecd55fd9a63630dc8a}{React\textbackslash{}\+Stream\textbackslash{}\+Readable\+Resource\+Stream}, \hyperlink{classReact_1_1Socket_1_1Connection_a0f12fc9eb2b05178091441c7b2134eb6}{React\textbackslash{}\+Socket\textbackslash{}\+Connection}, \hyperlink{classReact_1_1Http_1_1Io_1_1PauseBufferStream_a996335255f843ee0a94b7dc731a7167e}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Pause\+Buffer\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1ReadableBodyStream_a81bc59adc5a04b56a785527d264b484a}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Readable\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1HttpBodyStream_a2ac6f1b6970e60a2d2a9b299e4eb66e9}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Http\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a7a92c92e527092d8a2bda67adc1fa462}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Chunked\+Decoder}, \hyperlink{classReact_1_1Http_1_1Io_1_1CloseProtectionStream_ad49e6bcd18047165ce65ea6acd00a407}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Close\+Protection\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1LengthLimitedStream_a6d462150611f4052bf8f52fdc26f373f}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Length\+Limited\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1ChunkedEncoder_aea168947a967668d38f06d6f68055433}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Chunked\+Encoder}, \hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a2a3996ac8f41cce3ed4e7e6d4308026d}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream}, and \hyperlink{classReact_1_1Stream_1_1CompositeStream_a4bf2c6769a4f3053a7d4086e981f3e2d}{React\textbackslash{}\+Stream\textbackslash{}\+Composite\+Stream}.
+
+\mbox{\Hypertarget{interfaceReact_1_1Stream_1_1ReadableStreamInterface_afbc0986482cc995f106c78d5c8d9b74c}\label{interfaceReact_1_1Stream_1_1ReadableStreamInterface_afbc0986482cc995f106c78d5c8d9b74c}} 
+\index{React\+::\+Stream\+::\+Readable\+Stream\+Interface@{React\+::\+Stream\+::\+Readable\+Stream\+Interface}!pause@{pause}}
+\index{pause@{pause}!React\+::\+Stream\+::\+Readable\+Stream\+Interface@{React\+::\+Stream\+::\+Readable\+Stream\+Interface}}
+\subsubsection{\texorpdfstring{pause()}{pause()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Stream\textbackslash{}\+Readable\+Stream\+Interface\+::pause (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Pauses reading incoming data events.
+
+Removes the data source file descriptor from the event loop. This allows you to throttle incoming data.
+
+Unless otherwise noted, a successfully opened stream S\+H\+O\+U\+LD N\+OT start in paused state.
+
+Once the stream is paused, no futher {\ttfamily data} or {\ttfamily end} events S\+H\+O\+U\+LD be emitted.
+
+
+\begin{DoxyCode}
+$stream->pause();
+
+$stream->on(\textcolor{stringliteral}{'data'}, assertShouldNeverCalled());
+$stream->on(\textcolor{stringliteral}{'end'}, assertShouldNeverCalled());
+\end{DoxyCode}
+
+
+This method is advisory-\/only, though generally not recommended, the stream M\+AY continue emitting {\ttfamily data} events.
+
+You can continue processing events by calling {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a1d98153d259a808d59ef763bff80fd20}{resume()}} again.
+
+Note that both methods can be called any number of times, in particular calling {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_afbc0986482cc995f106c78d5c8d9b74c}{pause()}} more than once S\+H\+O\+U\+LD N\+OT have any effect.
+
+\begin{DoxySeeAlso}{See also}
+self\+::resume() 
+\end{DoxySeeAlso}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Stream_1_1DuplexResourceStream_a19cf7385090c25a0a29945a75821d43f}{React\textbackslash{}\+Stream\textbackslash{}\+Duplex\+Resource\+Stream}, \hyperlink{classReact_1_1Stream_1_1ReadableResourceStream_ac56b88c4e132ca1476620dc2ecf2edf9}{React\textbackslash{}\+Stream\textbackslash{}\+Readable\+Resource\+Stream}, \hyperlink{classReact_1_1Stream_1_1ThroughStream_aa2cb2f24d5506d66fa5a8c2f33ab4049}{React\textbackslash{}\+Stream\textbackslash{}\+Through\+Stream}, \hyperlink{classReact_1_1Socket_1_1Connection_acbe45309fcff687724135e4e05fa1cad}{React\textbackslash{}\+Socket\textbackslash{}\+Connection}, \hyperlink{classReact_1_1Http_1_1Io_1_1PauseBufferStream_af0fc71fbf3a951ac6af890b8ff4768ac}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Pause\+Buffer\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1ReadableBodyStream_a73b99800e0e644d1cef47186a670a11b}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Readable\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1HttpBodyStream_ac530eb635e6c4b3ff3f5f3fc06928fb3}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Http\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a30d749c4d191bef0f9b037b15d901788}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Chunked\+Decoder}, \hyperlink{classReact_1_1Http_1_1Io_1_1CloseProtectionStream_aa411cf976df099227c3fe68055c1b8a1}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Close\+Protection\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1LengthLimitedStream_a8acd553fbd3e937123e7b996594d47bf}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Length\+Limited\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1ChunkedEncoder_ac424babf87ff62b07e5a566ad27f22b2}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Chunked\+Encoder}, \hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_affeeb580ee452a3a6795cf7d9a9c2491}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream}, and \hyperlink{classReact_1_1Stream_1_1CompositeStream_a8dfd5d30078dcebbfb4cfc97a7af9d4d}{React\textbackslash{}\+Stream\textbackslash{}\+Composite\+Stream}.
+
+\mbox{\Hypertarget{interfaceReact_1_1Stream_1_1ReadableStreamInterface_af5b55e30aa579910730bd13418acba98}\label{interfaceReact_1_1Stream_1_1ReadableStreamInterface_af5b55e30aa579910730bd13418acba98}} 
+\index{React\+::\+Stream\+::\+Readable\+Stream\+Interface@{React\+::\+Stream\+::\+Readable\+Stream\+Interface}!pipe@{pipe}}
+\index{pipe@{pipe}!React\+::\+Stream\+::\+Readable\+Stream\+Interface@{React\+::\+Stream\+::\+Readable\+Stream\+Interface}}
+\subsubsection{\texorpdfstring{pipe()}{pipe()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Stream\textbackslash{}\+Readable\+Stream\+Interface\+::pipe (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface}{Writable\+Stream\+Interface}}]{\$dest,  }\item[{array}]{\$options = {\ttfamily array()} }\end{DoxyParamCaption})}
+
+Pipes all the data from this readable source into the given writable destination.
+
+Automatically sends all incoming data to the destination. Automatically throttles the source based on what the destination can handle.
+
+
+\begin{DoxyCode}
+$source->pipe($dest);
+\end{DoxyCode}
+
+
+Similarly, you can also pipe an instance implementing {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1DuplexStreamInterface}{Duplex\+Stream\+Interface}} into itself in order to write back all the data that is received. This may be a useful feature for a T\+C\+P/\+IP echo service\+:
+
+
+\begin{DoxyCode}
+$connection->pipe($connection);
+\end{DoxyCode}
+
+
+This method returns the destination stream as-\/is, which can be used to set up chains of piped streams\+:
+
+
+\begin{DoxyCode}
+$source->pipe($decodeGzip)->pipe($filterBadWords)->pipe($dest);
+\end{DoxyCode}
+
+
+By default, this will call {\ttfamily end()} on the destination stream once the source stream emits an {\ttfamily end} event. This can be disabled like this\+:
+
+
+\begin{DoxyCode}
+$source->pipe($dest, array(\textcolor{stringliteral}{'end'} => \textcolor{keyword}{false}));
+\end{DoxyCode}
+
+
+Note that this only applies to the {\ttfamily end} event. If an {\ttfamily error} or explicit {\ttfamily close} event happens on the source stream, you\textquotesingle{}ll have to manually close the destination stream\+:
+
+
+\begin{DoxyCode}
+$source->pipe($dest);
+$source->on(\textcolor{stringliteral}{'close'}, \textcolor{keyword}{function} () use ($dest) \{
+    $dest->end(\textcolor{stringliteral}{'BYE!'});
+\});
+\end{DoxyCode}
+
+
+If the source stream is not readable (closed state), then this is a N\+O-\/\+OP.
+
+
+\begin{DoxyCode}
+$source->close();
+$source->pipe($dest); \textcolor{comment}{// NO-OP}
+\end{DoxyCode}
+
+
+If the destinantion stream is not writable (closed state), then this will simply throttle (pause) the source stream\+:
+
+
+\begin{DoxyCode}
+$dest->close();
+$source->pipe($dest); \textcolor{comment}{// calls $source->pause()}
+\end{DoxyCode}
+
+
+Similarly, if the destination stream is closed while the pipe is still active, it will also throttle (pause) the source stream\+:
+
+
+\begin{DoxyCode}
+$source->pipe($dest);
+$dest->close(); \textcolor{comment}{// calls $source->pause()}
+\end{DoxyCode}
+
+
+Once the pipe is set up successfully, the destination stream M\+U\+ST emit a {\ttfamily pipe} event with this source stream an event argument.
+
+
+\begin{DoxyParams}[1]{Parameters}
+\hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface}{Writable\+Stream\+Interface} & {\em \$dest} & \\
+\hline
+array & {\em \$options} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface}{Writable\+Stream\+Interface} \$dest stream as-\/is 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Stream_1_1DuplexResourceStream_aa47afa3b860e3aa7c0a4912efffa7efb}{React\textbackslash{}\+Stream\textbackslash{}\+Duplex\+Resource\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1PauseBufferStream_a6e062566a069905a8ea57c9b4a2a77de}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Pause\+Buffer\+Stream}, \hyperlink{classReact_1_1Stream_1_1ThroughStream_a92ca452660403506a3e9f2db11a51bf5}{React\textbackslash{}\+Stream\textbackslash{}\+Through\+Stream}, \hyperlink{classReact_1_1Stream_1_1ReadableResourceStream_a4c7874cf0204a214bb3e50c59c022c78}{React\textbackslash{}\+Stream\textbackslash{}\+Readable\+Resource\+Stream}, \hyperlink{classReact_1_1Socket_1_1Connection_a16768cb07d9e65adc32d74a08263332f}{React\textbackslash{}\+Socket\textbackslash{}\+Connection}, \hyperlink{classReact_1_1Http_1_1Io_1_1ReadableBodyStream_a1f5811e1023172547fa854941737000d}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Readable\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1HttpBodyStream_a5227387198080ec88af11036b27cd5b9}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Http\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1CloseProtectionStream_a4a4fa92f90be5a285cd05de0d6122853}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Close\+Protection\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_a7c130c48c923e1ad4fdbc325d1b92b0c}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Chunked\+Decoder}, \hyperlink{classReact_1_1Http_1_1Io_1_1LengthLimitedStream_a9eb1e3decdb070ea421db5da711ea8f7}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Length\+Limited\+Stream}, \hyperlink{classReact_1_1Stream_1_1CompositeStream_a54824780e2164527111d15afffcb10ab}{React\textbackslash{}\+Stream\textbackslash{}\+Composite\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1ChunkedEncoder_a63636c60ae4b61c17c05cfab3b3fb2eb}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Chunked\+Encoder}, and \hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_ae2aded71fa04693ba87c60dcd2171284}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream}.
+
+\mbox{\Hypertarget{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a1d98153d259a808d59ef763bff80fd20}\label{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a1d98153d259a808d59ef763bff80fd20}} 
+\index{React\+::\+Stream\+::\+Readable\+Stream\+Interface@{React\+::\+Stream\+::\+Readable\+Stream\+Interface}!resume@{resume}}
+\index{resume@{resume}!React\+::\+Stream\+::\+Readable\+Stream\+Interface@{React\+::\+Stream\+::\+Readable\+Stream\+Interface}}
+\subsubsection{\texorpdfstring{resume()}{resume()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Stream\textbackslash{}\+Readable\+Stream\+Interface\+::resume (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Resumes reading incoming data events.
+
+Re-\/attach the data source after a previous {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_afbc0986482cc995f106c78d5c8d9b74c}{pause()}}.
+
+
+\begin{DoxyCode}
+$stream->pause();
+
+\hyperlink{classReact_1_1EventLoop_1_1Loop_a42c08c7b01ed5b04b79b75d8d40a48b8}{Loop::addTimer}(1.0, \textcolor{keyword}{function} () use ($stream) \{
+    $stream->resume();
+\});
+\end{DoxyCode}
+
+
+Note that both methods can be called any number of times, in particular calling {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a1d98153d259a808d59ef763bff80fd20}{resume()}} without a prior {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_afbc0986482cc995f106c78d5c8d9b74c}{pause()}} S\+H\+O\+U\+LD N\+OT have any effect.
+
+\begin{DoxySeeAlso}{See also}
+self\+::pause() 
+\end{DoxySeeAlso}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Stream_1_1DuplexResourceStream_a256c9e24180e66c7d51f971d8cef65b6}{React\textbackslash{}\+Stream\textbackslash{}\+Duplex\+Resource\+Stream}, \hyperlink{classReact_1_1Stream_1_1ReadableResourceStream_a02617bf8d6e72adf9e3216160773d54f}{React\textbackslash{}\+Stream\textbackslash{}\+Readable\+Resource\+Stream}, \hyperlink{classReact_1_1Stream_1_1ThroughStream_a6ec633a801648502bc9aa7f70b67bf5c}{React\textbackslash{}\+Stream\textbackslash{}\+Through\+Stream}, \hyperlink{classReact_1_1Socket_1_1Connection_ac5805977a7654bf9453fef20a8b34dcb}{React\textbackslash{}\+Socket\textbackslash{}\+Connection}, \hyperlink{classReact_1_1Http_1_1Io_1_1PauseBufferStream_af7437bd6c1be052dd827b97398829b1a}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Pause\+Buffer\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1ReadableBodyStream_acef20a5f873006efaffe7db9c92a85c1}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Readable\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1HttpBodyStream_aee7a3bdc839bd7c9ba205cdb67995fad}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Http\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1CloseProtectionStream_a01531d4966ec6beb2d09c81fb3bf7f4b}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Close\+Protection\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1ChunkedDecoder_abbd21337cc311b8de45299b431c6e085}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Chunked\+Decoder}, \hyperlink{classReact_1_1Http_1_1Io_1_1LengthLimitedStream_a607490d957496b0821c4006c77bef114}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Length\+Limited\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1ChunkedEncoder_aa5d5829b124f8da2362f39b36b282ef3}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Chunked\+Encoder}, \hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a3151ec363b0e7a629d05b2f2f8bb99c8}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream}, and \hyperlink{classReact_1_1Stream_1_1CompositeStream_a944277f8ddc169f6ff88db6523d2c906}{React\textbackslash{}\+Stream\textbackslash{}\+Composite\+Stream}.
+
+
+
+The documentation for this interface was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/stream/src/Readable\+Stream\+Interface.\+php\end{DoxyCompactItemize}

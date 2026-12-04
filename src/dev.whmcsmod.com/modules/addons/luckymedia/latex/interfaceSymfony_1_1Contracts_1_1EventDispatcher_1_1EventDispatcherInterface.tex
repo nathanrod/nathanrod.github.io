@@ -1,0 +1,58 @@
+\hypertarget{interfaceSymfony_1_1Contracts_1_1EventDispatcher_1_1EventDispatcherInterface}{}\section{Symfony\textbackslash{}Contracts\textbackslash{}Event\+Dispatcher\textbackslash{}Event\+Dispatcher\+Interface Interface Reference}
+\label{interfaceSymfony_1_1Contracts_1_1EventDispatcher_1_1EventDispatcherInterface}\index{Symfony\textbackslash{}\+Contracts\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Event\+Dispatcher\+Interface@{Symfony\textbackslash{}\+Contracts\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Event\+Dispatcher\+Interface}}
+
+
+Inheritance diagram for Symfony\textbackslash{}Contracts\textbackslash{}Event\+Dispatcher\textbackslash{}Event\+Dispatcher\+Interface\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{interfaceSymfony_1_1Contracts_1_1EventDispatcher_1_1EventDispatcherInterface__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Symfony\textbackslash{}Contracts\textbackslash{}Event\+Dispatcher\textbackslash{}Event\+Dispatcher\+Interface\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=273pt]{interfaceSymfony_1_1Contracts_1_1EventDispatcher_1_1EventDispatcherInterface__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{interfaceSymfony_1_1Contracts_1_1EventDispatcher_1_1EventDispatcherInterface_af38efc348fa210a68c20ccaedcf67c45}{dispatch} (object \$event, ?string \$event\+Name=null)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Allows providing hooks on domain-\/specific lifecycles by dispatching events. 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{interfaceSymfony_1_1Contracts_1_1EventDispatcher_1_1EventDispatcherInterface_af38efc348fa210a68c20ccaedcf67c45}\label{interfaceSymfony_1_1Contracts_1_1EventDispatcher_1_1EventDispatcherInterface_af38efc348fa210a68c20ccaedcf67c45}} 
+\index{Symfony\+::\+Contracts\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface@{Symfony\+::\+Contracts\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface}!dispatch@{dispatch}}
+\index{dispatch@{dispatch}!Symfony\+::\+Contracts\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface@{Symfony\+::\+Contracts\+::\+Event\+Dispatcher\+::\+Event\+Dispatcher\+Interface}}
+\subsubsection{\texorpdfstring{dispatch()}{dispatch()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Contracts\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Event\+Dispatcher\+Interface\+::dispatch (\begin{DoxyParamCaption}\item[{object}]{\$event,  }\item[{?string}]{\$event\+Name = {\ttfamily null} }\end{DoxyParamCaption})}
+
+Dispatches an event to all registered listeners.
+
+
+\begin{DoxyParams}[1]{Parameters}
+object & {\em \$event} & The event to pass to the event handlers/listeners \\
+\hline
+string | null & {\em \$event\+Name} & The name of the event to dispatch. If not supplied, the class of \$event should be used instead.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+object The passed \$event M\+U\+ST be returned 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a40caf53bfd0a453145e976f85134cc94}{Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Debug\textbackslash{}\+Traceable\+Event\+Dispatcher}, and \hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_a435b7a4f7d65460ea46596a33d31b346}{Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Immutable\+Event\+Dispatcher}.
+
+
+
+The documentation for this interface was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/event-\/dispatcher-\/contracts/Event\+Dispatcher\+Interface.\+php\end{DoxyCompactItemize}

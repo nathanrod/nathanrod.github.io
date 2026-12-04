@@ -1,0 +1,221 @@
+\hypertarget{classFastRoute_1_1RouteCollector}{}\section{Fast\+Route\textbackslash{}Route\+Collector Class Reference}
+\label{classFastRoute_1_1RouteCollector}\index{Fast\+Route\textbackslash{}\+Route\+Collector@{Fast\+Route\textbackslash{}\+Route\+Collector}}
+
+
+Inheritance diagram for Fast\+Route\textbackslash{}Route\+Collector\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=257pt]{classFastRoute_1_1RouteCollector__inherit__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classFastRoute_1_1RouteCollector_ae58ee1e2609ac3400143f18323f5f678}{\+\_\+\+\_\+construct} (\hyperlink{interfaceFastRoute_1_1RouteParser}{Route\+Parser} \$route\+Parser, \hyperlink{interfaceFastRoute_1_1DataGenerator}{Data\+Generator} \$data\+Generator)
+\item 
+\hyperlink{classFastRoute_1_1RouteCollector_ae8e0f75d072e2f60d6293d7501e4a065}{add\+Route} (\$http\+Method, \$route, \$handler)
+\item 
+\hyperlink{classFastRoute_1_1RouteCollector_a036a7971c638cf97800ca4621bb68392}{add\+Group} (\$prefix, callable \$callback)
+\item 
+\hyperlink{classFastRoute_1_1RouteCollector_a977316de4d3bbe919b7cb4472720d8c4}{get} (\$route, \$handler)
+\item 
+\hyperlink{classFastRoute_1_1RouteCollector_a41171436718328ee54ba1251330732b8}{post} (\$route, \$handler)
+\item 
+\hyperlink{classFastRoute_1_1RouteCollector_a72af0ae265822ca699eb00ce743fe717}{put} (\$route, \$handler)
+\item 
+\hyperlink{classFastRoute_1_1RouteCollector_a5cd96a7677580fe5c60a15568897fbe5}{delete} (\$route, \$handler)
+\item 
+\hyperlink{classFastRoute_1_1RouteCollector_aca8c1de69cbd10dbcd521170ceb3cc02}{patch} (\$route, \$handler)
+\item 
+\hyperlink{classFastRoute_1_1RouteCollector_aa5a772018fe010237352627da1dee6ed}{head} (\$route, \$handler)
+\item 
+\hyperlink{classFastRoute_1_1RouteCollector_a3f7f5a6f2425a008a5ef2e090fb9b103}{get\+Data} ()
+\end{DoxyCompactItemize}
+\subsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classFastRoute_1_1RouteCollector_a01bc6de163251b7f2021739226f2a53c}\label{classFastRoute_1_1RouteCollector_a01bc6de163251b7f2021739226f2a53c}} 
+{\bfseries \$route\+Parser}
+\item 
+\mbox{\Hypertarget{classFastRoute_1_1RouteCollector_a1f41ee93b386ce5308fe4e796b5302cc}\label{classFastRoute_1_1RouteCollector_a1f41ee93b386ce5308fe4e796b5302cc}} 
+{\bfseries \$data\+Generator}
+\item 
+\mbox{\Hypertarget{classFastRoute_1_1RouteCollector_a45a20aff4d0548973619b2afbd28ae56}\label{classFastRoute_1_1RouteCollector_a45a20aff4d0548973619b2afbd28ae56}} 
+{\bfseries \$current\+Group\+Prefix}
+\end{DoxyCompactItemize}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classFastRoute_1_1RouteCollector_ae58ee1e2609ac3400143f18323f5f678}\label{classFastRoute_1_1RouteCollector_ae58ee1e2609ac3400143f18323f5f678}} 
+\index{Fast\+Route\+::\+Route\+Collector@{Fast\+Route\+::\+Route\+Collector}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!Fast\+Route\+::\+Route\+Collector@{Fast\+Route\+::\+Route\+Collector}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily Fast\+Route\textbackslash{}\+Route\+Collector\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceFastRoute_1_1RouteParser}{Route\+Parser}}]{\$route\+Parser,  }\item[{\hyperlink{interfaceFastRoute_1_1DataGenerator}{Data\+Generator}}]{\$data\+Generator }\end{DoxyParamCaption})}
+
+Constructs a route collector.
+
+
+\begin{DoxyParams}[1]{Parameters}
+\hyperlink{interfaceFastRoute_1_1RouteParser}{Route\+Parser} & {\em \$route\+Parser} & \\
+\hline
+\hyperlink{interfaceFastRoute_1_1DataGenerator}{Data\+Generator} & {\em \$data\+Generator} & \\
+\hline
+\end{DoxyParams}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classFastRoute_1_1RouteCollector_a036a7971c638cf97800ca4621bb68392}\label{classFastRoute_1_1RouteCollector_a036a7971c638cf97800ca4621bb68392}} 
+\index{Fast\+Route\+::\+Route\+Collector@{Fast\+Route\+::\+Route\+Collector}!add\+Group@{add\+Group}}
+\index{add\+Group@{add\+Group}!Fast\+Route\+::\+Route\+Collector@{Fast\+Route\+::\+Route\+Collector}}
+\subsubsection{\texorpdfstring{add\+Group()}{addGroup()}}
+{\footnotesize\ttfamily Fast\+Route\textbackslash{}\+Route\+Collector\+::add\+Group (\begin{DoxyParamCaption}\item[{}]{\$prefix,  }\item[{callable}]{\$callback }\end{DoxyParamCaption})}
+
+Create a route group with a common prefix.
+
+All routes created in the passed callback will have the given group prefix prepended.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$prefix} & \\
+\hline
+callable & {\em \$callback} & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classFastRoute_1_1RouteCollector_ae8e0f75d072e2f60d6293d7501e4a065}\label{classFastRoute_1_1RouteCollector_ae8e0f75d072e2f60d6293d7501e4a065}} 
+\index{Fast\+Route\+::\+Route\+Collector@{Fast\+Route\+::\+Route\+Collector}!add\+Route@{add\+Route}}
+\index{add\+Route@{add\+Route}!Fast\+Route\+::\+Route\+Collector@{Fast\+Route\+::\+Route\+Collector}}
+\subsubsection{\texorpdfstring{add\+Route()}{addRoute()}}
+{\footnotesize\ttfamily Fast\+Route\textbackslash{}\+Route\+Collector\+::add\+Route (\begin{DoxyParamCaption}\item[{}]{\$http\+Method,  }\item[{}]{\$route,  }\item[{}]{\$handler }\end{DoxyParamCaption})}
+
+Adds a route to the collection.
+
+The syntax used in the \$route string depends on the used route parser.
+
+
+\begin{DoxyParams}[1]{Parameters}
+ & {\em string$\vert$string\mbox{[}$\,$\mbox{]}} & \$http\+Method \\
+\hline
+string & {\em \$route} & \\
+\hline
+mixed & {\em \$handler} & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classFastRoute_1_1RouteCollector_a5cd96a7677580fe5c60a15568897fbe5}\label{classFastRoute_1_1RouteCollector_a5cd96a7677580fe5c60a15568897fbe5}} 
+\index{Fast\+Route\+::\+Route\+Collector@{Fast\+Route\+::\+Route\+Collector}!delete@{delete}}
+\index{delete@{delete}!Fast\+Route\+::\+Route\+Collector@{Fast\+Route\+::\+Route\+Collector}}
+\subsubsection{\texorpdfstring{delete()}{delete()}}
+{\footnotesize\ttfamily Fast\+Route\textbackslash{}\+Route\+Collector\+::delete (\begin{DoxyParamCaption}\item[{}]{\$route,  }\item[{}]{\$handler }\end{DoxyParamCaption})}
+
+Adds a D\+E\+L\+E\+TE route to the collection
+
+This is simply an alias of \$this-\/$>$add\+Route(\textquotesingle{}D\+E\+L\+E\+TE\textquotesingle{}, \$route, \$handler)
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$route} & \\
+\hline
+mixed & {\em \$handler} & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classFastRoute_1_1RouteCollector_a977316de4d3bbe919b7cb4472720d8c4}\label{classFastRoute_1_1RouteCollector_a977316de4d3bbe919b7cb4472720d8c4}} 
+\index{Fast\+Route\+::\+Route\+Collector@{Fast\+Route\+::\+Route\+Collector}!get@{get}}
+\index{get@{get}!Fast\+Route\+::\+Route\+Collector@{Fast\+Route\+::\+Route\+Collector}}
+\subsubsection{\texorpdfstring{get()}{get()}}
+{\footnotesize\ttfamily Fast\+Route\textbackslash{}\+Route\+Collector\+::get (\begin{DoxyParamCaption}\item[{}]{\$route,  }\item[{}]{\$handler }\end{DoxyParamCaption})}
+
+Adds a G\+ET route to the collection
+
+This is simply an alias of \$this-\/$>$add\+Route(\textquotesingle{}G\+ET\textquotesingle{}, \$route, \$handler)
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$route} & \\
+\hline
+mixed & {\em \$handler} & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classFastRoute_1_1RouteCollector_a3f7f5a6f2425a008a5ef2e090fb9b103}\label{classFastRoute_1_1RouteCollector_a3f7f5a6f2425a008a5ef2e090fb9b103}} 
+\index{Fast\+Route\+::\+Route\+Collector@{Fast\+Route\+::\+Route\+Collector}!get\+Data@{get\+Data}}
+\index{get\+Data@{get\+Data}!Fast\+Route\+::\+Route\+Collector@{Fast\+Route\+::\+Route\+Collector}}
+\subsubsection{\texorpdfstring{get\+Data()}{getData()}}
+{\footnotesize\ttfamily Fast\+Route\textbackslash{}\+Route\+Collector\+::get\+Data (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns the collected route data, as provided by the data generator.
+
+\begin{DoxyReturn}{Returns}
+array 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classFastRoute_1_1RouteCollector_aa5a772018fe010237352627da1dee6ed}\label{classFastRoute_1_1RouteCollector_aa5a772018fe010237352627da1dee6ed}} 
+\index{Fast\+Route\+::\+Route\+Collector@{Fast\+Route\+::\+Route\+Collector}!head@{head}}
+\index{head@{head}!Fast\+Route\+::\+Route\+Collector@{Fast\+Route\+::\+Route\+Collector}}
+\subsubsection{\texorpdfstring{head()}{head()}}
+{\footnotesize\ttfamily Fast\+Route\textbackslash{}\+Route\+Collector\+::head (\begin{DoxyParamCaption}\item[{}]{\$route,  }\item[{}]{\$handler }\end{DoxyParamCaption})}
+
+Adds a H\+E\+AD route to the collection
+
+This is simply an alias of \$this-\/$>$add\+Route(\textquotesingle{}H\+E\+AD\textquotesingle{}, \$route, \$handler)
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$route} & \\
+\hline
+mixed & {\em \$handler} & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classFastRoute_1_1RouteCollector_aca8c1de69cbd10dbcd521170ceb3cc02}\label{classFastRoute_1_1RouteCollector_aca8c1de69cbd10dbcd521170ceb3cc02}} 
+\index{Fast\+Route\+::\+Route\+Collector@{Fast\+Route\+::\+Route\+Collector}!patch@{patch}}
+\index{patch@{patch}!Fast\+Route\+::\+Route\+Collector@{Fast\+Route\+::\+Route\+Collector}}
+\subsubsection{\texorpdfstring{patch()}{patch()}}
+{\footnotesize\ttfamily Fast\+Route\textbackslash{}\+Route\+Collector\+::patch (\begin{DoxyParamCaption}\item[{}]{\$route,  }\item[{}]{\$handler }\end{DoxyParamCaption})}
+
+Adds a P\+A\+T\+CH route to the collection
+
+This is simply an alias of \$this-\/$>$add\+Route(\textquotesingle{}P\+A\+T\+CH\textquotesingle{}, \$route, \$handler)
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$route} & \\
+\hline
+mixed & {\em \$handler} & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classFastRoute_1_1RouteCollector_a41171436718328ee54ba1251330732b8}\label{classFastRoute_1_1RouteCollector_a41171436718328ee54ba1251330732b8}} 
+\index{Fast\+Route\+::\+Route\+Collector@{Fast\+Route\+::\+Route\+Collector}!post@{post}}
+\index{post@{post}!Fast\+Route\+::\+Route\+Collector@{Fast\+Route\+::\+Route\+Collector}}
+\subsubsection{\texorpdfstring{post()}{post()}}
+{\footnotesize\ttfamily Fast\+Route\textbackslash{}\+Route\+Collector\+::post (\begin{DoxyParamCaption}\item[{}]{\$route,  }\item[{}]{\$handler }\end{DoxyParamCaption})}
+
+Adds a P\+O\+ST route to the collection
+
+This is simply an alias of \$this-\/$>$add\+Route(\textquotesingle{}P\+O\+ST\textquotesingle{}, \$route, \$handler)
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$route} & \\
+\hline
+mixed & {\em \$handler} & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classFastRoute_1_1RouteCollector_a72af0ae265822ca699eb00ce743fe717}\label{classFastRoute_1_1RouteCollector_a72af0ae265822ca699eb00ce743fe717}} 
+\index{Fast\+Route\+::\+Route\+Collector@{Fast\+Route\+::\+Route\+Collector}!put@{put}}
+\index{put@{put}!Fast\+Route\+::\+Route\+Collector@{Fast\+Route\+::\+Route\+Collector}}
+\subsubsection{\texorpdfstring{put()}{put()}}
+{\footnotesize\ttfamily Fast\+Route\textbackslash{}\+Route\+Collector\+::put (\begin{DoxyParamCaption}\item[{}]{\$route,  }\item[{}]{\$handler }\end{DoxyParamCaption})}
+
+Adds a P\+UT route to the collection
+
+This is simply an alias of \$this-\/$>$add\+Route(\textquotesingle{}P\+UT\textquotesingle{}, \$route, \$handler)
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$route} & \\
+\hline
+mixed & {\em \$handler} & \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/nikic/fast-\/route/src/Route\+Collector.\+php\end{DoxyCompactItemize}

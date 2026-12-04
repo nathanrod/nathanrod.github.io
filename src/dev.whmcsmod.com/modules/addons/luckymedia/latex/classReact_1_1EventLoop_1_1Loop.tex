@@ -1,0 +1,299 @@
+\hypertarget{classReact_1_1EventLoop_1_1Loop}{}\section{React\textbackslash{}Event\+Loop\textbackslash{}Loop Class Reference}
+\label{classReact_1_1EventLoop_1_1Loop}\index{React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop@{React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop}}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{classReact_1_1EventLoop_1_1Loop_af60aaa045a6d2ac69167718dfd63511d}{get} ()
+\item 
+static \hyperlink{classReact_1_1EventLoop_1_1Loop_a1eb1ec3c37808ce3fb87bfaf8817417c}{set} (\hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface}{Loop\+Interface} \$loop)
+\item 
+static \hyperlink{classReact_1_1EventLoop_1_1Loop_a9b61fc7e5384ac1facca9952a8e08c68}{add\+Read\+Stream} (\$stream, \$listener)
+\item 
+static \hyperlink{classReact_1_1EventLoop_1_1Loop_a11e0da62abc3e72e997da603e7f12b09}{add\+Write\+Stream} (\$stream, \$listener)
+\item 
+static \hyperlink{classReact_1_1EventLoop_1_1Loop_a64716c3d56c486a90e54fd5f0dd144f7}{remove\+Read\+Stream} (\$stream)
+\item 
+static \hyperlink{classReact_1_1EventLoop_1_1Loop_a96d460ce637252f6522c9e5c169ed000}{remove\+Write\+Stream} (\$stream)
+\item 
+static \hyperlink{classReact_1_1EventLoop_1_1Loop_a42c08c7b01ed5b04b79b75d8d40a48b8}{add\+Timer} (\$interval, \$callback)
+\item 
+static \hyperlink{classReact_1_1EventLoop_1_1Loop_ae5f66480ca441326c0350900563ef536}{add\+Periodic\+Timer} (\$interval, \$callback)
+\item 
+static \hyperlink{classReact_1_1EventLoop_1_1Loop_a76f76e2f2b5a020d878186ea5905f359}{cancel\+Timer} (\hyperlink{interfaceReact_1_1EventLoop_1_1TimerInterface}{Timer\+Interface} \$timer)
+\item 
+static \hyperlink{classReact_1_1EventLoop_1_1Loop_a921f73948919977147efbc8b323dd1c5}{future\+Tick} (\$listener)
+\item 
+static \hyperlink{classReact_1_1EventLoop_1_1Loop_a7f4058189477686ac364d57dde03e38e}{add\+Signal} (\$signal, \$listener)
+\item 
+static \hyperlink{classReact_1_1EventLoop_1_1Loop_a31848cc5435cbc6675cd80f6dca3f628}{remove\+Signal} (\$signal, \$listener)
+\item 
+static \hyperlink{classReact_1_1EventLoop_1_1Loop_ac6f371d8296a4d8ca15c1701779bb40e}{run} ()
+\item 
+static \hyperlink{classReact_1_1EventLoop_1_1Loop_a1603ff5bec92a535f60c0dcbea5f9d5d}{stop} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+The {\ttfamily \hyperlink{classReact_1_1EventLoop_1_1Loop}{Loop}} class exists as a convenient way to get the currently relevant loop 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1Loop_ae5f66480ca441326c0350900563ef536}\label{classReact_1_1EventLoop_1_1Loop_ae5f66480ca441326c0350900563ef536}} 
+\index{React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}!add\+Periodic\+Timer@{add\+Periodic\+Timer}}
+\index{add\+Periodic\+Timer@{add\+Periodic\+Timer}!React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}}
+\subsubsection{\texorpdfstring{add\+Periodic\+Timer()}{addPeriodicTimer()}}
+{\footnotesize\ttfamily static React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+::add\+Periodic\+Timer (\begin{DoxyParamCaption}\item[{}]{\$interval,  }\item[{}]{\$callback }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Enqueue a callback to be invoked repeatedly after the given interval.
+
+
+\begin{DoxyParams}[1]{Parameters}
+float & {\em \$interval} & \\
+\hline
+callable & {\em \$callback} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\hyperlink{interfaceReact_1_1EventLoop_1_1TimerInterface}{Timer\+Interface} 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface_ac4242d43729fe28814a61ec3baa62c1c}{Loop\+Interface\+::add\+Periodic\+Timer()} 
+\end{DoxySeeAlso}
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1Loop_a9b61fc7e5384ac1facca9952a8e08c68}\label{classReact_1_1EventLoop_1_1Loop_a9b61fc7e5384ac1facca9952a8e08c68}} 
+\index{React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}!add\+Read\+Stream@{add\+Read\+Stream}}
+\index{add\+Read\+Stream@{add\+Read\+Stream}!React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}}
+\subsubsection{\texorpdfstring{add\+Read\+Stream()}{addReadStream()}}
+{\footnotesize\ttfamily static React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+::add\+Read\+Stream (\begin{DoxyParamCaption}\item[{}]{\$stream,  }\item[{}]{\$listener }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+\mbox{[}Advanced\mbox{]} Register a listener to be notified when a stream is ready to read.
+
+
+\begin{DoxyParams}[1]{Parameters}
+resource & {\em \$stream} & \\
+\hline
+callable & {\em \$listener} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1Loop_a7f4058189477686ac364d57dde03e38e}\label{classReact_1_1EventLoop_1_1Loop_a7f4058189477686ac364d57dde03e38e}} 
+\index{React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}!add\+Signal@{add\+Signal}}
+\index{add\+Signal@{add\+Signal}!React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}}
+\subsubsection{\texorpdfstring{add\+Signal()}{addSignal()}}
+{\footnotesize\ttfamily static React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+::add\+Signal (\begin{DoxyParamCaption}\item[{}]{\$signal,  }\item[{}]{\$listener }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Register a listener to be notified when a signal has been caught by this process.
+
+
+\begin{DoxyParams}[1]{Parameters}
+int & {\em \$signal} & \\
+\hline
+callable & {\em \$listener} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface_a0208f286fdd898dad263f7a7450a6422}{Loop\+Interface\+::add\+Signal()} 
+\end{DoxySeeAlso}
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1Loop_a42c08c7b01ed5b04b79b75d8d40a48b8}\label{classReact_1_1EventLoop_1_1Loop_a42c08c7b01ed5b04b79b75d8d40a48b8}} 
+\index{React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}!add\+Timer@{add\+Timer}}
+\index{add\+Timer@{add\+Timer}!React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}}
+\subsubsection{\texorpdfstring{add\+Timer()}{addTimer()}}
+{\footnotesize\ttfamily static React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+::add\+Timer (\begin{DoxyParamCaption}\item[{}]{\$interval,  }\item[{}]{\$callback }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Enqueue a callback to be invoked once after the given interval.
+
+
+\begin{DoxyParams}[1]{Parameters}
+float & {\em \$interval} & \\
+\hline
+callable & {\em \$callback} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\hyperlink{interfaceReact_1_1EventLoop_1_1TimerInterface}{Timer\+Interface} 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface_a0b52a6138d62bc4fbee692c729504be4}{Loop\+Interface\+::add\+Timer()} 
+\end{DoxySeeAlso}
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1Loop_a11e0da62abc3e72e997da603e7f12b09}\label{classReact_1_1EventLoop_1_1Loop_a11e0da62abc3e72e997da603e7f12b09}} 
+\index{React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}!add\+Write\+Stream@{add\+Write\+Stream}}
+\index{add\+Write\+Stream@{add\+Write\+Stream}!React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}}
+\subsubsection{\texorpdfstring{add\+Write\+Stream()}{addWriteStream()}}
+{\footnotesize\ttfamily static React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+::add\+Write\+Stream (\begin{DoxyParamCaption}\item[{}]{\$stream,  }\item[{}]{\$listener }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+\mbox{[}Advanced\mbox{]} Register a listener to be notified when a stream is ready to write.
+
+
+\begin{DoxyParams}[1]{Parameters}
+resource & {\em \$stream} & \\
+\hline
+callable & {\em \$listener} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1Loop_a76f76e2f2b5a020d878186ea5905f359}\label{classReact_1_1EventLoop_1_1Loop_a76f76e2f2b5a020d878186ea5905f359}} 
+\index{React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}!cancel\+Timer@{cancel\+Timer}}
+\index{cancel\+Timer@{cancel\+Timer}!React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}}
+\subsubsection{\texorpdfstring{cancel\+Timer()}{cancelTimer()}}
+{\footnotesize\ttfamily static React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+::cancel\+Timer (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceReact_1_1EventLoop_1_1TimerInterface}{Timer\+Interface}}]{\$timer }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Cancel a pending timer.
+
+
+\begin{DoxyParams}[1]{Parameters}
+\hyperlink{interfaceReact_1_1EventLoop_1_1TimerInterface}{Timer\+Interface} & {\em \$timer} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface_ac0bacfa3a51108e08b497d074c9ef417}{Loop\+Interface\+::cancel\+Timer()} 
+\end{DoxySeeAlso}
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1Loop_a921f73948919977147efbc8b323dd1c5}\label{classReact_1_1EventLoop_1_1Loop_a921f73948919977147efbc8b323dd1c5}} 
+\index{React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}!future\+Tick@{future\+Tick}}
+\index{future\+Tick@{future\+Tick}!React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}}
+\subsubsection{\texorpdfstring{future\+Tick()}{futureTick()}}
+{\footnotesize\ttfamily static React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+::future\+Tick (\begin{DoxyParamCaption}\item[{}]{\$listener }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Schedule a callback to be invoked on a future tick of the event loop.
+
+
+\begin{DoxyParams}[1]{Parameters}
+callable & {\em \$listener} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface_a126b16d9ec1380275d655741b8b4cb09}{Loop\+Interface\+::future\+Tick()} 
+\end{DoxySeeAlso}
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1Loop_af60aaa045a6d2ac69167718dfd63511d}\label{classReact_1_1EventLoop_1_1Loop_af60aaa045a6d2ac69167718dfd63511d}} 
+\index{React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}!get@{get}}
+\index{get@{get}!React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}}
+\subsubsection{\texorpdfstring{get()}{get()}}
+{\footnotesize\ttfamily static React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+::get (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Returns the event loop. When no loop is set, it will call the factory to create one.
+
+This method always returns an instance implementing {\ttfamily \hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface}{Loop\+Interface}}, the actual event loop implementation is an implementation detail.
+
+This method is the preferred way to get the event loop and using \hyperlink{classReact_1_1EventLoop_1_1Factory_a9773844acb8a3d49068491ba3daf0d7d}{Factory\+::create} has been deprecated.
+
+\begin{DoxyReturn}{Returns}
+\hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface}{Loop\+Interface} 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1Loop_a64716c3d56c486a90e54fd5f0dd144f7}\label{classReact_1_1EventLoop_1_1Loop_a64716c3d56c486a90e54fd5f0dd144f7}} 
+\index{React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}!remove\+Read\+Stream@{remove\+Read\+Stream}}
+\index{remove\+Read\+Stream@{remove\+Read\+Stream}!React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}}
+\subsubsection{\texorpdfstring{remove\+Read\+Stream()}{removeReadStream()}}
+{\footnotesize\ttfamily static React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+::remove\+Read\+Stream (\begin{DoxyParamCaption}\item[{}]{\$stream }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Remove the read event listener for the given stream.
+
+
+\begin{DoxyParams}[1]{Parameters}
+resource & {\em \$stream} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface_a9c9b60b7da6c1668e4727791e23e834d}{Loop\+Interface\+::remove\+Read\+Stream()} 
+\end{DoxySeeAlso}
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1Loop_a31848cc5435cbc6675cd80f6dca3f628}\label{classReact_1_1EventLoop_1_1Loop_a31848cc5435cbc6675cd80f6dca3f628}} 
+\index{React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}!remove\+Signal@{remove\+Signal}}
+\index{remove\+Signal@{remove\+Signal}!React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}}
+\subsubsection{\texorpdfstring{remove\+Signal()}{removeSignal()}}
+{\footnotesize\ttfamily static React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+::remove\+Signal (\begin{DoxyParamCaption}\item[{}]{\$signal,  }\item[{}]{\$listener }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Removes a previously added signal listener.
+
+
+\begin{DoxyParams}[1]{Parameters}
+int & {\em \$signal} & \\
+\hline
+callable & {\em \$listener} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface_a00d488c64d1acb8c5d5a5b549f7b4d4d}{Loop\+Interface\+::remove\+Signal()} 
+\end{DoxySeeAlso}
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1Loop_a96d460ce637252f6522c9e5c169ed000}\label{classReact_1_1EventLoop_1_1Loop_a96d460ce637252f6522c9e5c169ed000}} 
+\index{React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}!remove\+Write\+Stream@{remove\+Write\+Stream}}
+\index{remove\+Write\+Stream@{remove\+Write\+Stream}!React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}}
+\subsubsection{\texorpdfstring{remove\+Write\+Stream()}{removeWriteStream()}}
+{\footnotesize\ttfamily static React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+::remove\+Write\+Stream (\begin{DoxyParamCaption}\item[{}]{\$stream }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Remove the write event listener for the given stream.
+
+
+\begin{DoxyParams}[1]{Parameters}
+resource & {\em \$stream} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface_ac8b349a2f6bcbe543bacbeb737625df8}{Loop\+Interface\+::remove\+Write\+Stream()} 
+\end{DoxySeeAlso}
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1Loop_ac6f371d8296a4d8ca15c1701779bb40e}\label{classReact_1_1EventLoop_1_1Loop_ac6f371d8296a4d8ca15c1701779bb40e}} 
+\index{React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}!run@{run}}
+\index{run@{run}!React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}}
+\subsubsection{\texorpdfstring{run()}{run()}}
+{\footnotesize\ttfamily static React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+::run (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Run the event loop until there are no more tasks to perform.
+
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface_a4f580504c892a2b4811729c1a06aaaf4}{Loop\+Interface\+::run()} 
+\end{DoxySeeAlso}
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1Loop_a1eb1ec3c37808ce3fb87bfaf8817417c}\label{classReact_1_1EventLoop_1_1Loop_a1eb1ec3c37808ce3fb87bfaf8817417c}} 
+\index{React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}!set@{set}}
+\index{set@{set}!React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}}
+\subsubsection{\texorpdfstring{set()}{set()}}
+{\footnotesize\ttfamily static React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+::set (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface}{Loop\+Interface}}]{\$loop }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Internal undocumented method, behavior might change or throw in the future. Use with caution and at your own risk. \mbox{\Hypertarget{classReact_1_1EventLoop_1_1Loop_a1603ff5bec92a535f60c0dcbea5f9d5d}\label{classReact_1_1EventLoop_1_1Loop_a1603ff5bec92a535f60c0dcbea5f9d5d}} 
+\index{React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}!stop@{stop}}
+\index{stop@{stop}!React\+::\+Event\+Loop\+::\+Loop@{React\+::\+Event\+Loop\+::\+Loop}}
+\subsubsection{\texorpdfstring{stop()}{stop()}}
+{\footnotesize\ttfamily static React\textbackslash{}\+Event\+Loop\textbackslash{}\+Loop\+::stop (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Instruct a running event loop to stop.
+
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface_a388f5481614e403c963f0a86f75edf57}{Loop\+Interface\+::stop()} 
+\end{DoxySeeAlso}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/event-\/loop/src/Loop.\+php\end{DoxyCompactItemize}

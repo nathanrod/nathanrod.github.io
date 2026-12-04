@@ -1,0 +1,116 @@
+\hypertarget{classLuckymedia_1_1Api_1_1Libs_1_1Enom}{}\section{Luckymedia\textbackslash{}Api\textbackslash{}Libs\textbackslash{}Enom Class Reference}
+\label{classLuckymedia_1_1Api_1_1Libs_1_1Enom}\index{Luckymedia\textbackslash{}\+Api\textbackslash{}\+Libs\textbackslash{}\+Enom@{Luckymedia\textbackslash{}\+Api\textbackslash{}\+Libs\textbackslash{}\+Enom}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classLuckymedia_1_1Api_1_1Libs_1_1Enom_ae6de4eb65e19030cbd2488bc7a31a874}{\+\_\+\+\_\+construct} (string \$reseller\+Id, string \$reseller\+Password, bool \$test\+Mode=true)
+\item 
+\hyperlink{classLuckymedia_1_1Api_1_1Libs_1_1Enom_aba9d8daef03f98181f53488e595d7c09}{check\+Domain} (string \$domain)
+\item 
+\hyperlink{classLuckymedia_1_1Api_1_1Libs_1_1Enom_aa4b53d9e3ecb25687083dd3c1e27c76f}{is\+Available} (string \$domain)
+\item 
+\hyperlink{classLuckymedia_1_1Api_1_1Libs_1_1Enom_a522acef218c509275da770da38bdfec8}{get\+Suggestions} (string \$domain)
+\item 
+\hyperlink{classLuckymedia_1_1Api_1_1Libs_1_1Enom_a1350d5d018939561111aade46d299c25}{get\+Domain\+Price} (string \$domain)
+\end{DoxyCompactItemize}
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Libs_1_1Enom_af5ce327c606f9f0b69463ff1828bef0a}\label{classLuckymedia_1_1Api_1_1Libs_1_1Enom_af5ce327c606f9f0b69463ff1828bef0a}} 
+const {\bfseries S\+A\+N\+D\+B\+O\+X\+\_\+\+U\+RL} = \char`\"{}https\+://resellertest.\+enom.\+com/\char`\"{}
+\item 
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Libs_1_1Enom_a756808ef442c9ec4522bfda9f638e37c}\label{classLuckymedia_1_1Api_1_1Libs_1_1Enom_a756808ef442c9ec4522bfda9f638e37c}} 
+const {\bfseries P\+R\+O\+D\+U\+C\+T\+I\+O\+N\+\_\+\+U\+RL} = \char`\"{}https\+://reseller.\+enom.\+com/\char`\"{}
+\end{DoxyCompactItemize}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Libs_1_1Enom_ae6de4eb65e19030cbd2488bc7a31a874}\label{classLuckymedia_1_1Api_1_1Libs_1_1Enom_ae6de4eb65e19030cbd2488bc7a31a874}} 
+\index{Luckymedia\+::\+Api\+::\+Libs\+::\+Enom@{Luckymedia\+::\+Api\+::\+Libs\+::\+Enom}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!Luckymedia\+::\+Api\+::\+Libs\+::\+Enom@{Luckymedia\+::\+Api\+::\+Libs\+::\+Enom}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily Luckymedia\textbackslash{}\+Api\textbackslash{}\+Libs\textbackslash{}\+Enom\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{string}]{\$reseller\+Id,  }\item[{string}]{\$reseller\+Password,  }\item[{bool}]{\$test\+Mode = {\ttfamily true} }\end{DoxyParamCaption})}
+
+\hyperlink{classLuckymedia_1_1Api_1_1Libs_1_1Enom}{Enom} constructor.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$reseller\+Id} & The reseller ID. \\
+\hline
+string & {\em \$reseller\+Password} & The reseller password. \\
+\hline
+bool & {\em \$test\+Mode} & Whether to use test mode (default is true). \\
+\hline
+\end{DoxyParams}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Libs_1_1Enom_aba9d8daef03f98181f53488e595d7c09}\label{classLuckymedia_1_1Api_1_1Libs_1_1Enom_aba9d8daef03f98181f53488e595d7c09}} 
+\index{Luckymedia\+::\+Api\+::\+Libs\+::\+Enom@{Luckymedia\+::\+Api\+::\+Libs\+::\+Enom}!check\+Domain@{check\+Domain}}
+\index{check\+Domain@{check\+Domain}!Luckymedia\+::\+Api\+::\+Libs\+::\+Enom@{Luckymedia\+::\+Api\+::\+Libs\+::\+Enom}}
+\subsubsection{\texorpdfstring{check\+Domain()}{checkDomain()}}
+{\footnotesize\ttfamily Luckymedia\textbackslash{}\+Api\textbackslash{}\+Libs\textbackslash{}\+Enom\+::check\+Domain (\begin{DoxyParamCaption}\item[{string}]{\$domain }\end{DoxyParamCaption})}
+
+Returns the domain details.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$domain} & The domain name. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array The domain details. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Libs_1_1Enom_a1350d5d018939561111aade46d299c25}\label{classLuckymedia_1_1Api_1_1Libs_1_1Enom_a1350d5d018939561111aade46d299c25}} 
+\index{Luckymedia\+::\+Api\+::\+Libs\+::\+Enom@{Luckymedia\+::\+Api\+::\+Libs\+::\+Enom}!get\+Domain\+Price@{get\+Domain\+Price}}
+\index{get\+Domain\+Price@{get\+Domain\+Price}!Luckymedia\+::\+Api\+::\+Libs\+::\+Enom@{Luckymedia\+::\+Api\+::\+Libs\+::\+Enom}}
+\subsubsection{\texorpdfstring{get\+Domain\+Price()}{getDomainPrice()}}
+{\footnotesize\ttfamily Luckymedia\textbackslash{}\+Api\textbackslash{}\+Libs\textbackslash{}\+Enom\+::get\+Domain\+Price (\begin{DoxyParamCaption}\item[{string}]{\$domain }\end{DoxyParamCaption})}
+
+Returns the W\+H\+M\+CS domain price.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$domain} & The domain name. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array The domain price. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Libs_1_1Enom_a522acef218c509275da770da38bdfec8}\label{classLuckymedia_1_1Api_1_1Libs_1_1Enom_a522acef218c509275da770da38bdfec8}} 
+\index{Luckymedia\+::\+Api\+::\+Libs\+::\+Enom@{Luckymedia\+::\+Api\+::\+Libs\+::\+Enom}!get\+Suggestions@{get\+Suggestions}}
+\index{get\+Suggestions@{get\+Suggestions}!Luckymedia\+::\+Api\+::\+Libs\+::\+Enom@{Luckymedia\+::\+Api\+::\+Libs\+::\+Enom}}
+\subsubsection{\texorpdfstring{get\+Suggestions()}{getSuggestions()}}
+{\footnotesize\ttfamily Luckymedia\textbackslash{}\+Api\textbackslash{}\+Libs\textbackslash{}\+Enom\+::get\+Suggestions (\begin{DoxyParamCaption}\item[{string}]{\$domain }\end{DoxyParamCaption})}
+
+Returns the list of domain suggestions.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$domain} & The domain name. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array The domain suggestions. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classLuckymedia_1_1Api_1_1Libs_1_1Enom_aa4b53d9e3ecb25687083dd3c1e27c76f}\label{classLuckymedia_1_1Api_1_1Libs_1_1Enom_aa4b53d9e3ecb25687083dd3c1e27c76f}} 
+\index{Luckymedia\+::\+Api\+::\+Libs\+::\+Enom@{Luckymedia\+::\+Api\+::\+Libs\+::\+Enom}!is\+Available@{is\+Available}}
+\index{is\+Available@{is\+Available}!Luckymedia\+::\+Api\+::\+Libs\+::\+Enom@{Luckymedia\+::\+Api\+::\+Libs\+::\+Enom}}
+\subsubsection{\texorpdfstring{is\+Available()}{isAvailable()}}
+{\footnotesize\ttfamily Luckymedia\textbackslash{}\+Api\textbackslash{}\+Libs\textbackslash{}\+Enom\+::is\+Available (\begin{DoxyParamCaption}\item[{string}]{\$domain }\end{DoxyParamCaption})}
+
+Check if a domain is available.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$domain} & The domain name. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+bool True if the domain is available, false otherwise. 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/libs/Enom.\+php\end{DoxyCompactItemize}

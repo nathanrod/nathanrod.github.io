@@ -1,0 +1,187 @@
+\hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1Section}{}\section{Symfony\textbackslash{}Component\textbackslash{}Stopwatch\textbackslash{}Section Class Reference}
+\label{classSymfony_1_1Component_1_1Stopwatch_1_1Section}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Section@{Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Section}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1Section_a4b3d7e644d4f89c6a0836fab04a2369b}{\+\_\+\+\_\+construct} (?float \$origin=null, bool \$more\+Precision=false)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1Section_a1f7b6d620d8039ef1d6c317b783c6e44}{get} (string \$id)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1Section_abae17e4a98c1bcf896f239688b99aec3}{open} (?string \$id)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1Section_ac8f379aa2d37aba96da417dc77d7f91c}{get\+Id} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1Section_adcf4ab3d4bfd0bc75f9b5aef749b75f9}{set\+Id} (string \$id)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1Section_a6fa0d1c2b3f3772af69cc353a4b2d8ae}{start\+Event} (string \$name, ?string \$category)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1Section_a052ec5cf3b8e53a16e83fe24e8f24062}{is\+Event\+Started} (string \$name)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1Section_a424b51d3250885a42c655b05ce114e8e}{stop\+Event} (string \$name)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1Section_ad90ee79091332309a0529d663b92823e}{lap} (string \$name)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1Section_ae9e65d67e292ac3ac9e9b8b4dd477c95}{get\+Event} (string \$name)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1Section_aa303a23ef7b426027759a88f68f35245}{get\+Events} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1Stopwatch}{Stopwatch} section.
+
+\begin{DoxyAuthor}{Author}
+Fabien Potencier \href{mailto:fabien@symfony.com}{\tt fabien@symfony.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1Section_a4b3d7e644d4f89c6a0836fab04a2369b}\label{classSymfony_1_1Component_1_1Stopwatch_1_1Section_a4b3d7e644d4f89c6a0836fab04a2369b}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Section@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Section\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{?float}]{\$origin = {\ttfamily null},  }\item[{bool}]{\$more\+Precision = {\ttfamily false} }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+float | null & {\em \$origin} & Set the origin of the events in this section, use null to set their origin to their start time \\
+\hline
+bool & {\em \$more\+Precision} & If true, time is stored as float to keep the original microsecond precision \\
+\hline
+\end{DoxyParams}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1Section_a1f7b6d620d8039ef1d6c317b783c6e44}\label{classSymfony_1_1Component_1_1Stopwatch_1_1Section_a1f7b6d620d8039ef1d6c317b783c6e44}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section}!get@{get}}
+\index{get@{get}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Section@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section}}
+\subsubsection{\texorpdfstring{get()}{get()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Section\+::get (\begin{DoxyParamCaption}\item[{string}]{\$id }\end{DoxyParamCaption})}
+
+Returns the child section.
+
+\begin{DoxyReturn}{Returns}
+self$\vert$null 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1Section_ae9e65d67e292ac3ac9e9b8b4dd477c95}\label{classSymfony_1_1Component_1_1Stopwatch_1_1Section_ae9e65d67e292ac3ac9e9b8b4dd477c95}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section}!get\+Event@{get\+Event}}
+\index{get\+Event@{get\+Event}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Section@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section}}
+\subsubsection{\texorpdfstring{get\+Event()}{getEvent()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Section\+::get\+Event (\begin{DoxyParamCaption}\item[{string}]{\$name }\end{DoxyParamCaption})}
+
+Returns a specific event by name.
+
+\begin{DoxyReturn}{Returns}
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent}{Stopwatch\+Event}
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1Section_aa303a23ef7b426027759a88f68f35245}\label{classSymfony_1_1Component_1_1Stopwatch_1_1Section_aa303a23ef7b426027759a88f68f35245}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section}!get\+Events@{get\+Events}}
+\index{get\+Events@{get\+Events}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Section@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section}}
+\subsubsection{\texorpdfstring{get\+Events()}{getEvents()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Section\+::get\+Events (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns the events from this section.
+
+\begin{DoxyReturn}{Returns}
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent}{Stopwatch\+Event}\mbox{[}\mbox{]} 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1Section_ac8f379aa2d37aba96da417dc77d7f91c}\label{classSymfony_1_1Component_1_1Stopwatch_1_1Section_ac8f379aa2d37aba96da417dc77d7f91c}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section}!get\+Id@{get\+Id}}
+\index{get\+Id@{get\+Id}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Section@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section}}
+\subsubsection{\texorpdfstring{get\+Id()}{getId()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Section\+::get\+Id (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+string 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1Section_a052ec5cf3b8e53a16e83fe24e8f24062}\label{classSymfony_1_1Component_1_1Stopwatch_1_1Section_a052ec5cf3b8e53a16e83fe24e8f24062}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section}!is\+Event\+Started@{is\+Event\+Started}}
+\index{is\+Event\+Started@{is\+Event\+Started}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Section@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section}}
+\subsubsection{\texorpdfstring{is\+Event\+Started()}{isEventStarted()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Section\+::is\+Event\+Started (\begin{DoxyParamCaption}\item[{string}]{\$name }\end{DoxyParamCaption})}
+
+Checks if the event was started.
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1Section_ad90ee79091332309a0529d663b92823e}\label{classSymfony_1_1Component_1_1Stopwatch_1_1Section_ad90ee79091332309a0529d663b92823e}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section}!lap@{lap}}
+\index{lap@{lap}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Section@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section}}
+\subsubsection{\texorpdfstring{lap()}{lap()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Section\+::lap (\begin{DoxyParamCaption}\item[{string}]{\$name }\end{DoxyParamCaption})}
+
+Stops then restarts an event.
+
+\begin{DoxyReturn}{Returns}
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent}{Stopwatch\+Event}
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1Section_abae17e4a98c1bcf896f239688b99aec3}\label{classSymfony_1_1Component_1_1Stopwatch_1_1Section_abae17e4a98c1bcf896f239688b99aec3}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section}!open@{open}}
+\index{open@{open}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Section@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section}}
+\subsubsection{\texorpdfstring{open()}{open()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Section\+::open (\begin{DoxyParamCaption}\item[{?string}]{\$id }\end{DoxyParamCaption})}
+
+Creates or re-\/opens a child section.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | null & {\em \$id} & Null to create a new section, the identifier to re-\/open an existing one\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+self 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1Section_adcf4ab3d4bfd0bc75f9b5aef749b75f9}\label{classSymfony_1_1Component_1_1Stopwatch_1_1Section_adcf4ab3d4bfd0bc75f9b5aef749b75f9}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section}!set\+Id@{set\+Id}}
+\index{set\+Id@{set\+Id}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Section@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section}}
+\subsubsection{\texorpdfstring{set\+Id()}{setId()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Section\+::set\+Id (\begin{DoxyParamCaption}\item[{string}]{\$id }\end{DoxyParamCaption})}
+
+Sets the session identifier.
+
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1Section_a6fa0d1c2b3f3772af69cc353a4b2d8ae}\label{classSymfony_1_1Component_1_1Stopwatch_1_1Section_a6fa0d1c2b3f3772af69cc353a4b2d8ae}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section}!start\+Event@{start\+Event}}
+\index{start\+Event@{start\+Event}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Section@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section}}
+\subsubsection{\texorpdfstring{start\+Event()}{startEvent()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Section\+::start\+Event (\begin{DoxyParamCaption}\item[{string}]{\$name,  }\item[{?string}]{\$category }\end{DoxyParamCaption})}
+
+Starts an event.
+
+\begin{DoxyReturn}{Returns}
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent}{Stopwatch\+Event} 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1Section_a424b51d3250885a42c655b05ce114e8e}\label{classSymfony_1_1Component_1_1Stopwatch_1_1Section_a424b51d3250885a42c655b05ce114e8e}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section}!stop\+Event@{stop\+Event}}
+\index{stop\+Event@{stop\+Event}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Section@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Section}}
+\subsubsection{\texorpdfstring{stop\+Event()}{stopEvent()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Section\+::stop\+Event (\begin{DoxyParamCaption}\item[{string}]{\$name }\end{DoxyParamCaption})}
+
+Stops an event.
+
+\begin{DoxyReturn}{Returns}
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent}{Stopwatch\+Event}
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/stopwatch/Section.\+php\end{DoxyCompactItemize}

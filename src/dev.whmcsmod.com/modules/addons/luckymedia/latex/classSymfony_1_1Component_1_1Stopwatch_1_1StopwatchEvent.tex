@@ -1,0 +1,231 @@
+\hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent}{}\section{Symfony\textbackslash{}Component\textbackslash{}Stopwatch\textbackslash{}Stopwatch\+Event Class Reference}
+\label{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Stopwatch\+Event@{Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Stopwatch\+Event}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_ad0f386dac9230f048f098f9b719dbf20}{\+\_\+\+\_\+construct} (float \$origin, ?string \$category=null, bool \$more\+Precision=false, ?string \$name=null)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_ab447513e9eed8284957c10e306608121}{get\+Category} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a27ee4ab5f97a8c0a6fb1ce72d027bedb}{get\+Origin} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_ac6d1aef9073b2b9d5c41d295ee34cf88}{start} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_ad7198922063a0c6b10c272cc2d71c0ff}{stop} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a082ccd188a486958c71d609083dc07ab}{is\+Started} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a5383b5affd33c15f7251827dee9165ae}{lap} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a9be3afc5b3a543b1ea6284fbfa8ac03c}{ensure\+Stopped} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a8b866f21947aa481ca8f9897f0780975}{get\+Periods} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a8536cafd5c3f782a3caebd7e38f3faa5}{get\+Start\+Time} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a06a839f3dc7a447dcee2f67bbfb162e5}{get\+End\+Time} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_abb18f724d8c7d7f5e66c2787379beb4f}{get\+Duration} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a5e09f964ce486ea3a3c7ae74280ba77b}{get\+Memory} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a27b8f6970ae0d05561af455baafbd682}{get\+Name} ()
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a0b45d39977cc42893581116b807b812d}\label{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a0b45d39977cc42893581116b807b812d}} 
+{\bfseries \+\_\+\+\_\+to\+String} ()
+\end{DoxyCompactItemize}
+\subsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a8e5df605ca8a34a331dfe1b62a5c3816}{get\+Now} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Represents an Event managed by \hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1Stopwatch}{Stopwatch}.
+
+\begin{DoxyAuthor}{Author}
+Fabien Potencier \href{mailto:fabien@symfony.com}{\tt fabien@symfony.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_ad0f386dac9230f048f098f9b719dbf20}\label{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_ad0f386dac9230f048f098f9b719dbf20}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Stopwatch\+Event\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{float}]{\$origin,  }\item[{?string}]{\$category = {\ttfamily null},  }\item[{bool}]{\$more\+Precision = {\ttfamily false},  }\item[{?string}]{\$name = {\ttfamily null} }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+float & {\em \$origin} & The origin time in milliseconds \\
+\hline
+string | null & {\em \$category} & The event category or null to use the default \\
+\hline
+bool & {\em \$more\+Precision} & If true, time is stored as float to keep the original microsecond precision \\
+\hline
+string | null & {\em \$name} & The event name or null to define the name as default\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a9be3afc5b3a543b1ea6284fbfa8ac03c}\label{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a9be3afc5b3a543b1ea6284fbfa8ac03c}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}!ensure\+Stopped@{ensure\+Stopped}}
+\index{ensure\+Stopped@{ensure\+Stopped}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}}
+\subsubsection{\texorpdfstring{ensure\+Stopped()}{ensureStopped()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Stopwatch\+Event\+::ensure\+Stopped (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Stops all non already stopped periods. \mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_ab447513e9eed8284957c10e306608121}\label{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_ab447513e9eed8284957c10e306608121}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}!get\+Category@{get\+Category}}
+\index{get\+Category@{get\+Category}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}}
+\subsubsection{\texorpdfstring{get\+Category()}{getCategory()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Stopwatch\+Event\+::get\+Category (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Gets the category.
+
+\begin{DoxyReturn}{Returns}
+string 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_abb18f724d8c7d7f5e66c2787379beb4f}\label{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_abb18f724d8c7d7f5e66c2787379beb4f}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}!get\+Duration@{get\+Duration}}
+\index{get\+Duration@{get\+Duration}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}}
+\subsubsection{\texorpdfstring{get\+Duration()}{getDuration()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Stopwatch\+Event\+::get\+Duration (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Gets the duration of the events in milliseconds (including all periods).
+
+\begin{DoxyReturn}{Returns}
+int$\vert$float 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a06a839f3dc7a447dcee2f67bbfb162e5}\label{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a06a839f3dc7a447dcee2f67bbfb162e5}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}!get\+End\+Time@{get\+End\+Time}}
+\index{get\+End\+Time@{get\+End\+Time}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}}
+\subsubsection{\texorpdfstring{get\+End\+Time()}{getEndTime()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Stopwatch\+Event\+::get\+End\+Time (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Gets the relative time of the end of the last period in milliseconds.
+
+\begin{DoxyReturn}{Returns}
+int$\vert$float 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a5e09f964ce486ea3a3c7ae74280ba77b}\label{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a5e09f964ce486ea3a3c7ae74280ba77b}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}!get\+Memory@{get\+Memory}}
+\index{get\+Memory@{get\+Memory}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}}
+\subsubsection{\texorpdfstring{get\+Memory()}{getMemory()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Stopwatch\+Event\+::get\+Memory (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Gets the max memory usage of all periods in bytes.
+
+\begin{DoxyReturn}{Returns}
+int 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a27b8f6970ae0d05561af455baafbd682}\label{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a27b8f6970ae0d05561af455baafbd682}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}!get\+Name@{get\+Name}}
+\index{get\+Name@{get\+Name}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}}
+\subsubsection{\texorpdfstring{get\+Name()}{getName()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Stopwatch\+Event\+::get\+Name (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Gets the event name. \mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a8e5df605ca8a34a331dfe1b62a5c3816}\label{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a8e5df605ca8a34a331dfe1b62a5c3816}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}!get\+Now@{get\+Now}}
+\index{get\+Now@{get\+Now}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}}
+\subsubsection{\texorpdfstring{get\+Now()}{getNow()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Stopwatch\+Event\+::get\+Now (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+Return the current time relative to origin in milliseconds.
+
+\begin{DoxyReturn}{Returns}
+float 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a27ee4ab5f97a8c0a6fb1ce72d027bedb}\label{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a27ee4ab5f97a8c0a6fb1ce72d027bedb}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}!get\+Origin@{get\+Origin}}
+\index{get\+Origin@{get\+Origin}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}}
+\subsubsection{\texorpdfstring{get\+Origin()}{getOrigin()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Stopwatch\+Event\+::get\+Origin (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Gets the origin in milliseconds.
+
+\begin{DoxyReturn}{Returns}
+float 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a8b866f21947aa481ca8f9897f0780975}\label{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a8b866f21947aa481ca8f9897f0780975}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}!get\+Periods@{get\+Periods}}
+\index{get\+Periods@{get\+Periods}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}}
+\subsubsection{\texorpdfstring{get\+Periods()}{getPeriods()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Stopwatch\+Event\+::get\+Periods (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Gets all event periods.
+
+\begin{DoxyReturn}{Returns}
+\hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchPeriod}{Stopwatch\+Period}\mbox{[}\mbox{]} 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a8536cafd5c3f782a3caebd7e38f3faa5}\label{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a8536cafd5c3f782a3caebd7e38f3faa5}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}!get\+Start\+Time@{get\+Start\+Time}}
+\index{get\+Start\+Time@{get\+Start\+Time}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}}
+\subsubsection{\texorpdfstring{get\+Start\+Time()}{getStartTime()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Stopwatch\+Event\+::get\+Start\+Time (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Gets the relative time of the start of the first period in milliseconds.
+
+\begin{DoxyReturn}{Returns}
+int$\vert$float 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a082ccd188a486958c71d609083dc07ab}\label{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a082ccd188a486958c71d609083dc07ab}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}!is\+Started@{is\+Started}}
+\index{is\+Started@{is\+Started}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}}
+\subsubsection{\texorpdfstring{is\+Started()}{isStarted()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Stopwatch\+Event\+::is\+Started (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Checks if the event was started.
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a5383b5affd33c15f7251827dee9165ae}\label{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_a5383b5affd33c15f7251827dee9165ae}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}!lap@{lap}}
+\index{lap@{lap}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}}
+\subsubsection{\texorpdfstring{lap()}{lap()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Stopwatch\+Event\+::lap (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Stops the current period and then starts a new one.
+
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_ac6d1aef9073b2b9d5c41d295ee34cf88}\label{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_ac6d1aef9073b2b9d5c41d295ee34cf88}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}!start@{start}}
+\index{start@{start}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}}
+\subsubsection{\texorpdfstring{start()}{start()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Stopwatch\+Event\+::start (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Starts a new event period.
+
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_ad7198922063a0c6b10c272cc2d71c0ff}\label{classSymfony_1_1Component_1_1Stopwatch_1_1StopwatchEvent_ad7198922063a0c6b10c272cc2d71c0ff}} 
+\index{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}!stop@{stop}}
+\index{stop@{stop}!Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event@{Symfony\+::\+Component\+::\+Stopwatch\+::\+Stopwatch\+Event}}
+\subsubsection{\texorpdfstring{stop()}{stop()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Stopwatch\textbackslash{}\+Stopwatch\+Event\+::stop (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Stops the last started event period.
+
+\begin{DoxyReturn}{Returns}
+\$this
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/stopwatch/Stopwatch\+Event.\+php\end{DoxyCompactItemize}

@@ -1,0 +1,13 @@
+/* *****************************************************
+
+    ** Custom Stylesheet **
+
+    Any custom styling you want to apply should be
+    defined here.
+
+***************************************************** */
+.navbar-main { background-color: #ed442d; }
+.navbar-main .dropdown-menu > li > a:hover, .dropdown-menu > li > a:focus { background-color: #ed442d; }
+section#footer p { border-top: 20px solid #ed442d; }
+a.list-group-item.active, a.list-group-item.active:hover, a.list-group-item.active:focus { background-color: #ed442d; }
+.list-group-item.active, .list-group-item.active:focus, .list-group-item.active:hover { border-color: #ed442d; }

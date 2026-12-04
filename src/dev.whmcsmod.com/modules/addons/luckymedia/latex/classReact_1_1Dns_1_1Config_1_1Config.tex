@@ -1,0 +1,93 @@
+\hypertarget{classReact_1_1Dns_1_1Config_1_1Config}{}\section{React\textbackslash{}Dns\textbackslash{}Config\textbackslash{}Config Class Reference}
+\label{classReact_1_1Dns_1_1Config_1_1Config}\index{React\textbackslash{}\+Dns\textbackslash{}\+Config\textbackslash{}\+Config@{React\textbackslash{}\+Dns\textbackslash{}\+Config\textbackslash{}\+Config}}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{classReact_1_1Dns_1_1Config_1_1Config_ae91f5d3234a7681a5aa48cb6fbab0016}{load\+System\+Config\+Blocking} ()
+\item 
+static \hyperlink{classReact_1_1Dns_1_1Config_1_1Config_a86b23aa4bf1e9f379a587999d47e1272}{load\+Resolv\+Conf\+Blocking} (\$path=null)
+\item 
+static \hyperlink{classReact_1_1Dns_1_1Config_1_1Config_ab16facbd97744f123a5ea17730fe764b}{load\+Wmic\+Blocking} (\$command=null)
+\end{DoxyCompactItemize}
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Config_1_1Config_ad22f44bd558c637edb241b2d665f1945}\label{classReact_1_1Dns_1_1Config_1_1Config_ad22f44bd558c637edb241b2d665f1945}} 
+{\bfseries \$nameservers} = array()
+\end{DoxyCompactItemize}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Config_1_1Config_a86b23aa4bf1e9f379a587999d47e1272}\label{classReact_1_1Dns_1_1Config_1_1Config_a86b23aa4bf1e9f379a587999d47e1272}} 
+\index{React\+::\+Dns\+::\+Config\+::\+Config@{React\+::\+Dns\+::\+Config\+::\+Config}!load\+Resolv\+Conf\+Blocking@{load\+Resolv\+Conf\+Blocking}}
+\index{load\+Resolv\+Conf\+Blocking@{load\+Resolv\+Conf\+Blocking}!React\+::\+Dns\+::\+Config\+::\+Config@{React\+::\+Dns\+::\+Config\+::\+Config}}
+\subsubsection{\texorpdfstring{load\+Resolv\+Conf\+Blocking()}{loadResolvConfBlocking()}}
+{\footnotesize\ttfamily static React\textbackslash{}\+Dns\textbackslash{}\+Config\textbackslash{}\+Config\+::load\+Resolv\+Conf\+Blocking (\begin{DoxyParamCaption}\item[{}]{\$path = {\ttfamily null} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Loads a resolv.\+conf file (from the given path or default location)
+
+Note that this method blocks while loading the given path and should thus be used with care! While this should be relatively fast for normal resolv.\+conf files, this may be an issue if this file is located on a slow device or contains an excessive number of entries. In particular, this method should only be executed before the loop starts, not while it is running.
+
+Note that this method will throw if the given file can not be loaded, such as if it is not readable or does not exist. In particular, this file is not available on Windows.
+
+Currently, this will only parse valid \char`\"{}nameserver X\char`\"{} lines from the given file contents. Lines can be commented out with \char`\"{}\#\char`\"{} and \char`\"{};\char`\"{} and invalid lines will be ignored without complaining. See also {\ttfamily man resolv.\+conf} for more details.
+
+Note that the previous section implies that this may return an empty {\ttfamily \hyperlink{classReact_1_1Dns_1_1Config_1_1Config}{Config}} object if no valid \char`\"{}nameserver X\char`\"{} lines can be found. See also {\ttfamily man resolv.\+conf} which suggests that the D\+NS server on the localhost should be used in this case. This is left up to higher level consumers of this A\+PI.
+
+
+\begin{DoxyParams}{Parameters}
+{\em ?string} & \$path (optional) path to resolv.\+conf file or null=load default location \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+self 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Runtime\+Exception} & if the path can not be loaded (does not exist) \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Config_1_1Config_ae91f5d3234a7681a5aa48cb6fbab0016}\label{classReact_1_1Dns_1_1Config_1_1Config_ae91f5d3234a7681a5aa48cb6fbab0016}} 
+\index{React\+::\+Dns\+::\+Config\+::\+Config@{React\+::\+Dns\+::\+Config\+::\+Config}!load\+System\+Config\+Blocking@{load\+System\+Config\+Blocking}}
+\index{load\+System\+Config\+Blocking@{load\+System\+Config\+Blocking}!React\+::\+Dns\+::\+Config\+::\+Config@{React\+::\+Dns\+::\+Config\+::\+Config}}
+\subsubsection{\texorpdfstring{load\+System\+Config\+Blocking()}{loadSystemConfigBlocking()}}
+{\footnotesize\ttfamily static React\textbackslash{}\+Dns\textbackslash{}\+Config\textbackslash{}\+Config\+::load\+System\+Config\+Blocking (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Loads the system D\+NS configuration
+
+Note that this method may block while loading its internal files and/or commands and should thus be used with care! While this should be relatively fast for most systems, it remains unknown if this may block under certain circumstances. In particular, this method should only be executed before the loop starts, not while it is running.
+
+Note that this method will try to access its files and/or commands and try to parse its output. Currently, this will only parse valid nameserver entries from its output and will ignore all other output without complaining.
+
+Note that the previous section implies that this may return an empty {\ttfamily \hyperlink{classReact_1_1Dns_1_1Config_1_1Config}{Config}} object if no valid nameserver entries can be found.
+
+\begin{DoxyReturn}{Returns}
+self  
+\end{DoxyReturn}
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Config_1_1Config_ab16facbd97744f123a5ea17730fe764b}\label{classReact_1_1Dns_1_1Config_1_1Config_ab16facbd97744f123a5ea17730fe764b}} 
+\index{React\+::\+Dns\+::\+Config\+::\+Config@{React\+::\+Dns\+::\+Config\+::\+Config}!load\+Wmic\+Blocking@{load\+Wmic\+Blocking}}
+\index{load\+Wmic\+Blocking@{load\+Wmic\+Blocking}!React\+::\+Dns\+::\+Config\+::\+Config@{React\+::\+Dns\+::\+Config\+::\+Config}}
+\subsubsection{\texorpdfstring{load\+Wmic\+Blocking()}{loadWmicBlocking()}}
+{\footnotesize\ttfamily static React\textbackslash{}\+Dns\textbackslash{}\+Config\textbackslash{}\+Config\+::load\+Wmic\+Blocking (\begin{DoxyParamCaption}\item[{}]{\$command = {\ttfamily null} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Loads the D\+NS configurations from Windows\textquotesingle{}s W\+M\+IC (from the given command or default command)
+
+Note that this method blocks while loading the given command and should thus be used with care! While this should be relatively fast for normal W\+M\+IC commands, it remains unknown if this may block under certain circumstances. In particular, this method should only be executed before the loop starts, not while it is running.
+
+Note that this method will only try to execute the given command try to parse its output, irrespective of whether this command exists. In particular, this command is only available on Windows. Currently, this will only parse valid nameserver entries from the command output and will ignore all other output without complaining.
+
+Note that the previous section implies that this may return an empty {\ttfamily \hyperlink{classReact_1_1Dns_1_1Config_1_1Config}{Config}} object if no valid nameserver entries can be found.
+
+
+\begin{DoxyParams}{Parameters}
+{\em ?string} & \$command (advanced) should not be given (N\+U\+LL) unless you know what you\textquotesingle{}re doing \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+self \hyperlink{}{https\+://ss64.\+com/nt/wmic.\+html}
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/dns/src/\+Config/Config.\+php\end{DoxyCompactItemize}

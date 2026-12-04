@@ -1,0 +1,57 @@
+\hypertarget{interfaceFastRoute_1_1RouteParser}{}\section{Fast\+Route\textbackslash{}Route\+Parser Interface Reference}
+\label{interfaceFastRoute_1_1RouteParser}\index{Fast\+Route\textbackslash{}\+Route\+Parser@{Fast\+Route\textbackslash{}\+Route\+Parser}}
+
+
+Inheritance diagram for Fast\+Route\textbackslash{}Route\+Parser\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=223pt]{interfaceFastRoute_1_1RouteParser__inherit__graph}
+\end{center}
+\end{figure}
+\subsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \hyperlink{classFastRoute_1_1RouteParser_1_1StdTest}{Std\+Test}
+\end{DoxyCompactItemize}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{interfaceFastRoute_1_1RouteParser_af2f223c32c53762eeedb600b2e2d75df}{parse} (\$route)
+\end{DoxyCompactItemize}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{interfaceFastRoute_1_1RouteParser_af2f223c32c53762eeedb600b2e2d75df}\label{interfaceFastRoute_1_1RouteParser_af2f223c32c53762eeedb600b2e2d75df}} 
+\index{Fast\+Route\+::\+Route\+Parser@{Fast\+Route\+::\+Route\+Parser}!parse@{parse}}
+\index{parse@{parse}!Fast\+Route\+::\+Route\+Parser@{Fast\+Route\+::\+Route\+Parser}}
+\subsubsection{\texorpdfstring{parse()}{parse()}}
+{\footnotesize\ttfamily Fast\+Route\textbackslash{}\+Route\+Parser\+::parse (\begin{DoxyParamCaption}\item[{}]{\$route }\end{DoxyParamCaption})}
+
+Parses a route string into multiple route data arrays.
+
+The expected output is defined using an example\+:
+
+For the route string \char`\"{}/fixed\+Route\+Part/\{var\+Name\}\mbox{[}/more\+Fixed/\{var\+Name2\+:\textbackslash{}d+\}\mbox{]}\char`\"{}, if \{var\+Name\} is interpreted as a placeholder and \mbox{[}...\mbox{]} is interpreted as an optional route part, the expected result is\+:
+
+\mbox{[} // first route\+: without optional part \mbox{[} \char`\"{}/fixed\+Route\+Part/\char`\"{}, \mbox{[}\char`\"{}var\+Name\char`\"{}, \char`\"{}\mbox{[}$^\wedge$/\mbox{]}+\char`\"{}\mbox{]}, \mbox{]}, // second route\+: with optional part \mbox{[} \char`\"{}/fixed\+Route\+Part/\char`\"{}, \mbox{[}\char`\"{}var\+Name\char`\"{}, \char`\"{}\mbox{[}$^\wedge$/\mbox{]}+\char`\"{}\mbox{]}, \char`\"{}/more\+Fixed/\char`\"{}, \mbox{[}\char`\"{}var\+Name2\char`\"{}, \mbox{[}0-\/9\mbox{]}+"\mbox{]}, \mbox{]}, \mbox{]}
+
+Here one route string was converted into two route data arrays.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$route} & \hyperlink{classFastRoute_1_1Route}{Route} string to parse\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+mixed\mbox{[}\mbox{]}\mbox{[}\mbox{]} Array of route data arrays 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classFastRoute_1_1RouteParser_1_1Std_a3f11de4220e9cdecf4ee52f9537d7e19}{Fast\+Route\textbackslash{}\+Route\+Parser\textbackslash{}\+Std}.
+
+
+
+The documentation for this interface was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/nikic/fast-\/route/src/Route\+Parser.\+php\end{DoxyCompactItemize}

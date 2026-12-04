@@ -1,0 +1,94 @@
+\hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1DescriptorHelper}{}\section{Symfony\textbackslash{}Component\textbackslash{}Console\textbackslash{}Helper\textbackslash{}Descriptor\+Helper Class Reference}
+\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1DescriptorHelper}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Descriptor\+Helper@{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Descriptor\+Helper}}
+
+
+Inheritance diagram for Symfony\textbackslash{}Component\textbackslash{}Console\textbackslash{}Helper\textbackslash{}Descriptor\+Helper\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=241pt]{classSymfony_1_1Component_1_1Console_1_1Helper_1_1DescriptorHelper__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Symfony\textbackslash{}Component\textbackslash{}Console\textbackslash{}Helper\textbackslash{}Descriptor\+Helper\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=241pt]{classSymfony_1_1Component_1_1Console_1_1Helper_1_1DescriptorHelper__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1DescriptorHelper_a64e30f3b2f71c7e153370951b85f42ef}{describe} (\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface}{Output\+Interface} \$output, ?object \$object, array \$options=\mbox{[}$\,$\mbox{]})
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1DescriptorHelper_a3b01a3b85b22a2188e47ef14d0f6f57c}{register} (string \$format, \hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Descriptor_1_1DescriptorInterface}{Descriptor\+Interface} \$descriptor)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Console_1_1Helper_1_1DescriptorHelper_ab6bcf989cfddcec0811948ba3ca19070}{get\+Name} ()
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1DescriptorHelper_af15d65efd298837dcd8eb9e24bc0bdc1}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1DescriptorHelper_af15d65efd298837dcd8eb9e24bc0bdc1}} 
+{\bfseries get\+Formats} ()
+\end{DoxyCompactItemize}
+\subsection*{Additional Inherited Members}
+
+
+\subsection{Detailed Description}
+This class adds helper method to describe objects in various formats.
+
+\begin{DoxyAuthor}{Author}
+Jean-\/\+François Simon \href{mailto:contact@jfsimon.fr}{\tt contact@jfsimon.\+fr} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1DescriptorHelper_a64e30f3b2f71c7e153370951b85f42ef}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1DescriptorHelper_a64e30f3b2f71c7e153370951b85f42ef}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Descriptor\+Helper@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Descriptor\+Helper}!describe@{describe}}
+\index{describe@{describe}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Descriptor\+Helper@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Descriptor\+Helper}}
+\subsubsection{\texorpdfstring{describe()}{describe()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Descriptor\+Helper\+::describe (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Output_1_1OutputInterface}{Output\+Interface}}]{\$output,  }\item[{?object}]{\$object,  }\item[{array}]{\$options = {\ttfamily \mbox{[}\mbox{]}} }\end{DoxyParamCaption})}
+
+Describes an object if supported.
+
+Available options are\+:
+\begin{DoxyItemize}
+\item format\+: string, the output format name
+\item raw\+\_\+text\+: boolean, sets output type as raw
+\end{DoxyItemize}
+
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Invalid\+Argument\+Exception} & when the given format is not supported \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1DescriptorHelper_ab6bcf989cfddcec0811948ba3ca19070}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1DescriptorHelper_ab6bcf989cfddcec0811948ba3ca19070}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Descriptor\+Helper@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Descriptor\+Helper}!get\+Name@{get\+Name}}
+\index{get\+Name@{get\+Name}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Descriptor\+Helper@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Descriptor\+Helper}}
+\subsubsection{\texorpdfstring{get\+Name()}{getName()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Descriptor\+Helper\+::get\+Name (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\{Returns the canonical name of this helper.
+
+\begin{DoxyReturn}{Returns}
+string
+\end{DoxyReturn}
+\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Helper_1_1HelperInterface_a8a7dae91e46bdc49099c07a5f8a16f08}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Helper\+Interface}.
+
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Console_1_1Helper_1_1DescriptorHelper_a3b01a3b85b22a2188e47ef14d0f6f57c}\label{classSymfony_1_1Component_1_1Console_1_1Helper_1_1DescriptorHelper_a3b01a3b85b22a2188e47ef14d0f6f57c}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Descriptor\+Helper@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Descriptor\+Helper}!register@{register}}
+\index{register@{register}!Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Descriptor\+Helper@{Symfony\+::\+Component\+::\+Console\+::\+Helper\+::\+Descriptor\+Helper}}
+\subsubsection{\texorpdfstring{register()}{register()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Helper\textbackslash{}\+Descriptor\+Helper\+::register (\begin{DoxyParamCaption}\item[{string}]{\$format,  }\item[{\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Descriptor_1_1DescriptorInterface}{Descriptor\+Interface}}]{\$descriptor }\end{DoxyParamCaption})}
+
+Registers a descriptor.
+
+\begin{DoxyReturn}{Returns}
+\$this 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/console/\+Helper/Descriptor\+Helper.\+php\end{DoxyCompactItemize}

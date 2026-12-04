@@ -1,0 +1,68 @@
+\hypertarget{classPhpCsFixer_1_1FileRemoval}{}\section{Php\+Cs\+Fixer\textbackslash{}File\+Removal Class Reference}
+\label{classPhpCsFixer_1_1FileRemoval}\index{Php\+Cs\+Fixer\textbackslash{}\+File\+Removal@{Php\+Cs\+Fixer\textbackslash{}\+File\+Removal}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classPhpCsFixer_1_1FileRemoval_a0dcbaa87d04978f04c52fdde93bad5c0}{\+\_\+\+\_\+sleep} ()
+\item 
+\hyperlink{classPhpCsFixer_1_1FileRemoval_ad43dbd481d7d905f38792e9bf387924a}{\+\_\+\+\_\+wakeup} ()
+\item 
+\hyperlink{classPhpCsFixer_1_1FileRemoval_acce0d5a144571e2acd566a5a51fd4535}{observe} (string \$path)
+\item 
+\hyperlink{classPhpCsFixer_1_1FileRemoval_a2c5b76f22316756637eade49267642c1}{delete} (string \$path)
+\item 
+\hyperlink{classPhpCsFixer_1_1FileRemoval_aecc28680ccb01643032a43a6b6210804}{clean} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Handles files removal with possibility to remove them on shutdown.
+
+\begin{DoxyAuthor}{Author}
+Adam Klvač \href{mailto:adam@klva.cz}{\tt adam@klva.\+cz} 
+
+Dariusz Rumiński \href{mailto:dariusz.ruminski@gmail.com}{\tt dariusz.\+ruminski@gmail.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1FileRemoval_a0dcbaa87d04978f04c52fdde93bad5c0}\label{classPhpCsFixer_1_1FileRemoval_a0dcbaa87d04978f04c52fdde93bad5c0}} 
+\index{Php\+Cs\+Fixer\+::\+File\+Removal@{Php\+Cs\+Fixer\+::\+File\+Removal}!\+\_\+\+\_\+sleep@{\+\_\+\+\_\+sleep}}
+\index{\+\_\+\+\_\+sleep@{\+\_\+\+\_\+sleep}!Php\+Cs\+Fixer\+::\+File\+Removal@{Php\+Cs\+Fixer\+::\+File\+Removal}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+sleep()}{\_\_sleep()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+File\+Removal\+::\+\_\+\+\_\+sleep (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+This class is not intended to be serialized, and cannot be deserialized (see \+\_\+\+\_\+wakeup method). \mbox{\Hypertarget{classPhpCsFixer_1_1FileRemoval_ad43dbd481d7d905f38792e9bf387924a}\label{classPhpCsFixer_1_1FileRemoval_ad43dbd481d7d905f38792e9bf387924a}} 
+\index{Php\+Cs\+Fixer\+::\+File\+Removal@{Php\+Cs\+Fixer\+::\+File\+Removal}!\+\_\+\+\_\+wakeup@{\+\_\+\+\_\+wakeup}}
+\index{\+\_\+\+\_\+wakeup@{\+\_\+\+\_\+wakeup}!Php\+Cs\+Fixer\+::\+File\+Removal@{Php\+Cs\+Fixer\+::\+File\+Removal}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+wakeup()}{\_\_wakeup()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+File\+Removal\+::\+\_\+\+\_\+wakeup (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Disable the deserialization of the class to prevent attacker executing code by leveraging the \+\_\+\+\_\+destruct method.
+
+\begin{DoxySeeAlso}{See also}
+\href{https://owasp.org/www-community/vulnerabilities/PHP_Object_Injection}{\tt https\+://owasp.\+org/www-\/community/vulnerabilities/\+P\+H\+P\+\_\+\+Object\+\_\+\+Injection} 
+\end{DoxySeeAlso}
+\mbox{\Hypertarget{classPhpCsFixer_1_1FileRemoval_aecc28680ccb01643032a43a6b6210804}\label{classPhpCsFixer_1_1FileRemoval_aecc28680ccb01643032a43a6b6210804}} 
+\index{Php\+Cs\+Fixer\+::\+File\+Removal@{Php\+Cs\+Fixer\+::\+File\+Removal}!clean@{clean}}
+\index{clean@{clean}!Php\+Cs\+Fixer\+::\+File\+Removal@{Php\+Cs\+Fixer\+::\+File\+Removal}}
+\subsubsection{\texorpdfstring{clean()}{clean()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+File\+Removal\+::clean (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Removes attached files. \mbox{\Hypertarget{classPhpCsFixer_1_1FileRemoval_a2c5b76f22316756637eade49267642c1}\label{classPhpCsFixer_1_1FileRemoval_a2c5b76f22316756637eade49267642c1}} 
+\index{Php\+Cs\+Fixer\+::\+File\+Removal@{Php\+Cs\+Fixer\+::\+File\+Removal}!delete@{delete}}
+\index{delete@{delete}!Php\+Cs\+Fixer\+::\+File\+Removal@{Php\+Cs\+Fixer\+::\+File\+Removal}}
+\subsubsection{\texorpdfstring{delete()}{delete()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+File\+Removal\+::delete (\begin{DoxyParamCaption}\item[{string}]{\$path }\end{DoxyParamCaption})}
+
+Removes a file from shutdown removal. \mbox{\Hypertarget{classPhpCsFixer_1_1FileRemoval_acce0d5a144571e2acd566a5a51fd4535}\label{classPhpCsFixer_1_1FileRemoval_acce0d5a144571e2acd566a5a51fd4535}} 
+\index{Php\+Cs\+Fixer\+::\+File\+Removal@{Php\+Cs\+Fixer\+::\+File\+Removal}!observe@{observe}}
+\index{observe@{observe}!Php\+Cs\+Fixer\+::\+File\+Removal@{Php\+Cs\+Fixer\+::\+File\+Removal}}
+\subsubsection{\texorpdfstring{observe()}{observe()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+File\+Removal\+::observe (\begin{DoxyParamCaption}\item[{string}]{\$path }\end{DoxyParamCaption})}
+
+Adds a file to be removed. 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/friendsofphp/php-\/cs-\/fixer/src/File\+Removal.\+php\end{DoxyCompactItemize}

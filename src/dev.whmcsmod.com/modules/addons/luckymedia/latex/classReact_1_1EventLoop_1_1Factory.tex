@@ -1,0 +1,55 @@
+\hypertarget{classReact_1_1EventLoop_1_1Factory}{}\section{React\textbackslash{}Event\+Loop\textbackslash{}Factory Class Reference}
+\label{classReact_1_1EventLoop_1_1Factory}\index{React\textbackslash{}\+Event\+Loop\textbackslash{}\+Factory@{React\textbackslash{}\+Event\+Loop\textbackslash{}\+Factory}}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{classReact_1_1EventLoop_1_1Factory_a9773844acb8a3d49068491ba3daf0d7d}{create} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+\mbox{[}Deprecated\mbox{]} The {\ttfamily \hyperlink{classReact_1_1EventLoop_1_1Factory}{Factory}} class exists as a convenient way to pick the best available event loop implementation.
+
+\begin{DoxyRefDesc}{Deprecated}
+\item[\hyperlink{deprecated__deprecated000004}{Deprecated}]1.\+2.\+0 See \hyperlink{classReact_1_1EventLoop_1_1Loop}{Loop} instead. \end{DoxyRefDesc}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{classReact_1_1EventLoop_1_1Loop}{Loop} 
+\end{DoxySeeAlso}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1EventLoop_1_1Factory_a9773844acb8a3d49068491ba3daf0d7d}\label{classReact_1_1EventLoop_1_1Factory_a9773844acb8a3d49068491ba3daf0d7d}} 
+\index{React\+::\+Event\+Loop\+::\+Factory@{React\+::\+Event\+Loop\+::\+Factory}!create@{create}}
+\index{create@{create}!React\+::\+Event\+Loop\+::\+Factory@{React\+::\+Event\+Loop\+::\+Factory}}
+\subsubsection{\texorpdfstring{create()}{create()}}
+{\footnotesize\ttfamily static React\textbackslash{}\+Event\+Loop\textbackslash{}\+Factory\+::create (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+\mbox{[}Deprecated\mbox{]} Creates a new event loop instance
+
+
+\begin{DoxyCode}
+\textcolor{comment}{// deprecated}
+$loop = \hyperlink{classReact_1_1EventLoop_1_1Factory_a9773844acb8a3d49068491ba3daf0d7d}{React\(\backslash\)EventLoop\(\backslash\)Factory::create}();
+
+\textcolor{comment}{// new}
+$loop = \hyperlink{classReact_1_1EventLoop_1_1Loop_af60aaa045a6d2ac69167718dfd63511d}{React\(\backslash\)EventLoop\(\backslash\)Loop::get}();
+\end{DoxyCode}
+
+
+This method always returns an instance implementing {\ttfamily \hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface}{Loop\+Interface}}, the actual event loop implementation is an implementation detail.
+
+This method should usually only be called once at the beginning of the program.
+
+\begin{DoxyRefDesc}{Deprecated}
+\item[\hyperlink{deprecated__deprecated000005}{Deprecated}]1.\+2.\+0 See \hyperlink{classReact_1_1EventLoop_1_1Loop_af60aaa045a6d2ac69167718dfd63511d}{Loop\+::get()} instead. \end{DoxyRefDesc}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{classReact_1_1EventLoop_1_1Loop_af60aaa045a6d2ac69167718dfd63511d}{Loop\+::get()}
+\end{DoxySeeAlso}
+\begin{DoxyReturn}{Returns}
+\hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface}{Loop\+Interface} 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/event-\/loop/src/Factory.\+php\end{DoxyCompactItemize}

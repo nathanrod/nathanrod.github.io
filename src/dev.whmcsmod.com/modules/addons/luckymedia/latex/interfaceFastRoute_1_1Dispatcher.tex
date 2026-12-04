@@ -1,0 +1,77 @@
+\hypertarget{interfaceFastRoute_1_1Dispatcher}{}\section{Fast\+Route\textbackslash{}Dispatcher Interface Reference}
+\label{interfaceFastRoute_1_1Dispatcher}\index{Fast\+Route\textbackslash{}\+Dispatcher@{Fast\+Route\textbackslash{}\+Dispatcher}}
+
+
+Inheritance diagram for Fast\+Route\textbackslash{}Dispatcher\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{interfaceFastRoute_1_1Dispatcher__inherit__graph}
+\end{center}
+\end{figure}
+\subsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \hyperlink{classFastRoute_1_1Dispatcher_1_1CharCountBasedTest}{Char\+Count\+Based\+Test}
+\item 
+class \hyperlink{classFastRoute_1_1Dispatcher_1_1DispatcherTest}{Dispatcher\+Test}
+\item 
+class \hyperlink{classFastRoute_1_1Dispatcher_1_1GroupCountBasedTest}{Group\+Count\+Based\+Test}
+\item 
+class \hyperlink{classFastRoute_1_1Dispatcher_1_1GroupPosBasedTest}{Group\+Pos\+Based\+Test}
+\item 
+class \hyperlink{classFastRoute_1_1Dispatcher_1_1MarkBasedTest}{Mark\+Based\+Test}
+\end{DoxyCompactItemize}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{interfaceFastRoute_1_1Dispatcher_a7d2cd0dfe5812d823bfeb9664d7146bf}{dispatch} (\$http\+Method, \$uri)
+\end{DoxyCompactItemize}
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{interfaceFastRoute_1_1Dispatcher_a467106f1a433a0a50e68b11eb9c50d0b}\label{interfaceFastRoute_1_1Dispatcher_a467106f1a433a0a50e68b11eb9c50d0b}} 
+const {\bfseries N\+O\+T\+\_\+\+F\+O\+U\+ND} = 0
+\item 
+\mbox{\Hypertarget{interfaceFastRoute_1_1Dispatcher_a2a610f59880aaffd062393a9c8795313}\label{interfaceFastRoute_1_1Dispatcher_a2a610f59880aaffd062393a9c8795313}} 
+const {\bfseries F\+O\+U\+ND} = 1
+\item 
+\mbox{\Hypertarget{interfaceFastRoute_1_1Dispatcher_aca353c80c0e9a608f361defb5931fdc2}\label{interfaceFastRoute_1_1Dispatcher_aca353c80c0e9a608f361defb5931fdc2}} 
+const {\bfseries M\+E\+T\+H\+O\+D\+\_\+\+N\+O\+T\+\_\+\+A\+L\+L\+O\+W\+ED} = 2
+\end{DoxyCompactItemize}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{interfaceFastRoute_1_1Dispatcher_a7d2cd0dfe5812d823bfeb9664d7146bf}\label{interfaceFastRoute_1_1Dispatcher_a7d2cd0dfe5812d823bfeb9664d7146bf}} 
+\index{Fast\+Route\+::\+Dispatcher@{Fast\+Route\+::\+Dispatcher}!dispatch@{dispatch}}
+\index{dispatch@{dispatch}!Fast\+Route\+::\+Dispatcher@{Fast\+Route\+::\+Dispatcher}}
+\subsubsection{\texorpdfstring{dispatch()}{dispatch()}}
+{\footnotesize\ttfamily Fast\+Route\textbackslash{}\+Dispatcher\+::dispatch (\begin{DoxyParamCaption}\item[{}]{\$http\+Method,  }\item[{}]{\$uri }\end{DoxyParamCaption})}
+
+Dispatches against the provided H\+T\+TP method verb and U\+RI.
+
+Returns array with one of the following formats\+: \begin{DoxyVerb}[self::NOT_FOUND]
+[self::METHOD_NOT_ALLOWED, ['GET', 'OTHER_ALLOWED_METHODS']]
+[self::FOUND, $handler, ['varName' => 'value', ...]]
+\end{DoxyVerb}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$http\+Method} & \\
+\hline
+string & {\em \$uri} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classFastRoute_1_1Dispatcher_1_1RegexBasedAbstract_a201f13f9039408ecb1da15da3be7c93f}{Fast\+Route\textbackslash{}\+Dispatcher\textbackslash{}\+Regex\+Based\+Abstract}.
+
+
+
+The documentation for this interface was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/nikic/fast-\/route/src/Dispatcher.\+php\end{DoxyCompactItemize}

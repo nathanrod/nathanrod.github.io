@@ -1,0 +1,68 @@
+\hypertarget{classFidry_1_1CpuCoreCounter_1_1Finder_1_1NullCpuCoreFinder}{}\section{Fidry\textbackslash{}Cpu\+Core\+Counter\textbackslash{}Finder\textbackslash{}Null\+Cpu\+Core\+Finder Class Reference}
+\label{classFidry_1_1CpuCoreCounter_1_1Finder_1_1NullCpuCoreFinder}\index{Fidry\textbackslash{}\+Cpu\+Core\+Counter\textbackslash{}\+Finder\textbackslash{}\+Null\+Cpu\+Core\+Finder@{Fidry\textbackslash{}\+Cpu\+Core\+Counter\textbackslash{}\+Finder\textbackslash{}\+Null\+Cpu\+Core\+Finder}}
+
+
+Inheritance diagram for Fidry\textbackslash{}Cpu\+Core\+Counter\textbackslash{}Finder\textbackslash{}Null\+Cpu\+Core\+Finder\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=222pt]{classFidry_1_1CpuCoreCounter_1_1Finder_1_1NullCpuCoreFinder__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Fidry\textbackslash{}Cpu\+Core\+Counter\textbackslash{}Finder\textbackslash{}Null\+Cpu\+Core\+Finder\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=222pt]{classFidry_1_1CpuCoreCounter_1_1Finder_1_1NullCpuCoreFinder__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classFidry_1_1CpuCoreCounter_1_1Finder_1_1NullCpuCoreFinder_a068c56d5aa9a19758498f6ec14eaf06d}{diagnose} ()
+\item 
+\hyperlink{classFidry_1_1CpuCoreCounter_1_1Finder_1_1NullCpuCoreFinder_a80d1be8e8a1f7a5d89f298040504221d}{find} ()
+\item 
+\mbox{\Hypertarget{classFidry_1_1CpuCoreCounter_1_1Finder_1_1NullCpuCoreFinder_a80c7b53eee263074bfab81253b95580a}\label{classFidry_1_1CpuCoreCounter_1_1Finder_1_1NullCpuCoreFinder_a80c7b53eee263074bfab81253b95580a}} 
+{\bfseries to\+String} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+This finder returns whatever value you gave to it. This is useful for testing. 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classFidry_1_1CpuCoreCounter_1_1Finder_1_1NullCpuCoreFinder_a068c56d5aa9a19758498f6ec14eaf06d}\label{classFidry_1_1CpuCoreCounter_1_1Finder_1_1NullCpuCoreFinder_a068c56d5aa9a19758498f6ec14eaf06d}} 
+\index{Fidry\+::\+Cpu\+Core\+Counter\+::\+Finder\+::\+Null\+Cpu\+Core\+Finder@{Fidry\+::\+Cpu\+Core\+Counter\+::\+Finder\+::\+Null\+Cpu\+Core\+Finder}!diagnose@{diagnose}}
+\index{diagnose@{diagnose}!Fidry\+::\+Cpu\+Core\+Counter\+::\+Finder\+::\+Null\+Cpu\+Core\+Finder@{Fidry\+::\+Cpu\+Core\+Counter\+::\+Finder\+::\+Null\+Cpu\+Core\+Finder}}
+\subsubsection{\texorpdfstring{diagnose()}{diagnose()}}
+{\footnotesize\ttfamily Fidry\textbackslash{}\+Cpu\+Core\+Counter\textbackslash{}\+Finder\textbackslash{}\+Null\+Cpu\+Core\+Finder\+::diagnose (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Provides an explanation which may offer some insight as to what the finder will be able to find.
+
+This is practical to have an idea of what each finder will find collect information for the unit tests, since integration tests are quite complicated as dependent on complex infrastructures. 
+
+Implements \hyperlink{interfaceFidry_1_1CpuCoreCounter_1_1Finder_1_1CpuCoreFinder_a9c85d40caa84681aff7991814635a410}{Fidry\textbackslash{}\+Cpu\+Core\+Counter\textbackslash{}\+Finder\textbackslash{}\+Cpu\+Core\+Finder}.
+
+\mbox{\Hypertarget{classFidry_1_1CpuCoreCounter_1_1Finder_1_1NullCpuCoreFinder_a80d1be8e8a1f7a5d89f298040504221d}\label{classFidry_1_1CpuCoreCounter_1_1Finder_1_1NullCpuCoreFinder_a80d1be8e8a1f7a5d89f298040504221d}} 
+\index{Fidry\+::\+Cpu\+Core\+Counter\+::\+Finder\+::\+Null\+Cpu\+Core\+Finder@{Fidry\+::\+Cpu\+Core\+Counter\+::\+Finder\+::\+Null\+Cpu\+Core\+Finder}!find@{find}}
+\index{find@{find}!Fidry\+::\+Cpu\+Core\+Counter\+::\+Finder\+::\+Null\+Cpu\+Core\+Finder@{Fidry\+::\+Cpu\+Core\+Counter\+::\+Finder\+::\+Null\+Cpu\+Core\+Finder}}
+\subsubsection{\texorpdfstring{find()}{find()}}
+{\footnotesize\ttfamily Fidry\textbackslash{}\+Cpu\+Core\+Counter\textbackslash{}\+Finder\textbackslash{}\+Null\+Cpu\+Core\+Finder\+::find (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Find the number of C\+PU cores. If it could not find it, returns null. The means used to find the cores are at the implementation discretion.
+
+\begin{DoxyReturn}{Returns}
+positive-\/int$\vert$null 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceFidry_1_1CpuCoreCounter_1_1Finder_1_1CpuCoreFinder_af4ae9141093ab2796e20a046a4707009}{Fidry\textbackslash{}\+Cpu\+Core\+Counter\textbackslash{}\+Finder\textbackslash{}\+Cpu\+Core\+Finder}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/fidry/cpu-\/core-\/counter/src/\+Finder/Null\+Cpu\+Core\+Finder.\+php\end{DoxyCompactItemize}

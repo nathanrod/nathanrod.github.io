@@ -1,0 +1,86 @@
+\hypertarget{classReact_1_1Socket_1_1TcpConnector}{}\section{React\textbackslash{}Socket\textbackslash{}Tcp\+Connector Class Reference}
+\label{classReact_1_1Socket_1_1TcpConnector}\index{React\textbackslash{}\+Socket\textbackslash{}\+Tcp\+Connector@{React\textbackslash{}\+Socket\textbackslash{}\+Tcp\+Connector}}
+
+
+Inheritance diagram for React\textbackslash{}Socket\textbackslash{}Tcp\+Connector\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=256pt]{classReact_1_1Socket_1_1TcpConnector__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Socket\textbackslash{}Tcp\+Connector\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=256pt]{classReact_1_1Socket_1_1TcpConnector__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classReact_1_1Socket_1_1TcpConnector_a81e6ead70463634eebb8641cba7c16e0}\label{classReact_1_1Socket_1_1TcpConnector_a81e6ead70463634eebb8641cba7c16e0}} 
+{\bfseries \+\_\+\+\_\+construct} (\hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface}{Loop\+Interface} \$loop=null, array \$context=array())
+\item 
+\hyperlink{classReact_1_1Socket_1_1TcpConnector_ad0ace28aee7f56b4f49c990123a8c0c3}{connect} (\$uri)
+\end{DoxyCompactItemize}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Socket_1_1TcpConnector_ad0ace28aee7f56b4f49c990123a8c0c3}\label{classReact_1_1Socket_1_1TcpConnector_ad0ace28aee7f56b4f49c990123a8c0c3}} 
+\index{React\+::\+Socket\+::\+Tcp\+Connector@{React\+::\+Socket\+::\+Tcp\+Connector}!connect@{connect}}
+\index{connect@{connect}!React\+::\+Socket\+::\+Tcp\+Connector@{React\+::\+Socket\+::\+Tcp\+Connector}}
+\subsubsection{\texorpdfstring{connect()}{connect()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Tcp\+Connector\+::connect (\begin{DoxyParamCaption}\item[{}]{\$uri }\end{DoxyParamCaption})}
+
+Creates a streaming connection to the given remote address
+
+If returns a Promise which either fulfills with a stream implementing {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface}} on success or rejects with an {\ttfamily Exception} if the connection is not successful.
+
+
+\begin{DoxyCode}
+$connector->connect(\textcolor{stringliteral}{'google.com:443'})->then(
+    \textcolor{keyword}{function} (\hyperlink{namespaceReact}{React}\(\backslash\)Socket\(\backslash\)ConnectionInterface $connection) \{
+        \textcolor{comment}{// connection successfully established}
+    \},
+    \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $error) \{
+        \textcolor{comment}{// failed to connect due to $error}
+    \}
+);
+\end{DoxyCode}
+
+
+The returned Promise M\+U\+ST be implemented in such a way that it can be cancelled when it is still pending. Cancelling a pending promise M\+U\+ST reject its value with an Exception. It S\+H\+O\+U\+LD clean up any underlying resources and references as applicable.
+
+
+\begin{DoxyCode}
+$promise = $connector->connect($uri);
+
+$promise->cancel();
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$uri} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+$<$\+Connection\+Interface$>$ Resolves with a {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface}} on success or rejects with an {\ttfamily Exception} on error. 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface} 
+\end{DoxySeeAlso}
+
+
+Implements \hyperlink{interfaceReact_1_1Socket_1_1ConnectorInterface_a30c9dc9d2d70a27c0d5069ba89a04826}{React\textbackslash{}\+Socket\textbackslash{}\+Connector\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/socket/src/Tcp\+Connector.\+php\end{DoxyCompactItemize}

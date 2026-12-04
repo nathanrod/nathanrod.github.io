@@ -1,0 +1,399 @@
+\hypertarget{classReact_1_1Http_1_1Io_1_1EmptyBodyStream}{}\section{React\textbackslash{}Http\textbackslash{}Io\textbackslash{}Empty\+Body\+Stream Class Reference}
+\label{classReact_1_1Http_1_1Io_1_1EmptyBodyStream}\index{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream@{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream}}
+
+
+Inheritance diagram for React\textbackslash{}Http\textbackslash{}Io\textbackslash{}Empty\+Body\+Stream\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classReact_1_1Http_1_1Io_1_1EmptyBodyStream__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Http\textbackslash{}Io\textbackslash{}Empty\+Body\+Stream\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classReact_1_1Http_1_1Io_1_1EmptyBodyStream__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a2a3996ac8f41cce3ed4e7e6d4308026d}{is\+Readable} ()
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_affeeb580ee452a3a6795cf7d9a9c2491}{pause} ()
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a3151ec363b0e7a629d05b2f2f8bb99c8}{resume} ()
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_ae2aded71fa04693ba87c60dcd2171284}{pipe} (\hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface}{Writable\+Stream\+Interface} \$dest, array \$options=array())
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_aaa87ebded754418080dace62903c969e}{close} ()
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_afb6958e835ee78ce1859e04fdef22ace}{get\+Size} ()
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_aa02fdb1f6d7b6924983bb67774a59dad}{\+\_\+\+\_\+to\+String} ()
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_af02010160ea422484a9762250438e51d}{detach} ()
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a1c727fab67ecdfe6634cd00cde54d6c2}{tell} ()
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_ae1a44e7925f574d5d11cc3cd13179fc5}{eof} ()
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a1ba94ab11502bdfc5e7afb45ec736c11}{is\+Seekable} ()
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a502ca0a66039276a99a0986211d04db0}{seek} (\$offset, \$whence=S\+E\+E\+K\+\_\+\+S\+ET)
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a02e57da407a21184082aebab77b74951}{rewind} ()
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a1e4c90694397d819858541c86f18558e}{is\+Writable} ()
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a88ba19fb59c9b5c2e2aa614110997ac5}{write} (\$string)
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a205a4b569b2bb26d68479b9ee003a35a}{read} (\$length)
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a31e07be7525c837c12c4a2b359ce5b58}{get\+Contents} ()
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a5e7f14b9acb3c9bd1012238c508c2c8e}{get\+Metadata} (\$key=null)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+\mbox{[}Internal\mbox{]} Bridge between an empty Stream\+Interface from P\+S\+R-\/7 and Readable\+Stream\+Interface from React\+P\+HP
+
+This class is used in the server to represent an empty body stream of an incoming response from the client. This is similar to the {\ttfamily \hyperlink{classReact_1_1Http_1_1Io_1_1HttpBodyStream}{Http\+Body\+Stream}}, but is specifically designed for the common case of having an empty message body.
+
+Note that this is an internal class only and nothing you should usually care about. See the {\ttfamily Stream\+Interface} and {\ttfamily Readable\+Stream\+Interface} for more details.
+
+\begin{DoxySeeAlso}{See also}
+\hyperlink{classReact_1_1Http_1_1Io_1_1HttpBodyStream}{Http\+Body\+Stream} 
+
+Stream\+Interface 
+
+Readable\+Stream\+Interface 
+\end{DoxySeeAlso}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_aa02fdb1f6d7b6924983bb67774a59dad}\label{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_aa02fdb1f6d7b6924983bb67774a59dad}} 
+\index{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}!\+\_\+\+\_\+to\+String@{\+\_\+\+\_\+to\+String}}
+\index{\+\_\+\+\_\+to\+String@{\+\_\+\+\_\+to\+String}!React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+to\+String()}{\_\_toString()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream\+::\+\_\+\+\_\+to\+String (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Implements \hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a72df4e8851ae1a81087f3415fd6d73cd}{Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_aaa87ebded754418080dace62903c969e}\label{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_aaa87ebded754418080dace62903c969e}} 
+\index{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}!close@{close}}
+\index{close@{close}!React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}}
+\subsubsection{\texorpdfstring{close()}{close()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream\+::close (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Closes the stream and any underlying resources.
+
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a0bbd0c821da0ee0c319f9867ff77c598}{Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_af02010160ea422484a9762250438e51d}\label{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_af02010160ea422484a9762250438e51d}} 
+\index{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}!detach@{detach}}
+\index{detach@{detach}!React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}}
+\subsubsection{\texorpdfstring{detach()}{detach()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream\+::detach (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Implements \hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a1670dba880a8c14690746732960d4c9c}{Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_ae1a44e7925f574d5d11cc3cd13179fc5}\label{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_ae1a44e7925f574d5d11cc3cd13179fc5}} 
+\index{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}!eof@{eof}}
+\index{eof@{eof}!React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}}
+\subsubsection{\texorpdfstring{eof()}{eof()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream\+::eof (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Implements \hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a502cc5ca370c6925b78d95d86d68777c}{Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a31e07be7525c837c12c4a2b359ce5b58}\label{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a31e07be7525c837c12c4a2b359ce5b58}} 
+\index{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}!get\+Contents@{get\+Contents}}
+\index{get\+Contents@{get\+Contents}!React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}}
+\subsubsection{\texorpdfstring{get\+Contents()}{getContents()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream\+::get\+Contents (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Implements \hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a77f73d536f77e4a4e281d548ee905276}{Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a5e7f14b9acb3c9bd1012238c508c2c8e}\label{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a5e7f14b9acb3c9bd1012238c508c2c8e}} 
+\index{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}!get\+Metadata@{get\+Metadata}}
+\index{get\+Metadata@{get\+Metadata}!React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}}
+\subsubsection{\texorpdfstring{get\+Metadata()}{getMetadata()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream\+::get\+Metadata (\begin{DoxyParamCaption}\item[{}]{\$key = {\ttfamily null} }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_afb6958e835ee78ce1859e04fdef22ace}\label{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_afb6958e835ee78ce1859e04fdef22ace}} 
+\index{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}!get\+Size@{get\+Size}}
+\index{get\+Size@{get\+Size}!React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}}
+\subsubsection{\texorpdfstring{get\+Size()}{getSize()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream\+::get\+Size (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Get the size of the stream if known.
+
+\begin{DoxyReturn}{Returns}
+int$\vert$null Returns the size in bytes if known, or null if unknown. 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a85b9ff28e3ee39d95a47e623d866cf76}{Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a2a3996ac8f41cce3ed4e7e6d4308026d}\label{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a2a3996ac8f41cce3ed4e7e6d4308026d}} 
+\index{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}!is\+Readable@{is\+Readable}}
+\index{is\+Readable@{is\+Readable}!React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}}
+\subsubsection{\texorpdfstring{is\+Readable()}{isReadable()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream\+::is\+Readable (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns whether or not the stream is readable.
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_aecf78407aa241622ae200a9faa471d32}{Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a1ba94ab11502bdfc5e7afb45ec736c11}\label{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a1ba94ab11502bdfc5e7afb45ec736c11}} 
+\index{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}!is\+Seekable@{is\+Seekable}}
+\index{is\+Seekable@{is\+Seekable}!React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}}
+\subsubsection{\texorpdfstring{is\+Seekable()}{isSeekable()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream\+::is\+Seekable (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Implements \hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_ad4a27548fd51bd12390d798981a1622b}{Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a1e4c90694397d819858541c86f18558e}\label{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a1e4c90694397d819858541c86f18558e}} 
+\index{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}!is\+Writable@{is\+Writable}}
+\index{is\+Writable@{is\+Writable}!React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}}
+\subsubsection{\texorpdfstring{is\+Writable()}{isWritable()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream\+::is\+Writable (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Implements \hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a79287940d75d1951b831879fdc493883}{Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_affeeb580ee452a3a6795cf7d9a9c2491}\label{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_affeeb580ee452a3a6795cf7d9a9c2491}} 
+\index{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}!pause@{pause}}
+\index{pause@{pause}!React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}}
+\subsubsection{\texorpdfstring{pause()}{pause()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream\+::pause (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Pauses reading incoming data events.
+
+Removes the data source file descriptor from the event loop. This allows you to throttle incoming data.
+
+Unless otherwise noted, a successfully opened stream S\+H\+O\+U\+LD N\+OT start in paused state.
+
+Once the stream is paused, no futher {\ttfamily data} or {\ttfamily end} events S\+H\+O\+U\+LD be emitted.
+
+
+\begin{DoxyCode}
+$stream->pause();
+
+$stream->on(\textcolor{stringliteral}{'data'}, assertShouldNeverCalled());
+$stream->on(\textcolor{stringliteral}{'end'}, assertShouldNeverCalled());
+\end{DoxyCode}
+
+
+This method is advisory-\/only, though generally not recommended, the stream M\+AY continue emitting {\ttfamily data} events.
+
+You can continue processing events by calling {\ttfamily \hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a3151ec363b0e7a629d05b2f2f8bb99c8}{resume()}} again.
+
+Note that both methods can be called any number of times, in particular calling {\ttfamily \hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_affeeb580ee452a3a6795cf7d9a9c2491}{pause()}} more than once S\+H\+O\+U\+LD N\+OT have any effect.
+
+\begin{DoxySeeAlso}{See also}
+self\+::resume() 
+\end{DoxySeeAlso}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_afbc0986482cc995f106c78d5c8d9b74c}{React\textbackslash{}\+Stream\textbackslash{}\+Readable\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_ae2aded71fa04693ba87c60dcd2171284}\label{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_ae2aded71fa04693ba87c60dcd2171284}} 
+\index{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}!pipe@{pipe}}
+\index{pipe@{pipe}!React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}}
+\subsubsection{\texorpdfstring{pipe()}{pipe()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream\+::pipe (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface}{Writable\+Stream\+Interface}}]{\$dest,  }\item[{array}]{\$options = {\ttfamily array()} }\end{DoxyParamCaption})}
+
+Pipes all the data from this readable source into the given writable destination.
+
+Automatically sends all incoming data to the destination. Automatically throttles the source based on what the destination can handle.
+
+
+\begin{DoxyCode}
+$source->pipe($dest);
+\end{DoxyCode}
+
+
+Similarly, you can also pipe an instance implementing {\ttfamily Duplex\+Stream\+Interface} into itself in order to write back all the data that is received. This may be a useful feature for a T\+C\+P/\+IP echo service\+:
+
+
+\begin{DoxyCode}
+$connection->pipe($connection);
+\end{DoxyCode}
+
+
+This method returns the destination stream as-\/is, which can be used to set up chains of piped streams\+:
+
+
+\begin{DoxyCode}
+$source->pipe($decodeGzip)->pipe($filterBadWords)->pipe($dest);
+\end{DoxyCode}
+
+
+By default, this will call {\ttfamily end()} on the destination stream once the source stream emits an {\ttfamily end} event. This can be disabled like this\+:
+
+
+\begin{DoxyCode}
+$source->pipe($dest, array(\textcolor{stringliteral}{'end'} => \textcolor{keyword}{false}));
+\end{DoxyCode}
+
+
+Note that this only applies to the {\ttfamily end} event. If an {\ttfamily error} or explicit {\ttfamily close} event happens on the source stream, you\textquotesingle{}ll have to manually close the destination stream\+:
+
+
+\begin{DoxyCode}
+$source->pipe($dest);
+$source->on(\textcolor{stringliteral}{'close'}, \textcolor{keyword}{function} () use ($dest) \{
+    $dest->end(\textcolor{stringliteral}{'BYE!'});
+\});
+\end{DoxyCode}
+
+
+If the source stream is not readable (closed state), then this is a N\+O-\/\+OP.
+
+
+\begin{DoxyCode}
+$source->close();
+$source->pipe($dest); \textcolor{comment}{// NO-OP}
+\end{DoxyCode}
+
+
+If the destinantion stream is not writable (closed state), then this will simply throttle (pause) the source stream\+:
+
+
+\begin{DoxyCode}
+$dest->close();
+$source->pipe($dest); \textcolor{comment}{// calls $source->pause()}
+\end{DoxyCode}
+
+
+Similarly, if the destination stream is closed while the pipe is still active, it will also throttle (pause) the source stream\+:
+
+
+\begin{DoxyCode}
+$source->pipe($dest);
+$dest->close(); \textcolor{comment}{// calls $source->pause()}
+\end{DoxyCode}
+
+
+Once the pipe is set up successfully, the destination stream M\+U\+ST emit a {\ttfamily pipe} event with this source stream an event argument.
+
+
+\begin{DoxyParams}[1]{Parameters}
+Writable\+Stream\+Interface & {\em \$dest} & \\
+\hline
+array & {\em \$options} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Writable\+Stream\+Interface \$dest stream as-\/is 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_af5b55e30aa579910730bd13418acba98}{React\textbackslash{}\+Stream\textbackslash{}\+Readable\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a205a4b569b2bb26d68479b9ee003a35a}\label{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a205a4b569b2bb26d68479b9ee003a35a}} 
+\index{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}!read@{read}}
+\index{read@{read}!React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}}
+\subsubsection{\texorpdfstring{read()}{read()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream\+::read (\begin{DoxyParamCaption}\item[{}]{\$length }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a3151ec363b0e7a629d05b2f2f8bb99c8}\label{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a3151ec363b0e7a629d05b2f2f8bb99c8}} 
+\index{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}!resume@{resume}}
+\index{resume@{resume}!React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}}
+\subsubsection{\texorpdfstring{resume()}{resume()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream\+::resume (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Resumes reading incoming data events.
+
+Re-\/attach the data source after a previous {\ttfamily \hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_affeeb580ee452a3a6795cf7d9a9c2491}{pause()}}.
+
+
+\begin{DoxyCode}
+$stream->pause();
+
+\hyperlink{classReact_1_1EventLoop_1_1Loop_a42c08c7b01ed5b04b79b75d8d40a48b8}{Loop::addTimer}(1.0, \textcolor{keyword}{function} () use ($stream) \{
+    $stream->resume();
+\});
+\end{DoxyCode}
+
+
+Note that both methods can be called any number of times, in particular calling {\ttfamily \hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a3151ec363b0e7a629d05b2f2f8bb99c8}{resume()}} without a prior {\ttfamily \hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_affeeb580ee452a3a6795cf7d9a9c2491}{pause()}} S\+H\+O\+U\+LD N\+OT have any effect.
+
+\begin{DoxySeeAlso}{See also}
+self\+::pause() 
+\end{DoxySeeAlso}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a1d98153d259a808d59ef763bff80fd20}{React\textbackslash{}\+Stream\textbackslash{}\+Readable\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a02e57da407a21184082aebab77b74951}\label{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a02e57da407a21184082aebab77b74951}} 
+\index{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}!rewind@{rewind}}
+\index{rewind@{rewind}!React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}}
+\subsubsection{\texorpdfstring{rewind()}{rewind()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream\+::rewind (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Implements \hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a48721ef4d5097250a3f94515938393c9}{Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a502ca0a66039276a99a0986211d04db0}\label{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a502ca0a66039276a99a0986211d04db0}} 
+\index{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}!seek@{seek}}
+\index{seek@{seek}!React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}}
+\subsubsection{\texorpdfstring{seek()}{seek()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream\+::seek (\begin{DoxyParamCaption}\item[{}]{\$offset,  }\item[{}]{\$whence = {\ttfamily SEEK\+\_\+SET} }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a1c727fab67ecdfe6634cd00cde54d6c2}\label{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a1c727fab67ecdfe6634cd00cde54d6c2}} 
+\index{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}!tell@{tell}}
+\index{tell@{tell}!React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}}
+\subsubsection{\texorpdfstring{tell()}{tell()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream\+::tell (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Implements \hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a9aa2f88a38f496d74100f42ddf0656ef}{Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a88ba19fb59c9b5c2e2aa614110997ac5}\label{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a88ba19fb59c9b5c2e2aa614110997ac5}} 
+\index{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}!write@{write}}
+\index{write@{write}!React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream@{React\+::\+Http\+::\+Io\+::\+Empty\+Body\+Stream}}
+\subsubsection{\texorpdfstring{write()}{write()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream\+::write (\begin{DoxyParamCaption}\item[{}]{\$string }\end{DoxyParamCaption})}
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/http/src/\+Io/Empty\+Body\+Stream.\+php\end{DoxyCompactItemize}

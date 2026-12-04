@@ -1,0 +1,102 @@
+\hypertarget{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeAlternationTransformer}{}\section{Php\+Cs\+Fixer\textbackslash{}Tokenizer\textbackslash{}Transformer\textbackslash{}Type\+Alternation\+Transformer Class Reference}
+\label{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeAlternationTransformer}\index{Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Transformer\textbackslash{}\+Type\+Alternation\+Transformer@{Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Transformer\textbackslash{}\+Type\+Alternation\+Transformer}}
+
+
+Inheritance diagram for Php\+Cs\+Fixer\textbackslash{}Tokenizer\textbackslash{}Transformer\textbackslash{}Type\+Alternation\+Transformer\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=238pt]{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeAlternationTransformer__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Php\+Cs\+Fixer\textbackslash{}Tokenizer\textbackslash{}Transformer\textbackslash{}Type\+Alternation\+Transformer\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=238pt]{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeAlternationTransformer__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeAlternationTransformer_ada7c7204be72d69b5baf3f0bc500b1a8}{get\+Priority} ()
+\item 
+\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeAlternationTransformer_a17c8dffbea12a6212475f9528b6c8b7a}{get\+Required\+Php\+Version\+Id} ()
+\item 
+\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeAlternationTransformer_aeccf1346ecc5a4bba1ee10fa6240b3d4}{process} (\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens, \hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Token}{Token} \$token, int \$index)
+\item 
+\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeAlternationTransformer_ab5188f157610e31bbb4fb879bda1a287}{get\+Custom\+Tokens} ()
+\end{DoxyCompactItemize}
+\subsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeAlternationTransformer_a2d06c7ca4ecb4f488e4d82c3f42f8062}\label{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeAlternationTransformer_a2d06c7ca4ecb4f488e4d82c3f42f8062}} 
+{\bfseries replace\+Token} (\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens, int \$index)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Transform {\ttfamily $\vert$} operator into C\+T\+::\+T\+\_\+\+T\+Y\+P\+E\+\_\+\+A\+L\+T\+E\+R\+N\+A\+T\+I\+ON in {\ttfamily function foo(Type1 $\vert$ Type2 \$x) \{} or {\ttfamily \} catch (Exception\+Type1 $\vert$ Exception\+Type2 \$e) \{}.
+
+\begin{DoxyAuthor}{Author}
+Dariusz Rumiński \href{mailto:dariusz.ruminski@gmail.com}{\tt dariusz.\+ruminski@gmail.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeAlternationTransformer_ab5188f157610e31bbb4fb879bda1a287}\label{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeAlternationTransformer_ab5188f157610e31bbb4fb879bda1a287}} 
+\index{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Alternation\+Transformer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Alternation\+Transformer}!get\+Custom\+Tokens@{get\+Custom\+Tokens}}
+\index{get\+Custom\+Tokens@{get\+Custom\+Tokens}!Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Alternation\+Transformer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Alternation\+Transformer}}
+\subsubsection{\texorpdfstring{get\+Custom\+Tokens()}{getCustomTokens()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Transformer\textbackslash{}\+Type\+Alternation\+Transformer\+::get\+Custom\+Tokens (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Get tokens created by Transformer.
+
+\begin{DoxyReturn}{Returns}
+list$<$int$>$ 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfacePhpCsFixer_1_1Tokenizer_1_1TransformerInterface_a9040b2acc0ac0057efe70053a3a0f8ab}{Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Transformer\+Interface}.
+
+\mbox{\Hypertarget{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeAlternationTransformer_ada7c7204be72d69b5baf3f0bc500b1a8}\label{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeAlternationTransformer_ada7c7204be72d69b5baf3f0bc500b1a8}} 
+\index{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Alternation\+Transformer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Alternation\+Transformer}!get\+Priority@{get\+Priority}}
+\index{get\+Priority@{get\+Priority}!Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Alternation\+Transformer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Alternation\+Transformer}}
+\subsubsection{\texorpdfstring{get\+Priority()}{getPriority()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Transformer\textbackslash{}\+Type\+Alternation\+Transformer\+::get\+Priority (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns the priority of the transformer.
+
+The default priority is 0 and higher priorities are executed first. 
+
+Implements \hyperlink{interfacePhpCsFixer_1_1Tokenizer_1_1TransformerInterface_afc5a43e28a8d72ac07bb2c468be7855f}{Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Transformer\+Interface}.
+
+\mbox{\Hypertarget{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeAlternationTransformer_a17c8dffbea12a6212475f9528b6c8b7a}\label{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeAlternationTransformer_a17c8dffbea12a6212475f9528b6c8b7a}} 
+\index{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Alternation\+Transformer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Alternation\+Transformer}!get\+Required\+Php\+Version\+Id@{get\+Required\+Php\+Version\+Id}}
+\index{get\+Required\+Php\+Version\+Id@{get\+Required\+Php\+Version\+Id}!Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Alternation\+Transformer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Alternation\+Transformer}}
+\subsubsection{\texorpdfstring{get\+Required\+Php\+Version\+Id()}{getRequiredPhpVersionId()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Transformer\textbackslash{}\+Type\+Alternation\+Transformer\+::get\+Required\+Php\+Version\+Id (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Return minimal required P\+HP version id to transform the code.
+
+Custom \hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Token}{Token} kinds from \hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Transformers}{Transformers} are always registered, but sometimes there is no need to analyse the \hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} if for sure we cannot find examined token kind, e.\+g. transforming {\ttfamily T\+\_\+\+F\+U\+N\+C\+T\+I\+ON} in {\ttfamily $<$?php use function Foo\textbackslash{}\textbackslash{}bar;} code. 
+
+Implements \hyperlink{interfacePhpCsFixer_1_1Tokenizer_1_1TransformerInterface_a5e0e3991de2286a0338e7bae10d084be}{Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Transformer\+Interface}.
+
+\mbox{\Hypertarget{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeAlternationTransformer_aeccf1346ecc5a4bba1ee10fa6240b3d4}\label{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeAlternationTransformer_aeccf1346ecc5a4bba1ee10fa6240b3d4}} 
+\index{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Alternation\+Transformer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Alternation\+Transformer}!process@{process}}
+\index{process@{process}!Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Alternation\+Transformer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Alternation\+Transformer}}
+\subsubsection{\texorpdfstring{process()}{process()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Transformer\textbackslash{}\+Type\+Alternation\+Transformer\+::process (\begin{DoxyParamCaption}\item[{\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens}}]{\$tokens,  }\item[{\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Token}{Token}}]{\$token,  }\item[{int}]{\$index }\end{DoxyParamCaption})}
+
+Process \hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Token}{Token} to transform it into custom token when needed. 
+
+Implements \hyperlink{interfacePhpCsFixer_1_1Tokenizer_1_1TransformerInterface_ae64dc4a8e3c403e091fbea83a84220a1}{Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Transformer\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/friendsofphp/php-\/cs-\/fixer/src/\+Tokenizer/\+Transformer/Type\+Alternation\+Transformer.\+php\end{DoxyCompactItemize}

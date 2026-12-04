@@ -1,0 +1,94 @@
+\hypertarget{classFastRoute_1_1RouteParser_1_1Std}{}\section{Fast\+Route\textbackslash{}Route\+Parser\textbackslash{}Std Class Reference}
+\label{classFastRoute_1_1RouteParser_1_1Std}\index{Fast\+Route\textbackslash{}\+Route\+Parser\textbackslash{}\+Std@{Fast\+Route\textbackslash{}\+Route\+Parser\textbackslash{}\+Std}}
+
+
+Inheritance diagram for Fast\+Route\textbackslash{}Route\+Parser\textbackslash{}Std\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=223pt]{classFastRoute_1_1RouteParser_1_1Std__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Fast\+Route\textbackslash{}Route\+Parser\textbackslash{}Std\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=223pt]{classFastRoute_1_1RouteParser_1_1Std__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classFastRoute_1_1RouteParser_1_1Std_a3f11de4220e9cdecf4ee52f9537d7e19}{parse} (\$route)
+\end{DoxyCompactItemize}
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+const {\bfseries V\+A\+R\+I\+A\+B\+L\+E\+\_\+\+R\+E\+G\+EX}
+\item 
+\mbox{\Hypertarget{classFastRoute_1_1RouteParser_1_1Std_a3c0b02dc200bf9a16e4f9f185bd8a84b}\label{classFastRoute_1_1RouteParser_1_1Std_a3c0b02dc200bf9a16e4f9f185bd8a84b}} 
+const {\bfseries D\+E\+F\+A\+U\+L\+T\+\_\+\+D\+I\+S\+P\+A\+T\+C\+H\+\_\+\+R\+E\+G\+EX} = \textquotesingle{}\mbox{[}$^\wedge$/\mbox{]}+\textquotesingle{}
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Parses route strings of the following form\+:
+
+\char`\"{}/user/\{name\}\mbox{[}/\{id\+:\mbox{[}0-\/9\mbox{]}+\}\mbox{]}\char`\"{} 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classFastRoute_1_1RouteParser_1_1Std_a3f11de4220e9cdecf4ee52f9537d7e19}\label{classFastRoute_1_1RouteParser_1_1Std_a3f11de4220e9cdecf4ee52f9537d7e19}} 
+\index{Fast\+Route\+::\+Route\+Parser\+::\+Std@{Fast\+Route\+::\+Route\+Parser\+::\+Std}!parse@{parse}}
+\index{parse@{parse}!Fast\+Route\+::\+Route\+Parser\+::\+Std@{Fast\+Route\+::\+Route\+Parser\+::\+Std}}
+\subsubsection{\texorpdfstring{parse()}{parse()}}
+{\footnotesize\ttfamily Fast\+Route\textbackslash{}\+Route\+Parser\textbackslash{}\+Std\+::parse (\begin{DoxyParamCaption}\item[{}]{\$route }\end{DoxyParamCaption})}
+
+Parses a route string into multiple route data arrays.
+
+The expected output is defined using an example\+:
+
+For the route string \char`\"{}/fixed\+Route\+Part/\{var\+Name\}\mbox{[}/more\+Fixed/\{var\+Name2\+:\textbackslash{}d+\}\mbox{]}\char`\"{}, if \{var\+Name\} is interpreted as a placeholder and \mbox{[}...\mbox{]} is interpreted as an optional route part, the expected result is\+:
+
+\mbox{[} // first route\+: without optional part \mbox{[} \char`\"{}/fixed\+Route\+Part/\char`\"{}, \mbox{[}\char`\"{}var\+Name\char`\"{}, \char`\"{}\mbox{[}$^\wedge$/\mbox{]}+\char`\"{}\mbox{]}, \mbox{]}, // second route\+: with optional part \mbox{[} \char`\"{}/fixed\+Route\+Part/\char`\"{}, \mbox{[}\char`\"{}var\+Name\char`\"{}, \char`\"{}\mbox{[}$^\wedge$/\mbox{]}+\char`\"{}\mbox{]}, \char`\"{}/more\+Fixed/\char`\"{}, \mbox{[}\char`\"{}var\+Name2\char`\"{}, \mbox{[}0-\/9\mbox{]}+"\mbox{]}, \mbox{]}, \mbox{]}
+
+Here one route string was converted into two route data arrays.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$route} & \hyperlink{classFastRoute_1_1Route}{Route} string to parse\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+mixed\mbox{[}\mbox{]}\mbox{[}\mbox{]} Array of route data arrays 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceFastRoute_1_1RouteParser_af2f223c32c53762eeedb600b2e2d75df}{Fast\+Route\textbackslash{}\+Route\+Parser}.
+
+
+
+\subsection{Member Data Documentation}
+\mbox{\Hypertarget{classFastRoute_1_1RouteParser_1_1Std_a617e5638c613c8e07cc52a2467d7bf06}\label{classFastRoute_1_1RouteParser_1_1Std_a617e5638c613c8e07cc52a2467d7bf06}} 
+\index{Fast\+Route\+::\+Route\+Parser\+::\+Std@{Fast\+Route\+::\+Route\+Parser\+::\+Std}!V\+A\+R\+I\+A\+B\+L\+E\+\_\+\+R\+E\+G\+EX@{V\+A\+R\+I\+A\+B\+L\+E\+\_\+\+R\+E\+G\+EX}}
+\index{V\+A\+R\+I\+A\+B\+L\+E\+\_\+\+R\+E\+G\+EX@{V\+A\+R\+I\+A\+B\+L\+E\+\_\+\+R\+E\+G\+EX}!Fast\+Route\+::\+Route\+Parser\+::\+Std@{Fast\+Route\+::\+Route\+Parser\+::\+Std}}
+\subsubsection{\texorpdfstring{V\+A\+R\+I\+A\+B\+L\+E\+\_\+\+R\+E\+G\+EX}{VARIABLE\_REGEX}}
+{\footnotesize\ttfamily const Fast\+Route\textbackslash{}\+Route\+Parser\textbackslash{}\+Std\+::\+V\+A\+R\+I\+A\+B\+L\+E\+\_\+\+R\+E\+G\+EX}
+
+{\bfseries Initial value\+:}
+\begin{DoxyCode}
+= <<<\textcolor{stringliteral}{'REGEX'}
+\(\backslash\)\{
+    \(\backslash\)s* ([a-zA-Z\_][a-zA-Z0-9\_-]*) \(\backslash\)s*
+    (?:
+        : \(\backslash\)s* ([^\{\}]*(?:\(\backslash\)\{(?-1)\(\backslash\)\}[^\{\}]*)*)
+    )?
+\(\backslash\)\}
+REGEX
+\end{DoxyCode}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/nikic/fast-\/route/src/\+Route\+Parser/Std.\+php\end{DoxyCompactItemize}

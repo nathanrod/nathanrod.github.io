@@ -1,0 +1,313 @@
+\hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface}{}\section{Symfony\textbackslash{}Component\textbackslash{}Console\textbackslash{}Style\textbackslash{}Style\+Interface Interface Reference}
+\label{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Style\+Interface@{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Style\+Interface}}
+
+
+Inheritance diagram for Symfony\textbackslash{}Component\textbackslash{}Console\textbackslash{}Style\textbackslash{}Style\+Interface\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=241pt]{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface__inherit__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a29caf084829d64deba23bfd2ba0a5627}{title} (string \$message)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a3e5c423cdbc442e9d5807888c13e48e1}{section} (string \$message)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_ab3f5855d6fea1debb15b5fe0b6960f09}{listing} (array \$elements)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a3cb0e4c147f160e6299f4150de9385bc}{text} (\$message)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a9d2530d9c017cfcff284fd54b31ad01e}{success} (\$message)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a30e2e9ebfb1f4286110d5e997c7c48fd}{error} (\$message)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a8c267880c17df3841047fab496daf125}{warning} (\$message)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a2a8f70cdfd164caaf720a5f5232339ff}{note} (\$message)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_adf2cd3a75463201d999acecfe9884c98}{caution} (\$message)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a35a3f0f933c62436e12f533133d2129c}{table} (array \$headers, array \$rows)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a04c9c3591b2440590b8136712de2dbe5}{ask} (string \$question, ?string \$default=null, ?callable \$validator=null)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_ae949c0f6d3f71a156969b3e580d933c0}{ask\+Hidden} (string \$question, ?callable \$validator=null)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a3926a8e020c1176d0e0393c5deb4dcb4}{confirm} (string \$question, bool \$default=true)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a7635913d2f622783bebdf4a8ca75e1bb}{choice} (string \$question, array \$choices, \$default=null)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_accde2d949815e28ae7a92e64c58a8502}{new\+Line} (int \$count=1)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_aeb94fe61198321402986c85e88caa0a0}{progress\+Start} (int \$max=0)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a22501ab1020b6fbbaf68c3629c220c67}{progress\+Advance} (int \$step=1)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_af8fee0a73d7bba3ef2a3fdc73c733254}{progress\+Finish} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Output style helpers.
+
+\begin{DoxyAuthor}{Author}
+Kevin Bond \href{mailto:kevinbond@gmail.com}{\tt kevinbond@gmail.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a04c9c3591b2440590b8136712de2dbe5}\label{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a04c9c3591b2440590b8136712de2dbe5}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}!ask@{ask}}
+\index{ask@{ask}!Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}}
+\subsubsection{\texorpdfstring{ask()}{ask()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Style\+Interface\+::ask (\begin{DoxyParamCaption}\item[{string}]{\$question,  }\item[{?string}]{\$default = {\ttfamily null},  }\item[{?callable}]{\$validator = {\ttfamily null} }\end{DoxyParamCaption})}
+
+Asks a question.
+
+\begin{DoxyReturn}{Returns}
+mixed 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Style_1_1SymfonyStyle_a4982fd34c9e58ab8953e08a93fbbf1b1}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Symfony\+Style}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_ae949c0f6d3f71a156969b3e580d933c0}\label{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_ae949c0f6d3f71a156969b3e580d933c0}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}!ask\+Hidden@{ask\+Hidden}}
+\index{ask\+Hidden@{ask\+Hidden}!Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}}
+\subsubsection{\texorpdfstring{ask\+Hidden()}{askHidden()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Style\+Interface\+::ask\+Hidden (\begin{DoxyParamCaption}\item[{string}]{\$question,  }\item[{?callable}]{\$validator = {\ttfamily null} }\end{DoxyParamCaption})}
+
+Asks a question with the user input hidden.
+
+\begin{DoxyReturn}{Returns}
+mixed 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Style_1_1SymfonyStyle_a7a8e179b70c33998825ce2f4a710c1ea}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Symfony\+Style}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_adf2cd3a75463201d999acecfe9884c98}\label{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_adf2cd3a75463201d999acecfe9884c98}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}!caution@{caution}}
+\index{caution@{caution}!Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}}
+\subsubsection{\texorpdfstring{caution()}{caution()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Style\+Interface\+::caution (\begin{DoxyParamCaption}\item[{}]{\$message }\end{DoxyParamCaption})}
+
+Formats a caution admonition.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | array & {\em \$message} & \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Style_1_1SymfonyStyle_af4799830011aa2e1ee98ade108ecfc7c}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Symfony\+Style}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a7635913d2f622783bebdf4a8ca75e1bb}\label{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a7635913d2f622783bebdf4a8ca75e1bb}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}!choice@{choice}}
+\index{choice@{choice}!Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}}
+\subsubsection{\texorpdfstring{choice()}{choice()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Style\+Interface\+::choice (\begin{DoxyParamCaption}\item[{string}]{\$question,  }\item[{array}]{\$choices,  }\item[{}]{\$default = {\ttfamily null} }\end{DoxyParamCaption})}
+
+Asks a choice question.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | int | null & {\em \$default} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+mixed 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Style_1_1SymfonyStyle_a86c9d68eca084582ddbfdd83b6c8431d}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Symfony\+Style}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a3926a8e020c1176d0e0393c5deb4dcb4}\label{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a3926a8e020c1176d0e0393c5deb4dcb4}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}!confirm@{confirm}}
+\index{confirm@{confirm}!Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}}
+\subsubsection{\texorpdfstring{confirm()}{confirm()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Style\+Interface\+::confirm (\begin{DoxyParamCaption}\item[{string}]{\$question,  }\item[{bool}]{\$default = {\ttfamily true} }\end{DoxyParamCaption})}
+
+Asks for confirmation.
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Style_1_1SymfonyStyle_a4526a9667672b99c094100502a0b9a59}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Symfony\+Style}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a30e2e9ebfb1f4286110d5e997c7c48fd}\label{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a30e2e9ebfb1f4286110d5e997c7c48fd}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}!error@{error}}
+\index{error@{error}!Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}}
+\subsubsection{\texorpdfstring{error()}{error()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Style\+Interface\+::error (\begin{DoxyParamCaption}\item[{}]{\$message }\end{DoxyParamCaption})}
+
+Formats an error result bar.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | array & {\em \$message} & \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Style_1_1SymfonyStyle_ab8771f9a1ef4992f4fecf382b1108ed3}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Symfony\+Style}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_ab3f5855d6fea1debb15b5fe0b6960f09}\label{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_ab3f5855d6fea1debb15b5fe0b6960f09}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}!listing@{listing}}
+\index{listing@{listing}!Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}}
+\subsubsection{\texorpdfstring{listing()}{listing()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Style\+Interface\+::listing (\begin{DoxyParamCaption}\item[{array}]{\$elements }\end{DoxyParamCaption})}
+
+Formats a list. 
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Style_1_1SymfonyStyle_adf9e9ecfb3c67179bcb3558135c854fb}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Symfony\+Style}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_accde2d949815e28ae7a92e64c58a8502}\label{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_accde2d949815e28ae7a92e64c58a8502}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}!new\+Line@{new\+Line}}
+\index{new\+Line@{new\+Line}!Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}}
+\subsubsection{\texorpdfstring{new\+Line()}{newLine()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Style\+Interface\+::new\+Line (\begin{DoxyParamCaption}\item[{int}]{\$count = {\ttfamily 1} }\end{DoxyParamCaption})}
+
+Add newline(s). 
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Style_1_1SymfonyStyle_acb47ad89e895340d26cda27496f14214}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Symfony\+Style}, and \hyperlink{classSymfony_1_1Component_1_1Console_1_1Style_1_1OutputStyle_ad843f5ecc27ae57a8c287dca61f3ec60}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Output\+Style}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a2a8f70cdfd164caaf720a5f5232339ff}\label{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a2a8f70cdfd164caaf720a5f5232339ff}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}!note@{note}}
+\index{note@{note}!Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}}
+\subsubsection{\texorpdfstring{note()}{note()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Style\+Interface\+::note (\begin{DoxyParamCaption}\item[{}]{\$message }\end{DoxyParamCaption})}
+
+Formats a note admonition.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | array & {\em \$message} & \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Style_1_1SymfonyStyle_a5cdc6fe3514e4617628fdf2afb23c4b2}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Symfony\+Style}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a22501ab1020b6fbbaf68c3629c220c67}\label{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a22501ab1020b6fbbaf68c3629c220c67}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}!progress\+Advance@{progress\+Advance}}
+\index{progress\+Advance@{progress\+Advance}!Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}}
+\subsubsection{\texorpdfstring{progress\+Advance()}{progressAdvance()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Style\+Interface\+::progress\+Advance (\begin{DoxyParamCaption}\item[{int}]{\$step = {\ttfamily 1} }\end{DoxyParamCaption})}
+
+Advances the progress output X steps. 
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Style_1_1SymfonyStyle_a5cd0830ad1c04862983db07497708a98}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Symfony\+Style}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_af8fee0a73d7bba3ef2a3fdc73c733254}\label{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_af8fee0a73d7bba3ef2a3fdc73c733254}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}!progress\+Finish@{progress\+Finish}}
+\index{progress\+Finish@{progress\+Finish}!Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}}
+\subsubsection{\texorpdfstring{progress\+Finish()}{progressFinish()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Style\+Interface\+::progress\+Finish (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Finishes the progress output. 
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Style_1_1SymfonyStyle_ac130efbba43bf5cde2a46268ed3256e3}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Symfony\+Style}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_aeb94fe61198321402986c85e88caa0a0}\label{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_aeb94fe61198321402986c85e88caa0a0}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}!progress\+Start@{progress\+Start}}
+\index{progress\+Start@{progress\+Start}!Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}}
+\subsubsection{\texorpdfstring{progress\+Start()}{progressStart()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Style\+Interface\+::progress\+Start (\begin{DoxyParamCaption}\item[{int}]{\$max = {\ttfamily 0} }\end{DoxyParamCaption})}
+
+Starts the progress output. 
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Style_1_1SymfonyStyle_ae5a3b764e152707220bafc6d9ad560d6}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Symfony\+Style}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a3e5c423cdbc442e9d5807888c13e48e1}\label{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a3e5c423cdbc442e9d5807888c13e48e1}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}!section@{section}}
+\index{section@{section}!Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}}
+\subsubsection{\texorpdfstring{section()}{section()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Style\+Interface\+::section (\begin{DoxyParamCaption}\item[{string}]{\$message }\end{DoxyParamCaption})}
+
+Formats a section title. 
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Style_1_1SymfonyStyle_a347efb7aab57a16cab1e26c246e1b8b5}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Symfony\+Style}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a9d2530d9c017cfcff284fd54b31ad01e}\label{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a9d2530d9c017cfcff284fd54b31ad01e}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}!success@{success}}
+\index{success@{success}!Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}}
+\subsubsection{\texorpdfstring{success()}{success()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Style\+Interface\+::success (\begin{DoxyParamCaption}\item[{}]{\$message }\end{DoxyParamCaption})}
+
+Formats a success result bar.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | array & {\em \$message} & \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Style_1_1SymfonyStyle_a6e0fc43bb038cadc79147be7e13ba513}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Symfony\+Style}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a35a3f0f933c62436e12f533133d2129c}\label{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a35a3f0f933c62436e12f533133d2129c}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}!table@{table}}
+\index{table@{table}!Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}}
+\subsubsection{\texorpdfstring{table()}{table()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Style\+Interface\+::table (\begin{DoxyParamCaption}\item[{array}]{\$headers,  }\item[{array}]{\$rows }\end{DoxyParamCaption})}
+
+Formats a table. 
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Style_1_1SymfonyStyle_a0ab86fe04cf2c41b7404ef772169187e}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Symfony\+Style}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a3cb0e4c147f160e6299f4150de9385bc}\label{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a3cb0e4c147f160e6299f4150de9385bc}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}!text@{text}}
+\index{text@{text}!Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}}
+\subsubsection{\texorpdfstring{text()}{text()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Style\+Interface\+::text (\begin{DoxyParamCaption}\item[{}]{\$message }\end{DoxyParamCaption})}
+
+Formats informational text.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | array & {\em \$message} & \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Style_1_1SymfonyStyle_a26565a5d950a92bf3e95fa5a6bb4c981}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Symfony\+Style}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a29caf084829d64deba23bfd2ba0a5627}\label{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a29caf084829d64deba23bfd2ba0a5627}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}!title@{title}}
+\index{title@{title}!Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}}
+\subsubsection{\texorpdfstring{title()}{title()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Style\+Interface\+::title (\begin{DoxyParamCaption}\item[{string}]{\$message }\end{DoxyParamCaption})}
+
+Formats a command title. 
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Style_1_1SymfonyStyle_afe5706f57b5a906726af1dbb3a058c82}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Symfony\+Style}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a8c267880c17df3841047fab496daf125}\label{interfaceSymfony_1_1Component_1_1Console_1_1Style_1_1StyleInterface_a8c267880c17df3841047fab496daf125}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}!warning@{warning}}
+\index{warning@{warning}!Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Style\+::\+Style\+Interface}}
+\subsubsection{\texorpdfstring{warning()}{warning()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Style\+Interface\+::warning (\begin{DoxyParamCaption}\item[{}]{\$message }\end{DoxyParamCaption})}
+
+Formats an warning result bar.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | array & {\em \$message} & \\
+\hline
+\end{DoxyParams}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Style_1_1SymfonyStyle_ac1311fa690136e18eabb04acf2d8cd04}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Style\textbackslash{}\+Symfony\+Style}.
+
+
+
+The documentation for this interface was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/console/\+Style/Style\+Interface.\+php\end{DoxyCompactItemize}

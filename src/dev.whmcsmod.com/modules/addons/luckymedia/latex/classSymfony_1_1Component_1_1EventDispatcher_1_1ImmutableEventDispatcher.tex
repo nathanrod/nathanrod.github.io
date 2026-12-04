@@ -1,0 +1,150 @@
+\hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher}{}\section{Symfony\textbackslash{}Component\textbackslash{}Event\+Dispatcher\textbackslash{}Immutable\+Event\+Dispatcher Class Reference}
+\label{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Immutable\+Event\+Dispatcher@{Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Immutable\+Event\+Dispatcher}}
+
+
+Inheritance diagram for Symfony\textbackslash{}Component\textbackslash{}Event\+Dispatcher\textbackslash{}Immutable\+Event\+Dispatcher\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=283pt]{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Symfony\textbackslash{}Component\textbackslash{}Event\+Dispatcher\textbackslash{}Immutable\+Event\+Dispatcher\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=283pt]{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_a0e276dddb7471e5d515da6f330af9ed6}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_a0e276dddb7471e5d515da6f330af9ed6}} 
+{\bfseries \+\_\+\+\_\+construct} (\hyperlink{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface}{Event\+Dispatcher\+Interface} \$dispatcher)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_a435b7a4f7d65460ea46596a33d31b346}{dispatch} (object \$event, ?string \$event\+Name=null)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_afe6ed9f584f05023cc4f2d289410d398}{add\+Listener} (string \$event\+Name, \$listener, int \$priority=0)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_aeeb3536b164ab1e3f1ea26cead24052a}{add\+Subscriber} (Event\+Subscriber\+Interface \$subscriber)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_a1d0b5455643dcc159f32730e20f60dcc}{remove\+Listener} (string \$event\+Name, \$listener)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_af74222d5d9e20b9fc450f32831138c09}{remove\+Subscriber} (Event\+Subscriber\+Interface \$subscriber)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_a7af79326bad816870176b6c2edd9a4d5}{get\+Listeners} (?string \$event\+Name=null)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_a04ee6fb545a19c6515858cf3f8e7d628}{get\+Listener\+Priority} (string \$event\+Name, \$listener)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_a19343a68af609946ca32c823574c2e06}{has\+Listeners} (?string \$event\+Name=null)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+A read-\/only proxy for an event dispatcher.
+
+\begin{DoxyAuthor}{Author}
+Bernhard Schussek \href{mailto:bschussek@gmail.com}{\tt bschussek@gmail.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_afe6ed9f584f05023cc4f2d289410d398}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_afe6ed9f584f05023cc4f2d289410d398}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher}!add\+Listener@{add\+Listener}}
+\index{add\+Listener@{add\+Listener}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher}}
+\subsubsection{\texorpdfstring{add\+Listener()}{addListener()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Immutable\+Event\+Dispatcher\+::add\+Listener (\begin{DoxyParamCaption}\item[{string}]{\$event\+Name,  }\item[{}]{\$listener,  }\item[{int}]{\$priority = {\ttfamily 0} }\end{DoxyParamCaption})}
+
+\{\} \mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_aeeb3536b164ab1e3f1ea26cead24052a}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_aeeb3536b164ab1e3f1ea26cead24052a}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher}!add\+Subscriber@{add\+Subscriber}}
+\index{add\+Subscriber@{add\+Subscriber}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher}}
+\subsubsection{\texorpdfstring{add\+Subscriber()}{addSubscriber()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Immutable\+Event\+Dispatcher\+::add\+Subscriber (\begin{DoxyParamCaption}\item[{Event\+Subscriber\+Interface}]{\$subscriber }\end{DoxyParamCaption})}
+
+\{Adds an event subscriber.
+
+The subscriber is asked for all the events it is interested in and added as a listener for these events.\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_a8945e960bdaf853334e70cd2508be372}{Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Event\+Dispatcher\+Interface}.
+
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_a435b7a4f7d65460ea46596a33d31b346}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_a435b7a4f7d65460ea46596a33d31b346}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher}!dispatch@{dispatch}}
+\index{dispatch@{dispatch}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher}}
+\subsubsection{\texorpdfstring{dispatch()}{dispatch()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Immutable\+Event\+Dispatcher\+::dispatch (\begin{DoxyParamCaption}\item[{object}]{\$event,  }\item[{?string}]{\$event\+Name = {\ttfamily null} }\end{DoxyParamCaption})}
+
+\{Dispatches an event to all registered listeners.
+
+
+\begin{DoxyParams}[1]{Parameters}
+object & {\em \$event} & The event to pass to the event handlers/listeners \\
+\hline
+string | null & {\em \$event\+Name} & The name of the event to dispatch. If not supplied, the class of \$event should be used instead.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+object The passed \$event M\+U\+ST be returned
+\end{DoxyReturn}
+\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Contracts_1_1EventDispatcher_1_1EventDispatcherInterface_af38efc348fa210a68c20ccaedcf67c45}{Symfony\textbackslash{}\+Contracts\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Event\+Dispatcher\+Interface}.
+
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_a04ee6fb545a19c6515858cf3f8e7d628}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_a04ee6fb545a19c6515858cf3f8e7d628}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher}!get\+Listener\+Priority@{get\+Listener\+Priority}}
+\index{get\+Listener\+Priority@{get\+Listener\+Priority}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher}}
+\subsubsection{\texorpdfstring{get\+Listener\+Priority()}{getListenerPriority()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Immutable\+Event\+Dispatcher\+::get\+Listener\+Priority (\begin{DoxyParamCaption}\item[{string}]{\$event\+Name,  }\item[{}]{\$listener }\end{DoxyParamCaption})}
+
+\{\} \mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_a7af79326bad816870176b6c2edd9a4d5}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_a7af79326bad816870176b6c2edd9a4d5}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher}!get\+Listeners@{get\+Listeners}}
+\index{get\+Listeners@{get\+Listeners}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher}}
+\subsubsection{\texorpdfstring{get\+Listeners()}{getListeners()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Immutable\+Event\+Dispatcher\+::get\+Listeners (\begin{DoxyParamCaption}\item[{?string}]{\$event\+Name = {\ttfamily null} }\end{DoxyParamCaption})}
+
+\{Gets the listeners of a specific event or all listeners sorted by descending priority.
+
+\begin{DoxyReturn}{Returns}
+array$<$callable\mbox{[}\mbox{]}$\vert$callable$>$
+\end{DoxyReturn}
+\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_acfdab303537c74df033f653fc4a7eb7e}{Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Event\+Dispatcher\+Interface}.
+
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_a19343a68af609946ca32c823574c2e06}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_a19343a68af609946ca32c823574c2e06}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher}!has\+Listeners@{has\+Listeners}}
+\index{has\+Listeners@{has\+Listeners}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher}}
+\subsubsection{\texorpdfstring{has\+Listeners()}{hasListeners()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Immutable\+Event\+Dispatcher\+::has\+Listeners (\begin{DoxyParamCaption}\item[{?string}]{\$event\+Name = {\ttfamily null} }\end{DoxyParamCaption})}
+
+\{Checks whether an event has any registered listeners.
+
+\begin{DoxyReturn}{Returns}
+bool
+\end{DoxyReturn}
+\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_a5abe64cf6b28d0d7053e989de896e074}{Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Event\+Dispatcher\+Interface}.
+
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_a1d0b5455643dcc159f32730e20f60dcc}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_a1d0b5455643dcc159f32730e20f60dcc}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher}!remove\+Listener@{remove\+Listener}}
+\index{remove\+Listener@{remove\+Listener}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher}}
+\subsubsection{\texorpdfstring{remove\+Listener()}{removeListener()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Immutable\+Event\+Dispatcher\+::remove\+Listener (\begin{DoxyParamCaption}\item[{string}]{\$event\+Name,  }\item[{}]{\$listener }\end{DoxyParamCaption})}
+
+\{\} \mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_af74222d5d9e20b9fc450f32831138c09}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1ImmutableEventDispatcher_af74222d5d9e20b9fc450f32831138c09}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher}!remove\+Subscriber@{remove\+Subscriber}}
+\index{remove\+Subscriber@{remove\+Subscriber}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Immutable\+Event\+Dispatcher}}
+\subsubsection{\texorpdfstring{remove\+Subscriber()}{removeSubscriber()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Immutable\+Event\+Dispatcher\+::remove\+Subscriber (\begin{DoxyParamCaption}\item[{Event\+Subscriber\+Interface}]{\$subscriber }\end{DoxyParamCaption})}
+
+\{\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface}{Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Event\+Dispatcher\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/event-\/dispatcher/Immutable\+Event\+Dispatcher.\+php\end{DoxyCompactItemize}

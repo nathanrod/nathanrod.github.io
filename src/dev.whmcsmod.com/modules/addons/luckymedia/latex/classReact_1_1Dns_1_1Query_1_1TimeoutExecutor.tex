@@ -1,0 +1,101 @@
+\hypertarget{classReact_1_1Dns_1_1Query_1_1TimeoutExecutor}{}\section{React\textbackslash{}Dns\textbackslash{}Query\textbackslash{}Timeout\+Executor Class Reference}
+\label{classReact_1_1Dns_1_1Query_1_1TimeoutExecutor}\index{React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Timeout\+Executor@{React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Timeout\+Executor}}
+
+
+Inheritance diagram for React\textbackslash{}Dns\textbackslash{}Query\textbackslash{}Timeout\+Executor\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=264pt]{classReact_1_1Dns_1_1Query_1_1TimeoutExecutor__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Dns\textbackslash{}Query\textbackslash{}Timeout\+Executor\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=264pt]{classReact_1_1Dns_1_1Query_1_1TimeoutExecutor__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classReact_1_1Dns_1_1Query_1_1TimeoutExecutor_a4cd44006acea25a4279be053a78503e1}{\+\_\+\+\_\+construct} (\hyperlink{interfaceReact_1_1Dns_1_1Query_1_1ExecutorInterface}{Executor\+Interface} \$executor, \$timeout, \$loop=null)
+\item 
+\hyperlink{classReact_1_1Dns_1_1Query_1_1TimeoutExecutor_aed0855d93c7e6b869b1b8446da2367b4}{query} (\hyperlink{classReact_1_1Dns_1_1Query_1_1Query}{Query} \$query)
+\end{DoxyCompactItemize}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Query_1_1TimeoutExecutor_a4cd44006acea25a4279be053a78503e1}\label{classReact_1_1Dns_1_1Query_1_1TimeoutExecutor_a4cd44006acea25a4279be053a78503e1}} 
+\index{React\+::\+Dns\+::\+Query\+::\+Timeout\+Executor@{React\+::\+Dns\+::\+Query\+::\+Timeout\+Executor}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!React\+::\+Dns\+::\+Query\+::\+Timeout\+Executor@{React\+::\+Dns\+::\+Query\+::\+Timeout\+Executor}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Timeout\+Executor\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceReact_1_1Dns_1_1Query_1_1ExecutorInterface}{Executor\+Interface}}]{\$executor,  }\item[{}]{\$timeout,  }\item[{}]{\$loop = {\ttfamily null} }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+\hyperlink{interfaceReact_1_1Dns_1_1Query_1_1ExecutorInterface}{Executor\+Interface} & {\em \$executor} & \\
+\hline
+float & {\em \$timeout} & \\
+\hline
+ & {\em ?\+Loop\+Interface} & \$loop \\
+\hline
+\end{DoxyParams}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Query_1_1TimeoutExecutor_aed0855d93c7e6b869b1b8446da2367b4}\label{classReact_1_1Dns_1_1Query_1_1TimeoutExecutor_aed0855d93c7e6b869b1b8446da2367b4}} 
+\index{React\+::\+Dns\+::\+Query\+::\+Timeout\+Executor@{React\+::\+Dns\+::\+Query\+::\+Timeout\+Executor}!query@{query}}
+\index{query@{query}!React\+::\+Dns\+::\+Query\+::\+Timeout\+Executor@{React\+::\+Dns\+::\+Query\+::\+Timeout\+Executor}}
+\subsubsection{\texorpdfstring{query()}{query()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Timeout\+Executor\+::query (\begin{DoxyParamCaption}\item[{\hyperlink{classReact_1_1Dns_1_1Query_1_1Query}{Query}}]{\$query }\end{DoxyParamCaption})}
+
+Executes a query and will return a response message
+
+It returns a Promise which either fulfills with a response {\ttfamily React\textbackslash{}Dns\textbackslash{}Model\textbackslash{}Message} on success or rejects with an {\ttfamily Exception} if the query is not successful. A response message may indicate an error condition in its {\ttfamily rcode}, but this is considered a valid response message.
+
+
+\begin{DoxyCode}
+$executor->query($query)->then(
+    \textcolor{keyword}{function} (\hyperlink{namespaceReact}{React}\(\backslash\)Dns\(\backslash\)Model\(\backslash\)Message $response) \{
+        \textcolor{comment}{// response message successfully received}
+        var\_dump($response->rcode, $response->answers);
+    \},
+    \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $error) \{
+        \textcolor{comment}{// failed to query due to $error}
+    \}
+);
+\end{DoxyCode}
+
+
+The returned Promise M\+U\+ST be implemented in such a way that it can be cancelled when it is still pending. Cancelling a pending promise M\+U\+ST reject its value with an Exception. It S\+H\+O\+U\+LD clean up any underlying resources and references as applicable.
+
+
+\begin{DoxyCode}
+$promise = $executor->query($query);
+
+$promise->cancel();
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+\hyperlink{classReact_1_1Dns_1_1Query_1_1Query}{Query} & {\em \$query} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+$<$$>$ resolves with response message on success or rejects with an Exception on error 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Dns_1_1Query_1_1ExecutorInterface_a6bceabb367e4a2628c875c41956eebd2}{React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Executor\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/dns/src/\+Query/Timeout\+Executor.\+php\end{DoxyCompactItemize}

@@ -1,0 +1,47 @@
+\hypertarget{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1ArgumentsAnalyzer}{}\section{Php\+Cs\+Fixer\textbackslash{}Tokenizer\textbackslash{}Analyzer\textbackslash{}Arguments\+Analyzer Class Reference}
+\label{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1ArgumentsAnalyzer}\index{Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Analyzer\textbackslash{}\+Arguments\+Analyzer@{Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Analyzer\textbackslash{}\+Arguments\+Analyzer}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1ArgumentsAnalyzer_ad4cbe9074edfa6613d987cea18b691b3}{count\+Arguments} (\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens, int \$open\+Parenthesis, int \$close\+Parenthesis)
+\item 
+\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1ArgumentsAnalyzer_ae4172276027d5deee1dffc48bc44332b}{get\+Arguments} (\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens, int \$open\+Parenthesis, int \$close\+Parenthesis)
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1ArgumentsAnalyzer_a137a4c584737c8fa238a8ade97caadaf}\label{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1ArgumentsAnalyzer_a137a4c584737c8fa238a8ade97caadaf}} 
+{\bfseries get\+Argument\+Info} (\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens, int \$argument\+Start, int \$argument\+End)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+\begin{DoxyAuthor}{Author}
+Dariusz Rumiński \href{mailto:dariusz.ruminski@gmail.com}{\tt dariusz.\+ruminski@gmail.\+com} 
+
+Vladimir Reznichenko \href{mailto:kalessil@gmail.com}{\tt kalessil@gmail.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1ArgumentsAnalyzer_ad4cbe9074edfa6613d987cea18b691b3}\label{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1ArgumentsAnalyzer_ad4cbe9074edfa6613d987cea18b691b3}} 
+\index{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Analyzer\+::\+Arguments\+Analyzer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Analyzer\+::\+Arguments\+Analyzer}!count\+Arguments@{count\+Arguments}}
+\index{count\+Arguments@{count\+Arguments}!Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Analyzer\+::\+Arguments\+Analyzer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Analyzer\+::\+Arguments\+Analyzer}}
+\subsubsection{\texorpdfstring{count\+Arguments()}{countArguments()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Analyzer\textbackslash{}\+Arguments\+Analyzer\+::count\+Arguments (\begin{DoxyParamCaption}\item[{\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens}}]{\$tokens,  }\item[{int}]{\$open\+Parenthesis,  }\item[{int}]{\$close\+Parenthesis }\end{DoxyParamCaption})}
+
+Count amount of parameters in a function/method reference. \mbox{\Hypertarget{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1ArgumentsAnalyzer_ae4172276027d5deee1dffc48bc44332b}\label{classPhpCsFixer_1_1Tokenizer_1_1Analyzer_1_1ArgumentsAnalyzer_ae4172276027d5deee1dffc48bc44332b}} 
+\index{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Analyzer\+::\+Arguments\+Analyzer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Analyzer\+::\+Arguments\+Analyzer}!get\+Arguments@{get\+Arguments}}
+\index{get\+Arguments@{get\+Arguments}!Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Analyzer\+::\+Arguments\+Analyzer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Analyzer\+::\+Arguments\+Analyzer}}
+\subsubsection{\texorpdfstring{get\+Arguments()}{getArguments()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Analyzer\textbackslash{}\+Arguments\+Analyzer\+::get\+Arguments (\begin{DoxyParamCaption}\item[{\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens}}]{\$tokens,  }\item[{int}]{\$open\+Parenthesis,  }\item[{int}]{\$close\+Parenthesis }\end{DoxyParamCaption})}
+
+Returns start and end token indices of arguments.
+
+Returns an array with each key being the first token of an argument and the value the last. Including non-\/function tokens such as comments and white space tokens, but without the separation tokens like \textquotesingle{}(\textquotesingle{}, \textquotesingle{},\textquotesingle{} and \textquotesingle{})\textquotesingle{}.
+
+\begin{DoxyReturn}{Returns}
+array$<$int, int$>$ 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/friendsofphp/php-\/cs-\/fixer/src/\+Tokenizer/\+Analyzer/Arguments\+Analyzer.\+php\end{DoxyCompactItemize}

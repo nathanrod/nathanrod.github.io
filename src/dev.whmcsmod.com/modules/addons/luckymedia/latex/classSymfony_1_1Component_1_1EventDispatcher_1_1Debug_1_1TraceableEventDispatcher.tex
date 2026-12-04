@@ -1,0 +1,228 @@
+\hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher}{}\section{Symfony\textbackslash{}Component\textbackslash{}Event\+Dispatcher\textbackslash{}Debug\textbackslash{}Traceable\+Event\+Dispatcher Class Reference}
+\label{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Debug\textbackslash{}\+Traceable\+Event\+Dispatcher@{Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Debug\textbackslash{}\+Traceable\+Event\+Dispatcher}}
+
+
+Inheritance diagram for Symfony\textbackslash{}Component\textbackslash{}Event\+Dispatcher\textbackslash{}Debug\textbackslash{}Traceable\+Event\+Dispatcher\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Symfony\textbackslash{}Component\textbackslash{}Event\+Dispatcher\textbackslash{}Debug\textbackslash{}Traceable\+Event\+Dispatcher\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_aa6dc6dde6689aa7e61156fdd0ea5687d}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_aa6dc6dde6689aa7e61156fdd0ea5687d}} 
+{\bfseries \+\_\+\+\_\+construct} (\hyperlink{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface}{Event\+Dispatcher\+Interface} \$dispatcher, \hyperlink{classSymfony_1_1Component_1_1Stopwatch_1_1Stopwatch}{Stopwatch} \$stopwatch, ?\hyperlink{interfacePsr_1_1Log_1_1LoggerInterface}{Logger\+Interface} \$logger=null, ?Request\+Stack \$request\+Stack=null)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a3fcd98ddb0a91ce6f030e3b83278b8c0}{add\+Listener} (string \$event\+Name, \$listener, int \$priority=0)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a9b05cd796417a6d4858c0ad064b2e5e8}{add\+Subscriber} (Event\+Subscriber\+Interface \$subscriber)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a5308f8038e9e9afacdff0ee79c1c65f0}{remove\+Listener} (string \$event\+Name, \$listener)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_aa0b42ca07d4ec0d2babe77710125ea28}{remove\+Subscriber} (Event\+Subscriber\+Interface \$subscriber)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a51efdd868ebb087d10c1a8a61864ffbe}{get\+Listeners} (?string \$event\+Name=null)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a2bf0a3f4e133d05fc1c39756ea4aa0cc}{get\+Listener\+Priority} (string \$event\+Name, \$listener)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a20c0b66eff207480ed16804fcfd29f81}{has\+Listeners} (?string \$event\+Name=null)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a40caf53bfd0a453145e976f85134cc94}{dispatch} (object \$event, ?string \$event\+Name=null)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a7b18ed812e52eabcd4d1a9e3ccea3aee}{get\+Called\+Listeners} (?Request \$request=null)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a0c9279e20a194917904ba56912d43b85}{get\+Not\+Called\+Listeners} (?Request \$request=null)
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a9e6c3b4b73a936510d31e607d55cd201}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a9e6c3b4b73a936510d31e607d55cd201}} 
+{\bfseries get\+Orphaned\+Events} (?Request \$request=null)
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_abe92b8abdd9fb173b7b9022119e32fa7}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_abe92b8abdd9fb173b7b9022119e32fa7}} 
+{\bfseries reset} ()
+\item 
+\hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a53ca4cb4616b6d6a03293ebde6b7b270}{\+\_\+\+\_\+call} (string \$method, array \$arguments)
+\end{DoxyCompactItemize}
+\subsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_af8da827611ab0cfa2ed4189b9e52f6f3}{before\+Dispatch} (string \$event\+Name, object \$event)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_aa5de4d0120fbf845ba0bcf633a9872ba}{after\+Dispatch} (string \$event\+Name, object \$event)
+\end{DoxyCompactItemize}
+\subsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_acc39a925f02293c13502a2a3496f74cf}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_acc39a925f02293c13502a2a3496f74cf}} 
+{\bfseries \$logger}
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_afe86b5adc0232058bf90034536cacbf2}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_afe86b5adc0232058bf90034536cacbf2}} 
+{\bfseries \$stopwatch}
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Collects some data about event listeners.
+
+This event dispatcher delegates the dispatching to another one.
+
+\begin{DoxyAuthor}{Author}
+Fabien Potencier \href{mailto:fabien@symfony.com}{\tt fabien@symfony.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a53ca4cb4616b6d6a03293ebde6b7b270}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a53ca4cb4616b6d6a03293ebde6b7b270}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}!\+\_\+\+\_\+call@{\+\_\+\+\_\+call}}
+\index{\+\_\+\+\_\+call@{\+\_\+\+\_\+call}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+call()}{\_\_call()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Debug\textbackslash{}\+Traceable\+Event\+Dispatcher\+::\+\_\+\+\_\+call (\begin{DoxyParamCaption}\item[{string}]{\$method,  }\item[{array}]{\$arguments }\end{DoxyParamCaption})}
+
+Proxies all method calls to the original event dispatcher.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$method} & The method name \\
+\hline
+array & {\em \$arguments} & The method arguments\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+mixed 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a3fcd98ddb0a91ce6f030e3b83278b8c0}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a3fcd98ddb0a91ce6f030e3b83278b8c0}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}!add\+Listener@{add\+Listener}}
+\index{add\+Listener@{add\+Listener}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}}
+\subsubsection{\texorpdfstring{add\+Listener()}{addListener()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Debug\textbackslash{}\+Traceable\+Event\+Dispatcher\+::add\+Listener (\begin{DoxyParamCaption}\item[{string}]{\$event\+Name,  }\item[{}]{\$listener,  }\item[{int}]{\$priority = {\ttfamily 0} }\end{DoxyParamCaption})}
+
+\{\} \mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a9b05cd796417a6d4858c0ad064b2e5e8}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a9b05cd796417a6d4858c0ad064b2e5e8}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}!add\+Subscriber@{add\+Subscriber}}
+\index{add\+Subscriber@{add\+Subscriber}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}}
+\subsubsection{\texorpdfstring{add\+Subscriber()}{addSubscriber()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Debug\textbackslash{}\+Traceable\+Event\+Dispatcher\+::add\+Subscriber (\begin{DoxyParamCaption}\item[{Event\+Subscriber\+Interface}]{\$subscriber }\end{DoxyParamCaption})}
+
+\{Adds an event subscriber.
+
+The subscriber is asked for all the events it is interested in and added as a listener for these events.\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_a8945e960bdaf853334e70cd2508be372}{Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Event\+Dispatcher\+Interface}.
+
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_aa5de4d0120fbf845ba0bcf633a9872ba}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_aa5de4d0120fbf845ba0bcf633a9872ba}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}!after\+Dispatch@{after\+Dispatch}}
+\index{after\+Dispatch@{after\+Dispatch}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}}
+\subsubsection{\texorpdfstring{after\+Dispatch()}{afterDispatch()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Debug\textbackslash{}\+Traceable\+Event\+Dispatcher\+::after\+Dispatch (\begin{DoxyParamCaption}\item[{string}]{\$event\+Name,  }\item[{object}]{\$event }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+Called after dispatching the event. \mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_af8da827611ab0cfa2ed4189b9e52f6f3}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_af8da827611ab0cfa2ed4189b9e52f6f3}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}!before\+Dispatch@{before\+Dispatch}}
+\index{before\+Dispatch@{before\+Dispatch}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}}
+\subsubsection{\texorpdfstring{before\+Dispatch()}{beforeDispatch()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Debug\textbackslash{}\+Traceable\+Event\+Dispatcher\+::before\+Dispatch (\begin{DoxyParamCaption}\item[{string}]{\$event\+Name,  }\item[{object}]{\$event }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+Called before dispatching the event. \mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a40caf53bfd0a453145e976f85134cc94}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a40caf53bfd0a453145e976f85134cc94}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}!dispatch@{dispatch}}
+\index{dispatch@{dispatch}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}}
+\subsubsection{\texorpdfstring{dispatch()}{dispatch()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Debug\textbackslash{}\+Traceable\+Event\+Dispatcher\+::dispatch (\begin{DoxyParamCaption}\item[{object}]{\$event,  }\item[{?string}]{\$event\+Name = {\ttfamily null} }\end{DoxyParamCaption})}
+
+\{Dispatches an event to all registered listeners.
+
+
+\begin{DoxyParams}[1]{Parameters}
+object & {\em \$event} & The event to pass to the event handlers/listeners \\
+\hline
+string | null & {\em \$event\+Name} & The name of the event to dispatch. If not supplied, the class of \$event should be used instead.\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+object The passed \$event M\+U\+ST be returned
+\end{DoxyReturn}
+\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Contracts_1_1EventDispatcher_1_1EventDispatcherInterface_af38efc348fa210a68c20ccaedcf67c45}{Symfony\textbackslash{}\+Contracts\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Event\+Dispatcher\+Interface}.
+
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a7b18ed812e52eabcd4d1a9e3ccea3aee}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a7b18ed812e52eabcd4d1a9e3ccea3aee}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}!get\+Called\+Listeners@{get\+Called\+Listeners}}
+\index{get\+Called\+Listeners@{get\+Called\+Listeners}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}}
+\subsubsection{\texorpdfstring{get\+Called\+Listeners()}{getCalledListeners()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Debug\textbackslash{}\+Traceable\+Event\+Dispatcher\+::get\+Called\+Listeners (\begin{DoxyParamCaption}\item[{?Request}]{\$request = {\ttfamily null} }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+array 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a2bf0a3f4e133d05fc1c39756ea4aa0cc}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a2bf0a3f4e133d05fc1c39756ea4aa0cc}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}!get\+Listener\+Priority@{get\+Listener\+Priority}}
+\index{get\+Listener\+Priority@{get\+Listener\+Priority}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}}
+\subsubsection{\texorpdfstring{get\+Listener\+Priority()}{getListenerPriority()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Debug\textbackslash{}\+Traceable\+Event\+Dispatcher\+::get\+Listener\+Priority (\begin{DoxyParamCaption}\item[{string}]{\$event\+Name,  }\item[{}]{\$listener }\end{DoxyParamCaption})}
+
+\{\} \mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a51efdd868ebb087d10c1a8a61864ffbe}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a51efdd868ebb087d10c1a8a61864ffbe}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}!get\+Listeners@{get\+Listeners}}
+\index{get\+Listeners@{get\+Listeners}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}}
+\subsubsection{\texorpdfstring{get\+Listeners()}{getListeners()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Debug\textbackslash{}\+Traceable\+Event\+Dispatcher\+::get\+Listeners (\begin{DoxyParamCaption}\item[{?string}]{\$event\+Name = {\ttfamily null} }\end{DoxyParamCaption})}
+
+\{Gets the listeners of a specific event or all listeners sorted by descending priority.
+
+\begin{DoxyReturn}{Returns}
+array$<$callable\mbox{[}\mbox{]}$\vert$callable$>$
+\end{DoxyReturn}
+\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_acfdab303537c74df033f653fc4a7eb7e}{Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Event\+Dispatcher\+Interface}.
+
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a0c9279e20a194917904ba56912d43b85}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a0c9279e20a194917904ba56912d43b85}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}!get\+Not\+Called\+Listeners@{get\+Not\+Called\+Listeners}}
+\index{get\+Not\+Called\+Listeners@{get\+Not\+Called\+Listeners}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}}
+\subsubsection{\texorpdfstring{get\+Not\+Called\+Listeners()}{getNotCalledListeners()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Debug\textbackslash{}\+Traceable\+Event\+Dispatcher\+::get\+Not\+Called\+Listeners (\begin{DoxyParamCaption}\item[{?Request}]{\$request = {\ttfamily null} }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+array 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a20c0b66eff207480ed16804fcfd29f81}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a20c0b66eff207480ed16804fcfd29f81}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}!has\+Listeners@{has\+Listeners}}
+\index{has\+Listeners@{has\+Listeners}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}}
+\subsubsection{\texorpdfstring{has\+Listeners()}{hasListeners()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Debug\textbackslash{}\+Traceable\+Event\+Dispatcher\+::has\+Listeners (\begin{DoxyParamCaption}\item[{?string}]{\$event\+Name = {\ttfamily null} }\end{DoxyParamCaption})}
+
+\{Checks whether an event has any registered listeners.
+
+\begin{DoxyReturn}{Returns}
+bool
+\end{DoxyReturn}
+\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface_a5abe64cf6b28d0d7053e989de896e074}{Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Event\+Dispatcher\+Interface}.
+
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a5308f8038e9e9afacdff0ee79c1c65f0}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_a5308f8038e9e9afacdff0ee79c1c65f0}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}!remove\+Listener@{remove\+Listener}}
+\index{remove\+Listener@{remove\+Listener}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}}
+\subsubsection{\texorpdfstring{remove\+Listener()}{removeListener()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Debug\textbackslash{}\+Traceable\+Event\+Dispatcher\+::remove\+Listener (\begin{DoxyParamCaption}\item[{string}]{\$event\+Name,  }\item[{}]{\$listener }\end{DoxyParamCaption})}
+
+\{\} \mbox{\Hypertarget{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_aa0b42ca07d4ec0d2babe77710125ea28}\label{classSymfony_1_1Component_1_1EventDispatcher_1_1Debug_1_1TraceableEventDispatcher_aa0b42ca07d4ec0d2babe77710125ea28}} 
+\index{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}!remove\+Subscriber@{remove\+Subscriber}}
+\index{remove\+Subscriber@{remove\+Subscriber}!Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher@{Symfony\+::\+Component\+::\+Event\+Dispatcher\+::\+Debug\+::\+Traceable\+Event\+Dispatcher}}
+\subsubsection{\texorpdfstring{remove\+Subscriber()}{removeSubscriber()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Debug\textbackslash{}\+Traceable\+Event\+Dispatcher\+::remove\+Subscriber (\begin{DoxyParamCaption}\item[{Event\+Subscriber\+Interface}]{\$subscriber }\end{DoxyParamCaption})}
+
+\{\} 
+
+Implements \hyperlink{interfaceSymfony_1_1Component_1_1EventDispatcher_1_1EventDispatcherInterface}{Symfony\textbackslash{}\+Component\textbackslash{}\+Event\+Dispatcher\textbackslash{}\+Event\+Dispatcher\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/event-\/dispatcher/\+Debug/Traceable\+Event\+Dispatcher.\+php\end{DoxyCompactItemize}

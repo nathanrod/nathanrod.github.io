@@ -1,0 +1,276 @@
+\hypertarget{classReact_1_1Socket_1_1LimitingServer}{}\section{React\textbackslash{}Socket\textbackslash{}Limiting\+Server Class Reference}
+\label{classReact_1_1Socket_1_1LimitingServer}\index{React\textbackslash{}\+Socket\textbackslash{}\+Limiting\+Server@{React\textbackslash{}\+Socket\textbackslash{}\+Limiting\+Server}}
+
+
+Inheritance diagram for React\textbackslash{}Socket\textbackslash{}Limiting\+Server\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classReact_1_1Socket_1_1LimitingServer__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Socket\textbackslash{}Limiting\+Server\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classReact_1_1Socket_1_1LimitingServer__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classReact_1_1Socket_1_1LimitingServer_aa7e7614f358c721e816d0af73fa85a7c}{\+\_\+\+\_\+construct} (\hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface} \$server, \$connection\+Limit, \$pause\+On\+Limit=false)
+\item 
+\hyperlink{classReact_1_1Socket_1_1LimitingServer_ad5af4459423784fd9e992313edfc634c}{get\+Connections} ()
+\item 
+\hyperlink{classReact_1_1Socket_1_1LimitingServer_a2b75289f25856cb61cc20bb76ffb8baf}{get\+Address} ()
+\item 
+\hyperlink{classReact_1_1Socket_1_1LimitingServer_af8fa4b6c111b682ca7c066cc1dedc140}{pause} ()
+\item 
+\hyperlink{classReact_1_1Socket_1_1LimitingServer_a427f3fe36de18a791f4e0a11ce5b3d69}{resume} ()
+\item 
+\hyperlink{classReact_1_1Socket_1_1LimitingServer_aa302b2380b40640a04774a766ea45b16}{close} ()
+\item 
+\mbox{\Hypertarget{classReact_1_1Socket_1_1LimitingServer_a4bd1542f50712e4a5372d6199659b8fc}\label{classReact_1_1Socket_1_1LimitingServer_a4bd1542f50712e4a5372d6199659b8fc}} 
+{\bfseries handle\+Connection} (\hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface} \$connection)
+\item 
+\mbox{\Hypertarget{classReact_1_1Socket_1_1LimitingServer_ad2ae77799b4bc152693462317831b72e}\label{classReact_1_1Socket_1_1LimitingServer_ad2ae77799b4bc152693462317831b72e}} 
+{\bfseries handle\+Disconnection} (\hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface} \$connection)
+\item 
+\mbox{\Hypertarget{classReact_1_1Socket_1_1LimitingServer_a234e1b93a2f8f6e9eb768bee5bb87434}\label{classReact_1_1Socket_1_1LimitingServer_a234e1b93a2f8f6e9eb768bee5bb87434}} 
+{\bfseries handle\+Error} (\textbackslash{}Exception \$error)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+The {\ttfamily \hyperlink{classReact_1_1Socket_1_1LimitingServer}{Limiting\+Server}} decorator wraps a given {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface}} and is responsible for limiting and keeping track of open connections to this server instance.
+
+Whenever the underlying server emits a {\ttfamily connection} event, it will check its limits and then either
+\begin{DoxyItemize}
+\item keep track of this connection by adding it to the list of open connections and then forward the {\ttfamily connection} event
+\item or reject (close) the connection when its limits are exceeded and will forward an {\ttfamily error} event instead.
+\end{DoxyItemize}
+
+Whenever a connection closes, it will remove this connection from the list of open connections.
+
+
+\begin{DoxyCode}
+$server = \textcolor{keyword}{new} \hyperlink{classReact_1_1Socket_1_1LimitingServer}{React\(\backslash\)Socket\(\backslash\)LimitingServer}($server, 100);
+$server->on(\textcolor{stringliteral}{'connection'}, \textcolor{keyword}{function} (\hyperlink{namespaceReact}{React}\(\backslash\)Socket\(\backslash\)ConnectionInterface $connection) \{
+    $connection->write(\textcolor{stringliteral}{'hello there!'} . PHP\_EOL);
+    …
+\});
+\end{DoxyCode}
+
+
+See also the {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface}} for more details.
+
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface} 
+
+\hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface} 
+\end{DoxySeeAlso}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classReact_1_1Socket_1_1LimitingServer_aa7e7614f358c721e816d0af73fa85a7c}\label{classReact_1_1Socket_1_1LimitingServer_aa7e7614f358c721e816d0af73fa85a7c}} 
+\index{React\+::\+Socket\+::\+Limiting\+Server@{React\+::\+Socket\+::\+Limiting\+Server}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!React\+::\+Socket\+::\+Limiting\+Server@{React\+::\+Socket\+::\+Limiting\+Server}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Limiting\+Server\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface}}]{\$server,  }\item[{}]{\$connection\+Limit,  }\item[{}]{\$pause\+On\+Limit = {\ttfamily false} }\end{DoxyParamCaption})}
+
+Instantiates a new \hyperlink{classReact_1_1Socket_1_1LimitingServer}{Limiting\+Server}.
+
+You have to pass a maximum number of open connections to ensure the server will automatically reject (close) connections once this limit is exceeded. In this case, it will emit an {\ttfamily error} event to inform about this and no {\ttfamily connection} event will be emitted.
+
+
+\begin{DoxyCode}
+$server = \textcolor{keyword}{new} \hyperlink{classReact_1_1Socket_1_1LimitingServer}{React\(\backslash\)Socket\(\backslash\)LimitingServer}($server, 100);
+$server->on(\textcolor{stringliteral}{'connection'}, \textcolor{keyword}{function} (\hyperlink{namespaceReact}{React}\(\backslash\)Socket\(\backslash\)ConnectionInterface $connection) \{
+    $connection->write(\textcolor{stringliteral}{'hello there!'} . PHP\_EOL);
+    …
+\});
+\end{DoxyCode}
+
+
+You M\+AY pass a {\ttfamily null} limit in order to put no limit on the number of open connections and keep accepting new connection until you run out of operating system resources (such as open file handles). This may be useful if you do not want to take care of applying a limit but still want to use the {\ttfamily \hyperlink{classReact_1_1Socket_1_1LimitingServer_ad5af4459423784fd9e992313edfc634c}{get\+Connections()}} method.
+
+You can optionally configure the server to pause accepting new connections once the connection limit is reached. In this case, it will pause the underlying server and no longer process any new connections at all, thus also no longer closing any excessive connections. The underlying operating system is responsible for keeping a backlog of pending connections until its limit is reached, at which point it will start rejecting further connections. Once the server is below the connection limit, it will continue consuming connections from the backlog and will process any outstanding data on each connection. This mode may be useful for some protocols that are designed to wait for a response message (such as H\+T\+TP), but may be less useful for other protocols that demand immediate responses (such as a \char`\"{}welcome\char`\"{} message in an interactive chat).
+
+
+\begin{DoxyCode}
+$server = \textcolor{keyword}{new} \hyperlink{classReact_1_1Socket_1_1LimitingServer}{React\(\backslash\)Socket\(\backslash\)LimitingServer}($server, 100, \textcolor{keyword}{true});
+$server->on(\textcolor{stringliteral}{'connection'}, \textcolor{keyword}{function} (\hyperlink{namespaceReact}{React}\(\backslash\)Socket\(\backslash\)ConnectionInterface $connection) \{
+    $connection->write(\textcolor{stringliteral}{'hello there!'} . PHP\_EOL);
+    …
+\});
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+\hyperlink{interfaceReact_1_1Socket_1_1ServerInterface}{Server\+Interface} & {\em \$server} & \\
+\hline
+int | null & {\em \$connection\+Limit} & \\
+\hline
+bool & {\em \$pause\+On\+Limit} & \\
+\hline
+\end{DoxyParams}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Socket_1_1LimitingServer_aa302b2380b40640a04774a766ea45b16}\label{classReact_1_1Socket_1_1LimitingServer_aa302b2380b40640a04774a766ea45b16}} 
+\index{React\+::\+Socket\+::\+Limiting\+Server@{React\+::\+Socket\+::\+Limiting\+Server}!close@{close}}
+\index{close@{close}!React\+::\+Socket\+::\+Limiting\+Server@{React\+::\+Socket\+::\+Limiting\+Server}}
+\subsubsection{\texorpdfstring{close()}{close()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Limiting\+Server\+::close (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Shuts down this listening socket
+
+This will stop listening for new incoming connections on this socket.
+
+Calling this method more than once on the same instance is a N\+O-\/\+OP.
+
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_a64ff72c408077232d095940f9d9925bd}{React\textbackslash{}\+Socket\textbackslash{}\+Server\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Socket_1_1LimitingServer_a2b75289f25856cb61cc20bb76ffb8baf}\label{classReact_1_1Socket_1_1LimitingServer_a2b75289f25856cb61cc20bb76ffb8baf}} 
+\index{React\+::\+Socket\+::\+Limiting\+Server@{React\+::\+Socket\+::\+Limiting\+Server}!get\+Address@{get\+Address}}
+\index{get\+Address@{get\+Address}!React\+::\+Socket\+::\+Limiting\+Server@{React\+::\+Socket\+::\+Limiting\+Server}}
+\subsubsection{\texorpdfstring{get\+Address()}{getAddress()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Limiting\+Server\+::get\+Address (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns the full address (U\+RI) this server is currently listening on
+
+
+\begin{DoxyCode}
+$address = $socket->getAddress();
+echo \textcolor{stringliteral}{'Server listening on '} . $address . PHP\_EOL;
+\end{DoxyCode}
+
+
+If the address can not be determined or is unknown at this time (such as after the socket has been closed), it M\+AY return a {\ttfamily N\+U\+LL} value instead.
+
+Otherwise, it will return the full address (U\+RI) as a string value, such as {\ttfamily tcp\+://127.0.\+0.\+1\+:8080}, {\ttfamily tcp\+://\mbox{[}\+:\+:1\mbox{]}\+:80} or {\ttfamily tls\+://127.0.\+0.\+1\+:443}. Note that individual U\+RI components are application specific and depend on the underlying transport protocol.
+
+If this is a T\+C\+P/\+IP based server and you only want the local port, you may use something like this\+:
+
+
+\begin{DoxyCode}
+$address = $socket->getAddress();
+$port = parse\_url($address, PHP\_URL\_PORT);
+echo \textcolor{stringliteral}{'Server listening on port '} . $port . PHP\_EOL;
+\end{DoxyCode}
+
+
+\begin{DoxyReturn}{Returns}
+?string the full listening address (U\+RI) or N\+U\+LL if it is unknown (not applicable to this server socket or already closed) 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_a00be8b4a84ddf01fa536b13e7cd0555f}{React\textbackslash{}\+Socket\textbackslash{}\+Server\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Socket_1_1LimitingServer_ad5af4459423784fd9e992313edfc634c}\label{classReact_1_1Socket_1_1LimitingServer_ad5af4459423784fd9e992313edfc634c}} 
+\index{React\+::\+Socket\+::\+Limiting\+Server@{React\+::\+Socket\+::\+Limiting\+Server}!get\+Connections@{get\+Connections}}
+\index{get\+Connections@{get\+Connections}!React\+::\+Socket\+::\+Limiting\+Server@{React\+::\+Socket\+::\+Limiting\+Server}}
+\subsubsection{\texorpdfstring{get\+Connections()}{getConnections()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Limiting\+Server\+::get\+Connections (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns an array with all currently active connections
+
+
+\begin{DoxyCode}
+\textcolor{keywordflow}{foreach} ($server->getConnection() as $connection) \{
+    $connection->write(\textcolor{stringliteral}{'Hi!'});
+\}
+\end{DoxyCode}
+
+
+\begin{DoxyReturn}{Returns}
+\hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface}\mbox{[}\mbox{]} 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classReact_1_1Socket_1_1LimitingServer_af8fa4b6c111b682ca7c066cc1dedc140}\label{classReact_1_1Socket_1_1LimitingServer_af8fa4b6c111b682ca7c066cc1dedc140}} 
+\index{React\+::\+Socket\+::\+Limiting\+Server@{React\+::\+Socket\+::\+Limiting\+Server}!pause@{pause}}
+\index{pause@{pause}!React\+::\+Socket\+::\+Limiting\+Server@{React\+::\+Socket\+::\+Limiting\+Server}}
+\subsubsection{\texorpdfstring{pause()}{pause()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Limiting\+Server\+::pause (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Pauses accepting new incoming connections.
+
+Removes the socket resource from the Event\+Loop and thus stop accepting new connections. Note that the listening socket stays active and is not closed.
+
+This means that new incoming connections will stay pending in the operating system backlog until its configurable backlog is filled. Once the backlog is filled, the operating system may reject further incoming connections until the backlog is drained again by resuming to accept new connections.
+
+Once the server is paused, no futher {\ttfamily connection} events S\+H\+O\+U\+LD be emitted.
+
+
+\begin{DoxyCode}
+$socket->pause();
+
+$socket->on(\textcolor{stringliteral}{'connection'}, assertShouldNeverCalled());
+\end{DoxyCode}
+
+
+This method is advisory-\/only, though generally not recommended, the server M\+AY continue emitting {\ttfamily connection} events.
+
+Unless otherwise noted, a successfully opened server S\+H\+O\+U\+LD N\+OT start in paused state.
+
+You can continue processing events by calling {\ttfamily \hyperlink{classReact_1_1Socket_1_1LimitingServer_a427f3fe36de18a791f4e0a11ce5b3d69}{resume()}} again.
+
+Note that both methods can be called any number of times, in particular calling {\ttfamily \hyperlink{classReact_1_1Socket_1_1LimitingServer_af8fa4b6c111b682ca7c066cc1dedc140}{pause()}} more than once S\+H\+O\+U\+LD N\+OT have any effect. Similarly, calling this after {\ttfamily \hyperlink{classReact_1_1Socket_1_1LimitingServer_aa302b2380b40640a04774a766ea45b16}{close()}} is a N\+O-\/\+OP.
+
+\begin{DoxySeeAlso}{See also}
+self\+::resume() 
+\end{DoxySeeAlso}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_a495906f6aad0e859b464793918dad851}{React\textbackslash{}\+Socket\textbackslash{}\+Server\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Socket_1_1LimitingServer_a427f3fe36de18a791f4e0a11ce5b3d69}\label{classReact_1_1Socket_1_1LimitingServer_a427f3fe36de18a791f4e0a11ce5b3d69}} 
+\index{React\+::\+Socket\+::\+Limiting\+Server@{React\+::\+Socket\+::\+Limiting\+Server}!resume@{resume}}
+\index{resume@{resume}!React\+::\+Socket\+::\+Limiting\+Server@{React\+::\+Socket\+::\+Limiting\+Server}}
+\subsubsection{\texorpdfstring{resume()}{resume()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Limiting\+Server\+::resume (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Resumes accepting new incoming connections.
+
+Re-\/attach the socket resource to the Event\+Loop after a previous {\ttfamily \hyperlink{classReact_1_1Socket_1_1LimitingServer_af8fa4b6c111b682ca7c066cc1dedc140}{pause()}}.
+
+
+\begin{DoxyCode}
+$socket->pause();
+
+\hyperlink{classReact_1_1EventLoop_1_1Loop_a42c08c7b01ed5b04b79b75d8d40a48b8}{Loop::addTimer}(1.0, \textcolor{keyword}{function} () use ($socket) \{
+    $socket->resume();
+\});
+\end{DoxyCode}
+
+
+Note that both methods can be called any number of times, in particular calling {\ttfamily \hyperlink{classReact_1_1Socket_1_1LimitingServer_a427f3fe36de18a791f4e0a11ce5b3d69}{resume()}} without a prior {\ttfamily \hyperlink{classReact_1_1Socket_1_1LimitingServer_af8fa4b6c111b682ca7c066cc1dedc140}{pause()}} S\+H\+O\+U\+LD N\+OT have any effect. Similarly, calling this after {\ttfamily \hyperlink{classReact_1_1Socket_1_1LimitingServer_aa302b2380b40640a04774a766ea45b16}{close()}} is a N\+O-\/\+OP.
+
+\begin{DoxySeeAlso}{See also}
+self\+::pause() 
+\end{DoxySeeAlso}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Socket_1_1ServerInterface_abec36533b2587ff4450f1fb198715b1b}{React\textbackslash{}\+Socket\textbackslash{}\+Server\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/socket/src/Limiting\+Server.\+php\end{DoxyCompactItemize}

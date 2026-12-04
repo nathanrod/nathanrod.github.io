@@ -1,0 +1,99 @@
+\hypertarget{classPhpCsFixer_1_1Preg}{}\section{Php\+Cs\+Fixer\textbackslash{}Preg Class Reference}
+\label{classPhpCsFixer_1_1Preg}\index{Php\+Cs\+Fixer\textbackslash{}\+Preg@{Php\+Cs\+Fixer\textbackslash{}\+Preg}}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{classPhpCsFixer_1_1Preg_adaefae0b84d066cd44d0fed5ef23d289}{match} (string \$pattern, string \$subject, ?array \&\$matches=null, int \$flags=0, int \$offset=0)
+\item 
+static \hyperlink{classPhpCsFixer_1_1Preg_a2eeba5d3f77021c43f560eab81cf1204}{match\+All} (string \$pattern, string \$subject, ?array \&\$matches=null, int \$flags=P\+R\+E\+G\+\_\+\+P\+A\+T\+T\+E\+R\+N\+\_\+\+O\+R\+D\+ER, int \$offset=0)
+\item 
+static \hyperlink{classPhpCsFixer_1_1Preg_a708eb8116610bf8c95fd49cf4323a654}{replace} (string \$pattern, string \$replacement, \$subject, int \$limit=-\/1, ?int \&\$count=null)
+\item 
+static \hyperlink{classPhpCsFixer_1_1Preg_ac1974b7ee37029168c92488fde1e0eb3}{replace\+Callback} (string \$pattern, callable \$callback, string \$subject, int \$limit=-\/1, ?int \&\$count=null)
+\item 
+static \hyperlink{classPhpCsFixer_1_1Preg_a452f97e10cc56646610ad5dcb8de7f7b}{split} (string \$pattern, string \$subject, int \$limit=-\/1, int \$flags=0)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+This class replaces preg\+\_\+$\ast$ functions to better handling U\+T\+F8 strings, ensuring no matter \char`\"{}u\char`\"{} modifier is present or absent subject will be handled correctly.
+
+\begin{DoxyAuthor}{Author}
+Kuba Werłos \href{mailto:werlos@gmail.com}{\tt werlos@gmail.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Preg_adaefae0b84d066cd44d0fed5ef23d289}\label{classPhpCsFixer_1_1Preg_adaefae0b84d066cd44d0fed5ef23d289}} 
+\index{Php\+Cs\+Fixer\+::\+Preg@{Php\+Cs\+Fixer\+::\+Preg}!match@{match}}
+\index{match@{match}!Php\+Cs\+Fixer\+::\+Preg@{Php\+Cs\+Fixer\+::\+Preg}}
+\subsubsection{\texorpdfstring{match()}{match()}}
+{\footnotesize\ttfamily static Php\+Cs\+Fixer\textbackslash{}\+Preg\+::match (\begin{DoxyParamCaption}\item[{string}]{\$pattern,  }\item[{string}]{\$subject,  }\item[{?array \&}]{\$matches = {\ttfamily null},  }\item[{int}]{\$flags = {\ttfamily 0},  }\item[{int}]{\$offset = {\ttfamily 0} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+\begin{DoxyParams}{Parameters}
+{\em array$<$array-\/key,mixed$>$} & \$matches \\
+\hline
+{\em int-\/mask$<$\+P\+R\+E\+G\+\_\+\+O\+F\+F\+S\+E\+T\+\_\+\+C\+A\+P\+T\+U\+RE,P\+R\+E\+G\+\_\+\+U\+N\+M\+A\+T\+C\+H\+E\+D\+\_\+\+A\+S\+\_\+\+N\+U\+L\+L$>$} & \$flags\\
+\hline
+{\em } & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Preg_a2eeba5d3f77021c43f560eab81cf1204}\label{classPhpCsFixer_1_1Preg_a2eeba5d3f77021c43f560eab81cf1204}} 
+\index{Php\+Cs\+Fixer\+::\+Preg@{Php\+Cs\+Fixer\+::\+Preg}!match\+All@{match\+All}}
+\index{match\+All@{match\+All}!Php\+Cs\+Fixer\+::\+Preg@{Php\+Cs\+Fixer\+::\+Preg}}
+\subsubsection{\texorpdfstring{match\+All()}{matchAll()}}
+{\footnotesize\ttfamily static Php\+Cs\+Fixer\textbackslash{}\+Preg\+::match\+All (\begin{DoxyParamCaption}\item[{string}]{\$pattern,  }\item[{string}]{\$subject,  }\item[{?array \&}]{\$matches = {\ttfamily null},  }\item[{int}]{\$flags = {\ttfamily PREG\+\_\+PATTERN\+\_\+ORDER},  }\item[{int}]{\$offset = {\ttfamily 0} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+\begin{DoxyParams}{Parameters}
+{\em array$<$array-\/key,mixed$>$} & \$matches \\
+\hline
+{\em int-\/mask$<$\+P\+R\+E\+G\+\_\+\+P\+A\+T\+T\+E\+R\+N\+\_\+\+O\+R\+D\+ER,P\+R\+E\+G\+\_\+\+S\+E\+T\+\_\+\+O\+R\+D\+ER,P\+R\+E\+G\+\_\+\+O\+F\+F\+S\+E\+T\+\_\+\+C\+A\+P\+T\+U\+RE,P\+R\+E\+G\+\_\+\+U\+N\+M\+A\+T\+C\+H\+E\+D\+\_\+\+A\+S\+\_\+\+N\+U\+L\+L$>$} & \$flags\\
+\hline
+{\em } & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Preg_a708eb8116610bf8c95fd49cf4323a654}\label{classPhpCsFixer_1_1Preg_a708eb8116610bf8c95fd49cf4323a654}} 
+\index{Php\+Cs\+Fixer\+::\+Preg@{Php\+Cs\+Fixer\+::\+Preg}!replace@{replace}}
+\index{replace@{replace}!Php\+Cs\+Fixer\+::\+Preg@{Php\+Cs\+Fixer\+::\+Preg}}
+\subsubsection{\texorpdfstring{replace()}{replace()}}
+{\footnotesize\ttfamily static Php\+Cs\+Fixer\textbackslash{}\+Preg\+::replace (\begin{DoxyParamCaption}\item[{string}]{\$pattern,  }\item[{string}]{\$replacement,  }\item[{}]{\$subject,  }\item[{int}]{\$limit = {\ttfamily -\/1},  }\item[{?int \&}]{\$count = {\ttfamily null} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+\begin{DoxyParams}{Parameters}
+{\em array$<$array-\/key,string$>$$\vert$string} & \$subject\\
+\hline
+{\em } & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Preg_ac1974b7ee37029168c92488fde1e0eb3}\label{classPhpCsFixer_1_1Preg_ac1974b7ee37029168c92488fde1e0eb3}} 
+\index{Php\+Cs\+Fixer\+::\+Preg@{Php\+Cs\+Fixer\+::\+Preg}!replace\+Callback@{replace\+Callback}}
+\index{replace\+Callback@{replace\+Callback}!Php\+Cs\+Fixer\+::\+Preg@{Php\+Cs\+Fixer\+::\+Preg}}
+\subsubsection{\texorpdfstring{replace\+Callback()}{replaceCallback()}}
+{\footnotesize\ttfamily static Php\+Cs\+Fixer\textbackslash{}\+Preg\+::replace\+Callback (\begin{DoxyParamCaption}\item[{string}]{\$pattern,  }\item[{callable}]{\$callback,  }\item[{string}]{\$subject,  }\item[{int}]{\$limit = {\ttfamily -\/1},  }\item[{?int \&}]{\$count = {\ttfamily null} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+\begin{DoxyParams}{Parameters}
+{\em } & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Preg_a452f97e10cc56646610ad5dcb8de7f7b}\label{classPhpCsFixer_1_1Preg_a452f97e10cc56646610ad5dcb8de7f7b}} 
+\index{Php\+Cs\+Fixer\+::\+Preg@{Php\+Cs\+Fixer\+::\+Preg}!split@{split}}
+\index{split@{split}!Php\+Cs\+Fixer\+::\+Preg@{Php\+Cs\+Fixer\+::\+Preg}}
+\subsubsection{\texorpdfstring{split()}{split()}}
+{\footnotesize\ttfamily static Php\+Cs\+Fixer\textbackslash{}\+Preg\+::split (\begin{DoxyParamCaption}\item[{string}]{\$pattern,  }\item[{string}]{\$subject,  }\item[{int}]{\$limit = {\ttfamily -\/1},  }\item[{int}]{\$flags = {\ttfamily 0} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+\begin{DoxyReturn}{Returns}
+list$<$string$>$
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em \hyperlink{classPhpCsFixer_1_1PregException}{Preg\+Exception}} & \\
+\hline
+\end{DoxyExceptions}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/friendsofphp/php-\/cs-\/fixer/src/Preg.\+php\end{DoxyCompactItemize}

@@ -1,0 +1,67 @@
+\hypertarget{classReact_1_1Dns_1_1Query_1_1Query}{}\section{React\textbackslash{}Dns\textbackslash{}Query\textbackslash{}Query Class Reference}
+\label{classReact_1_1Dns_1_1Query_1_1Query}\index{React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Query@{React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Query}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classReact_1_1Dns_1_1Query_1_1Query_a4d7337883b024f4ea4feeaa68268d5e6}{\+\_\+\+\_\+construct} (\$name, \$type, \$class)
+\item 
+\hyperlink{classReact_1_1Dns_1_1Query_1_1Query_ae187d7e34d01c03cd07e7eef6e6340e8}{describe} ()
+\end{DoxyCompactItemize}
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Query_1_1Query_a710fd3a216d8a24282969e3826ee2d8e}\label{classReact_1_1Dns_1_1Query_1_1Query_a710fd3a216d8a24282969e3826ee2d8e}} 
+{\bfseries \$name}
+\item 
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Query_1_1Query_ac716f3f9e24b1c835eea9ceb508e47b7}\label{classReact_1_1Dns_1_1Query_1_1Query_ac716f3f9e24b1c835eea9ceb508e47b7}} 
+{\bfseries \$type}
+\item 
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Query_1_1Query_a64f1c0e1fcedc1251f9e1ed824460fab}\label{classReact_1_1Dns_1_1Query_1_1Query_a64f1c0e1fcedc1251f9e1ed824460fab}} 
+{\bfseries \$class}
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+This class represents a single question in a query/response message
+
+It uses a structure similar to {\ttfamily \textbackslash{}React\textbackslash{}Dns\textbackslash{}Message\textbackslash{}Record}, but does not contain fields for resulting T\+TL and resulting record data (I\+Ps etc.).
+
+\hyperlink{}{https\+://tools.\+ietf.\+org/html/rfc1035\#section-\/4.\+1.\+2}
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Query_1_1Query_a4d7337883b024f4ea4feeaa68268d5e6}\label{classReact_1_1Dns_1_1Query_1_1Query_a4d7337883b024f4ea4feeaa68268d5e6}} 
+\index{React\+::\+Dns\+::\+Query\+::\+Query@{React\+::\+Dns\+::\+Query\+::\+Query}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!React\+::\+Dns\+::\+Query\+::\+Query@{React\+::\+Dns\+::\+Query\+::\+Query}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Query\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{}]{\$name,  }\item[{}]{\$type,  }\item[{}]{\$class }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$name} & query name, i.\+e. hostname to look up \\
+\hline
+int & {\em \$type} & query type, see Message\+::\+T\+Y\+P\+E\+\_\+$\ast$ constants \\
+\hline
+int & {\em \$class} & query class, see Message\+::\+C\+L\+A\+S\+S\+\_\+\+IN constant \\
+\hline
+\end{DoxyParams}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Query_1_1Query_ae187d7e34d01c03cd07e7eef6e6340e8}\label{classReact_1_1Dns_1_1Query_1_1Query_ae187d7e34d01c03cd07e7eef6e6340e8}} 
+\index{React\+::\+Dns\+::\+Query\+::\+Query@{React\+::\+Dns\+::\+Query\+::\+Query}!describe@{describe}}
+\index{describe@{describe}!React\+::\+Dns\+::\+Query\+::\+Query@{React\+::\+Dns\+::\+Query\+::\+Query}}
+\subsubsection{\texorpdfstring{describe()}{describe()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Dns\textbackslash{}\+Query\textbackslash{}\+Query\+::describe (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Describes the hostname and query type/class for this query
+
+The output format is supposed to be human readable and is subject to change. The format is inspired by R\+FC 3597 when handling unkown types/classes.
+
+\begin{DoxyReturn}{Returns}
+string \char`\"{}example.\+com (\+A)\char`\"{} or \char`\"{}example.\+com (\+C\+L\+A\+S\+S0 T\+Y\+P\+E1234)\char`\"{} \hyperlink{}{https\+://tools.\+ietf.\+org/html/rfc3597}
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/dns/src/\+Query/Query.\+php\end{DoxyCompactItemize}

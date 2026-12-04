@@ -1,0 +1,305 @@
+\hypertarget{interfacePsr_1_1Http_1_1Message_1_1StreamInterface}{}\section{Psr\textbackslash{}Http\textbackslash{}Message\textbackslash{}Stream\+Interface Interface Reference}
+\label{interfacePsr_1_1Http_1_1Message_1_1StreamInterface}\index{Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface@{Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface}}
+
+
+Inheritance diagram for Psr\textbackslash{}Http\textbackslash{}Message\textbackslash{}Stream\+Interface\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{interfacePsr_1_1Http_1_1Message_1_1StreamInterface__inherit__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a72df4e8851ae1a81087f3415fd6d73cd}{\+\_\+\+\_\+to\+String} ()
+\item 
+\hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a0bbd0c821da0ee0c319f9867ff77c598}{close} ()
+\item 
+\hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a1670dba880a8c14690746732960d4c9c}{detach} ()
+\item 
+\hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a85b9ff28e3ee39d95a47e623d866cf76}{get\+Size} ()
+\item 
+\hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a9aa2f88a38f496d74100f42ddf0656ef}{tell} ()
+\item 
+\hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a502cc5ca370c6925b78d95d86d68777c}{eof} ()
+\item 
+\hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_ad4a27548fd51bd12390d798981a1622b}{is\+Seekable} ()
+\item 
+\hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a87cff42eb4e13a5c9fd163488d4982d9}{seek} (int \$offset, int \$whence=S\+E\+E\+K\+\_\+\+S\+ET)
+\item 
+\hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a48721ef4d5097250a3f94515938393c9}{rewind} ()
+\item 
+\hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a79287940d75d1951b831879fdc493883}{is\+Writable} ()
+\item 
+\hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_ad1516fb049f8ae1198350006f90ed866}{write} (string \$string)
+\item 
+\hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_aecf78407aa241622ae200a9faa471d32}{is\+Readable} ()
+\item 
+\hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_aca95619bcd058ac3d2cbb98ed24f6979}{read} (int \$length)
+\item 
+\hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a77f73d536f77e4a4e281d548ee905276}{get\+Contents} ()
+\item 
+\hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a50f840e956d2a19b618a1c819df281c9}{get\+Metadata} (?string \$key=null)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Describes a data stream.
+
+Typically, an instance will wrap a P\+HP stream; this interface provides a wrapper around the most common operations, including serialization of the entire stream to a string. 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a72df4e8851ae1a81087f3415fd6d73cd}\label{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a72df4e8851ae1a81087f3415fd6d73cd}} 
+\index{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}!\+\_\+\+\_\+to\+String@{\+\_\+\+\_\+to\+String}}
+\index{\+\_\+\+\_\+to\+String@{\+\_\+\+\_\+to\+String}!Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+to\+String()}{\_\_toString()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface\+::\+\_\+\+\_\+to\+String (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Reads all data from the stream into a string, from the beginning to end.
+
+This method M\+U\+ST attempt to seek to the beginning of the stream before reading data and read the stream until the end is reached.
+
+Warning\+: This could attempt to load a large amount of data into memory.
+
+This method M\+U\+ST N\+OT raise an exception in order to conform with P\+HP\textquotesingle{}s string casting operations.
+
+\begin{DoxySeeAlso}{See also}
+\href{http://php.net/manual/en/language.oop5.magic.php#object.tostring}{\tt http\+://php.\+net/manual/en/language.\+oop5.\+magic.\+php\#object.\+tostring} 
+\end{DoxySeeAlso}
+\begin{DoxyReturn}{Returns}
+string 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Http_1_1Io_1_1HttpBodyStream_a602d6cf4cc06bccc6550b534df9470ab}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Http\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1ReadableBodyStream_ab9a78a71b5d92d4076fc10edcd89ea12}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Readable\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_aa02fdb1f6d7b6924983bb67774a59dad}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream}, and \hyperlink{classReact_1_1Http_1_1Io_1_1BufferedBody_aeace92b5f95d0600b7ff2f519d8b4d9f}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Buffered\+Body}.
+
+\mbox{\Hypertarget{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a0bbd0c821da0ee0c319f9867ff77c598}\label{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a0bbd0c821da0ee0c319f9867ff77c598}} 
+\index{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}!close@{close}}
+\index{close@{close}!Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}}
+\subsubsection{\texorpdfstring{close()}{close()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface\+::close (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Closes the stream and any underlying resources.
+
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Http_1_1Io_1_1HttpBodyStream_affb57063851ed9d4e1e98de41d8383e0}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Http\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_aaa87ebded754418080dace62903c969e}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1ReadableBodyStream_a69f88c04741ec6898f57620dfa6feb1a}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Readable\+Body\+Stream}, and \hyperlink{classReact_1_1Http_1_1Io_1_1BufferedBody_a239bed6b820b9ad13187243c1bfb57f8}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Buffered\+Body}.
+
+\mbox{\Hypertarget{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a1670dba880a8c14690746732960d4c9c}\label{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a1670dba880a8c14690746732960d4c9c}} 
+\index{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}!detach@{detach}}
+\index{detach@{detach}!Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}}
+\subsubsection{\texorpdfstring{detach()}{detach()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface\+::detach (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Separates any underlying resources from the stream.
+
+After the stream has been detached, the stream is in an unusable state.
+
+\begin{DoxyReturn}{Returns}
+resource$\vert$null Underlying P\+HP stream, if any 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Http_1_1Io_1_1HttpBodyStream_aa7a36267a8e7d7f9f3d66e30dce6f935}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Http\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1ReadableBodyStream_a2aab6dd3d33fd81490f4711c7fb72f25}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Readable\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_af02010160ea422484a9762250438e51d}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream}, and \hyperlink{classReact_1_1Http_1_1Io_1_1BufferedBody_a358c24ebaa759a1a7e5aac08098698f1}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Buffered\+Body}.
+
+\mbox{\Hypertarget{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a502cc5ca370c6925b78d95d86d68777c}\label{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a502cc5ca370c6925b78d95d86d68777c}} 
+\index{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}!eof@{eof}}
+\index{eof@{eof}!Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}}
+\subsubsection{\texorpdfstring{eof()}{eof()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface\+::eof (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns true if the stream is at the end of the stream.
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Http_1_1Io_1_1HttpBodyStream_a86af71a68d635c7e8ee6b97903340277}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Http\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_ae1a44e7925f574d5d11cc3cd13179fc5}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1ReadableBodyStream_a6b93ff20703af89b794b4105965f1e04}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Readable\+Body\+Stream}, and \hyperlink{classReact_1_1Http_1_1Io_1_1BufferedBody_ac07f463114376dad0b5283d4b9518096}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Buffered\+Body}.
+
+\mbox{\Hypertarget{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a77f73d536f77e4a4e281d548ee905276}\label{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a77f73d536f77e4a4e281d548ee905276}} 
+\index{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}!get\+Contents@{get\+Contents}}
+\index{get\+Contents@{get\+Contents}!Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}}
+\subsubsection{\texorpdfstring{get\+Contents()}{getContents()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface\+::get\+Contents (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns the remaining contents in a string
+
+\begin{DoxyReturn}{Returns}
+string 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+
+
+Implemented in \hyperlink{classReact_1_1Http_1_1Io_1_1BufferedBody_a3ff175ec33c34d11a5c5878f4c0bd5c3}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Buffered\+Body}, \hyperlink{classReact_1_1Http_1_1Io_1_1HttpBodyStream_ac73c7054e8f1012492c7e43ac2cb1f76}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Http\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a31e07be7525c837c12c4a2b359ce5b58}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream}, and \hyperlink{classReact_1_1Http_1_1Io_1_1ReadableBodyStream_a651014f684667fddad16d78c90254afd}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Readable\+Body\+Stream}.
+
+\mbox{\Hypertarget{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a50f840e956d2a19b618a1c819df281c9}\label{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a50f840e956d2a19b618a1c819df281c9}} 
+\index{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}!get\+Metadata@{get\+Metadata}}
+\index{get\+Metadata@{get\+Metadata}!Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}}
+\subsubsection{\texorpdfstring{get\+Metadata()}{getMetadata()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface\+::get\+Metadata (\begin{DoxyParamCaption}\item[{?string}]{\$key = {\ttfamily null} }\end{DoxyParamCaption})}
+
+Get stream metadata as an associative array or retrieve a specific key.
+
+The keys returned are identical to the keys returned from P\+HP\textquotesingle{}s stream\+\_\+get\+\_\+meta\+\_\+data() function.
+
+\hyperlink{}{string$\vert$null \$key Specific metadata to retrieve.  array$\vert$mixed$\vert$null Returns an associative array if no key is provided. Returns a specific key value if a key is provided and the value is found, or null if the key is not found. }\mbox{\Hypertarget{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a85b9ff28e3ee39d95a47e623d866cf76}\label{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a85b9ff28e3ee39d95a47e623d866cf76}} 
+\index{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}!get\+Size@{get\+Size}}
+\index{get\+Size@{get\+Size}!Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}}
+\subsubsection{\texorpdfstring{get\+Size()}{getSize()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface\+::get\+Size (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Get the size of the stream if known.
+
+\begin{DoxyReturn}{Returns}
+int$\vert$null Returns the size in bytes if known, or null if unknown. 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Http_1_1Io_1_1ReadableBodyStream_aacc1e6cb055ea524d7cf834600a429ef}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Readable\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1HttpBodyStream_a12585f9a44378b6c94e0436de9ae0690}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Http\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_afb6958e835ee78ce1859e04fdef22ace}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream}, and \hyperlink{classReact_1_1Http_1_1Io_1_1BufferedBody_a8769bcc6d55a6a603ad93f494de82520}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Buffered\+Body}.
+
+\mbox{\Hypertarget{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_aecf78407aa241622ae200a9faa471d32}\label{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_aecf78407aa241622ae200a9faa471d32}} 
+\index{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}!is\+Readable@{is\+Readable}}
+\index{is\+Readable@{is\+Readable}!Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}}
+\subsubsection{\texorpdfstring{is\+Readable()}{isReadable()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface\+::is\+Readable (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns whether or not the stream is readable.
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Http_1_1Io_1_1BufferedBody_aab704aa686a083b73b2aa3e3a54931f6}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Buffered\+Body}, \hyperlink{classReact_1_1Http_1_1Io_1_1ReadableBodyStream_a81bc59adc5a04b56a785527d264b484a}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Readable\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1HttpBodyStream_a2ac6f1b6970e60a2d2a9b299e4eb66e9}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Http\+Body\+Stream}, and \hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a2a3996ac8f41cce3ed4e7e6d4308026d}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream}.
+
+\mbox{\Hypertarget{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_ad4a27548fd51bd12390d798981a1622b}\label{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_ad4a27548fd51bd12390d798981a1622b}} 
+\index{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}!is\+Seekable@{is\+Seekable}}
+\index{is\+Seekable@{is\+Seekable}!Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}}
+\subsubsection{\texorpdfstring{is\+Seekable()}{isSeekable()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface\+::is\+Seekable (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns whether or not the stream is seekable.
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Http_1_1Io_1_1HttpBodyStream_a44fbd96fdfac2268fa5c3b5331b66ce3}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Http\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1ReadableBodyStream_a1915220022015501484ac430fa05358b}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Readable\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a1ba94ab11502bdfc5e7afb45ec736c11}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream}, and \hyperlink{classReact_1_1Http_1_1Io_1_1BufferedBody_abcb24a90020347bd35529c05f0637d84}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Buffered\+Body}.
+
+\mbox{\Hypertarget{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a79287940d75d1951b831879fdc493883}\label{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a79287940d75d1951b831879fdc493883}} 
+\index{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}!is\+Writable@{is\+Writable}}
+\index{is\+Writable@{is\+Writable}!Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}}
+\subsubsection{\texorpdfstring{is\+Writable()}{isWritable()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface\+::is\+Writable (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns whether or not the stream is writable.
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classReact_1_1Http_1_1Io_1_1HttpBodyStream_a8146a8c5d4325c376bcdf6f5b765db59}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Http\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1ReadableBodyStream_acf7cadd5166eadd06806a18fff155f11}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Readable\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a1e4c90694397d819858541c86f18558e}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream}, and \hyperlink{classReact_1_1Http_1_1Io_1_1BufferedBody_a53d458d5e7dc5095b9f46e0702ad4c4e}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Buffered\+Body}.
+
+\mbox{\Hypertarget{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_aca95619bcd058ac3d2cbb98ed24f6979}\label{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_aca95619bcd058ac3d2cbb98ed24f6979}} 
+\index{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}!read@{read}}
+\index{read@{read}!Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}}
+\subsubsection{\texorpdfstring{read()}{read()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface\+::read (\begin{DoxyParamCaption}\item[{int}]{\$length }\end{DoxyParamCaption})}
+
+Read data from the stream.
+
+
+\begin{DoxyParams}[1]{Parameters}
+int & {\em \$length} & Read up to \$length bytes from the object and return them. Fewer than \$length bytes may be returned if underlying stream call returns fewer bytes. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+string Returns the data read from the stream, or an empty string if no bytes are available. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a48721ef4d5097250a3f94515938393c9}\label{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a48721ef4d5097250a3f94515938393c9}} 
+\index{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}!rewind@{rewind}}
+\index{rewind@{rewind}!Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}}
+\subsubsection{\texorpdfstring{rewind()}{rewind()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface\+::rewind (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Seek to the beginning of the stream.
+
+If the stream is not seekable, this method will raise an exception; otherwise, it will perform a seek(0).
+
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a87cff42eb4e13a5c9fd163488d4982d9}{seek()} \hyperlink{}{on failure. }
+\end{DoxySeeAlso}
+
+
+Implemented in \hyperlink{classReact_1_1Http_1_1Io_1_1HttpBodyStream_a7f3bc20d040459e1da09224b2777d277}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Http\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1ReadableBodyStream_a0a1e480076474d85b139ecf235ad4bb5}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Readable\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a02e57da407a21184082aebab77b74951}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream}, and \hyperlink{classReact_1_1Http_1_1Io_1_1BufferedBody_a5e1af7e6b6b68cf61296a6cc211a4ba5}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Buffered\+Body}.
+
+\mbox{\Hypertarget{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a87cff42eb4e13a5c9fd163488d4982d9}\label{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a87cff42eb4e13a5c9fd163488d4982d9}} 
+\index{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}!seek@{seek}}
+\index{seek@{seek}!Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}}
+\subsubsection{\texorpdfstring{seek()}{seek()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface\+::seek (\begin{DoxyParamCaption}\item[{int}]{\$offset,  }\item[{int}]{\$whence = {\ttfamily SEEK\+\_\+SET} }\end{DoxyParamCaption})}
+
+Seek to a position in the stream.
+
+\hyperlink{}{int \$offset Stream offset  int \$whence Specifies how the cursor position will be calculated based on the seek offset. Valid values are identical to the built-\/in P\+HP \$whence values for {\ttfamily fseek()}. S\+E\+E\+K\+\_\+\+S\+E\+T\+: Set position equal to offset bytes S\+E\+E\+K\+\_\+\+C\+U\+R\+: Set position to current location plus offset S\+E\+E\+K\+\_\+\+E\+N\+D\+: Set position to end-\/of-\/stream plus offset.   on failure. }\mbox{\Hypertarget{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a9aa2f88a38f496d74100f42ddf0656ef}\label{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_a9aa2f88a38f496d74100f42ddf0656ef}} 
+\index{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}!tell@{tell}}
+\index{tell@{tell}!Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}}
+\subsubsection{\texorpdfstring{tell()}{tell()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface\+::tell (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns the current position of the file read/write pointer
+
+\begin{DoxyReturn}{Returns}
+int Position of the file pointer 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+
+
+Implemented in \hyperlink{classReact_1_1Http_1_1Io_1_1HttpBodyStream_a9a96a9a8168a3071d0d3b7cca9627c87}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Http\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1ReadableBodyStream_a19e7b5c7082fbc0a3549abe141d983d5}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Readable\+Body\+Stream}, \hyperlink{classReact_1_1Http_1_1Io_1_1EmptyBodyStream_a1c727fab67ecdfe6634cd00cde54d6c2}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Empty\+Body\+Stream}, and \hyperlink{classReact_1_1Http_1_1Io_1_1BufferedBody_a9976c78439f6d42143428808d1351f21}{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Buffered\+Body}.
+
+\mbox{\Hypertarget{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_ad1516fb049f8ae1198350006f90ed866}\label{interfacePsr_1_1Http_1_1Message_1_1StreamInterface_ad1516fb049f8ae1198350006f90ed866}} 
+\index{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}!write@{write}}
+\index{write@{write}!Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface@{Psr\+::\+Http\+::\+Message\+::\+Stream\+Interface}}
+\subsubsection{\texorpdfstring{write()}{write()}}
+{\footnotesize\ttfamily Psr\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Stream\+Interface\+::write (\begin{DoxyParamCaption}\item[{string}]{\$string }\end{DoxyParamCaption})}
+
+Write data to the stream.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$string} & The string that is to be written. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+int Returns the number of bytes written to the stream. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+
+
+The documentation for this interface was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/psr/http-\/message/src/Stream\+Interface.\+php\end{DoxyCompactItemize}

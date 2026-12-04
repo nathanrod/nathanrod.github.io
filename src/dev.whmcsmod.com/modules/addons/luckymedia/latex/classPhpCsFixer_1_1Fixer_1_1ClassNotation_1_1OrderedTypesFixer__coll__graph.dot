@@ -1,0 +1,14 @@
+digraph "PhpCsFixer\Fixer\ClassNotation\OrderedTypesFixer"
+{
+  edge [fontname="Helvetica",fontsize="10",labelfontname="Helvetica",labelfontsize="10"];
+  node [fontname="Helvetica",fontsize="10",shape=record];
+  Node4 [label="PhpCsFixer\\Fixer\\ClassNotation\l\\OrderedTypesFixer",height=0.2,width=0.4,color="black", fillcolor="grey75", style="filled", fontcolor="black"];
+  Node5 -> Node4 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node5 [label="PhpCsFixer\\Fixer\\Configurable\lFixerInterface",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$interfacePhpCsFixer_1_1Fixer_1_1ConfigurableFixerInterface.html"];
+  Node6 -> Node5 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node6 [label="PhpCsFixer\\Fixer\\FixerInterface",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$interfacePhpCsFixer_1_1Fixer_1_1FixerInterface.html"];
+  Node7 -> Node4 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node7 [label="PhpCsFixer\\AbstractFixer",height=0.2,width=0.4,color="black", fillcolor="white", style="filled",URL="$classPhpCsFixer_1_1AbstractFixer.html"];
+  Node6 -> Node7 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+  Node5 -> Node4 [dir="back",color="midnightblue",fontsize="10",style="solid"];
+}

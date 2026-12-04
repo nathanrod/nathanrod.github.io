@@ -1,0 +1,426 @@
+\hypertarget{classReact_1_1Stream_1_1CompositeStream}{}\section{React\textbackslash{}Stream\textbackslash{}Composite\+Stream Class Reference}
+\label{classReact_1_1Stream_1_1CompositeStream}\index{React\textbackslash{}\+Stream\textbackslash{}\+Composite\+Stream@{React\textbackslash{}\+Stream\textbackslash{}\+Composite\+Stream}}
+
+
+Inheritance diagram for React\textbackslash{}Stream\textbackslash{}Composite\+Stream\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classReact_1_1Stream_1_1CompositeStream__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Stream\textbackslash{}Composite\+Stream\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classReact_1_1Stream_1_1CompositeStream__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classReact_1_1Stream_1_1CompositeStream_a883100fcc0ced15c7f39aaa3f7115161}\label{classReact_1_1Stream_1_1CompositeStream_a883100fcc0ced15c7f39aaa3f7115161}} 
+{\bfseries \+\_\+\+\_\+construct} (\hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface}{Readable\+Stream\+Interface} \$readable, \hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface}{Writable\+Stream\+Interface} \$writable)
+\item 
+\hyperlink{classReact_1_1Stream_1_1CompositeStream_a4bf2c6769a4f3053a7d4086e981f3e2d}{is\+Readable} ()
+\item 
+\hyperlink{classReact_1_1Stream_1_1CompositeStream_a8dfd5d30078dcebbfb4cfc97a7af9d4d}{pause} ()
+\item 
+\hyperlink{classReact_1_1Stream_1_1CompositeStream_a944277f8ddc169f6ff88db6523d2c906}{resume} ()
+\item 
+\hyperlink{classReact_1_1Stream_1_1CompositeStream_a54824780e2164527111d15afffcb10ab}{pipe} (\hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface}{Writable\+Stream\+Interface} \$dest, array \$options=array())
+\item 
+\hyperlink{classReact_1_1Stream_1_1CompositeStream_a280ccb6d74572719e6ee57aafd2691d2}{is\+Writable} ()
+\item 
+\hyperlink{classReact_1_1Stream_1_1CompositeStream_ac4b972f472c367db5faf2ad8064800cc}{write} (\$data)
+\item 
+\hyperlink{classReact_1_1Stream_1_1CompositeStream_a8456f64b24429a92f24b06e202348834}{end} (\$data=null)
+\item 
+\hyperlink{classReact_1_1Stream_1_1CompositeStream_a8efb6b8f737940b19fbf83c3798af28c}{close} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Stream_1_1CompositeStream_a8efb6b8f737940b19fbf83c3798af28c}\label{classReact_1_1Stream_1_1CompositeStream_a8efb6b8f737940b19fbf83c3798af28c}} 
+\index{React\+::\+Stream\+::\+Composite\+Stream@{React\+::\+Stream\+::\+Composite\+Stream}!close@{close}}
+\index{close@{close}!React\+::\+Stream\+::\+Composite\+Stream@{React\+::\+Stream\+::\+Composite\+Stream}}
+\subsubsection{\texorpdfstring{close()}{close()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Stream\textbackslash{}\+Composite\+Stream\+::close (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Closes the stream (forcefully).
+
+This method can be used to (forcefully) close the stream.
+
+
+\begin{DoxyCode}
+$stream->close();
+\end{DoxyCode}
+
+
+Once the stream is closed, it S\+H\+O\+U\+LD emit a {\ttfamily close} event. Note that this event S\+H\+O\+U\+LD N\+OT be emitted more than once, in particular if this method is called multiple times.
+
+After calling this method, the stream M\+U\+ST switch into a non-\/readable mode, see also {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_a4bf2c6769a4f3053a7d4086e981f3e2d}{is\+Readable()}}. This means that no further {\ttfamily data} or {\ttfamily end} events S\+H\+O\+U\+LD be emitted.
+
+
+\begin{DoxyCode}
+$stream->close();
+assert($stream->isReadable() === \textcolor{keyword}{false});
+
+$stream->on(\textcolor{stringliteral}{'data'}, assertNeverCalled());
+$stream->on(\textcolor{stringliteral}{'end'}, assertNeverCalled());
+\end{DoxyCode}
+
+
+If this stream is a {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1DuplexStreamInterface}{Duplex\+Stream\+Interface}}, you should also notice how the writable side of the stream also implements a {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_a8efb6b8f737940b19fbf83c3798af28c}{close()}} method. In other words, after calling this method, the stream M\+U\+ST switch into non-\/writable A\+ND non-\/readable mode, see also {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_a280ccb6d74572719e6ee57aafd2691d2}{is\+Writable()}}. Note that this method should not be confused with the {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_a8456f64b24429a92f24b06e202348834}{end()}} method.
+
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface_a6bcf90af5cf8572f547d43b295ad5d7f}{Writable\+Stream\+Interface\+::close()} 
+\end{DoxySeeAlso}
+
+
+Implements \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a62aeeef98d31ba049d05478583108900}{React\textbackslash{}\+Stream\textbackslash{}\+Readable\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Stream_1_1CompositeStream_a8456f64b24429a92f24b06e202348834}\label{classReact_1_1Stream_1_1CompositeStream_a8456f64b24429a92f24b06e202348834}} 
+\index{React\+::\+Stream\+::\+Composite\+Stream@{React\+::\+Stream\+::\+Composite\+Stream}!end@{end}}
+\index{end@{end}!React\+::\+Stream\+::\+Composite\+Stream@{React\+::\+Stream\+::\+Composite\+Stream}}
+\subsubsection{\texorpdfstring{end()}{end()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Stream\textbackslash{}\+Composite\+Stream\+::end (\begin{DoxyParamCaption}\item[{}]{\$data = {\ttfamily null} }\end{DoxyParamCaption})}
+
+Successfully ends the stream (after optionally sending some final data).
+
+This method can be used to successfully end the stream, i.\+e. close the stream after sending out all data that is currently buffered.
+
+
+\begin{DoxyCode}
+$stream->write(\textcolor{stringliteral}{'hello'});
+$stream->write(\textcolor{stringliteral}{'world'});
+$stream->end();
+\end{DoxyCode}
+
+
+If there\textquotesingle{}s no data currently buffered and nothing to be flushed, then this method M\+AY {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_a8efb6b8f737940b19fbf83c3798af28c}{close()}} the stream immediately.
+
+If there\textquotesingle{}s still data in the buffer that needs to be flushed first, then this method S\+H\+O\+U\+LD try to write out this data and only then {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_a8efb6b8f737940b19fbf83c3798af28c}{close()}} the stream. Once the stream is closed, it S\+H\+O\+U\+LD emit a {\ttfamily close} event.
+
+Note that this interface gives you no control over explicitly flushing the buffered data, as finding the appropriate time for this is beyond the scope of this interface and left up to the implementation of this interface.
+
+Many common streams (such as a T\+C\+P/\+IP connection or file-\/based stream) may choose to buffer all given data and schedule a future flush by using an underlying Event\+Loop to check when the resource is actually writable.
+
+You can optionally pass some final data that is written to the stream before ending the stream. If a non-\/{\ttfamily null} value is given as {\ttfamily \$data}, then this method will behave just like calling {\ttfamily write(\$data)} before ending with no data.
+
+
+\begin{DoxyCode}
+\textcolor{comment}{// shorter version}
+$stream->end(\textcolor{stringliteral}{'bye'});
+
+\textcolor{comment}{// same as longer version}
+$stream->write(\textcolor{stringliteral}{'bye'});
+$stream->end();
+\end{DoxyCode}
+
+
+After calling this method, the stream M\+U\+ST switch into a non-\/writable mode, see also {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_a280ccb6d74572719e6ee57aafd2691d2}{is\+Writable()}}. This means that no further writes are possible, so any additional {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_ac4b972f472c367db5faf2ad8064800cc}{write()}} or {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_a8456f64b24429a92f24b06e202348834}{end()}} calls have no effect.
+
+
+\begin{DoxyCode}
+$stream->end();
+assert($stream->isWritable() === \textcolor{keyword}{false});
+
+$stream->write(\textcolor{stringliteral}{'nope'}); \textcolor{comment}{// NO-OP}
+$stream->end(); \textcolor{comment}{// NO-OP}
+\end{DoxyCode}
+
+
+If this stream is a {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1DuplexStreamInterface}{Duplex\+Stream\+Interface}}, calling this method S\+H\+O\+U\+LD also end its readable side, unless the stream supports half-\/open mode. In other words, after calling this method, these streams S\+H\+O\+U\+LD switch into non-\/writable A\+ND non-\/readable mode, see also {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_a4bf2c6769a4f3053a7d4086e981f3e2d}{is\+Readable()}}. This implies that in this case, the stream S\+H\+O\+U\+LD N\+OT emit any {\ttfamily data} or {\ttfamily end} events anymore. Streams M\+AY choose to use the {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_a8dfd5d30078dcebbfb4cfc97a7af9d4d}{pause()}} method logic for this, but special care may have to be taken to ensure a following call to the {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_a944277f8ddc169f6ff88db6523d2c906}{resume()}} method S\+H\+O\+U\+LD N\+OT continue emitting readable events.
+
+Note that this method should not be confused with the {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_a8efb6b8f737940b19fbf83c3798af28c}{close()}} method.
+
+
+\begin{DoxyParams}[1]{Parameters}
+mixed | string | null & {\em \$data} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface_af27a966f935ec09e60521d33b65644c0}{React\textbackslash{}\+Stream\textbackslash{}\+Writable\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Stream_1_1CompositeStream_a4bf2c6769a4f3053a7d4086e981f3e2d}\label{classReact_1_1Stream_1_1CompositeStream_a4bf2c6769a4f3053a7d4086e981f3e2d}} 
+\index{React\+::\+Stream\+::\+Composite\+Stream@{React\+::\+Stream\+::\+Composite\+Stream}!is\+Readable@{is\+Readable}}
+\index{is\+Readable@{is\+Readable}!React\+::\+Stream\+::\+Composite\+Stream@{React\+::\+Stream\+::\+Composite\+Stream}}
+\subsubsection{\texorpdfstring{is\+Readable()}{isReadable()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Stream\textbackslash{}\+Composite\+Stream\+::is\+Readable (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Checks whether this stream is in a readable state (not closed already).
+
+This method can be used to check if the stream still accepts incoming data events or if it is ended or closed already. Once the stream is non-\/readable, no further {\ttfamily data} or {\ttfamily end} events S\+H\+O\+U\+LD be emitted.
+
+
+\begin{DoxyCode}
+assert($stream->isReadable() === \textcolor{keyword}{false});
+
+$stream->on(\textcolor{stringliteral}{'data'}, assertNeverCalled());
+$stream->on(\textcolor{stringliteral}{'end'}, assertNeverCalled());
+\end{DoxyCode}
+
+
+A successfully opened stream always M\+U\+ST start in readable mode.
+
+Once the stream ends or closes, it M\+U\+ST switch to non-\/readable mode. This can happen any time, explicitly through {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_a8efb6b8f737940b19fbf83c3798af28c}{close()}} or implicitly due to a remote close or an unrecoverable transmission error. Once a stream has switched to non-\/readable mode, it M\+U\+ST N\+OT transition back to readable mode.
+
+If this stream is a {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1DuplexStreamInterface}{Duplex\+Stream\+Interface}}, you should also notice how the writable side of the stream also implements an {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_a280ccb6d74572719e6ee57aafd2691d2}{is\+Writable()}} method. Unless this is a half-\/open duplex stream, they S\+H\+O\+U\+LD usually have the same return value.
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a51a3d42ecc7b3d154275f4c4be604ffa}{React\textbackslash{}\+Stream\textbackslash{}\+Readable\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Stream_1_1CompositeStream_a280ccb6d74572719e6ee57aafd2691d2}\label{classReact_1_1Stream_1_1CompositeStream_a280ccb6d74572719e6ee57aafd2691d2}} 
+\index{React\+::\+Stream\+::\+Composite\+Stream@{React\+::\+Stream\+::\+Composite\+Stream}!is\+Writable@{is\+Writable}}
+\index{is\+Writable@{is\+Writable}!React\+::\+Stream\+::\+Composite\+Stream@{React\+::\+Stream\+::\+Composite\+Stream}}
+\subsubsection{\texorpdfstring{is\+Writable()}{isWritable()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Stream\textbackslash{}\+Composite\+Stream\+::is\+Writable (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Checks whether this stream is in a writable state (not closed already).
+
+This method can be used to check if the stream still accepts writing any data or if it is ended or closed already. Writing any data to a non-\/writable stream is a N\+O-\/\+OP\+:
+
+
+\begin{DoxyCode}
+assert($stream->isWritable() === \textcolor{keyword}{false});
+
+$stream->write(\textcolor{stringliteral}{'end'}); \textcolor{comment}{// NO-OP}
+$stream->end(\textcolor{stringliteral}{'end'}); \textcolor{comment}{// NO-OP}
+\end{DoxyCode}
+
+
+A successfully opened stream always M\+U\+ST start in writable mode.
+
+Once the stream ends or closes, it M\+U\+ST switch to non-\/writable mode. This can happen any time, explicitly through {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_a8456f64b24429a92f24b06e202348834}{end()}} or {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_a8efb6b8f737940b19fbf83c3798af28c}{close()}} or implicitly due to a remote close or an unrecoverable transmission error. Once a stream has switched to non-\/writable mode, it M\+U\+ST N\+OT transition back to writable mode.
+
+If this stream is a {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1DuplexStreamInterface}{Duplex\+Stream\+Interface}}, you should also notice how the readable side of the stream also implements an {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_a4bf2c6769a4f3053a7d4086e981f3e2d}{is\+Readable()}} method. Unless this is a half-\/open duplex stream, they S\+H\+O\+U\+LD usually have the same return value.
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface_a9f3008f9992de3f438cb3cd260e6549c}{React\textbackslash{}\+Stream\textbackslash{}\+Writable\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Stream_1_1CompositeStream_a8dfd5d30078dcebbfb4cfc97a7af9d4d}\label{classReact_1_1Stream_1_1CompositeStream_a8dfd5d30078dcebbfb4cfc97a7af9d4d}} 
+\index{React\+::\+Stream\+::\+Composite\+Stream@{React\+::\+Stream\+::\+Composite\+Stream}!pause@{pause}}
+\index{pause@{pause}!React\+::\+Stream\+::\+Composite\+Stream@{React\+::\+Stream\+::\+Composite\+Stream}}
+\subsubsection{\texorpdfstring{pause()}{pause()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Stream\textbackslash{}\+Composite\+Stream\+::pause (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Pauses reading incoming data events.
+
+Removes the data source file descriptor from the event loop. This allows you to throttle incoming data.
+
+Unless otherwise noted, a successfully opened stream S\+H\+O\+U\+LD N\+OT start in paused state.
+
+Once the stream is paused, no futher {\ttfamily data} or {\ttfamily end} events S\+H\+O\+U\+LD be emitted.
+
+
+\begin{DoxyCode}
+$stream->pause();
+
+$stream->on(\textcolor{stringliteral}{'data'}, assertShouldNeverCalled());
+$stream->on(\textcolor{stringliteral}{'end'}, assertShouldNeverCalled());
+\end{DoxyCode}
+
+
+This method is advisory-\/only, though generally not recommended, the stream M\+AY continue emitting {\ttfamily data} events.
+
+You can continue processing events by calling {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_a944277f8ddc169f6ff88db6523d2c906}{resume()}} again.
+
+Note that both methods can be called any number of times, in particular calling {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_a8dfd5d30078dcebbfb4cfc97a7af9d4d}{pause()}} more than once S\+H\+O\+U\+LD N\+OT have any effect.
+
+\begin{DoxySeeAlso}{See also}
+self\+::resume() 
+\end{DoxySeeAlso}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_afbc0986482cc995f106c78d5c8d9b74c}{React\textbackslash{}\+Stream\textbackslash{}\+Readable\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Stream_1_1CompositeStream_a54824780e2164527111d15afffcb10ab}\label{classReact_1_1Stream_1_1CompositeStream_a54824780e2164527111d15afffcb10ab}} 
+\index{React\+::\+Stream\+::\+Composite\+Stream@{React\+::\+Stream\+::\+Composite\+Stream}!pipe@{pipe}}
+\index{pipe@{pipe}!React\+::\+Stream\+::\+Composite\+Stream@{React\+::\+Stream\+::\+Composite\+Stream}}
+\subsubsection{\texorpdfstring{pipe()}{pipe()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Stream\textbackslash{}\+Composite\+Stream\+::pipe (\begin{DoxyParamCaption}\item[{\hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface}{Writable\+Stream\+Interface}}]{\$dest,  }\item[{array}]{\$options = {\ttfamily array()} }\end{DoxyParamCaption})}
+
+Pipes all the data from this readable source into the given writable destination.
+
+Automatically sends all incoming data to the destination. Automatically throttles the source based on what the destination can handle.
+
+
+\begin{DoxyCode}
+$source->pipe($dest);
+\end{DoxyCode}
+
+
+Similarly, you can also pipe an instance implementing {\ttfamily \hyperlink{interfaceReact_1_1Stream_1_1DuplexStreamInterface}{Duplex\+Stream\+Interface}} into itself in order to write back all the data that is received. This may be a useful feature for a T\+C\+P/\+IP echo service\+:
+
+
+\begin{DoxyCode}
+$connection->pipe($connection);
+\end{DoxyCode}
+
+
+This method returns the destination stream as-\/is, which can be used to set up chains of piped streams\+:
+
+
+\begin{DoxyCode}
+$source->pipe($decodeGzip)->pipe($filterBadWords)->pipe($dest);
+\end{DoxyCode}
+
+
+By default, this will call {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_a8456f64b24429a92f24b06e202348834}{end()}} on the destination stream once the source stream emits an {\ttfamily end} event. This can be disabled like this\+:
+
+
+\begin{DoxyCode}
+$source->pipe($dest, array(\textcolor{stringliteral}{'end'} => \textcolor{keyword}{false}));
+\end{DoxyCode}
+
+
+Note that this only applies to the {\ttfamily end} event. If an {\ttfamily error} or explicit {\ttfamily close} event happens on the source stream, you\textquotesingle{}ll have to manually close the destination stream\+:
+
+
+\begin{DoxyCode}
+$source->pipe($dest);
+$source->on(\textcolor{stringliteral}{'close'}, \textcolor{keyword}{function} () use ($dest) \{
+    $dest->end(\textcolor{stringliteral}{'BYE!'});
+\});
+\end{DoxyCode}
+
+
+If the source stream is not readable (closed state), then this is a N\+O-\/\+OP.
+
+
+\begin{DoxyCode}
+$source->close();
+$source->pipe($dest); \textcolor{comment}{// NO-OP}
+\end{DoxyCode}
+
+
+If the destinantion stream is not writable (closed state), then this will simply throttle (pause) the source stream\+:
+
+
+\begin{DoxyCode}
+$dest->close();
+$source->pipe($dest); \textcolor{comment}{// calls $source->pause()}
+\end{DoxyCode}
+
+
+Similarly, if the destination stream is closed while the pipe is still active, it will also throttle (pause) the source stream\+:
+
+
+\begin{DoxyCode}
+$source->pipe($dest);
+$dest->close(); \textcolor{comment}{// calls $source->pause()}
+\end{DoxyCode}
+
+
+Once the pipe is set up successfully, the destination stream M\+U\+ST emit a {\ttfamily pipe} event with this source stream an event argument.
+
+
+\begin{DoxyParams}[1]{Parameters}
+\hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface}{Writable\+Stream\+Interface} & {\em \$dest} & \\
+\hline
+array & {\em \$options} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+\hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface}{Writable\+Stream\+Interface} \$dest stream as-\/is 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_af5b55e30aa579910730bd13418acba98}{React\textbackslash{}\+Stream\textbackslash{}\+Readable\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Stream_1_1CompositeStream_a944277f8ddc169f6ff88db6523d2c906}\label{classReact_1_1Stream_1_1CompositeStream_a944277f8ddc169f6ff88db6523d2c906}} 
+\index{React\+::\+Stream\+::\+Composite\+Stream@{React\+::\+Stream\+::\+Composite\+Stream}!resume@{resume}}
+\index{resume@{resume}!React\+::\+Stream\+::\+Composite\+Stream@{React\+::\+Stream\+::\+Composite\+Stream}}
+\subsubsection{\texorpdfstring{resume()}{resume()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Stream\textbackslash{}\+Composite\+Stream\+::resume (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Resumes reading incoming data events.
+
+Re-\/attach the data source after a previous {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_a8dfd5d30078dcebbfb4cfc97a7af9d4d}{pause()}}.
+
+
+\begin{DoxyCode}
+$stream->pause();
+
+\hyperlink{classReact_1_1EventLoop_1_1Loop_a42c08c7b01ed5b04b79b75d8d40a48b8}{Loop::addTimer}(1.0, \textcolor{keyword}{function} () use ($stream) \{
+    $stream->resume();
+\});
+\end{DoxyCode}
+
+
+Note that both methods can be called any number of times, in particular calling {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_a944277f8ddc169f6ff88db6523d2c906}{resume()}} without a prior {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_a8dfd5d30078dcebbfb4cfc97a7af9d4d}{pause()}} S\+H\+O\+U\+LD N\+OT have any effect.
+
+\begin{DoxySeeAlso}{See also}
+self\+::pause() 
+\end{DoxySeeAlso}
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Stream_1_1ReadableStreamInterface_a1d98153d259a808d59ef763bff80fd20}{React\textbackslash{}\+Stream\textbackslash{}\+Readable\+Stream\+Interface}.
+
+\mbox{\Hypertarget{classReact_1_1Stream_1_1CompositeStream_ac4b972f472c367db5faf2ad8064800cc}\label{classReact_1_1Stream_1_1CompositeStream_ac4b972f472c367db5faf2ad8064800cc}} 
+\index{React\+::\+Stream\+::\+Composite\+Stream@{React\+::\+Stream\+::\+Composite\+Stream}!write@{write}}
+\index{write@{write}!React\+::\+Stream\+::\+Composite\+Stream@{React\+::\+Stream\+::\+Composite\+Stream}}
+\subsubsection{\texorpdfstring{write()}{write()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Stream\textbackslash{}\+Composite\+Stream\+::write (\begin{DoxyParamCaption}\item[{}]{\$data }\end{DoxyParamCaption})}
+
+Write some data into the stream.
+
+A successful write M\+U\+ST be confirmed with a boolean {\ttfamily true}, which means that either the data was written (flushed) immediately or is buffered and scheduled for a future write. Note that this interface gives you no control over explicitly flushing the buffered data, as finding the appropriate time for this is beyond the scope of this interface and left up to the implementation of this interface.
+
+Many common streams (such as a T\+C\+P/\+IP connection or file-\/based stream) may choose to buffer all given data and schedule a future flush by using an underlying Event\+Loop to check when the resource is actually writable.
+
+If a stream cannot handle writing (or flushing) the data, it S\+H\+O\+U\+LD emit an {\ttfamily error} event and M\+AY {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_a8efb6b8f737940b19fbf83c3798af28c}{close()}} the stream if it can not recover from this error.
+
+If the internal buffer is full after adding {\ttfamily \$data}, then {\ttfamily \hyperlink{classReact_1_1Stream_1_1CompositeStream_ac4b972f472c367db5faf2ad8064800cc}{write()}} S\+H\+O\+U\+LD return {\ttfamily false}, indicating that the caller should stop sending data until the buffer drains. The stream S\+H\+O\+U\+LD send a {\ttfamily drain} event once the buffer is ready to accept more data.
+
+Similarly, if the stream is not writable (already in a closed state) it M\+U\+ST N\+OT process the given {\ttfamily \$data} and S\+H\+O\+U\+LD return {\ttfamily false}, indicating that the caller should stop sending data.
+
+The given {\ttfamily \$data} argument M\+AY be of mixed type, but it\textquotesingle{}s usually recommended it S\+H\+O\+U\+LD be a {\ttfamily string} value or M\+AY use a type that allows representation as a {\ttfamily string} for maximum compatibility.
+
+Many common streams (such as a T\+C\+P/\+IP connection or a file-\/based stream) will only accept the raw (binary) payload data that is transferred over the wire as chunks of {\ttfamily string} values.
+
+Due to the stream-\/based nature of this, the sender may send any number of chunks with varying sizes. There are no guarantees that these chunks will be received with the exact same framing the sender intended to send. In other words, many lower-\/level protocols (such as T\+C\+P/\+IP) transfer the data in chunks that may be anywhere between single-\/byte values to several dozens of kilobytes. You may want to apply a higher-\/level protocol to these low-\/level data chunks in order to achieve proper message framing.
+
+
+\begin{DoxyParams}[1]{Parameters}
+mixed | string & {\em \$data} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfaceReact_1_1Stream_1_1WritableStreamInterface_aa0183ccc1fe95c502f58dc925ae743ee}{React\textbackslash{}\+Stream\textbackslash{}\+Writable\+Stream\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/stream/src/Composite\+Stream.\+php\end{DoxyCompactItemize}

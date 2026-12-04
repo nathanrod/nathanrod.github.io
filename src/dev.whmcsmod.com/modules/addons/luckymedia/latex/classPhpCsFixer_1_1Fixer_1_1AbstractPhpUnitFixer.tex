@@ -1,0 +1,87 @@
+\hypertarget{classPhpCsFixer_1_1Fixer_1_1AbstractPhpUnitFixer}{}\section{Php\+Cs\+Fixer\textbackslash{}Fixer\textbackslash{}Abstract\+Php\+Unit\+Fixer Class Reference}
+\label{classPhpCsFixer_1_1Fixer_1_1AbstractPhpUnitFixer}\index{Php\+Cs\+Fixer\textbackslash{}\+Fixer\textbackslash{}\+Abstract\+Php\+Unit\+Fixer@{Php\+Cs\+Fixer\textbackslash{}\+Fixer\textbackslash{}\+Abstract\+Php\+Unit\+Fixer}}
+
+
+Inheritance diagram for Php\+Cs\+Fixer\textbackslash{}Fixer\textbackslash{}Abstract\+Php\+Unit\+Fixer\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classPhpCsFixer_1_1Fixer_1_1AbstractPhpUnitFixer__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Php\+Cs\+Fixer\textbackslash{}Fixer\textbackslash{}Abstract\+Php\+Unit\+Fixer\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=246pt]{classPhpCsFixer_1_1Fixer_1_1AbstractPhpUnitFixer__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classPhpCsFixer_1_1Fixer_1_1AbstractPhpUnitFixer_afa643d9c233968793e887061ca6479cf}{is\+Candidate} (\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens)
+\end{DoxyCompactItemize}
+\subsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1Fixer_1_1AbstractPhpUnitFixer_a833a52d856f6828fafc68041aa39c289}\label{classPhpCsFixer_1_1Fixer_1_1AbstractPhpUnitFixer_a833a52d856f6828fafc68041aa39c289}} 
+{\bfseries apply\+Fix} (\textbackslash{}\hyperlink{classSymfony_1_1Component_1_1Finder_1_1SplFileInfo}{Spl\+File\+Info} \$file, \hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens)
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1Fixer_1_1AbstractPhpUnitFixer_a70c012f15baadd2557a5dfca45ff974e}\label{classPhpCsFixer_1_1Fixer_1_1AbstractPhpUnitFixer_a70c012f15baadd2557a5dfca45ff974e}} 
+{\bfseries apply\+Php\+Unit\+Class\+Fix} (\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens, int \$start\+Index, int \$end\+Index)
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1Fixer_1_1AbstractPhpUnitFixer_a0ed57230b164a661b594fa59981b51f1}\label{classPhpCsFixer_1_1Fixer_1_1AbstractPhpUnitFixer_a0ed57230b164a661b594fa59981b51f1}} 
+{\bfseries get\+Doc\+Block\+Index} (\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens, int \$index)
+\item 
+\hyperlink{classPhpCsFixer_1_1Fixer_1_1AbstractPhpUnitFixer_a15f996de98e83d2bab703237c98c0d31}{ensure\+Is\+Doc\+Block\+With\+Annotation} (\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens, int \$index, string \$annotation, array \$preventing\+Annotations, array \$preventing\+Attributes)
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1Fixer_1_1AbstractPhpUnitFixer_aaef7a5975b86d812f0a463b84e2571e3}\label{classPhpCsFixer_1_1Fixer_1_1AbstractPhpUnitFixer_aaef7a5975b86d812f0a463b84e2571e3}} 
+{\bfseries is\+P\+H\+P\+Doc} (\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens, int \$index)
+\item 
+\hyperlink{classPhpCsFixer_1_1Fixer_1_1AbstractPhpUnitFixer_aabf5dfe69c60ac5a6a3d09ab665c166e}{get\+Previous\+Assert\+Call} (\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens, int \$start\+Index, int \$end\+Index)
+\end{DoxyCompactItemize}
+\subsection*{Additional Inherited Members}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Fixer_1_1AbstractPhpUnitFixer_a15f996de98e83d2bab703237c98c0d31}\label{classPhpCsFixer_1_1Fixer_1_1AbstractPhpUnitFixer_a15f996de98e83d2bab703237c98c0d31}} 
+\index{Php\+Cs\+Fixer\+::\+Fixer\+::\+Abstract\+Php\+Unit\+Fixer@{Php\+Cs\+Fixer\+::\+Fixer\+::\+Abstract\+Php\+Unit\+Fixer}!ensure\+Is\+Doc\+Block\+With\+Annotation@{ensure\+Is\+Doc\+Block\+With\+Annotation}}
+\index{ensure\+Is\+Doc\+Block\+With\+Annotation@{ensure\+Is\+Doc\+Block\+With\+Annotation}!Php\+Cs\+Fixer\+::\+Fixer\+::\+Abstract\+Php\+Unit\+Fixer@{Php\+Cs\+Fixer\+::\+Fixer\+::\+Abstract\+Php\+Unit\+Fixer}}
+\subsubsection{\texorpdfstring{ensure\+Is\+Doc\+Block\+With\+Annotation()}{ensureIsDocBlockWithAnnotation()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Fixer\textbackslash{}\+Abstract\+Php\+Unit\+Fixer\+::ensure\+Is\+Doc\+Block\+With\+Annotation (\begin{DoxyParamCaption}\item[{\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens}}]{\$tokens,  }\item[{int}]{\$index,  }\item[{string}]{\$annotation,  }\item[{array}]{\$preventing\+Annotations,  }\item[{array}]{\$preventing\+Attributes }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [final]}, {\ttfamily [protected]}}
+
+
+\begin{DoxyParams}{Parameters}
+{\em list$<$string$>$} & \$preventing\+Annotations \\
+\hline
+{\em list$<$class-\/string$>$} & \$preventing\+Attributes \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Fixer_1_1AbstractPhpUnitFixer_aabf5dfe69c60ac5a6a3d09ab665c166e}\label{classPhpCsFixer_1_1Fixer_1_1AbstractPhpUnitFixer_aabf5dfe69c60ac5a6a3d09ab665c166e}} 
+\index{Php\+Cs\+Fixer\+::\+Fixer\+::\+Abstract\+Php\+Unit\+Fixer@{Php\+Cs\+Fixer\+::\+Fixer\+::\+Abstract\+Php\+Unit\+Fixer}!get\+Previous\+Assert\+Call@{get\+Previous\+Assert\+Call}}
+\index{get\+Previous\+Assert\+Call@{get\+Previous\+Assert\+Call}!Php\+Cs\+Fixer\+::\+Fixer\+::\+Abstract\+Php\+Unit\+Fixer@{Php\+Cs\+Fixer\+::\+Fixer\+::\+Abstract\+Php\+Unit\+Fixer}}
+\subsubsection{\texorpdfstring{get\+Previous\+Assert\+Call()}{getPreviousAssertCall()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Fixer\textbackslash{}\+Abstract\+Php\+Unit\+Fixer\+::get\+Previous\+Assert\+Call (\begin{DoxyParamCaption}\item[{\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens}}]{\$tokens,  }\item[{int}]{\$start\+Index,  }\item[{int}]{\$end\+Index }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+\begin{DoxyReturn}{Returns}
+iterable$<$array\{ index\+: int, lowered\+Name\+: string, open\+Brace\+Index\+: int, close\+Brace\+Index\+: int, \}$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Fixer_1_1AbstractPhpUnitFixer_afa643d9c233968793e887061ca6479cf}\label{classPhpCsFixer_1_1Fixer_1_1AbstractPhpUnitFixer_afa643d9c233968793e887061ca6479cf}} 
+\index{Php\+Cs\+Fixer\+::\+Fixer\+::\+Abstract\+Php\+Unit\+Fixer@{Php\+Cs\+Fixer\+::\+Fixer\+::\+Abstract\+Php\+Unit\+Fixer}!is\+Candidate@{is\+Candidate}}
+\index{is\+Candidate@{is\+Candidate}!Php\+Cs\+Fixer\+::\+Fixer\+::\+Abstract\+Php\+Unit\+Fixer@{Php\+Cs\+Fixer\+::\+Fixer\+::\+Abstract\+Php\+Unit\+Fixer}}
+\subsubsection{\texorpdfstring{is\+Candidate()}{isCandidate()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Fixer\textbackslash{}\+Abstract\+Php\+Unit\+Fixer\+::is\+Candidate (\begin{DoxyParamCaption}\item[{\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens}}]{\$tokens }\end{DoxyParamCaption})}
+
+Check if the fixer is a candidate for given Tokens collection.
+
+Fixer is a candidate when the collection contains tokens that may be fixed during fixer work. This could be considered as some kind of bloom filter. When this method returns true then to the Tokens collection may or may not need a fixing, but when this method returns false then the Tokens collection need no fixing for sure. 
+
+Implements \hyperlink{interfacePhpCsFixer_1_1Fixer_1_1FixerInterface_a565e27feee8cd393978c7bcdc7931e55}{Php\+Cs\+Fixer\textbackslash{}\+Fixer\textbackslash{}\+Fixer\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/friendsofphp/php-\/cs-\/fixer/src/\+Fixer/Abstract\+Php\+Unit\+Fixer.\+php\end{DoxyCompactItemize}

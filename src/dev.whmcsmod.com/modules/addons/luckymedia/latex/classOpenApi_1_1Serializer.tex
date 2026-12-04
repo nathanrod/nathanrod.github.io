@@ -1,0 +1,82 @@
+\hypertarget{classOpenApi_1_1Serializer}{}\section{Open\+Api\textbackslash{}Serializer Class Reference}
+\label{classOpenApi_1_1Serializer}\index{Open\+Api\textbackslash{}\+Serializer@{Open\+Api\textbackslash{}\+Serializer}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classOpenApi_1_1Serializer_a6497433cd913f60fae8ec562e768dd5f}{deserialize} (string \$json\+String, string \$class\+Name)
+\item 
+\hyperlink{classOpenApi_1_1Serializer_a1c21a6f44ea60037a753d0bbf1683b57}{deserialize\+File} (string \$filename, string \$format=\textquotesingle{}json\textquotesingle{}, string \$class\+Name=O\+A\textbackslash{}\+Open\+Api\+::class)
+\end{DoxyCompactItemize}
+\subsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classOpenApi_1_1Serializer_a912e288501a8997869a2b7ac5f33d8c9}{do\+Deserialize} (\textbackslash{}std\+Class \$c, string \$class, \hyperlink{classOpenApi_1_1Context}{Context} \$context)
+\item 
+\hyperlink{classOpenApi_1_1Serializer_a5f0d4929917a042dac2bb95ec1686069}{do\+Deserialize\+Property} (\hyperlink{classOpenApi_1_1Annotations_1_1AbstractAnnotation}{O\+A\textbackslash{}\+Abstract\+Annotation} \$annotation, string \$property, \$value, \hyperlink{classOpenApi_1_1Context}{Context} \$context)
+\item 
+\hyperlink{classOpenApi_1_1Serializer_afa02f27ef697eab460531191712d72ec}{do\+Deserialize\+Base\+Property} (\$type, \$value, \hyperlink{classOpenApi_1_1Context}{Context} \$context)
+\end{DoxyCompactItemize}
+\subsection*{Static Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classOpenApi_1_1Serializer_a7440f013fd0383218512cdc447a4f02c}\label{classOpenApi_1_1Serializer_a7440f013fd0383218512cdc447a4f02c}} 
+static {\bfseries is\+Valid\+Annotation\+Class} (string \$class\+Name)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Allows to serialize/de-\/serialize annotations from/to J\+S\+ON.
+
+\begin{DoxySeeAlso}{See also}
+\href{https://github.com/zircote/swagger-php}{\tt https\+://github.\+com/zircote/swagger-\/php} 
+\end{DoxySeeAlso}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classOpenApi_1_1Serializer_a6497433cd913f60fae8ec562e768dd5f}\label{classOpenApi_1_1Serializer_a6497433cd913f60fae8ec562e768dd5f}} 
+\index{Open\+Api\+::\+Serializer@{Open\+Api\+::\+Serializer}!deserialize@{deserialize}}
+\index{deserialize@{deserialize}!Open\+Api\+::\+Serializer@{Open\+Api\+::\+Serializer}}
+\subsubsection{\texorpdfstring{deserialize()}{deserialize()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Serializer\+::deserialize (\begin{DoxyParamCaption}\item[{string}]{\$json\+String,  }\item[{string}]{\$class\+Name }\end{DoxyParamCaption})}
+
+Deserialize a string. \mbox{\Hypertarget{classOpenApi_1_1Serializer_a1c21a6f44ea60037a753d0bbf1683b57}\label{classOpenApi_1_1Serializer_a1c21a6f44ea60037a753d0bbf1683b57}} 
+\index{Open\+Api\+::\+Serializer@{Open\+Api\+::\+Serializer}!deserialize\+File@{deserialize\+File}}
+\index{deserialize\+File@{deserialize\+File}!Open\+Api\+::\+Serializer@{Open\+Api\+::\+Serializer}}
+\subsubsection{\texorpdfstring{deserialize\+File()}{deserializeFile()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Serializer\+::deserialize\+File (\begin{DoxyParamCaption}\item[{string}]{\$filename,  }\item[{string}]{\$format = {\ttfamily \textquotesingle{}json\textquotesingle{}},  }\item[{string}]{\$class\+Name = {\ttfamily OA\textbackslash{}OpenApi\+:\+:class} }\end{DoxyParamCaption})}
+
+Deserialize a file. \mbox{\Hypertarget{classOpenApi_1_1Serializer_a912e288501a8997869a2b7ac5f33d8c9}\label{classOpenApi_1_1Serializer_a912e288501a8997869a2b7ac5f33d8c9}} 
+\index{Open\+Api\+::\+Serializer@{Open\+Api\+::\+Serializer}!do\+Deserialize@{do\+Deserialize}}
+\index{do\+Deserialize@{do\+Deserialize}!Open\+Api\+::\+Serializer@{Open\+Api\+::\+Serializer}}
+\subsubsection{\texorpdfstring{do\+Deserialize()}{doDeserialize()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Serializer\+::do\+Deserialize (\begin{DoxyParamCaption}\item[{\textbackslash{}std\+Class}]{\$c,  }\item[{string}]{\$class,  }\item[{\hyperlink{classOpenApi_1_1Context}{Context}}]{\$context }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+Do deserialization. \mbox{\Hypertarget{classOpenApi_1_1Serializer_afa02f27ef697eab460531191712d72ec}\label{classOpenApi_1_1Serializer_afa02f27ef697eab460531191712d72ec}} 
+\index{Open\+Api\+::\+Serializer@{Open\+Api\+::\+Serializer}!do\+Deserialize\+Base\+Property@{do\+Deserialize\+Base\+Property}}
+\index{do\+Deserialize\+Base\+Property@{do\+Deserialize\+Base\+Property}!Open\+Api\+::\+Serializer@{Open\+Api\+::\+Serializer}}
+\subsubsection{\texorpdfstring{do\+Deserialize\+Base\+Property()}{doDeserializeBaseProperty()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Serializer\+::do\+Deserialize\+Base\+Property (\begin{DoxyParamCaption}\item[{}]{\$type,  }\item[{}]{\$value,  }\item[{\hyperlink{classOpenApi_1_1Context}{Context}}]{\$context }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+Deserialize base annotation property.
+
+
+\begin{DoxyParams}[1]{Parameters}
+array | string & {\em \$type} & The property type \\
+\hline
+mixed & {\em \$value} & The value to deserialization\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array$\vert$\+OA 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classOpenApi_1_1Serializer_a5f0d4929917a042dac2bb95ec1686069}\label{classOpenApi_1_1Serializer_a5f0d4929917a042dac2bb95ec1686069}} 
+\index{Open\+Api\+::\+Serializer@{Open\+Api\+::\+Serializer}!do\+Deserialize\+Property@{do\+Deserialize\+Property}}
+\index{do\+Deserialize\+Property@{do\+Deserialize\+Property}!Open\+Api\+::\+Serializer@{Open\+Api\+::\+Serializer}}
+\subsubsection{\texorpdfstring{do\+Deserialize\+Property()}{doDeserializeProperty()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Serializer\+::do\+Deserialize\+Property (\begin{DoxyParamCaption}\item[{\hyperlink{classOpenApi_1_1Annotations_1_1AbstractAnnotation}{O\+A\textbackslash{}\+Abstract\+Annotation}}]{\$annotation,  }\item[{string}]{\$property,  }\item[{}]{\$value,  }\item[{\hyperlink{classOpenApi_1_1Context}{Context}}]{\$context }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+Deserialize the annotation\textquotesingle{}s property. 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/zircote/swagger-\/php/src/Serializer.\+php\end{DoxyCompactItemize}

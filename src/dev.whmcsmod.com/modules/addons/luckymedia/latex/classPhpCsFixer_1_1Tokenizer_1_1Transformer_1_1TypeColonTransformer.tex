@@ -1,0 +1,96 @@
+\hypertarget{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeColonTransformer}{}\section{Php\+Cs\+Fixer\textbackslash{}Tokenizer\textbackslash{}Transformer\textbackslash{}Type\+Colon\+Transformer Class Reference}
+\label{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeColonTransformer}\index{Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Transformer\textbackslash{}\+Type\+Colon\+Transformer@{Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Transformer\textbackslash{}\+Type\+Colon\+Transformer}}
+
+
+Inheritance diagram for Php\+Cs\+Fixer\textbackslash{}Tokenizer\textbackslash{}Transformer\textbackslash{}Type\+Colon\+Transformer\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=270pt]{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeColonTransformer__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Php\+Cs\+Fixer\textbackslash{}Tokenizer\textbackslash{}Transformer\textbackslash{}Type\+Colon\+Transformer\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=270pt]{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeColonTransformer__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeColonTransformer_afe7dab041f125b0dd4937257646325bf}{get\+Priority} ()
+\item 
+\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeColonTransformer_a98117cdf405e0f72df05d7d6cdc82b68}{get\+Required\+Php\+Version\+Id} ()
+\item 
+\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeColonTransformer_af73eb2aabda3c23c370e27e4b07b6072}{process} (\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens, \hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Token}{Token} \$token, int \$index)
+\item 
+\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeColonTransformer_a3c38aedaac1313640dbfd39d246f31e1}{get\+Custom\+Tokens} ()
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Transform {\ttfamily \+:} operator into C\+T\+::\+T\+\_\+\+T\+Y\+P\+E\+\_\+\+C\+O\+L\+ON in {\ttfamily function foo() \+: int \{\}}.
+
+\begin{DoxyAuthor}{Author}
+Dariusz Rumiński \href{mailto:dariusz.ruminski@gmail.com}{\tt dariusz.\+ruminski@gmail.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeColonTransformer_a3c38aedaac1313640dbfd39d246f31e1}\label{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeColonTransformer_a3c38aedaac1313640dbfd39d246f31e1}} 
+\index{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Colon\+Transformer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Colon\+Transformer}!get\+Custom\+Tokens@{get\+Custom\+Tokens}}
+\index{get\+Custom\+Tokens@{get\+Custom\+Tokens}!Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Colon\+Transformer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Colon\+Transformer}}
+\subsubsection{\texorpdfstring{get\+Custom\+Tokens()}{getCustomTokens()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Transformer\textbackslash{}\+Type\+Colon\+Transformer\+::get\+Custom\+Tokens (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Get tokens created by Transformer.
+
+\begin{DoxyReturn}{Returns}
+list$<$int$>$ 
+\end{DoxyReturn}
+
+
+Implements \hyperlink{interfacePhpCsFixer_1_1Tokenizer_1_1TransformerInterface_a9040b2acc0ac0057efe70053a3a0f8ab}{Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Transformer\+Interface}.
+
+\mbox{\Hypertarget{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeColonTransformer_afe7dab041f125b0dd4937257646325bf}\label{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeColonTransformer_afe7dab041f125b0dd4937257646325bf}} 
+\index{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Colon\+Transformer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Colon\+Transformer}!get\+Priority@{get\+Priority}}
+\index{get\+Priority@{get\+Priority}!Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Colon\+Transformer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Colon\+Transformer}}
+\subsubsection{\texorpdfstring{get\+Priority()}{getPriority()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Transformer\textbackslash{}\+Type\+Colon\+Transformer\+::get\+Priority (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns the priority of the transformer.
+
+The default priority is 0 and higher priorities are executed first. 
+
+Implements \hyperlink{interfacePhpCsFixer_1_1Tokenizer_1_1TransformerInterface_afc5a43e28a8d72ac07bb2c468be7855f}{Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Transformer\+Interface}.
+
+\mbox{\Hypertarget{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeColonTransformer_a98117cdf405e0f72df05d7d6cdc82b68}\label{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeColonTransformer_a98117cdf405e0f72df05d7d6cdc82b68}} 
+\index{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Colon\+Transformer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Colon\+Transformer}!get\+Required\+Php\+Version\+Id@{get\+Required\+Php\+Version\+Id}}
+\index{get\+Required\+Php\+Version\+Id@{get\+Required\+Php\+Version\+Id}!Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Colon\+Transformer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Colon\+Transformer}}
+\subsubsection{\texorpdfstring{get\+Required\+Php\+Version\+Id()}{getRequiredPhpVersionId()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Transformer\textbackslash{}\+Type\+Colon\+Transformer\+::get\+Required\+Php\+Version\+Id (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Return minimal required P\+HP version id to transform the code.
+
+Custom \hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Token}{Token} kinds from \hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Transformers}{Transformers} are always registered, but sometimes there is no need to analyse the \hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} if for sure we cannot find examined token kind, e.\+g. transforming {\ttfamily T\+\_\+\+F\+U\+N\+C\+T\+I\+ON} in {\ttfamily $<$?php use function Foo\textbackslash{}\textbackslash{}bar;} code. 
+
+Implements \hyperlink{interfacePhpCsFixer_1_1Tokenizer_1_1TransformerInterface_a5e0e3991de2286a0338e7bae10d084be}{Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Transformer\+Interface}.
+
+\mbox{\Hypertarget{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeColonTransformer_af73eb2aabda3c23c370e27e4b07b6072}\label{classPhpCsFixer_1_1Tokenizer_1_1Transformer_1_1TypeColonTransformer_af73eb2aabda3c23c370e27e4b07b6072}} 
+\index{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Colon\+Transformer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Colon\+Transformer}!process@{process}}
+\index{process@{process}!Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Colon\+Transformer@{Php\+Cs\+Fixer\+::\+Tokenizer\+::\+Transformer\+::\+Type\+Colon\+Transformer}}
+\subsubsection{\texorpdfstring{process()}{process()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Transformer\textbackslash{}\+Type\+Colon\+Transformer\+::process (\begin{DoxyParamCaption}\item[{\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens}}]{\$tokens,  }\item[{\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Token}{Token}}]{\$token,  }\item[{int}]{\$index }\end{DoxyParamCaption})}
+
+Process \hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Token}{Token} to transform it into custom token when needed. 
+
+Implements \hyperlink{interfacePhpCsFixer_1_1Tokenizer_1_1TransformerInterface_ae64dc4a8e3c403e091fbea83a84220a1}{Php\+Cs\+Fixer\textbackslash{}\+Tokenizer\textbackslash{}\+Transformer\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/friendsofphp/php-\/cs-\/fixer/src/\+Tokenizer/\+Transformer/Type\+Colon\+Transformer.\+php\end{DoxyCompactItemize}

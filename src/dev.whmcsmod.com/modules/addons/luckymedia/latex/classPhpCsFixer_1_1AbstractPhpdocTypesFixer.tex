@@ -1,0 +1,73 @@
+\hypertarget{classPhpCsFixer_1_1AbstractPhpdocTypesFixer}{}\section{Php\+Cs\+Fixer\textbackslash{}Abstract\+Phpdoc\+Types\+Fixer Class Reference}
+\label{classPhpCsFixer_1_1AbstractPhpdocTypesFixer}\index{Php\+Cs\+Fixer\textbackslash{}\+Abstract\+Phpdoc\+Types\+Fixer@{Php\+Cs\+Fixer\textbackslash{}\+Abstract\+Phpdoc\+Types\+Fixer}}
+
+
+Inheritance diagram for Php\+Cs\+Fixer\textbackslash{}Abstract\+Phpdoc\+Types\+Fixer\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classPhpCsFixer_1_1AbstractPhpdocTypesFixer__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Php\+Cs\+Fixer\textbackslash{}Abstract\+Phpdoc\+Types\+Fixer\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=246pt]{classPhpCsFixer_1_1AbstractPhpdocTypesFixer__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classPhpCsFixer_1_1AbstractPhpdocTypesFixer_acc233bde6d7bb180767d54368a68a933}{is\+Candidate} (\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens)
+\end{DoxyCompactItemize}
+\subsection*{Protected Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1AbstractPhpdocTypesFixer_a7df9f98e0e79090b451fdc4878d8f37e}\label{classPhpCsFixer_1_1AbstractPhpdocTypesFixer_a7df9f98e0e79090b451fdc4878d8f37e}} 
+{\bfseries apply\+Fix} (\textbackslash{}\hyperlink{classSymfony_1_1Component_1_1Finder_1_1SplFileInfo}{Spl\+File\+Info} \$file, \hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens} \$tokens)
+\item 
+\hyperlink{classPhpCsFixer_1_1AbstractPhpdocTypesFixer_a0f7eeebce4d42a38eb1824da80352176}{normalize} (string \$type)
+\end{DoxyCompactItemize}
+\subsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classPhpCsFixer_1_1AbstractPhpdocTypesFixer_a67c91b4363e72f68d291f73dfdb8396d}\label{classPhpCsFixer_1_1AbstractPhpdocTypesFixer_a67c91b4363e72f68d291f73dfdb8396d}} 
+array {\bfseries \$tags}
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+This abstract fixer provides a base for fixers to fix types in P\+H\+P\+Doc.
+
+\begin{DoxyAuthor}{Author}
+Graham Campbell \href{mailto:hello@gjcampbell.co.uk}{\tt hello@gjcampbell.\+co.\+uk} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classPhpCsFixer_1_1AbstractPhpdocTypesFixer_acc233bde6d7bb180767d54368a68a933}\label{classPhpCsFixer_1_1AbstractPhpdocTypesFixer_acc233bde6d7bb180767d54368a68a933}} 
+\index{Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+Types\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+Types\+Fixer}!is\+Candidate@{is\+Candidate}}
+\index{is\+Candidate@{is\+Candidate}!Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+Types\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+Types\+Fixer}}
+\subsubsection{\texorpdfstring{is\+Candidate()}{isCandidate()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Abstract\+Phpdoc\+Types\+Fixer\+::is\+Candidate (\begin{DoxyParamCaption}\item[{\hyperlink{classPhpCsFixer_1_1Tokenizer_1_1Tokens}{Tokens}}]{\$tokens }\end{DoxyParamCaption})}
+
+Check if the fixer is a candidate for given Tokens collection.
+
+Fixer is a candidate when the collection contains tokens that may be fixed during fixer work. This could be considered as some kind of bloom filter. When this method returns true then to the Tokens collection may or may not need a fixing, but when this method returns false then the Tokens collection need no fixing for sure. 
+
+Implements \hyperlink{interfacePhpCsFixer_1_1Fixer_1_1FixerInterface_a565e27feee8cd393978c7bcdc7931e55}{Php\+Cs\+Fixer\textbackslash{}\+Fixer\textbackslash{}\+Fixer\+Interface}.
+
+\mbox{\Hypertarget{classPhpCsFixer_1_1AbstractPhpdocTypesFixer_a0f7eeebce4d42a38eb1824da80352176}\label{classPhpCsFixer_1_1AbstractPhpdocTypesFixer_a0f7eeebce4d42a38eb1824da80352176}} 
+\index{Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+Types\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+Types\+Fixer}!normalize@{normalize}}
+\index{normalize@{normalize}!Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+Types\+Fixer@{Php\+Cs\+Fixer\+::\+Abstract\+Phpdoc\+Types\+Fixer}}
+\subsubsection{\texorpdfstring{normalize()}{normalize()}}
+{\footnotesize\ttfamily Php\+Cs\+Fixer\textbackslash{}\+Abstract\+Phpdoc\+Types\+Fixer\+::normalize (\begin{DoxyParamCaption}\item[{string}]{\$type }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [abstract]}, {\ttfamily [protected]}}
+
+Actually normalize the given type. 
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/friendsofphp/php-\/cs-\/fixer/src/Abstract\+Phpdoc\+Types\+Fixer.\+php\end{DoxyCompactItemize}

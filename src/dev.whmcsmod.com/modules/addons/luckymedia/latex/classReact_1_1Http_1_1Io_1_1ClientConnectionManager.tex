@@ -1,0 +1,46 @@
+\hypertarget{classReact_1_1Http_1_1Io_1_1ClientConnectionManager}{}\section{React\textbackslash{}Http\textbackslash{}Io\textbackslash{}Client\+Connection\+Manager Class Reference}
+\label{classReact_1_1Http_1_1Io_1_1ClientConnectionManager}\index{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Client\+Connection\+Manager@{React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Client\+Connection\+Manager}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1ClientConnectionManager_a997741ddad3c4c10055051a4f50570d8}\label{classReact_1_1Http_1_1Io_1_1ClientConnectionManager_a997741ddad3c4c10055051a4f50570d8}} 
+{\bfseries \+\_\+\+\_\+construct} (\hyperlink{interfaceReact_1_1Socket_1_1ConnectorInterface}{Connector\+Interface} \$connector, \hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface}{Loop\+Interface} \$loop)
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1ClientConnectionManager_a3ab695b23c6dc655eb666f0a72262a87}{connect} (\hyperlink{interfacePsr_1_1Http_1_1Message_1_1UriInterface}{Uri\+Interface} \$uri)
+\item 
+\hyperlink{classReact_1_1Http_1_1Io_1_1ClientConnectionManager_a1ea06c6a9c76e12fff1cddddc12fd09f}{keep\+Alive} (\hyperlink{interfacePsr_1_1Http_1_1Message_1_1UriInterface}{Uri\+Interface} \$uri, \hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface} \$connection)
+\item 
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1ClientConnectionManager_a1a95e9261eda19d14960276f19130bb5}\label{classReact_1_1Http_1_1Io_1_1ClientConnectionManager_a1a95e9261eda19d14960276f19130bb5}} 
+{\bfseries clean\+Up\+Connection} (\hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface} \$connection)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+\mbox{[}Internal\mbox{]} Manages outgoing H\+T\+TP connections for the H\+T\+TP client 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1ClientConnectionManager_a3ab695b23c6dc655eb666f0a72262a87}\label{classReact_1_1Http_1_1Io_1_1ClientConnectionManager_a3ab695b23c6dc655eb666f0a72262a87}} 
+\index{React\+::\+Http\+::\+Io\+::\+Client\+Connection\+Manager@{React\+::\+Http\+::\+Io\+::\+Client\+Connection\+Manager}!connect@{connect}}
+\index{connect@{connect}!React\+::\+Http\+::\+Io\+::\+Client\+Connection\+Manager@{React\+::\+Http\+::\+Io\+::\+Client\+Connection\+Manager}}
+\subsubsection{\texorpdfstring{connect()}{connect()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Client\+Connection\+Manager\+::connect (\begin{DoxyParamCaption}\item[{\hyperlink{interfacePsr_1_1Http_1_1Message_1_1UriInterface}{Uri\+Interface}}]{\$uri }\end{DoxyParamCaption})}
+
+\begin{DoxyReturn}{Returns}
+Promise\+Interface$<$\+Connection\+Interface$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Io_1_1ClientConnectionManager_a1ea06c6a9c76e12fff1cddddc12fd09f}\label{classReact_1_1Http_1_1Io_1_1ClientConnectionManager_a1ea06c6a9c76e12fff1cddddc12fd09f}} 
+\index{React\+::\+Http\+::\+Io\+::\+Client\+Connection\+Manager@{React\+::\+Http\+::\+Io\+::\+Client\+Connection\+Manager}!keep\+Alive@{keep\+Alive}}
+\index{keep\+Alive@{keep\+Alive}!React\+::\+Http\+::\+Io\+::\+Client\+Connection\+Manager@{React\+::\+Http\+::\+Io\+::\+Client\+Connection\+Manager}}
+\subsubsection{\texorpdfstring{keep\+Alive()}{keepAlive()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Io\textbackslash{}\+Client\+Connection\+Manager\+::keep\+Alive (\begin{DoxyParamCaption}\item[{\hyperlink{interfacePsr_1_1Http_1_1Message_1_1UriInterface}{Uri\+Interface}}]{\$uri,  }\item[{\hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface}}]{\$connection }\end{DoxyParamCaption})}
+
+Hands back an idle connection to the connection manager for possible future reuse.
+
+\begin{DoxyReturn}{Returns}
+void 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/http/src/\+Io/Client\+Connection\+Manager.\+php\end{DoxyCompactItemize}

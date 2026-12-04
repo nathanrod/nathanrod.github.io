@@ -1,0 +1,404 @@
+\hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem}{}\section{Symfony\textbackslash{}Component\textbackslash{}Filesystem\textbackslash{}Filesystem Class Reference}
+\label{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Filesystem@{Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Filesystem}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a8cbb1df4c4c858f7ed01f8e2070dc4ae}{copy} (string \$origin\+File, string \$target\+File, bool \$overwrite\+Newer\+Files=false)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a10a7470f0b9aaa2ade9bf23924151beb}{mkdir} (\$dirs, int \$mode=0777)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a19d425b56466a36906b4b17bad7d2f5f}{exists} (\$files)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a037e420623432482e4851f8988f18f5d}{touch} (\$files, ?int \$time=null, ?int \$atime=null)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_aa30eb919d4af8ea544a311fe34377645}{remove} (\$files)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a2a9e134d928feb4a3391878085f47f6b}{chmod} (\$files, int \$mode, int \$umask=0000, bool \$recursive=false)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_aedf7da0f2362b06b9125144a0cb75b2c}{chown} (\$files, \$user, bool \$recursive=false)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a555f5dc203617feebb37d2d466fee64c}{chgrp} (\$files, \$group, bool \$recursive=false)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a14281f6b9c76ce681d2a69af095330b9}{rename} (string \$origin, string \$target, bool \$overwrite=false)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_ae9cdeeb554abc2c2fbc7ba265d13190f}{symlink} (string \$origin\+Dir, string \$target\+Dir, bool \$copy\+On\+Windows=false)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a55e67b3431fe97c59b506830fee2e013}{hardlink} (string \$origin\+File, \$target\+Files)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_ac1c39bf6920b4e84629e919b29c0c28c}{readlink} (string \$path, bool \$canonicalize=false)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a3df04142f3d10aa127b5585167fd02f4}{make\+Path\+Relative} (string \$end\+Path, string \$start\+Path)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a1b448eefe9831824adb9b232cecdbbd9}{mirror} (string \$origin\+Dir, string \$target\+Dir, ?\textbackslash{}Traversable \$iterator=null, array \$options=\mbox{[}$\,$\mbox{]})
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_ace363b9cf8635a9daefcd1cf116a1ec6}{is\+Absolute\+Path} (string \$file)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_aced15575cac79860736db3c7eafb087a}{tempnam} (string \$dir, string \$prefix)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a168969d8a388ab7b236a637da43df97b}{dump\+File} (string \$filename, \$content)
+\item 
+\hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a0a7b32e597c156643788efdbdc8a4b90}{append\+To\+File} (string \$filename, \$content)
+\end{DoxyCompactItemize}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_ae908b2c6f7b7737e35c2f7dd3e28e027}\label{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_ae908b2c6f7b7737e35c2f7dd3e28e027}} 
+static {\bfseries handle\+Error} (int \$type, string \$msg)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Provides basic utility to manipulate the file system.
+
+\begin{DoxyAuthor}{Author}
+Fabien Potencier \href{mailto:fabien@symfony.com}{\tt fabien@symfony.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a0a7b32e597c156643788efdbdc8a4b90}\label{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a0a7b32e597c156643788efdbdc8a4b90}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}!append\+To\+File@{append\+To\+File}}
+\index{append\+To\+File@{append\+To\+File}!Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}}
+\subsubsection{\texorpdfstring{append\+To\+File()}{appendToFile()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Filesystem\+::append\+To\+File (\begin{DoxyParamCaption}\item[{string}]{\$filename,  }\item[{}]{\$content }\end{DoxyParamCaption})}
+
+Appends content to an existing file.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | resource & {\em \$content} & The content to append \\
+\hline
+bool & {\em \$lock} & Whether the file should be locked when writing to it\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em I\+O\+Exception} & If the file is not writable \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a555f5dc203617feebb37d2d466fee64c}\label{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a555f5dc203617feebb37d2d466fee64c}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}!chgrp@{chgrp}}
+\index{chgrp@{chgrp}!Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}}
+\subsubsection{\texorpdfstring{chgrp()}{chgrp()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Filesystem\+::chgrp (\begin{DoxyParamCaption}\item[{}]{\$files,  }\item[{}]{\$group,  }\item[{bool}]{\$recursive = {\ttfamily false} }\end{DoxyParamCaption})}
+
+Change the group of an array of files or directories.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | iterable & {\em \$files} & A filename, an array of files, or a  instance to change group \\
+\hline
+string | int & {\em \$group} & A group name or number \\
+\hline
+bool & {\em \$recursive} & Whether change the group recursively or not\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em I\+O\+Exception} & When the change fails \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a2a9e134d928feb4a3391878085f47f6b}\label{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a2a9e134d928feb4a3391878085f47f6b}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}!chmod@{chmod}}
+\index{chmod@{chmod}!Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}}
+\subsubsection{\texorpdfstring{chmod()}{chmod()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Filesystem\+::chmod (\begin{DoxyParamCaption}\item[{}]{\$files,  }\item[{int}]{\$mode,  }\item[{int}]{\$umask = {\ttfamily 0000},  }\item[{bool}]{\$recursive = {\ttfamily false} }\end{DoxyParamCaption})}
+
+Change mode for an array of files or directories.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | iterable & {\em \$files} & A filename, an array of files, or a  instance to change mode \\
+\hline
+int & {\em \$mode} & The new mode (octal) \\
+\hline
+int & {\em \$umask} & The mode mask (octal) \\
+\hline
+bool & {\em \$recursive} & Whether change the mod recursively or not\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em I\+O\+Exception} & When the change fails \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_aedf7da0f2362b06b9125144a0cb75b2c}\label{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_aedf7da0f2362b06b9125144a0cb75b2c}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}!chown@{chown}}
+\index{chown@{chown}!Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}}
+\subsubsection{\texorpdfstring{chown()}{chown()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Filesystem\+::chown (\begin{DoxyParamCaption}\item[{}]{\$files,  }\item[{}]{\$user,  }\item[{bool}]{\$recursive = {\ttfamily false} }\end{DoxyParamCaption})}
+
+Change the owner of an array of files or directories.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | iterable & {\em \$files} & A filename, an array of files, or a  instance to change owner \\
+\hline
+string | int & {\em \$user} & A user name or number \\
+\hline
+bool & {\em \$recursive} & Whether change the owner recursively or not\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em I\+O\+Exception} & When the change fails \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a8cbb1df4c4c858f7ed01f8e2070dc4ae}\label{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a8cbb1df4c4c858f7ed01f8e2070dc4ae}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}!copy@{copy}}
+\index{copy@{copy}!Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}}
+\subsubsection{\texorpdfstring{copy()}{copy()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Filesystem\+::copy (\begin{DoxyParamCaption}\item[{string}]{\$origin\+File,  }\item[{string}]{\$target\+File,  }\item[{bool}]{\$overwrite\+Newer\+Files = {\ttfamily false} }\end{DoxyParamCaption})}
+
+Copies a file.
+
+If the target file is older than the origin file, it\textquotesingle{}s always overwritten. If the target file is newer, it is overwritten only when the \$overwrite\+Newer\+Files option is set to true.
+
+
+\begin{DoxyExceptions}{Exceptions}
+{\em File\+Not\+Found\+Exception} & When origin\+File doesn\textquotesingle{}t exist \\
+\hline
+{\em I\+O\+Exception} & When copy fails \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a168969d8a388ab7b236a637da43df97b}\label{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a168969d8a388ab7b236a637da43df97b}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}!dump\+File@{dump\+File}}
+\index{dump\+File@{dump\+File}!Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}}
+\subsubsection{\texorpdfstring{dump\+File()}{dumpFile()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Filesystem\+::dump\+File (\begin{DoxyParamCaption}\item[{string}]{\$filename,  }\item[{}]{\$content }\end{DoxyParamCaption})}
+
+Atomically dumps content into a file.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | resource & {\em \$content} & The data to write into the file\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em I\+O\+Exception} & if the file cannot be written to \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a19d425b56466a36906b4b17bad7d2f5f}\label{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a19d425b56466a36906b4b17bad7d2f5f}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}!exists@{exists}}
+\index{exists@{exists}!Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}}
+\subsubsection{\texorpdfstring{exists()}{exists()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Filesystem\+::exists (\begin{DoxyParamCaption}\item[{}]{\$files }\end{DoxyParamCaption})}
+
+Checks the existence of files or directories.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | iterable & {\em \$files} & A filename, an array of files, or a  instance to check\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a55e67b3431fe97c59b506830fee2e013}\label{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a55e67b3431fe97c59b506830fee2e013}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}!hardlink@{hardlink}}
+\index{hardlink@{hardlink}!Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}}
+\subsubsection{\texorpdfstring{hardlink()}{hardlink()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Filesystem\+::hardlink (\begin{DoxyParamCaption}\item[{string}]{\$origin\+File,  }\item[{}]{\$target\+Files }\end{DoxyParamCaption})}
+
+Creates a hard link, or several hard links to a file.
+
+
+\begin{DoxyParams}{Parameters}
+{\em string$\vert$string\mbox{[}$\,$\mbox{]}} & \$target\+Files The target file(s)\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em File\+Not\+Found\+Exception} & When original file is missing or not a file \\
+\hline
+{\em I\+O\+Exception} & When link fails, including if link already exists \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_ace363b9cf8635a9daefcd1cf116a1ec6}\label{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_ace363b9cf8635a9daefcd1cf116a1ec6}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}!is\+Absolute\+Path@{is\+Absolute\+Path}}
+\index{is\+Absolute\+Path@{is\+Absolute\+Path}!Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}}
+\subsubsection{\texorpdfstring{is\+Absolute\+Path()}{isAbsolutePath()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Filesystem\+::is\+Absolute\+Path (\begin{DoxyParamCaption}\item[{string}]{\$file }\end{DoxyParamCaption})}
+
+Returns whether the file path is an absolute path.
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a3df04142f3d10aa127b5585167fd02f4}\label{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a3df04142f3d10aa127b5585167fd02f4}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}!make\+Path\+Relative@{make\+Path\+Relative}}
+\index{make\+Path\+Relative@{make\+Path\+Relative}!Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}}
+\subsubsection{\texorpdfstring{make\+Path\+Relative()}{makePathRelative()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Filesystem\+::make\+Path\+Relative (\begin{DoxyParamCaption}\item[{string}]{\$end\+Path,  }\item[{string}]{\$start\+Path }\end{DoxyParamCaption})}
+
+Given an existing path, convert it to a path relative to a given starting path.
+
+\begin{DoxyReturn}{Returns}
+string 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a1b448eefe9831824adb9b232cecdbbd9}\label{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a1b448eefe9831824adb9b232cecdbbd9}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}!mirror@{mirror}}
+\index{mirror@{mirror}!Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}}
+\subsubsection{\texorpdfstring{mirror()}{mirror()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Filesystem\+::mirror (\begin{DoxyParamCaption}\item[{string}]{\$origin\+Dir,  }\item[{string}]{\$target\+Dir,  }\item[{?\textbackslash{}Traversable}]{\$iterator = {\ttfamily null},  }\item[{array}]{\$options = {\ttfamily \mbox{[}\mbox{]}} }\end{DoxyParamCaption})}
+
+Mirrors a directory to another.
+
+Copies files and directories from the origin directory into the target directory. By default\+:
+
+
+\begin{DoxyItemize}
+\item existing files in the target directory will be overwritten, except if they are newer (see the {\ttfamily override} option)
+\item files in the target directory that do not exist in the source directory will not be deleted (see the {\ttfamily delete} option)
+\end{DoxyItemize}
+
+
+\begin{DoxyParams}[1]{Parameters}
+\textbackslash{}\+Traversable | null & {\em \$iterator} & Iterator that filters which files and directories to copy, if null a recursive iterator is created \\
+\hline
+array & {\em \$options} & An array of boolean options Valid options are\+:
+\begin{DoxyItemize}
+\item \$options\mbox{[}\textquotesingle{}override\textquotesingle{}\mbox{]} If true, target files newer than origin files are overwritten (see \hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a8cbb1df4c4c858f7ed01f8e2070dc4ae}{copy()}, defaults to false)
+\item \$options\mbox{[}\textquotesingle{}copy\+\_\+on\+\_\+windows\textquotesingle{}\mbox{]} Whether to copy files instead of links on Windows (see \hyperlink{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_ae9cdeeb554abc2c2fbc7ba265d13190f}{symlink()}, defaults to false)
+\item \$options\mbox{[}\textquotesingle{}delete\textquotesingle{}\mbox{]} Whether to delete files that are not in the source directory (defaults to false)
+\end{DoxyItemize}\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em I\+O\+Exception} & When file type is unknown \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a10a7470f0b9aaa2ade9bf23924151beb}\label{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a10a7470f0b9aaa2ade9bf23924151beb}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}!mkdir@{mkdir}}
+\index{mkdir@{mkdir}!Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}}
+\subsubsection{\texorpdfstring{mkdir()}{mkdir()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Filesystem\+::mkdir (\begin{DoxyParamCaption}\item[{}]{\$dirs,  }\item[{int}]{\$mode = {\ttfamily 0777} }\end{DoxyParamCaption})}
+
+Creates a directory recursively.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | iterable & {\em \$dirs} & The directory path\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em I\+O\+Exception} & On any directory creation failure \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_ac1c39bf6920b4e84629e919b29c0c28c}\label{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_ac1c39bf6920b4e84629e919b29c0c28c}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}!readlink@{readlink}}
+\index{readlink@{readlink}!Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}}
+\subsubsection{\texorpdfstring{readlink()}{readlink()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Filesystem\+::readlink (\begin{DoxyParamCaption}\item[{string}]{\$path,  }\item[{bool}]{\$canonicalize = {\ttfamily false} }\end{DoxyParamCaption})}
+
+Resolves links in paths.
+
+With \$canonicalize = false (default)
+\begin{DoxyItemize}
+\item if \$path does not exist or is not a link, returns null
+\item if \$path is a link, returns the next direct target of the link without considering the existence of the target
+\end{DoxyItemize}
+
+With \$canonicalize = true
+\begin{DoxyItemize}
+\item if \$path does not exist, returns null
+\item if \$path exists, returns its absolute fully resolved final version
+\end{DoxyItemize}
+
+\begin{DoxyReturn}{Returns}
+string$\vert$null 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_aa30eb919d4af8ea544a311fe34377645}\label{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_aa30eb919d4af8ea544a311fe34377645}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}!remove@{remove}}
+\index{remove@{remove}!Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}}
+\subsubsection{\texorpdfstring{remove()}{remove()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Filesystem\+::remove (\begin{DoxyParamCaption}\item[{}]{\$files }\end{DoxyParamCaption})}
+
+Removes files or directories.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | iterable & {\em \$files} & A filename, an array of files, or a  instance to remove\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em I\+O\+Exception} & When removal fails \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a14281f6b9c76ce681d2a69af095330b9}\label{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a14281f6b9c76ce681d2a69af095330b9}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}!rename@{rename}}
+\index{rename@{rename}!Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}}
+\subsubsection{\texorpdfstring{rename()}{rename()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Filesystem\+::rename (\begin{DoxyParamCaption}\item[{string}]{\$origin,  }\item[{string}]{\$target,  }\item[{bool}]{\$overwrite = {\ttfamily false} }\end{DoxyParamCaption})}
+
+Renames a file or a directory.
+
+
+\begin{DoxyExceptions}{Exceptions}
+{\em I\+O\+Exception} & When target file or directory already exists \\
+\hline
+{\em I\+O\+Exception} & When origin cannot be renamed \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_ae9cdeeb554abc2c2fbc7ba265d13190f}\label{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_ae9cdeeb554abc2c2fbc7ba265d13190f}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}!symlink@{symlink}}
+\index{symlink@{symlink}!Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}}
+\subsubsection{\texorpdfstring{symlink()}{symlink()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Filesystem\+::symlink (\begin{DoxyParamCaption}\item[{string}]{\$origin\+Dir,  }\item[{string}]{\$target\+Dir,  }\item[{bool}]{\$copy\+On\+Windows = {\ttfamily false} }\end{DoxyParamCaption})}
+
+Creates a symbolic link or copy a directory.
+
+
+\begin{DoxyExceptions}{Exceptions}
+{\em I\+O\+Exception} & When symlink fails \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_aced15575cac79860736db3c7eafb087a}\label{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_aced15575cac79860736db3c7eafb087a}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}!tempnam@{tempnam}}
+\index{tempnam@{tempnam}!Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}}
+\subsubsection{\texorpdfstring{tempnam()}{tempnam()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Filesystem\+::tempnam (\begin{DoxyParamCaption}\item[{string}]{\$dir,  }\item[{string}]{\$prefix }\end{DoxyParamCaption})}
+
+Creates a temporary file with support for custom stream wrappers.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$prefix} & The prefix of the generated temporary filename Note\+: Windows uses only the first three characters of prefix \\
+\hline
+string & {\em \$suffix} & The suffix of the generated temporary filename\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+string The new temporary filename (with path), or throw an exception on failure 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a037e420623432482e4851f8988f18f5d}\label{classSymfony_1_1Component_1_1Filesystem_1_1Filesystem_a037e420623432482e4851f8988f18f5d}} 
+\index{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}!touch@{touch}}
+\index{touch@{touch}!Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem@{Symfony\+::\+Component\+::\+Filesystem\+::\+Filesystem}}
+\subsubsection{\texorpdfstring{touch()}{touch()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Filesystem\textbackslash{}\+Filesystem\+::touch (\begin{DoxyParamCaption}\item[{}]{\$files,  }\item[{?int}]{\$time = {\ttfamily null},  }\item[{?int}]{\$atime = {\ttfamily null} }\end{DoxyParamCaption})}
+
+Sets access and modification time of file.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | iterable & {\em \$files} & A filename, an array of files, or a  instance to create \\
+\hline
+int | null & {\em \$time} & The touch time as a Unix timestamp, if not supplied the current system time is used \\
+\hline
+int | null & {\em \$atime} & The access time as a Unix timestamp, if not supplied the current system time is used\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em I\+O\+Exception} & When touch fails \\
+\hline
+\end{DoxyExceptions}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/filesystem/Filesystem.\+php\end{DoxyCompactItemize}

@@ -1,0 +1,75 @@
+\hypertarget{classReact_1_1Http_1_1Message_1_1Request}{}\section{React\textbackslash{}Http\textbackslash{}Message\textbackslash{}Request Class Reference}
+\label{classReact_1_1Http_1_1Message_1_1Request}\index{React\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Request@{React\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Request}}
+
+
+Inheritance diagram for React\textbackslash{}Http\textbackslash{}Message\textbackslash{}Request\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classReact_1_1Http_1_1Message_1_1Request__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Http\textbackslash{}Message\textbackslash{}Request\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classReact_1_1Http_1_1Message_1_1Request__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classReact_1_1Http_1_1Message_1_1Request_aa32786ed6b590b74dfabda111eb974d0}{\+\_\+\+\_\+construct} ( \$method, \$url, array \$headers=array(), \$body=\textquotesingle{}\textquotesingle{}, \$version=\textquotesingle{}1.\+1\textquotesingle{})
+\end{DoxyCompactItemize}
+\subsection*{Additional Inherited Members}
+
+
+\subsection{Detailed Description}
+Respresents an outgoing H\+T\+TP request message.
+
+This class implements the \href{https://www.php-fig.org/psr/psr-7/#32-psrhttpmessagerequestinterface}{\tt P\+S\+R-\/7 {\ttfamily Request\+Interface}} which extends the \href{https://www.php-fig.org/psr/psr-7/#31-psrhttpmessagemessageinterface}{\tt P\+S\+R-\/7 {\ttfamily Message\+Interface}}.
+
+This is mostly used internally to represent each outgoing H\+T\+TP request message for the H\+T\+TP client implementation. Likewise, you can also use this class with other H\+T\+TP client implementations and for tests.
+
+\begin{quote}
+Internally, this implementation builds on top of a base class which is \end{quote}
+considered an implementation detail that may change in the future.
+
+\begin{DoxySeeAlso}{See also}
+Request\+Interface 
+\end{DoxySeeAlso}
+
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classReact_1_1Http_1_1Message_1_1Request_aa32786ed6b590b74dfabda111eb974d0}\label{classReact_1_1Http_1_1Message_1_1Request_aa32786ed6b590b74dfabda111eb974d0}} 
+\index{React\+::\+Http\+::\+Message\+::\+Request@{React\+::\+Http\+::\+Message\+::\+Request}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!React\+::\+Http\+::\+Message\+::\+Request@{React\+::\+Http\+::\+Message\+::\+Request}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Http\textbackslash{}\+Message\textbackslash{}\+Request\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{}]{\$method,  }\item[{}]{\$url,  }\item[{array}]{\$headers = {\ttfamily array()},  }\item[{}]{\$body = {\ttfamily \textquotesingle{}\textquotesingle{}},  }\item[{}]{\$version = {\ttfamily \textquotesingle{}1.1\textquotesingle{}} }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$method} & H\+T\+TP method for the request. \\
+\hline
+string | Uri\+Interface & {\em \$url} & U\+RL for the request. \\
+\hline
+ & {\em array$<$string,string$\vert$string\mbox{[}$\,$\mbox{]}$>$} & \$headers Headers for the message. \\
+\hline
+string | Readable\+Stream\+Interface | Stream\+Interface & {\em \$body} & Message body. \\
+\hline
+string & {\em \$version} & H\+T\+TP protocol version. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/http/src/\+Message/Request.\+php\end{DoxyCompactItemize}

@@ -1,0 +1,154 @@
+\hypertarget{classComposer_1_1Semver_1_1VersionParser}{}\section{Composer\textbackslash{}Semver\textbackslash{}Version\+Parser Class Reference}
+\label{classComposer_1_1Semver_1_1VersionParser}\index{Composer\textbackslash{}\+Semver\textbackslash{}\+Version\+Parser@{Composer\textbackslash{}\+Semver\textbackslash{}\+Version\+Parser}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classComposer_1_1Semver_1_1VersionParser_a49846e149054e7aa377ac345d4b40be6}{normalize} (\$version, \$full\+Version=null)
+\item 
+\hyperlink{classComposer_1_1Semver_1_1VersionParser_a416b01bc6833fdeff65429bc285f94f0}{parse\+Numeric\+Alias\+Prefix} (\$branch)
+\item 
+\hyperlink{classComposer_1_1Semver_1_1VersionParser_af58922258750f660cb55e33e7332fcc7}{normalize\+Branch} (\$name)
+\item 
+\hyperlink{classComposer_1_1Semver_1_1VersionParser_afd68afcc4cec5d6727b03acf73db4bf3}{normalize\+Default\+Branch} (\$name)
+\item 
+\hyperlink{classComposer_1_1Semver_1_1VersionParser_aff7dba24fccc246c80b36271ed18318d}{parse\+Constraints} (\$constraints)
+\end{DoxyCompactItemize}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{classComposer_1_1Semver_1_1VersionParser_a9132885179a91a327730424736b3236d}{parse\+Stability} (\$version)
+\item 
+static \hyperlink{classComposer_1_1Semver_1_1VersionParser_a52cd3776cdca6a14b798e68bf89b1390}{normalize\+Stability} (\$stability)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Version parser.
+
+\begin{DoxyAuthor}{Author}
+Jordi Boggiano \href{mailto:j.boggiano@seld.be}{\tt j.\+boggiano@seld.\+be} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classComposer_1_1Semver_1_1VersionParser_a49846e149054e7aa377ac345d4b40be6}\label{classComposer_1_1Semver_1_1VersionParser_a49846e149054e7aa377ac345d4b40be6}} 
+\index{Composer\+::\+Semver\+::\+Version\+Parser@{Composer\+::\+Semver\+::\+Version\+Parser}!normalize@{normalize}}
+\index{normalize@{normalize}!Composer\+::\+Semver\+::\+Version\+Parser@{Composer\+::\+Semver\+::\+Version\+Parser}}
+\subsubsection{\texorpdfstring{normalize()}{normalize()}}
+{\footnotesize\ttfamily Composer\textbackslash{}\+Semver\textbackslash{}\+Version\+Parser\+::normalize (\begin{DoxyParamCaption}\item[{}]{\$version,  }\item[{}]{\$full\+Version = {\ttfamily null} }\end{DoxyParamCaption})}
+
+Normalizes a version string to be able to perform comparisons on it.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$version} & \\
+\hline
+ & {\em ?string} & \$full\+Version optional complete version string to give more context\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em } & \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classComposer_1_1Semver_1_1VersionParser_af58922258750f660cb55e33e7332fcc7}\label{classComposer_1_1Semver_1_1VersionParser_af58922258750f660cb55e33e7332fcc7}} 
+\index{Composer\+::\+Semver\+::\+Version\+Parser@{Composer\+::\+Semver\+::\+Version\+Parser}!normalize\+Branch@{normalize\+Branch}}
+\index{normalize\+Branch@{normalize\+Branch}!Composer\+::\+Semver\+::\+Version\+Parser@{Composer\+::\+Semver\+::\+Version\+Parser}}
+\subsubsection{\texorpdfstring{normalize\+Branch()}{normalizeBranch()}}
+{\footnotesize\ttfamily Composer\textbackslash{}\+Semver\textbackslash{}\+Version\+Parser\+::normalize\+Branch (\begin{DoxyParamCaption}\item[{}]{\$name }\end{DoxyParamCaption})}
+
+Normalizes a branch name to be able to perform comparisons on it.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$name} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+string 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classComposer_1_1Semver_1_1VersionParser_afd68afcc4cec5d6727b03acf73db4bf3}\label{classComposer_1_1Semver_1_1VersionParser_afd68afcc4cec5d6727b03acf73db4bf3}} 
+\index{Composer\+::\+Semver\+::\+Version\+Parser@{Composer\+::\+Semver\+::\+Version\+Parser}!normalize\+Default\+Branch@{normalize\+Default\+Branch}}
+\index{normalize\+Default\+Branch@{normalize\+Default\+Branch}!Composer\+::\+Semver\+::\+Version\+Parser@{Composer\+::\+Semver\+::\+Version\+Parser}}
+\subsubsection{\texorpdfstring{normalize\+Default\+Branch()}{normalizeDefaultBranch()}}
+{\footnotesize\ttfamily Composer\textbackslash{}\+Semver\textbackslash{}\+Version\+Parser\+::normalize\+Default\+Branch (\begin{DoxyParamCaption}\item[{}]{\$name }\end{DoxyParamCaption})}
+
+Normalizes a default branch name (i.\+e. master on git) to 9999999-\/dev.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$name} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+string
+\end{DoxyReturn}
+\begin{DoxyRefDesc}{Deprecated}
+\item[\hyperlink{deprecated__deprecated000001}{Deprecated}]No need to use this anymore in theory, Composer 2 does not normalize any branch names to 9999999-\/dev anymore \end{DoxyRefDesc}
+\mbox{\Hypertarget{classComposer_1_1Semver_1_1VersionParser_a52cd3776cdca6a14b798e68bf89b1390}\label{classComposer_1_1Semver_1_1VersionParser_a52cd3776cdca6a14b798e68bf89b1390}} 
+\index{Composer\+::\+Semver\+::\+Version\+Parser@{Composer\+::\+Semver\+::\+Version\+Parser}!normalize\+Stability@{normalize\+Stability}}
+\index{normalize\+Stability@{normalize\+Stability}!Composer\+::\+Semver\+::\+Version\+Parser@{Composer\+::\+Semver\+::\+Version\+Parser}}
+\subsubsection{\texorpdfstring{normalize\+Stability()}{normalizeStability()}}
+{\footnotesize\ttfamily static Composer\textbackslash{}\+Semver\textbackslash{}\+Version\+Parser\+::normalize\+Stability (\begin{DoxyParamCaption}\item[{}]{\$stability }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$stability} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+string -\/return \textquotesingle{}stable\textquotesingle{}$\vert$\textquotesingle{}RC\textquotesingle{}$\vert$\textquotesingle{}beta\textquotesingle{}$\vert$\textquotesingle{}alpha\textquotesingle{}$\vert$\textquotesingle{}dev\textquotesingle{} 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classComposer_1_1Semver_1_1VersionParser_aff7dba24fccc246c80b36271ed18318d}\label{classComposer_1_1Semver_1_1VersionParser_aff7dba24fccc246c80b36271ed18318d}} 
+\index{Composer\+::\+Semver\+::\+Version\+Parser@{Composer\+::\+Semver\+::\+Version\+Parser}!parse\+Constraints@{parse\+Constraints}}
+\index{parse\+Constraints@{parse\+Constraints}!Composer\+::\+Semver\+::\+Version\+Parser@{Composer\+::\+Semver\+::\+Version\+Parser}}
+\subsubsection{\texorpdfstring{parse\+Constraints()}{parseConstraints()}}
+{\footnotesize\ttfamily Composer\textbackslash{}\+Semver\textbackslash{}\+Version\+Parser\+::parse\+Constraints (\begin{DoxyParamCaption}\item[{}]{\$constraints }\end{DoxyParamCaption})}
+
+Parses a constraint string into Multi\+Constraint and/or Constraint objects.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$constraints} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Constraint\+Interface 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classComposer_1_1Semver_1_1VersionParser_a416b01bc6833fdeff65429bc285f94f0}\label{classComposer_1_1Semver_1_1VersionParser_a416b01bc6833fdeff65429bc285f94f0}} 
+\index{Composer\+::\+Semver\+::\+Version\+Parser@{Composer\+::\+Semver\+::\+Version\+Parser}!parse\+Numeric\+Alias\+Prefix@{parse\+Numeric\+Alias\+Prefix}}
+\index{parse\+Numeric\+Alias\+Prefix@{parse\+Numeric\+Alias\+Prefix}!Composer\+::\+Semver\+::\+Version\+Parser@{Composer\+::\+Semver\+::\+Version\+Parser}}
+\subsubsection{\texorpdfstring{parse\+Numeric\+Alias\+Prefix()}{parseNumericAliasPrefix()}}
+{\footnotesize\ttfamily Composer\textbackslash{}\+Semver\textbackslash{}\+Version\+Parser\+::parse\+Numeric\+Alias\+Prefix (\begin{DoxyParamCaption}\item[{}]{\$branch }\end{DoxyParamCaption})}
+
+Extract numeric prefix from alias, if it is in numeric format, suitable for version comparison.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$branch} & Branch name (e.\+g. 2.\+1.\+x-\/dev)\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+string$\vert$false Numeric prefix if present (e.\+g. 2.\+1.) or false 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classComposer_1_1Semver_1_1VersionParser_a9132885179a91a327730424736b3236d}\label{classComposer_1_1Semver_1_1VersionParser_a9132885179a91a327730424736b3236d}} 
+\index{Composer\+::\+Semver\+::\+Version\+Parser@{Composer\+::\+Semver\+::\+Version\+Parser}!parse\+Stability@{parse\+Stability}}
+\index{parse\+Stability@{parse\+Stability}!Composer\+::\+Semver\+::\+Version\+Parser@{Composer\+::\+Semver\+::\+Version\+Parser}}
+\subsubsection{\texorpdfstring{parse\+Stability()}{parseStability()}}
+{\footnotesize\ttfamily static Composer\textbackslash{}\+Semver\textbackslash{}\+Version\+Parser\+::parse\+Stability (\begin{DoxyParamCaption}\item[{}]{\$version }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Returns the stability of a version.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$version} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+string -\/return \textquotesingle{}stable\textquotesingle{}$\vert$\textquotesingle{}RC\textquotesingle{}$\vert$\textquotesingle{}beta\textquotesingle{}$\vert$\textquotesingle{}alpha\textquotesingle{}$\vert$\textquotesingle{}dev\textquotesingle{} 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/composer/semver/src/Version\+Parser.\+php\end{DoxyCompactItemize}

@@ -1,0 +1,107 @@
+\hypertarget{classComposer_1_1Semver_1_1Semver}{}\section{Composer\textbackslash{}Semver\textbackslash{}Semver Class Reference}
+\label{classComposer_1_1Semver_1_1Semver}\index{Composer\textbackslash{}\+Semver\textbackslash{}\+Semver@{Composer\textbackslash{}\+Semver\textbackslash{}\+Semver}}
+
+
+Collaboration diagram for Composer\textbackslash{}Semver\textbackslash{}Semver\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=227pt]{classComposer_1_1Semver_1_1Semver__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{classComposer_1_1Semver_1_1Semver_a556478531221527e79f88803be3b90f9}{satisfies} (\$version, \$constraints)
+\item 
+static \hyperlink{classComposer_1_1Semver_1_1Semver_a6f3d49fc09ab0a82073f74069c66e45b}{satisfied\+By} (array \$versions, \$constraints)
+\item 
+static \hyperlink{classComposer_1_1Semver_1_1Semver_a321808bf5e3713a1a0d5ed15aa5aa536}{sort} (array \$versions)
+\item 
+static \hyperlink{classComposer_1_1Semver_1_1Semver_a12540aef2f69e00285e9d8e46fb8427f}{rsort} (array \$versions)
+\end{DoxyCompactItemize}
+\subsection*{Public Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classComposer_1_1Semver_1_1Semver_ab9d09af6194148fc406f6a1f2fcf0f73}\label{classComposer_1_1Semver_1_1Semver_ab9d09af6194148fc406f6a1f2fcf0f73}} 
+const {\bfseries S\+O\+R\+T\+\_\+\+A\+SC} = 1
+\item 
+\mbox{\Hypertarget{classComposer_1_1Semver_1_1Semver_a1ff72b6be66bc1cc9256db79ef2eb8ab}\label{classComposer_1_1Semver_1_1Semver_a1ff72b6be66bc1cc9256db79ef2eb8ab}} 
+const {\bfseries S\+O\+R\+T\+\_\+\+D\+E\+SC} = -\/1
+\end{DoxyCompactItemize}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classComposer_1_1Semver_1_1Semver_a12540aef2f69e00285e9d8e46fb8427f}\label{classComposer_1_1Semver_1_1Semver_a12540aef2f69e00285e9d8e46fb8427f}} 
+\index{Composer\+::\+Semver\+::\+Semver@{Composer\+::\+Semver\+::\+Semver}!rsort@{rsort}}
+\index{rsort@{rsort}!Composer\+::\+Semver\+::\+Semver@{Composer\+::\+Semver\+::\+Semver}}
+\subsubsection{\texorpdfstring{rsort()}{rsort()}}
+{\footnotesize\ttfamily static Composer\textbackslash{}\+Semver\textbackslash{}\+Semver\+::rsort (\begin{DoxyParamCaption}\item[{array}]{\$versions }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Sort given array of versions in reverse.
+
+
+\begin{DoxyParams}{Parameters}
+{\em string\mbox{[}$\,$\mbox{]}} & \$versions\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+string\mbox{[}\mbox{]} 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classComposer_1_1Semver_1_1Semver_a6f3d49fc09ab0a82073f74069c66e45b}\label{classComposer_1_1Semver_1_1Semver_a6f3d49fc09ab0a82073f74069c66e45b}} 
+\index{Composer\+::\+Semver\+::\+Semver@{Composer\+::\+Semver\+::\+Semver}!satisfied\+By@{satisfied\+By}}
+\index{satisfied\+By@{satisfied\+By}!Composer\+::\+Semver\+::\+Semver@{Composer\+::\+Semver\+::\+Semver}}
+\subsubsection{\texorpdfstring{satisfied\+By()}{satisfiedBy()}}
+{\footnotesize\ttfamily static Composer\textbackslash{}\+Semver\textbackslash{}\+Semver\+::satisfied\+By (\begin{DoxyParamCaption}\item[{array}]{\$versions,  }\item[{}]{\$constraints }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Return all versions that satisfy given constraints.
+
+
+\begin{DoxyParams}[1]{Parameters}
+ & {\em string\mbox{[}$\,$\mbox{]}} & \$versions \\
+\hline
+string & {\em \$constraints} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+string\mbox{[}\mbox{]} 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classComposer_1_1Semver_1_1Semver_a556478531221527e79f88803be3b90f9}\label{classComposer_1_1Semver_1_1Semver_a556478531221527e79f88803be3b90f9}} 
+\index{Composer\+::\+Semver\+::\+Semver@{Composer\+::\+Semver\+::\+Semver}!satisfies@{satisfies}}
+\index{satisfies@{satisfies}!Composer\+::\+Semver\+::\+Semver@{Composer\+::\+Semver\+::\+Semver}}
+\subsubsection{\texorpdfstring{satisfies()}{satisfies()}}
+{\footnotesize\ttfamily static Composer\textbackslash{}\+Semver\textbackslash{}\+Semver\+::satisfies (\begin{DoxyParamCaption}\item[{}]{\$version,  }\item[{}]{\$constraints }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Determine if given version satisfies given constraints.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$version} & \\
+\hline
+string & {\em \$constraints} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classComposer_1_1Semver_1_1Semver_a321808bf5e3713a1a0d5ed15aa5aa536}\label{classComposer_1_1Semver_1_1Semver_a321808bf5e3713a1a0d5ed15aa5aa536}} 
+\index{Composer\+::\+Semver\+::\+Semver@{Composer\+::\+Semver\+::\+Semver}!sort@{sort}}
+\index{sort@{sort}!Composer\+::\+Semver\+::\+Semver@{Composer\+::\+Semver\+::\+Semver}}
+\subsubsection{\texorpdfstring{sort()}{sort()}}
+{\footnotesize\ttfamily static Composer\textbackslash{}\+Semver\textbackslash{}\+Semver\+::sort (\begin{DoxyParamCaption}\item[{array}]{\$versions }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Sort given array of versions.
+
+
+\begin{DoxyParams}{Parameters}
+{\em string\mbox{[}$\,$\mbox{]}} & \$versions\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+string\mbox{[}\mbox{]} 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/composer/semver/src/Semver.\+php\end{DoxyCompactItemize}

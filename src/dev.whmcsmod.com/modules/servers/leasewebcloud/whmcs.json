@@ -1,0 +1,28 @@
+{
+  "schema": "1.0",
+  "type": "whmcs-servers",
+  "name": "Leaseweb VPS admin",
+  "license": "proprietary",
+  "category": "webhosting",
+  "description": {
+    "name": "Leaseweb VPS provisioning module",
+    "tagline": "Manage your Leaseweb VPS server in your customer client area.",
+    "short": "Manage your Leaseweb VPS server in your customer client area.",
+    "long": "Manage your Leaseweb VPS server in your customer client area."
+  },
+  "logo": {
+    "filename": "logo_marketplace.png"
+  },
+  "support": {
+    "homepage": "https:\/\/whmcsmod.com\/",
+    "learn_more": "https:\/\/whmcsmod.com",
+    "support_url": "https:\/\/whmcsmod.com",
+    "docs_url": "https://docs.whmcsmod.com/index.php?title=leasewebcloud"
+  },
+  "authors": [
+    {
+      "name": "Whmcsmod",
+      "homepage": "https:\/\/whmcsmod.com\/"
+    }
+  ]
+}

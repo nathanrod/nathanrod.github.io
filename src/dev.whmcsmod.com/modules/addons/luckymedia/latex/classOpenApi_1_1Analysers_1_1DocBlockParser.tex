@@ -1,0 +1,80 @@
+\hypertarget{classOpenApi_1_1Analysers_1_1DocBlockParser}{}\section{Open\+Api\textbackslash{}Analysers\textbackslash{}Doc\+Block\+Parser Class Reference}
+\label{classOpenApi_1_1Analysers_1_1DocBlockParser}\index{Open\+Api\textbackslash{}\+Analysers\textbackslash{}\+Doc\+Block\+Parser@{Open\+Api\textbackslash{}\+Analysers\textbackslash{}\+Doc\+Block\+Parser}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classOpenApi_1_1Analysers_1_1DocBlockParser_a16e2aa9b3dadaa1a0b6afc2713bb8f30}{\+\_\+\+\_\+construct} (array \$aliases=\mbox{[}$\,$\mbox{]})
+\item 
+\hyperlink{classOpenApi_1_1Analysers_1_1DocBlockParser_a3ffd4ca4a4ee09461f8073283e4c3ffa}{set\+Aliases} (array \$aliases)
+\item 
+\hyperlink{classOpenApi_1_1Analysers_1_1DocBlockParser_abd843e4d6954ada6ca8ef73a0ef7dbec}{from\+Comment} (string \$comment, \hyperlink{classOpenApi_1_1Context}{Context} \$context)
+\end{DoxyCompactItemize}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{classOpenApi_1_1Analysers_1_1DocBlockParser_af502a926b874f50d0c0cf857a15f1d80}{is\+Enabled} ()
+\end{DoxyCompactItemize}
+\subsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classOpenApi_1_1Analysers_1_1DocBlockParser_af06240d59cb0149b298717c3c9cebbd1}\label{classOpenApi_1_1Analysers_1_1DocBlockParser_af06240d59cb0149b298717c3c9cebbd1}} 
+{\bfseries \$doc\+Parser}
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Extract swagger-\/php annotations from a \href{http://en.wikipedia.org/wiki/PHPDoc}{\tt P\+H\+P\+Doc} using Doctrine\textquotesingle{}s Doc\+Parser. 
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classOpenApi_1_1Analysers_1_1DocBlockParser_a16e2aa9b3dadaa1a0b6afc2713bb8f30}\label{classOpenApi_1_1Analysers_1_1DocBlockParser_a16e2aa9b3dadaa1a0b6afc2713bb8f30}} 
+\index{Open\+Api\+::\+Analysers\+::\+Doc\+Block\+Parser@{Open\+Api\+::\+Analysers\+::\+Doc\+Block\+Parser}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!Open\+Api\+::\+Analysers\+::\+Doc\+Block\+Parser@{Open\+Api\+::\+Analysers\+::\+Doc\+Block\+Parser}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Analysers\textbackslash{}\+Doc\+Block\+Parser\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{array}]{\$aliases = {\ttfamily \mbox{[}\mbox{]}} }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}{Parameters}
+{\em array$<$string,class-\/string$>$} & \$aliases \\
+\hline
+\end{DoxyParams}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classOpenApi_1_1Analysers_1_1DocBlockParser_abd843e4d6954ada6ca8ef73a0ef7dbec}\label{classOpenApi_1_1Analysers_1_1DocBlockParser_abd843e4d6954ada6ca8ef73a0ef7dbec}} 
+\index{Open\+Api\+::\+Analysers\+::\+Doc\+Block\+Parser@{Open\+Api\+::\+Analysers\+::\+Doc\+Block\+Parser}!from\+Comment@{from\+Comment}}
+\index{from\+Comment@{from\+Comment}!Open\+Api\+::\+Analysers\+::\+Doc\+Block\+Parser@{Open\+Api\+::\+Analysers\+::\+Doc\+Block\+Parser}}
+\subsubsection{\texorpdfstring{from\+Comment()}{fromComment()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Analysers\textbackslash{}\+Doc\+Block\+Parser\+::from\+Comment (\begin{DoxyParamCaption}\item[{string}]{\$comment,  }\item[{\hyperlink{classOpenApi_1_1Context}{Context}}]{\$context }\end{DoxyParamCaption})}
+
+Use doctrine to parse the comment block and return the detected annotations.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$comment} & a T\+\_\+\+D\+O\+C\+\_\+\+C\+O\+M\+M\+E\+NT\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+array$<$OA$\vert$object$>$ 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classOpenApi_1_1Analysers_1_1DocBlockParser_af502a926b874f50d0c0cf857a15f1d80}\label{classOpenApi_1_1Analysers_1_1DocBlockParser_af502a926b874f50d0c0cf857a15f1d80}} 
+\index{Open\+Api\+::\+Analysers\+::\+Doc\+Block\+Parser@{Open\+Api\+::\+Analysers\+::\+Doc\+Block\+Parser}!is\+Enabled@{is\+Enabled}}
+\index{is\+Enabled@{is\+Enabled}!Open\+Api\+::\+Analysers\+::\+Doc\+Block\+Parser@{Open\+Api\+::\+Analysers\+::\+Doc\+Block\+Parser}}
+\subsubsection{\texorpdfstring{is\+Enabled()}{isEnabled()}}
+{\footnotesize\ttfamily static Open\+Api\textbackslash{}\+Analysers\textbackslash{}\+Doc\+Block\+Parser\+::is\+Enabled (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Check if we can process annotations. \mbox{\Hypertarget{classOpenApi_1_1Analysers_1_1DocBlockParser_a3ffd4ca4a4ee09461f8073283e4c3ffa}\label{classOpenApi_1_1Analysers_1_1DocBlockParser_a3ffd4ca4a4ee09461f8073283e4c3ffa}} 
+\index{Open\+Api\+::\+Analysers\+::\+Doc\+Block\+Parser@{Open\+Api\+::\+Analysers\+::\+Doc\+Block\+Parser}!set\+Aliases@{set\+Aliases}}
+\index{set\+Aliases@{set\+Aliases}!Open\+Api\+::\+Analysers\+::\+Doc\+Block\+Parser@{Open\+Api\+::\+Analysers\+::\+Doc\+Block\+Parser}}
+\subsubsection{\texorpdfstring{set\+Aliases()}{setAliases()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Analysers\textbackslash{}\+Doc\+Block\+Parser\+::set\+Aliases (\begin{DoxyParamCaption}\item[{array}]{\$aliases }\end{DoxyParamCaption})}
+
+
+\begin{DoxyParams}{Parameters}
+{\em array$<$string,class-\/string$>$} & \$aliases \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/zircote/swagger-\/php/src/\+Analysers/Doc\+Block\+Parser.\+php\end{DoxyCompactItemize}

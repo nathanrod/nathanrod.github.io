@@ -1,0 +1,87 @@
+\hypertarget{classOpenApi_1_1Processors_1_1PathFilter}{}\section{Open\+Api\textbackslash{}Processors\textbackslash{}Path\+Filter Class Reference}
+\label{classOpenApi_1_1Processors_1_1PathFilter}\index{Open\+Api\textbackslash{}\+Processors\textbackslash{}\+Path\+Filter@{Open\+Api\textbackslash{}\+Processors\textbackslash{}\+Path\+Filter}}
+
+
+Inheritance diagram for Open\+Api\textbackslash{}Processors\textbackslash{}Path\+Filter\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=193pt]{classOpenApi_1_1Processors_1_1PathFilter__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Open\+Api\textbackslash{}Processors\textbackslash{}Path\+Filter\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=193pt]{classOpenApi_1_1Processors_1_1PathFilter__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classOpenApi_1_1Processors_1_1PathFilter_afdbd9c56805ed1a2833e1a1312f6aea6}\label{classOpenApi_1_1Processors_1_1PathFilter_afdbd9c56805ed1a2833e1a1312f6aea6}} 
+{\bfseries \+\_\+\+\_\+construct} (array \$tags=\mbox{[}$\,$\mbox{]}, array \$paths=\mbox{[}$\,$\mbox{]})
+\item 
+\mbox{\Hypertarget{classOpenApi_1_1Processors_1_1PathFilter_aa3e4ee576d9952bbda916a452ed3e455}\label{classOpenApi_1_1Processors_1_1PathFilter_aa3e4ee576d9952bbda916a452ed3e455}} 
+{\bfseries get\+Tags} ()
+\item 
+\hyperlink{classOpenApi_1_1Processors_1_1PathFilter_add5cacb0b97a5bc40490f14843204a75}{set\+Tags} (array \$tags)
+\item 
+\mbox{\Hypertarget{classOpenApi_1_1Processors_1_1PathFilter_acfe9dbea8939cdfdb54ec89afb2c12d0}\label{classOpenApi_1_1Processors_1_1PathFilter_acfe9dbea8939cdfdb54ec89afb2c12d0}} 
+{\bfseries get\+Paths} ()
+\item 
+\hyperlink{classOpenApi_1_1Processors_1_1PathFilter_a2723e91b585607b594051b3f3b109aa8}{set\+Paths} (array \$paths)
+\item 
+\mbox{\Hypertarget{classOpenApi_1_1Processors_1_1PathFilter_a466fc9d584e2fa1be9ec53f1c676b220}\label{classOpenApi_1_1Processors_1_1PathFilter_a466fc9d584e2fa1be9ec53f1c676b220}} 
+{\bfseries \+\_\+\+\_\+invoke} (\hyperlink{classOpenApi_1_1Analysis}{Analysis} \$analysis)
+\end{DoxyCompactItemize}
+\subsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classOpenApi_1_1Processors_1_1PathFilter_a2f1142297ffd179b279cfb93ecb7f97e}\label{classOpenApi_1_1Processors_1_1PathFilter_a2f1142297ffd179b279cfb93ecb7f97e}} 
+{\bfseries \$tags} = \mbox{[}$\,$\mbox{]}
+\item 
+\mbox{\Hypertarget{classOpenApi_1_1Processors_1_1PathFilter_a03c2c7412bb3b691705abea45eab17e4}\label{classOpenApi_1_1Processors_1_1PathFilter_a03c2c7412bb3b691705abea45eab17e4}} 
+{\bfseries \$paths} = \mbox{[}$\,$\mbox{]}
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Allows to filter endpoints based on tags and/or path.
+
+If no {\ttfamily tags} or {\ttfamily paths} filters are set, no filtering is performed. All filter (regular) expressions must be enclosed within delimiter characters as they are used as-\/is. 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classOpenApi_1_1Processors_1_1PathFilter_a2723e91b585607b594051b3f3b109aa8}\label{classOpenApi_1_1Processors_1_1PathFilter_a2723e91b585607b594051b3f3b109aa8}} 
+\index{Open\+Api\+::\+Processors\+::\+Path\+Filter@{Open\+Api\+::\+Processors\+::\+Path\+Filter}!set\+Paths@{set\+Paths}}
+\index{set\+Paths@{set\+Paths}!Open\+Api\+::\+Processors\+::\+Path\+Filter@{Open\+Api\+::\+Processors\+::\+Path\+Filter}}
+\subsubsection{\texorpdfstring{set\+Paths()}{setPaths()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Processors\textbackslash{}\+Path\+Filter\+::set\+Paths (\begin{DoxyParamCaption}\item[{array}]{\$paths }\end{DoxyParamCaption})}
+
+A list of regular expressions to match {\ttfamily paths} to include.
+
+
+\begin{DoxyParams}{Parameters}
+{\em array$<$string$>$} & \$paths \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classOpenApi_1_1Processors_1_1PathFilter_add5cacb0b97a5bc40490f14843204a75}\label{classOpenApi_1_1Processors_1_1PathFilter_add5cacb0b97a5bc40490f14843204a75}} 
+\index{Open\+Api\+::\+Processors\+::\+Path\+Filter@{Open\+Api\+::\+Processors\+::\+Path\+Filter}!set\+Tags@{set\+Tags}}
+\index{set\+Tags@{set\+Tags}!Open\+Api\+::\+Processors\+::\+Path\+Filter@{Open\+Api\+::\+Processors\+::\+Path\+Filter}}
+\subsubsection{\texorpdfstring{set\+Tags()}{setTags()}}
+{\footnotesize\ttfamily Open\+Api\textbackslash{}\+Processors\textbackslash{}\+Path\+Filter\+::set\+Tags (\begin{DoxyParamCaption}\item[{array}]{\$tags }\end{DoxyParamCaption})}
+
+A list of regular expressions to match {\ttfamily tags} to include.
+
+
+\begin{DoxyParams}{Parameters}
+{\em array$<$string$>$} & \$tags \\
+\hline
+\end{DoxyParams}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/zircote/swagger-\/php/src/\+Processors/Path\+Filter.\+php\end{DoxyCompactItemize}

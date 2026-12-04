@@ -1,0 +1,91 @@
+\hypertarget{classReact_1_1Socket_1_1UnixConnector}{}\section{React\textbackslash{}Socket\textbackslash{}Unix\+Connector Class Reference}
+\label{classReact_1_1Socket_1_1UnixConnector}\index{React\textbackslash{}\+Socket\textbackslash{}\+Unix\+Connector@{React\textbackslash{}\+Socket\textbackslash{}\+Unix\+Connector}}
+
+
+Inheritance diagram for React\textbackslash{}Socket\textbackslash{}Unix\+Connector\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=256pt]{classReact_1_1Socket_1_1UnixConnector__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for React\textbackslash{}Socket\textbackslash{}Unix\+Connector\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=256pt]{classReact_1_1Socket_1_1UnixConnector__coll__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\Hypertarget{classReact_1_1Socket_1_1UnixConnector_a10fd28f683925bb8e2b02dec596e0c2f}\label{classReact_1_1Socket_1_1UnixConnector_a10fd28f683925bb8e2b02dec596e0c2f}} 
+{\bfseries \+\_\+\+\_\+construct} (\hyperlink{interfaceReact_1_1EventLoop_1_1LoopInterface}{Loop\+Interface} \$loop=null)
+\item 
+\hyperlink{classReact_1_1Socket_1_1UnixConnector_a02c6b9a8bdfcb3a081b12e95526b6104}{connect} (\$path)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Unix domain socket connector
+
+Unix domain sockets use atomic operations, so we can as well emulate async behavior. 
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Socket_1_1UnixConnector_a02c6b9a8bdfcb3a081b12e95526b6104}\label{classReact_1_1Socket_1_1UnixConnector_a02c6b9a8bdfcb3a081b12e95526b6104}} 
+\index{React\+::\+Socket\+::\+Unix\+Connector@{React\+::\+Socket\+::\+Unix\+Connector}!connect@{connect}}
+\index{connect@{connect}!React\+::\+Socket\+::\+Unix\+Connector@{React\+::\+Socket\+::\+Unix\+Connector}}
+\subsubsection{\texorpdfstring{connect()}{connect()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Socket\textbackslash{}\+Unix\+Connector\+::connect (\begin{DoxyParamCaption}\item[{}]{\$uri }\end{DoxyParamCaption})}
+
+Creates a streaming connection to the given remote address
+
+If returns a Promise which either fulfills with a stream implementing {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface}} on success or rejects with an {\ttfamily Exception} if the connection is not successful.
+
+
+\begin{DoxyCode}
+$connector->connect(\textcolor{stringliteral}{'google.com:443'})->then(
+    \textcolor{keyword}{function} (\hyperlink{namespaceReact}{React}\(\backslash\)Socket\(\backslash\)ConnectionInterface $connection) \{
+        \textcolor{comment}{// connection successfully established}
+    \},
+    \textcolor{keyword}{function} (\hyperlink{namespaceException}{Exception} $error) \{
+        \textcolor{comment}{// failed to connect due to $error}
+    \}
+);
+\end{DoxyCode}
+
+
+The returned Promise M\+U\+ST be implemented in such a way that it can be cancelled when it is still pending. Cancelling a pending promise M\+U\+ST reject its value with an Exception. It S\+H\+O\+U\+LD clean up any underlying resources and references as applicable.
+
+
+\begin{DoxyCode}
+$promise = $connector->connect($uri);
+
+$promise->cancel();
+\end{DoxyCode}
+
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$uri} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+$<$\+Connection\+Interface$>$ Resolves with a {\ttfamily \hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface}} on success or rejects with an {\ttfamily Exception} on error. 
+\end{DoxyReturn}
+\begin{DoxySeeAlso}{See also}
+\hyperlink{interfaceReact_1_1Socket_1_1ConnectionInterface}{Connection\+Interface} 
+\end{DoxySeeAlso}
+
+
+Implements \hyperlink{interfaceReact_1_1Socket_1_1ConnectorInterface_a30c9dc9d2d70a27c0d5069ba89a04826}{React\textbackslash{}\+Socket\textbackslash{}\+Connector\+Interface}.
+
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/socket/src/Unix\+Connector.\+php\end{DoxyCompactItemize}

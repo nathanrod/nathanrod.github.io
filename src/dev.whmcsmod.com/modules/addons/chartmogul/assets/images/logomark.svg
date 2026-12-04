@@ -1,0 +1,8 @@
+<svg viewBox="0 0 130 130" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <symbol viewBox="0 0 130 130" id="chartmogul-logomark">
+      <path d="M56.5 107.6V49.5L17.9 104a8.2 8.2 0 0 1-6.7 3.5H0v-77c0-4.5 3.7-8.2 8.2-8.2h10v55L53.4 26a8.2 8.2 0 0 1 6.8-3.6h14.5v54.2L109.3 26a8.2 8.2 0 0 1 6.8-3.6h13.5v77c0 4.5-3.7 8.2-8.2 8.2h-9.9V50.3L75.4 104a8.2 8.2 0 0 1-6.8 3.6H56.5Z"/>
+    </symbol>
+  </defs>
+  <use href="#chartmogul-logomark" fill="#12324B"/>
+</svg>

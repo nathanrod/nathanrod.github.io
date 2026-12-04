@@ -1,0 +1,117 @@
+\hypertarget{classReact_1_1Dns_1_1Config_1_1HostsFile}{}\section{React\textbackslash{}Dns\textbackslash{}Config\textbackslash{}Hosts\+File Class Reference}
+\label{classReact_1_1Dns_1_1Config_1_1HostsFile}\index{React\textbackslash{}\+Dns\textbackslash{}\+Config\textbackslash{}\+Hosts\+File@{React\textbackslash{}\+Dns\textbackslash{}\+Config\textbackslash{}\+Hosts\+File}}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{classReact_1_1Dns_1_1Config_1_1HostsFile_a87d687cf1eb26c64aba3da59ea5b486b}{\+\_\+\+\_\+construct} (\$contents)
+\item 
+\hyperlink{classReact_1_1Dns_1_1Config_1_1HostsFile_a8b98c21c225122663af9a547d9eaa568}{get\+Ips\+For\+Host} (\$name)
+\item 
+\hyperlink{classReact_1_1Dns_1_1Config_1_1HostsFile_a24d678f78bcdfda8c5b6387f9bbf51e2}{get\+Hosts\+For\+Ip} (\$ip)
+\end{DoxyCompactItemize}
+\subsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static \hyperlink{classReact_1_1Dns_1_1Config_1_1HostsFile_a0dd9c000f25529af2dd7a1a3f5ae0ba2}{get\+Default\+Path} ()
+\item 
+static \hyperlink{classReact_1_1Dns_1_1Config_1_1HostsFile_a19436a64d025f0dfd34c44b427e6d3af}{load\+From\+Path\+Blocking} (\$path=null)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+Represents a static hosts file which maps hostnames to I\+Ps
+
+Hosts files are used on most systems to avoid actually hitting the D\+NS for certain common hostnames.
+
+Most notably, this file usually contains an entry to map \char`\"{}localhost\char`\"{} to the local IP. Windows is a notable exception here, as Windows does not actually include \char`\"{}localhost\char`\"{} in this file by default. To compensate for this, this class may explicitly be wrapped in another \hyperlink{classReact_1_1Dns_1_1Config_1_1HostsFile}{Hosts\+File} instance which hard-\/codes these entries for Windows (see also Factory).
+
+This class mostly exists to abstract the parsing/extraction process so this can be replaced with a faster alternative in the future. 
+
+\subsection{Constructor \& Destructor Documentation}
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Config_1_1HostsFile_a87d687cf1eb26c64aba3da59ea5b486b}\label{classReact_1_1Dns_1_1Config_1_1HostsFile_a87d687cf1eb26c64aba3da59ea5b486b}} 
+\index{React\+::\+Dns\+::\+Config\+::\+Hosts\+File@{React\+::\+Dns\+::\+Config\+::\+Hosts\+File}!\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}}
+\index{\+\_\+\+\_\+construct@{\+\_\+\+\_\+construct}!React\+::\+Dns\+::\+Config\+::\+Hosts\+File@{React\+::\+Dns\+::\+Config\+::\+Hosts\+File}}
+\subsubsection{\texorpdfstring{\+\_\+\+\_\+construct()}{\_\_construct()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Dns\textbackslash{}\+Config\textbackslash{}\+Hosts\+File\+::\+\_\+\+\_\+construct (\begin{DoxyParamCaption}\item[{}]{\$contents }\end{DoxyParamCaption})}
+
+Instantiate new hosts file with the given hosts file contents
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$contents} & \\
+\hline
+\end{DoxyParams}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Config_1_1HostsFile_a0dd9c000f25529af2dd7a1a3f5ae0ba2}\label{classReact_1_1Dns_1_1Config_1_1HostsFile_a0dd9c000f25529af2dd7a1a3f5ae0ba2}} 
+\index{React\+::\+Dns\+::\+Config\+::\+Hosts\+File@{React\+::\+Dns\+::\+Config\+::\+Hosts\+File}!get\+Default\+Path@{get\+Default\+Path}}
+\index{get\+Default\+Path@{get\+Default\+Path}!React\+::\+Dns\+::\+Config\+::\+Hosts\+File@{React\+::\+Dns\+::\+Config\+::\+Hosts\+File}}
+\subsubsection{\texorpdfstring{get\+Default\+Path()}{getDefaultPath()}}
+{\footnotesize\ttfamily static React\textbackslash{}\+Dns\textbackslash{}\+Config\textbackslash{}\+Hosts\+File\+::get\+Default\+Path (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Returns the default path for the hosts file on this system
+
+\begin{DoxyReturn}{Returns}
+string  
+\end{DoxyReturn}
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Config_1_1HostsFile_a24d678f78bcdfda8c5b6387f9bbf51e2}\label{classReact_1_1Dns_1_1Config_1_1HostsFile_a24d678f78bcdfda8c5b6387f9bbf51e2}} 
+\index{React\+::\+Dns\+::\+Config\+::\+Hosts\+File@{React\+::\+Dns\+::\+Config\+::\+Hosts\+File}!get\+Hosts\+For\+Ip@{get\+Hosts\+For\+Ip}}
+\index{get\+Hosts\+For\+Ip@{get\+Hosts\+For\+Ip}!React\+::\+Dns\+::\+Config\+::\+Hosts\+File@{React\+::\+Dns\+::\+Config\+::\+Hosts\+File}}
+\subsubsection{\texorpdfstring{get\+Hosts\+For\+Ip()}{getHostsForIp()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Dns\textbackslash{}\+Config\textbackslash{}\+Hosts\+File\+::get\+Hosts\+For\+Ip (\begin{DoxyParamCaption}\item[{}]{\$ip }\end{DoxyParamCaption})}
+
+Returns all hostnames for the given I\+Pv4 or I\+Pv6 address
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$ip} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+string\mbox{[}\mbox{]} 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Config_1_1HostsFile_a8b98c21c225122663af9a547d9eaa568}\label{classReact_1_1Dns_1_1Config_1_1HostsFile_a8b98c21c225122663af9a547d9eaa568}} 
+\index{React\+::\+Dns\+::\+Config\+::\+Hosts\+File@{React\+::\+Dns\+::\+Config\+::\+Hosts\+File}!get\+Ips\+For\+Host@{get\+Ips\+For\+Host}}
+\index{get\+Ips\+For\+Host@{get\+Ips\+For\+Host}!React\+::\+Dns\+::\+Config\+::\+Hosts\+File@{React\+::\+Dns\+::\+Config\+::\+Hosts\+File}}
+\subsubsection{\texorpdfstring{get\+Ips\+For\+Host()}{getIpsForHost()}}
+{\footnotesize\ttfamily React\textbackslash{}\+Dns\textbackslash{}\+Config\textbackslash{}\+Hosts\+File\+::get\+Ips\+For\+Host (\begin{DoxyParamCaption}\item[{}]{\$name }\end{DoxyParamCaption})}
+
+Returns all I\+Ps for the given hostname
+
+
+\begin{DoxyParams}[1]{Parameters}
+string & {\em \$name} & \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+string\mbox{[}\mbox{]} 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classReact_1_1Dns_1_1Config_1_1HostsFile_a19436a64d025f0dfd34c44b427e6d3af}\label{classReact_1_1Dns_1_1Config_1_1HostsFile_a19436a64d025f0dfd34c44b427e6d3af}} 
+\index{React\+::\+Dns\+::\+Config\+::\+Hosts\+File@{React\+::\+Dns\+::\+Config\+::\+Hosts\+File}!load\+From\+Path\+Blocking@{load\+From\+Path\+Blocking}}
+\index{load\+From\+Path\+Blocking@{load\+From\+Path\+Blocking}!React\+::\+Dns\+::\+Config\+::\+Hosts\+File@{React\+::\+Dns\+::\+Config\+::\+Hosts\+File}}
+\subsubsection{\texorpdfstring{load\+From\+Path\+Blocking()}{loadFromPathBlocking()}}
+{\footnotesize\ttfamily static React\textbackslash{}\+Dns\textbackslash{}\+Config\textbackslash{}\+Hosts\+File\+::load\+From\+Path\+Blocking (\begin{DoxyParamCaption}\item[{}]{\$path = {\ttfamily null} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+Loads a hosts file (from the given path or default location)
+
+Note that this method blocks while loading the given path and should thus be used with care! While this should be relatively fast for normal hosts file, this may be an issue if this file is located on a slow device or contains an excessive number of entries. In particular, this method should only be executed before the loop starts, not while it is running.
+
+
+\begin{DoxyParams}{Parameters}
+{\em ?string} & \$path (optional) path to hosts file or null=load default location \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+self 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Runtime\+Exception} & if the path can not be loaded (does not exist) \\
+\hline
+\end{DoxyExceptions}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/vendor/react/dns/src/\+Config/Hosts\+File.\+php\end{DoxyCompactItemize}

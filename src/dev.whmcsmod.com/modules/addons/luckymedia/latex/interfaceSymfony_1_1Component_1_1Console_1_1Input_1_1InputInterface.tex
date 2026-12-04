@@ -1,0 +1,328 @@
+\hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface}{}\section{Symfony\textbackslash{}Component\textbackslash{}Console\textbackslash{}Input\textbackslash{}Input\+Interface Interface Reference}
+\label{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface}\index{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Interface@{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Interface}}
+
+
+Inheritance diagram for Symfony\textbackslash{}Component\textbackslash{}Console\textbackslash{}Input\textbackslash{}Input\+Interface\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface__inherit__graph}
+\end{center}
+\end{figure}
+\subsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a438ae2672242e39d7371557222ef9573}{get\+First\+Argument} ()
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_ac99f7a3954154e5a4a9e9ecd452c8c0e}{has\+Parameter\+Option} (\$values, bool \$only\+Params=false)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a92744e9ffa18d418a95c30c214d89f90}{get\+Parameter\+Option} (\$values, \$default=false, bool \$only\+Params=false)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a74b959fbfeea2d076b1bf9e17f388795}{bind} (\hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputDefinition}{Input\+Definition} \$definition)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a4cdfc02942fc2067b852c206e79ce765}{validate} ()
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a192673747f3c964ac514dc570c94a8bf}{get\+Arguments} ()
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a0a6433b867e0b5813ae80ceb19883f39}{get\+Argument} (string \$name)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_aea873ca81d23e45380f349324474b0fe}{set\+Argument} (string \$name, \$value)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_ae7cdf3ad08a983bdb712d67b297a869c}{has\+Argument} (string \$name)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_ad66e8be0ee3d1605209e3cb239d43703}{get\+Options} ()
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_aaeedbceb25ea4f77a38f0bc4ed332b2f}{get\+Option} (string \$name)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a6edae03c8320f86399906ba3ee982988}{set\+Option} (string \$name, \$value)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a2d04a72ec1dd801265fd771e4d4f5708}{has\+Option} (string \$name)
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a9bd7793ddad7f31af120cb909d7813b7}{is\+Interactive} ()
+\item 
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a9e750d3fbea8825ee80c445026ad3110}{set\+Interactive} (bool \$interactive)
+\end{DoxyCompactItemize}
+
+
+\subsection{Detailed Description}
+\hyperlink{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface}{Input\+Interface} is the interface implemented by all input classes.
+
+\begin{DoxyAuthor}{Author}
+Fabien Potencier \href{mailto:fabien@symfony.com}{\tt fabien@symfony.\+com} 
+\end{DoxyAuthor}
+
+
+\subsection{Member Function Documentation}
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a74b959fbfeea2d076b1bf9e17f388795}\label{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a74b959fbfeea2d076b1bf9e17f388795}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}!bind@{bind}}
+\index{bind@{bind}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}}
+\subsubsection{\texorpdfstring{bind()}{bind()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Interface\+::bind (\begin{DoxyParamCaption}\item[{\hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputDefinition}{Input\+Definition}}]{\$definition }\end{DoxyParamCaption})}
+
+Binds the current \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1Input}{Input} instance with the given arguments and options.
+
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Runtime\+Exception} & \\
+\hline
+\end{DoxyExceptions}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Completion_1_1CompletionInput_ab66ecf8ca40d1e7e0a03adf20fecc099}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Completion\textbackslash{}\+Completion\+Input}, and \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1Input_ab7d2066eff1e67782d60af4209e72d1e}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a0a6433b867e0b5813ae80ceb19883f39}\label{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a0a6433b867e0b5813ae80ceb19883f39}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}!get\+Argument@{get\+Argument}}
+\index{get\+Argument@{get\+Argument}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}}
+\subsubsection{\texorpdfstring{get\+Argument()}{getArgument()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Interface\+::get\+Argument (\begin{DoxyParamCaption}\item[{string}]{\$name }\end{DoxyParamCaption})}
+
+Returns the argument value for a given argument name.
+
+\begin{DoxyReturn}{Returns}
+mixed
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Invalid\+Argument\+Exception} & When argument given doesn\textquotesingle{}t exist \\
+\hline
+\end{DoxyExceptions}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1Input_a640bca1db570caff676f35d28e4341b9}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a192673747f3c964ac514dc570c94a8bf}\label{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a192673747f3c964ac514dc570c94a8bf}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}!get\+Arguments@{get\+Arguments}}
+\index{get\+Arguments@{get\+Arguments}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}}
+\subsubsection{\texorpdfstring{get\+Arguments()}{getArguments()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Interface\+::get\+Arguments (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns all the given arguments merged with the default values.
+
+\begin{DoxyReturn}{Returns}
+array$<$string$\vert$bool$\vert$int$\vert$float$\vert$array$\vert$null$>$ 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1Input_a17b8ae043c010f2925b17659cb198f8d}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a438ae2672242e39d7371557222ef9573}\label{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a438ae2672242e39d7371557222ef9573}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}!get\+First\+Argument@{get\+First\+Argument}}
+\index{get\+First\+Argument@{get\+First\+Argument}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}}
+\subsubsection{\texorpdfstring{get\+First\+Argument()}{getFirstArgument()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Interface\+::get\+First\+Argument (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns the first argument from the raw parameters (not parsed).
+
+\begin{DoxyReturn}{Returns}
+string$\vert$null 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1ArgvInput_abaa5a6e67dd3cb3fe754dc7e54a8c26d}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Argv\+Input}, and \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1ArrayInput_ae506637fa5b344b4a55466c1af440550}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Array\+Input}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_aaeedbceb25ea4f77a38f0bc4ed332b2f}\label{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_aaeedbceb25ea4f77a38f0bc4ed332b2f}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}!get\+Option@{get\+Option}}
+\index{get\+Option@{get\+Option}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}}
+\subsubsection{\texorpdfstring{get\+Option()}{getOption()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Interface\+::get\+Option (\begin{DoxyParamCaption}\item[{string}]{\$name }\end{DoxyParamCaption})}
+
+Returns the option value for a given option name.
+
+\begin{DoxyReturn}{Returns}
+mixed
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Invalid\+Argument\+Exception} & When option given doesn\textquotesingle{}t exist \\
+\hline
+\end{DoxyExceptions}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1Input_a0ad8169bc3b76d2f325115868559a436}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_ad66e8be0ee3d1605209e3cb239d43703}\label{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_ad66e8be0ee3d1605209e3cb239d43703}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}!get\+Options@{get\+Options}}
+\index{get\+Options@{get\+Options}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}}
+\subsubsection{\texorpdfstring{get\+Options()}{getOptions()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Interface\+::get\+Options (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Returns all the given options merged with the default values.
+
+\begin{DoxyReturn}{Returns}
+array$<$string$\vert$bool$\vert$int$\vert$float$\vert$array$\vert$null$>$ 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1Input_a78984518b2f8aae8556b74fafa17344a}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a92744e9ffa18d418a95c30c214d89f90}\label{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a92744e9ffa18d418a95c30c214d89f90}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}!get\+Parameter\+Option@{get\+Parameter\+Option}}
+\index{get\+Parameter\+Option@{get\+Parameter\+Option}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}}
+\subsubsection{\texorpdfstring{get\+Parameter\+Option()}{getParameterOption()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Interface\+::get\+Parameter\+Option (\begin{DoxyParamCaption}\item[{}]{\$values,  }\item[{}]{\$default = {\ttfamily false},  }\item[{bool}]{\$only\+Params = {\ttfamily false} }\end{DoxyParamCaption})}
+
+Returns the value of a raw option (not parsed).
+
+This method is to be used to introspect the input parameters before they have been validated. It must be used carefully. Does not necessarily return the correct result for short options when multiple flags are combined in the same option.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | array & {\em \$values} & The value(s) to look for in the raw parameters (can be an array) \\
+\hline
+string | bool | int | float | array | null & {\em \$default} & The default value to return if no result is found \\
+\hline
+bool & {\em \$only\+Params} & Only check real parameters, skip those following an end of options (--) signal\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+mixed 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1ArgvInput_a52ae13b6d2d2ccd660f539e4e9035252}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Argv\+Input}, and \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1ArrayInput_af6d9bf64c955425b69bf0f6c29ac4b71}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Array\+Input}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_ae7cdf3ad08a983bdb712d67b297a869c}\label{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_ae7cdf3ad08a983bdb712d67b297a869c}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}!has\+Argument@{has\+Argument}}
+\index{has\+Argument@{has\+Argument}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}}
+\subsubsection{\texorpdfstring{has\+Argument()}{hasArgument()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Interface\+::has\+Argument (\begin{DoxyParamCaption}\item[{string}]{\$name }\end{DoxyParamCaption})}
+
+Returns true if an \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputArgument}{Input\+Argument} object exists by name or position.
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1Input_adf7498f2753b2d55a9d41883cae5519c}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a2d04a72ec1dd801265fd771e4d4f5708}\label{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a2d04a72ec1dd801265fd771e4d4f5708}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}!has\+Option@{has\+Option}}
+\index{has\+Option@{has\+Option}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}}
+\subsubsection{\texorpdfstring{has\+Option()}{hasOption()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Interface\+::has\+Option (\begin{DoxyParamCaption}\item[{string}]{\$name }\end{DoxyParamCaption})}
+
+Returns true if an \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1InputOption}{Input\+Option} object exists by name.
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1Input_a137aab6ba443aea72c73e3a24aadde4d}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_ac99f7a3954154e5a4a9e9ecd452c8c0e}\label{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_ac99f7a3954154e5a4a9e9ecd452c8c0e}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}!has\+Parameter\+Option@{has\+Parameter\+Option}}
+\index{has\+Parameter\+Option@{has\+Parameter\+Option}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}}
+\subsubsection{\texorpdfstring{has\+Parameter\+Option()}{hasParameterOption()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Interface\+::has\+Parameter\+Option (\begin{DoxyParamCaption}\item[{}]{\$values,  }\item[{bool}]{\$only\+Params = {\ttfamily false} }\end{DoxyParamCaption})}
+
+Returns true if the raw parameters (not parsed) contain a value.
+
+This method is to be used to introspect the input parameters before they have been validated. It must be used carefully. Does not necessarily return the correct result for short options when multiple flags are combined in the same option.
+
+
+\begin{DoxyParams}[1]{Parameters}
+string | array & {\em \$values} & The values to look for in the raw parameters (can be an array) \\
+\hline
+bool & {\em \$only\+Params} & Only check real parameters, skip those following an end of options (--) signal\\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1ArgvInput_ad08746193412320fe925a1b209294692}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Argv\+Input}, and \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1ArrayInput_a39cada6bf95c04d2f1499c87ab8010fe}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Array\+Input}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a9bd7793ddad7f31af120cb909d7813b7}\label{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a9bd7793ddad7f31af120cb909d7813b7}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}!is\+Interactive@{is\+Interactive}}
+\index{is\+Interactive@{is\+Interactive}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}}
+\subsubsection{\texorpdfstring{is\+Interactive()}{isInteractive()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Interface\+::is\+Interactive (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Is this input means interactive?
+
+\begin{DoxyReturn}{Returns}
+bool 
+\end{DoxyReturn}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1Input_ad3c115756eba6d7706d93e1b586f3095}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_aea873ca81d23e45380f349324474b0fe}\label{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_aea873ca81d23e45380f349324474b0fe}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}!set\+Argument@{set\+Argument}}
+\index{set\+Argument@{set\+Argument}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}}
+\subsubsection{\texorpdfstring{set\+Argument()}{setArgument()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Interface\+::set\+Argument (\begin{DoxyParamCaption}\item[{string}]{\$name,  }\item[{}]{\$value }\end{DoxyParamCaption})}
+
+Sets an argument value by name.
+
+
+\begin{DoxyParams}[1]{Parameters}
+mixed & {\em \$value} & The argument value\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Invalid\+Argument\+Exception} & When argument given doesn\textquotesingle{}t exist \\
+\hline
+\end{DoxyExceptions}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1Input_a05b3a2bade21704af13fd8e23aa4f4d7}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a9e750d3fbea8825ee80c445026ad3110}\label{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a9e750d3fbea8825ee80c445026ad3110}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}!set\+Interactive@{set\+Interactive}}
+\index{set\+Interactive@{set\+Interactive}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}}
+\subsubsection{\texorpdfstring{set\+Interactive()}{setInteractive()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Interface\+::set\+Interactive (\begin{DoxyParamCaption}\item[{bool}]{\$interactive }\end{DoxyParamCaption})}
+
+Sets the input interactivity. 
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1Input_a3e0e22976b908076ab381df7935263f7}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a6edae03c8320f86399906ba3ee982988}\label{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a6edae03c8320f86399906ba3ee982988}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}!set\+Option@{set\+Option}}
+\index{set\+Option@{set\+Option}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}}
+\subsubsection{\texorpdfstring{set\+Option()}{setOption()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Interface\+::set\+Option (\begin{DoxyParamCaption}\item[{string}]{\$name,  }\item[{}]{\$value }\end{DoxyParamCaption})}
+
+Sets an option value by name.
+
+
+\begin{DoxyParams}[1]{Parameters}
+mixed & {\em \$value} & The option value\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Invalid\+Argument\+Exception} & When option given doesn\textquotesingle{}t exist \\
+\hline
+\end{DoxyExceptions}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1Input_a5d94bf458e7d1a0fe6d732d00539a549}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input}.
+
+\mbox{\Hypertarget{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a4cdfc02942fc2067b852c206e79ce765}\label{interfaceSymfony_1_1Component_1_1Console_1_1Input_1_1InputInterface_a4cdfc02942fc2067b852c206e79ce765}} 
+\index{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}!validate@{validate}}
+\index{validate@{validate}!Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface@{Symfony\+::\+Component\+::\+Console\+::\+Input\+::\+Input\+Interface}}
+\subsubsection{\texorpdfstring{validate()}{validate()}}
+{\footnotesize\ttfamily Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input\+Interface\+::validate (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+Validates the input.
+
+
+\begin{DoxyExceptions}{Exceptions}
+{\em Runtime\+Exception} & When not enough arguments are given \\
+\hline
+\end{DoxyExceptions}
+
+
+Implemented in \hyperlink{classSymfony_1_1Component_1_1Console_1_1Input_1_1Input_aff50c567b290e0b5d77612675c3dfa9c}{Symfony\textbackslash{}\+Component\textbackslash{}\+Console\textbackslash{}\+Input\textbackslash{}\+Input}.
+
+
+
+The documentation for this interface was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+api/tools/php-\/cs-\/fixer/vendor/symfony/console/\+Input/Input\+Interface.\+php\end{DoxyCompactItemize}
